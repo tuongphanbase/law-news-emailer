@@ -1,0 +1,91 @@
+name: Weekly law bulletin
+
+on:
+  schedule:
+    # Monday morning in Vietnam (UTC+7). GitHub can start scheduled runs hours
+    # late or drop them, so there are four chances; once the week's bulletin is
+    # done, the others stop at the "due" step.
+    - cron: "17 0 * * 1"    # Monday 07:17
+    - cron: "17 3 * * 1"    # Monday 10:17
+    - cron: "17 7 * * 1"    # Monday 14:17
+    - cron: "17 0 * * 2"    # Tuesday 07:17, the last try: fails loudly
+  workflow_dispatch: {}
+
+permissions:
+  contents: write   # commit state/ and latest.json
+
+concurrency:
+  group: weekly-bulletin
+  cancel-in-progress: false
+
+jobs:
+  bulletin:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    env:
+      TIMEZONE: "Asia/Ho_Chi_Minh"
+      # Without the Gmail secrets the Send step is skipped with a warning.
+      HAS_GMAIL: ${{ secrets.GMAIL_ADDRESS != '' && secrets.GMAIL_APP_PASSWORD != '' && secrets.LAW_RECIPIENT != '' }}
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+
+      - name: Is this week's bulletin still to do?
+        id: due
+        run: python law_news.py due
+
+      - name: Kiểm tra nguồn (can this machine read the site?)
+        id: source
+        if: steps.due.outputs.due == 'true'
+        env:
+          # A failed run e-mails the repo's owner, so only the last chance of
+          # the week, or a run started by hand, fails.
+          LAST_TRY: ${{ github.event_name == 'workflow_dispatch' || github.event.schedule == '17 0 * * 2' }}
+        run: python law_news.py check
+
+      - name: Install the PDF and OCR tools
+        if: steps.source.outputs.ok == 'true'
+        run: |
+          sudo apt-get update -q
+          sudo apt-get install -y -q poppler-utils tesseract-ocr tesseract-ocr-vie
+
+      - name: Read new documents and write the email
+        if: steps.source.outputs.ok == 'true'
+        run: python law_news.py generate
+
+      - name: Warn that the Gmail secrets are missing
+        if: steps.source.outputs.ok == 'true' && env.HAS_GMAIL != 'true'
+        run: echo "::warning::GMAIL_ADDRESS / GMAIL_APP_PASSWORD / LAW_RECIPIENT are not set, so no email was sent. Add them in Settings -> Secrets and variables -> Actions."
+
+      - name: Keep the draft on the run's page
+        if: steps.source.outputs.ok == 'true'
+        uses: actions/upload-artifact@v4
+        with:
+          name: email
+          path: email/
+          if-no-files-found: ignore
+          retention-days: 14
+
+      - name: Send email
+        if: steps.source.outputs.ok == 'true' && env.HAS_GMAIL == 'true'
+        env:
+          GMAIL_ADDRESS: ${{ secrets.GMAIL_ADDRESS }}
+          GMAIL_APP_PASSWORD: ${{ secrets.GMAIL_APP_PASSWORD }}
+          LAW_RECIPIENT: ${{ secrets.LAW_RECIPIENT }}
+        run: python law_news.py send
+
+      - name: Save state
+        if: always() && steps.due.outputs.due == 'true'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add state
+          [ -f latest.json ] && git add latest.json
+          if ! git diff --cached --quiet; then
+            git commit -q -m "Update bulletin state [skip ci]"
+            git pull -q --rebase origin "$GITHUB_REF_NAME"
+            git push -q origin "HEAD:$GITHUB_REF_NAME"
+          fi

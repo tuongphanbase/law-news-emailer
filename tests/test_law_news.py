@@ -1,0 +1,334 @@
+"""Offline tests. The two HTML files follow the site's page structure with rows
+copied from it on 24/12/2026; the JPGs are pieces of real scanned documents."""
+import io
+import json
+import os
+import shutil
+import sys
+import tempfile
+import unittest
+from pathlib import Path
+from contextlib import redirect_stdout
+from datetime import date
+from unittest import mock
+
+import requests
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+ROOT = os.path.dirname(HERE)
+sys.path.insert(0, ROOT)
+
+import law_news  # noqa: E402
+import law_text  # noqa: E402
+
+DATA = os.path.join(HERE, "data")
+CONFIG = json.loads(Path(ROOT, "config.json").read_text(encoding="utf-8"))
+HAS_OCR = bool(shutil.which("tesseract") and shutil.which("pdftoppm"))
+
+
+def data(name):
+    with open(os.path.join(DATA, name), encoding="utf-8") as f:
+        return f.read()
+
+
+def doc(number="1/2026/NĐ-CP", listed="2027-01-05", dates=(), **more):
+    parts = [{"date": d, "text": f"Nghị định này có hiệu lực từ {d}.", "sure": True} for d in dates]
+    base = {"id": number.split("/")[0], "number": number, "issued": "2026-12-01", "title": f"Về việc {number}",
+            "pdf": None, "topic": "Thuế", "tries": 1, "read": True, "told": False, "reminded": [],
+            "listed": listed, "parts": parts, "article": "9", "quotes": [p["text"] for p in parts], "scope": []}
+    base.update(more)
+    base["check"] = law_news.date_check(base)
+    return base
+
+
+class SitePages(unittest.TestCase):
+    def test_list(self):
+        docs = law_news.parse_list(data("danh-sach.html"))
+        self.assertEqual([d["id"] for d in docs], ["220850", "220843", "220839", "220849", "220775"])
+        self.assertEqual(docs[2]["number"], "77/2026/TT-BKHCN")
+        self.assertEqual(docs[2]["issued"], "2026-12-23")
+        self.assertTrue(docs[2]["pdf"].endswith("/77-bkhcn.signed.pdf"))
+        self.assertNotIn("Tài liệu", docs[0]["title"])
+
+    def test_detail(self):
+        info = law_news.parse_detail(data("chi-tiet.html"))
+        self.assertEqual(info["Số ký hiệu"], "436/2026/NĐ-CP")  # Cyrillic "СР" made Latin
+        self.assertEqual(law_news.parse_vn_date(info["Ngày có hiệu lực"]), date(2027, 3, 1))
+        self.assertTrue(info["pdf"].endswith("436_2026_ndcp_05122026-signed.signed.pdf"))
+
+    def test_pdf_only_from_the_government_file_host(self):
+        self.assertFalse(law_news.is_pdf("https://example.com/a.pdf"))
+        self.assertFalse(law_news.is_pdf("http://datafiles.chinhphu.vn/a.pdf"))
+
+    def test_which_numbers_count(self):
+        for good in ("47/2026/QH16", "413/2026/NĐ-CP", "57/2026/QĐ-TTg", "113/2026/TT-BGDĐT", "22/2026/TT-BTP"):
+            self.assertRegex(good, law_news.NUMBER)
+        for bad in ("14/2026/L-CTN", "55/2026/QĐ-UBND", "2371/QĐ-TTg", "09/VBHN-BTC"):
+            self.assertNotRegex(bad, law_news.NUMBER)
+
+    def test_topics(self):
+        def topic(title):
+            return law_news.topic_of(title, CONFIG)
+        self.assertEqual(topic("Sửa đổi, bổ sung một số điều của các Nghị định trong lĩnh vực đường bộ"), "Giao thông")
+        self.assertEqual(topic("Luật Đất đai"), "Nhà đất và giấy tờ")
+        self.assertEqual(topic("Sửa đổi Nghị định quy định về thanh toán không dùng tiền mặt"),
+                         "Dữ liệu, mạng và thanh toán")
+        self.assertIsNone(topic("Quy định về quản lý thuốc thú y"))
+        self.assertIsNone(topic("Quy định yêu cầu kỹ thuật, cấu trúc, định dạng dữ liệu phục vụ kết nối"))
+
+
+class Text(unittest.TestCase):
+    AMENDING = """
+Điều 1. Sửa đổi, bổ sung Điều 50 của Luật cũ
+“Điều 50. Hiệu lực thi hành
+Luật này có hiệu lực thi hành từ ngày 01 tháng 7 năm 2027.”.
+Điều 2. Hiệu lực thi hành
+1. Luật này có hiệu lực thi hành kể từ ngày 01 tháng 3 năm
+2027, trừ quy định tại khoản 2 Điều này.
+2. Khoản 3 Điều 1 của Luật này có hiệu lực thi hành từ ngày l0 tháng I0 năm 2026.
+3. Nghị định số 5/2020/NĐ-CP hết hiệu lực kể từ ngày 05 tháng 4 năm 2027.
+                    CHỦ TỊCH QUỐC HỘI
+"""
+
+    def test_split_dates_and_quoted_law(self):
+        clause = law_text.effective_clause(self.AMENDING, date(2026, 8, 24))
+        self.assertEqual(clause["article"], "2")
+        self.assertEqual(clause["main"], date(2027, 3, 1))
+        self.assertEqual([p["date"] for p in clause["parts"]], [date(2027, 3, 1), date(2026, 10, 10)])
+        self.assertIn("năm 2027, trừ quy định", clause["quotes"][0])
+
+    def test_effective_on_signing(self):
+        text = "Điều 9. Điều khoản thi hành\nNghị định này có hiệu lực thi hành kể từ ngày ký ban hành.\n"
+        self.assertEqual(law_text.effective_clause(text, date(2026, 12, 22))["main"], date(2026, 12, 22))
+
+    def test_transitional_wording_is_not_a_date(self):
+        text = "Điều 3. Chuyển tiếp\n1. Hồ sơ nhận trước ngày Nghị định này có hiệu lực thi hành thì làm theo quy định cũ.\n"
+        self.assertIsNone(law_text.effective_clause(text, date(2026, 12, 22)))
+
+    def test_wrong_marks_and_brackets_from_ocr(self):
+        text = ("Điều 44. Hiệu lực thi hành\n1. Luật này có hiệu lực thí hành từ ngày 01 tháng 7 năm 2027.\n"
+                "2. Việc cấp chứng thư được thực hiện từ ngày 0] tháng 3 năm 2027.\n")
+        clause = law_text.effective_clause(text, date(2026, 11, 20))
+        self.assertEqual([p["date"] for p in clause["parts"]], [date(2027, 7, 1), date(2027, 3, 1)])
+        self.assertIn("thí hành", clause["quotes"][0])  # quoted as read, not corrected
+
+    def test_dates_are_shown_in_digits_and_nonsense_lines_are_cut(self):
+        text = ("Điều 30. Điều khoản thi hành\n1. Nghị định này có hiệu lực thi hành từ ngày 01 tháng 01 năm 2027.\n"
+                "2. Điều 4 có hiệu lực thi hành kể từ ngày l6 tháng I1 năm 2026 và\nZ:CÊG s.xx Wỷốn ng 4 .^T 4xãxsÄ\n")
+        clause = law_text.effective_clause(text, date(2026, 11, 16))
+        self.assertEqual(clause["quotes"][1],
+                         "2. Điều 4 có hiệu lực thi hành kể từ ngày 16 tháng 11 năm 2026 và […]")
+        for line in ("TM. CHÍNH PHỦ", "Thuế giá trị gia tăng (VAT) 10%", "Điều 4, 5, 6 và 7 của Nghị định này",
+                     "QUỐC HỘI NƯỚC CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM", "người khuyết tật, nghiêng nguyện quyết"):
+            self.assertFalse(law_text.garbled(line), line)
+
+    def test_an_illegible_date_is_reported(self):
+        text = ("Điều 9. Hiệu lực\n1. Nghị định này có hiệu lực từ ngày 01 tháng 3 năm 2027.\n"
+                "2. Khoản 2 Điều 5 áp dụng từ ngày 0# tháng 1? năm 2026.\n"
+                "3. Tổ chức nộp hồ sơ thực hiện từ ngày Nghị định này có hiệu lực.\n")
+        clause = law_text.effective_clause(text, date(2026, 12, 1))
+        self.assertEqual((len(clause["parts"]), clause["illegible"], len(clause["quotes"])), (1, 1, 2))
+        d = doc(dates=["2027-03-01"], listed="2027-03-01", illegible=1)
+        self.assertIn("không đọc được", law_news.date_note(d, ["2027-03-01"]))
+
+    def test_impossible_dates_are_dropped(self):
+        text = "Điều 2. Hiệu lực\nThông tư này có hiệu lực từ ngày 31 tháng 02 năm 2027.\n"
+        clause = law_text.effective_clause(text, date(2026, 12, 22))
+        self.assertEqual((clause["main"], clause["parts"]), (None, []))
+
+
+@unittest.skipUnless(HAS_OCR, "needs tesseract and poppler-utils")
+class RealScans(unittest.TestCase):
+    """Whole path on pieces of real scans: PDF -> OCR -> dates -> check."""
+
+    def read(self, *names, issued, listed):
+        from subprocess import run
+        d = doc(listed=listed, issued=issued)
+        with tempfile.TemporaryDirectory() as tmp:
+            pdf = os.path.join(tmp, "doc.pdf")
+            write_image_pdf(pdf, [os.path.join(DATA, n) for n in names])
+            self.assertEqual(run(["pdfinfo", pdf], capture_output=True).returncode, 0)
+            law_news.read_document(d, pdf)
+        return d
+
+    def test_two_dates_in_decree_413(self):
+        d = self.read("413-hieu-luc.jpg", issued="2026-11-16", listed="2027-01-01")
+        self.assertTrue(d["scanned"])
+        self.assertEqual((d["article"], d["check"]), ("30", "khop"))
+        self.assertEqual(law_news.effect_days(d), {"2027-01-01": True, "2026-11-16": True})
+
+    def test_decree_418(self):
+        d = self.read("424-pham-vi.jpg", "418-hieu-luc.jpg", issued="2026-11-20", listed="2027-01-05")
+        self.assertEqual((d["main"], d["check"]), ("2027-01-05", "khop"))
+        self.assertEqual([label for label, _ in d["scope"]], ["Phạm vi điều chỉnh (Điều 1)", "Đối tượng áp dụng (Điều 2)"])
+
+    def test_law_43_has_an_earlier_part(self):
+        d = self.read("luat43-hieu-luc.jpg", issued="2026-11-20", listed="2027-07-01")
+        self.assertEqual(law_news.effect_days(d), {"2027-07-01": True, "2027-03-01": True})
+
+    def test_handwritten_date_falls_back_to_the_site_and_says_so(self):
+        d = self.read("113-ngay-viet-tay.jpg", issued="2026-12-22", listed="2027-02-06")
+        self.assertEqual(d["check"], "chua_doc")
+        self.assertIn("chưa đọc được", law_news.date_note(d, ["2027-02-06"]))
+
+
+def write_image_pdf(path, images):
+    """A PDF with one JPEG per page and no text, like the site's scans."""
+    objs, kids = [], []
+    for img in images:
+        raw = Path(img).read_bytes()
+        i = next(k for k in range(len(raw)) if raw[k] == 0xFF and raw[k + 1] in (0xC0, 0xC2) and k > 1)
+        h, w = int.from_bytes(raw[i + 5:i + 7], "big"), int.from_bytes(raw[i + 7:i + 9], "big")
+        pw, ph = w * 72 // 130, h * 72 // 130
+        n = 3 + len(objs)
+        content = f"q {pw} 0 0 {ph} 0 0 cm /I Do Q".encode()
+        kids.append(n)
+        objs += [f"<</Type/Page/Parent 2 0 R/MediaBox[0 0 {pw} {ph}]/Contents {n + 1} 0 R/Resources<</XObject<</I {n + 2} 0 R>>>>>>".encode(),
+                 b"<</Length %d>>stream\n%s\nendstream" % (len(content), content),
+                 b"<</Type/XObject/Subtype/Image/Width %d/Height %d/ColorSpace/DeviceGray/BitsPerComponent 8/Filter/DCTDecode/Length %d>>stream\n%s\nendstream" % (w, h, len(raw), raw)]
+    objs = [b"<</Type/Catalog/Pages 2 0 R>>",
+            ("<</Type/Pages/Count %d/Kids[%s]>>" % (len(kids), " ".join(f"{k} 0 R" for k in kids))).encode()] + objs
+    out, offsets = b"%PDF-1.4\n", []
+    for n, o in enumerate(objs, 1):
+        offsets.append(len(out))
+        out += b"%d 0 obj\n%s\nendobj\n" % (n, o)
+    xref = len(out)
+    out += b"xref\n0 %d\n0000000000 65535 f \n" % (len(objs) + 1) + b"".join(b"%010d 00000 n \n" % o for o in offsets)
+    out += b"trailer<</Size %d/Root 1 0 R>>\nstartxref\n%d\n%%%%EOF" % (len(objs) + 1, xref)
+    with open(path, "wb") as f:
+        f.write(out)
+
+
+class Choosing(unittest.TestCase):
+    NOW = date(2026, 12, 28)
+
+    def pick(self, *docs, now=None):
+        news = law_news.choose({d["id"]: d for d in docs}, CONFIG, now or self.NOW)
+        return {k: [(x[1], x[2]["id"]) for x in v] for k, v in news.items() if v}
+
+    def test_sections(self):
+        got = self.pick(doc("1/2026/NĐ-CP", "2027-01-05", ["2027-01-05"]), doc("2/2026/NĐ-CP", "2026-12-22", ["2026-12-22"]),
+                        doc("3/2026/NĐ-CP", "2027-03-01", ["2027-03-01"]), doc("4/2026/NĐ-CP", "2026-10-01", ["2026-10-01"]),
+                        doc("5/2026/NĐ-CP", None))
+        self.assertEqual(got, {"soon": [(["2027-01-05"], "1")], "just": [(["2026-12-22"], "2")],
+                               "later": [(["2027-03-01"], "3")], "old": [(["2026-10-01"], "4")], "unknown": [([], "5")]})
+
+    def test_each_date_is_told_once_before_it(self):
+        land = doc("47/2026/QH16", "2027-07-01", ["2027-07-01", "2028-01-01", "2027-01-01"])
+        self.assertEqual(self.pick(land), {"soon": [(["2027-01-01"], "47")]})
+        land.update(told=True, reminded=["2027-01-01"])
+        self.assertEqual(self.pick(land), {})
+        self.assertEqual(self.pick(land, now=date(2027, 6, 21)), {"soon": [(["2027-07-01"], "47")]})
+
+    def test_a_date_for_part_of_the_document_says_so(self):
+        land = doc("47/2026/QH16", "2027-07-01", ["2027-07-01", "2027-01-01"], main="2027-07-01")
+        news = law_news.choose({"47": land}, CONFIG, self.NOW)
+        text = law_news.build(news, [], CONFIG, self.NOW)[2]
+        self.assertIn("Từ 01/01/2027 chỉ một phần văn bản có hiệu lực. Ngày chính là 01/07/2027.", text)
+
+    def test_disagreement_is_shown(self):
+        d = doc("6/2026/NĐ-CP", "2027-01-05", ["2027-01-15"])
+        self.assertIn("Hai nguồn khác nhau: trang thông tin ghi 05/01/2027, bản gốc đọc được 15/01/2027",
+                      law_news.date_note(d, ["2027-01-05"]))
+
+    def test_email_escapes_and_quotes(self):
+        d = doc("7/2026/NĐ-CP", "2027-01-05", ["2027-01-05"], title="A <b> & B")
+        news = law_news.choose({"7": d}, CONFIG, self.NOW)
+        subject, html, text = law_news.build(news, ["Ghi chú"], CONFIG, self.NOW)
+        self.assertEqual(subject, "Luật mới: 1 văn bản áp dụng từ 5/1")
+        self.assertIn("A &lt;b&gt; &amp; B", html)
+        self.assertIn("docid=7", text)
+        self.assertIn("Hiệu lực (Điều 9)", text)
+
+
+class Commands(unittest.TestCase):
+    def setUp(self):
+        self.dir, self.old = tempfile.mkdtemp(), os.getcwd()
+        shutil.copy(os.path.join(ROOT, "config.json"), self.dir)
+        os.chdir(self.dir)
+        self.addCleanup(shutil.rmtree, self.dir)
+        self.addCleanup(os.chdir, self.old)
+        for target, value in (("law_news.PAUSE", 0), ("law_news.today", lambda: date(2026, 12, 28)),
+                              ("botkit.time.sleep", lambda s: None)):
+            p = mock.patch(target, value)
+            p.start()
+            self.addCleanup(p.stop)
+        env = mock.patch.dict(os.environ, {"GMAIL_ADDRESS": "a@example.com", "GMAIL_APP_PASSWORD": "x",
+                                           "LAW_RECIPIENT": "b@example.com"})
+        env.start()
+        self.addCleanup(env.stop)
+        for name in ("GITHUB_OUTPUT", "GITHUB_STEP_SUMMARY", "GITHUB_EVENT_NAME", "LAST_TRY", "GITHUB_ACTIONS"):
+            os.environ.pop(name, None)
+
+    def site(self, url, **kwargs):
+        resp = requests.Response()
+        resp.status_code, resp.url = 200, url
+        if "he-thong-van-ban" in url:
+            resp._content = data("danh-sach.html").encode()
+        elif "docid" in url:
+            resp._content = data("chi-tiet.html").replace("01-03-2027", "05-01-2027").encode()
+        else:
+            resp._content = b"%PDF-1.4"
+        resp.encoding = "utf-8"
+        return resp
+
+    def run_command(self, name):
+        out = io.StringIO()
+        with redirect_stdout(out):
+            law_news.COMMANDS[name]()
+        return out.getvalue()
+
+    def fake_read(self, d, path):
+        clause = "Thông tư này có hiệu lực từ ngày 05 tháng 01 năm 2027."
+        d.update(article="9", quotes=[clause], scope=[], parts=[{"date": "2027-01-05", "text": clause, "sure": True}],
+                 check="khop")
+        return 3
+
+    def test_a_week_with_news_then_a_quiet_one(self):
+        sent = []
+        with mock.patch("requests.get", self.site), mock.patch("law_news.read_document", self.fake_read), \
+                mock.patch("botkit.send_email", lambda msg, *a, **k: sent.append(msg)):
+            self.run_command("generate")
+            self.assertNotIn("true", json.dumps(json.loads(Path("state/documents.json").read_text())["documents"]["220775"]["told"]))
+            self.run_command("send")
+            self.assertEqual(len(sent), 1)
+            self.assertIn("This week", self.run_command("due"))
+            with mock.patch("law_news.today", lambda: date(2027, 1, 4)):
+                self.assertIn("không gửi email", self.run_command("generate"))
+                self.run_command("send")
+            self.assertEqual(len(sent), 1)
+
+    def test_refused_by_the_site(self):
+        def refuse(url, **kwargs):
+            resp = requests.Response()
+            resp.status_code, resp.url = 403, url
+            return resp
+        with mock.patch("requests.get", refuse):
+            out = io.StringIO()
+            with redirect_stdout(out), self.assertRaises(SystemExit) as stop:
+                law_news.cmd_check()
+            self.assertEqual(stop.exception.code, 1)
+            self.assertIn("từ chối máy này (HTTP 403)", out.getvalue())
+            with mock.patch.dict(os.environ, {"LAST_TRY": "false"}), redirect_stdout(io.StringIO()), \
+                    self.assertRaises(SystemExit) as stop:
+                law_news.cmd_check()
+            self.assertEqual(stop.exception.code, 0)
+        self.assertEqual(json.loads(Path("state/status.json").read_text())["status"], "loi")
+
+    def test_a_block_page_is_not_an_empty_week(self):
+        def challenge(url, **kwargs):
+            resp = self.site(url)
+            resp._content = b"<html><body>Checking your browser</body></html>"
+            return resp
+        with mock.patch("requests.get", challenge), redirect_stdout(io.StringIO()), self.assertRaises(SystemExit) as stop:
+            law_news.cmd_generate()
+        self.assertEqual(stop.exception.code, 1)
+        self.assertFalse(os.path.exists("state/week_done.json"))
+
+    def test_source_check_passes(self):
+        with mock.patch("requests.get", self.site):
+            self.assertIn("✅", self.run_command("check"))
+
+
+if __name__ == "__main__":
+    unittest.main()

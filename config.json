@@ -1,0 +1,11 @@
+{
+  "so_ngay_bao_truoc": 14,
+  "chu_de": {
+    "Thuế": ["thuế", "hóa đơn", "lệ phí trước bạ", "hộ kinh doanh"],
+    "Giao thông": ["giao thông", "đường bộ", "lái xe", "đăng kiểm", "xe cơ giới", "cao tốc"],
+    "Lao động và bảo hiểm": ["lao động", "tiền lương", "lương tối thiểu", "bảo hiểm xã hội", "bảo hiểm y tế", "bảo hiểm thất nghiệp", "nghỉ lễ"],
+    "Nhà đất và giấy tờ": ["đất đai", "nhà ở", "bất động sản", "công chứng", "chứng thực", "hộ tịch", "cư trú", "căn cước"],
+    "Dữ liệu, mạng và thanh toán": ["dữ liệu", "an ninh mạng", "định danh", "giao dịch điện tử", "chữ ký số", "thương mại điện tử", "công nghệ số", "trí tuệ nhân tạo", "phần mềm", "viễn thông", "không dùng tiền mặt"]
+  },
+  "loai_tru": ["chế độ báo cáo định kỳ", "định mức kinh tế - kỹ thuật", "cấu trúc, định dạng dữ liệu"]
+}
