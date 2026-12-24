@@ -50,6 +50,17 @@ class SitePages(unittest.TestCase):
         self.assertTrue(docs[2]["pdf"].endswith("/77-bkhcn.signed.pdf"))
         self.assertNotIn("Tài liệu", docs[0]["title"])
 
+    def test_number_cell_also_holds_the_date(self):
+        # As on the site's narrow layout, found on the first run on GitHub.
+        for cell in ("452/2026/NĐ-CP 23/12/2026", "452/2026/NĐ-CP23/12/2026", "452/2026/NĐ-CP"):
+            self.assertEqual(law_news.parse_number(cell, "23/12/2026"), "452/2026/NĐ-CP")
+        for cell in ("56/2026/QH16 1/12/2026", "56/2026/QH161/12/2026"):
+            self.assertEqual(law_news.parse_number(cell, "1/12/2026"), "56/2026/QH16")
+
+    def test_unreadable_numbers_are_an_error_not_an_empty_week(self):
+        with self.assertRaisesRegex(law_news.SourceError, "không đọc được số hiệu nào"):
+            law_news.recognised([{"number": "???"}], "luật")
+
     def test_detail(self):
         info = law_news.parse_detail(data("chi-tiet.html"))
         self.assertEqual(info["Số ký hiệu"], "436/2026/NĐ-CP")  # Cyrillic "СР" made Latin

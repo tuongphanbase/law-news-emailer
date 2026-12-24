@@ -47,10 +47,12 @@ lực của nó (nhiều luật có vài điều áp dụng sớm hơn phần c�
 
 ### Nếu bước "Kiểm tra nguồn" đỏ
 
-Bot chưa từng được thử từ máy chủ GitHub trước khi đưa lên. Nếu cổng Chính phủ
-từ chối máy chủ ở nước ngoài, bước này sẽ báo "từ chối máy này" hoặc "không trả
-lời". Khi đó bot cần chạy từ một máy ở Việt Nam (ví dụ self-hosted runner), sửa
-từ khóa hay mã không giúp được. Bot không tìm cách lách việc bị chặn.
+Lần chạy đầu ngày 24/12/2026 cho thấy máy chủ GitHub đọc được cổng Chính phủ.
+
+- "từ chối máy này" hoặc "không trả lời": cổng đang chặn. Nếu kéo dài, bot cần
+  chạy từ một máy ở Việt Nam (ví dụ self-hosted runner). Bot không tìm cách lách.
+- "không đọc được số hiệu nào" hoặc "không thấy bảng": cổng đã đổi giao diện, cần
+  sửa `parse_list()` trong `law_news.py`.
 
 ## Đổi chủ đề
 
@@ -98,7 +100,7 @@ python -m unittest discover tests
 
 Không cần mạng. `tests/data` có các mảnh của bản quét thật (Luật 43/2026/QH16,
 Nghị định 413, 418, 424, Thông tư 113) và hai trang HTML dựng lại theo cấu trúc
-bảng của cổng; bot chưa chạy với HTML gốc của cổng trước lần chạy đầu trên GitHub.
+bảng của cổng (không phải bản lưu nguyên trang).
 
 `botkit.py` dùng chung với các bot email khác, đừng sửa riêng ở đây.
 

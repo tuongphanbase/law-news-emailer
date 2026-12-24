@@ -58,7 +58,7 @@ OCR_WORKERS = os.cpu_count() or 2
 
 # Laws, decrees, circulars and the Prime Minister's numbered decisions. This
 # leaves out promulgation orders (L-CTN), provincial decisions and plans.
-NUMBER = re.compile(r"^\d+[a-z]?/\d{4}/(?:QH\d+|UBTVQH\d+|NĐ-CP|QĐ-TTg|TT-[A-ZĐ]+|TTLT-[A-ZĐ-]+)$")
+NUMBER = re.compile(r"^\d+[a-z]?/\d{4}/(?:QH\d{2}|UBTVQH\d{2}|NĐ-CP|QĐ-TTg|TT-[A-ZĐ]+|TTLT-[A-ZĐ-]+)$")
 
 
 class SourceError(Exception):
@@ -116,6 +116,28 @@ def is_pdf(url):
     return parts.scheme == "https" and parts.hostname == FILE_HOST and parts.path.lower().endswith(".pdf")
 
 
+def parse_number(cell, issued):
+    """"452/2026/NĐ-CP" from the first cell, which also holds the issue date
+    for narrow screens ("452/2026/NĐ-CP 23/12/2026")."""
+    text = cell.replace("\u200b", "").strip()
+    if issued:
+        text = text.replace(issued, " ")
+    return re.sub(r"\s+", "", re.sub(r"(?<!\d)\d{1,2}[/-]\d{1,2}[/-]\d{4}\b", " ", text))
+
+
+def recognised(docs, label):
+    """The documents whose number is one the bot follows. None at all means
+    the page has changed, not that there is no news."""
+    good = [d for d in docs if NUMBER.match(d["number"])]
+    if not docs:
+        raise SourceError(f"Trang danh sách {label} mở được nhưng không thấy bảng văn bản "
+                          "(cổng đổi giao diện, hoặc trả về một trang chặn).")
+    if not good:
+        raise SourceError(f"Danh sách {label} có {len(docs)} văn bản nhưng không đọc được số hiệu nào, "
+                          f"ví dụ {docs[0]['number']!r}. Cổng có thể đã đổi giao diện.")
+    return good
+
+
 def parse_list(html):
     """[{id, number, issued, title, pdf}] from a document list page."""
     docs, seen = [], set()
@@ -128,14 +150,15 @@ def parse_list(html):
         cells = row.find_all("td", recursive=False)
         if len(cells) < 3:
             continue
-        number, issued = own_text(cells[0]).replace(" ", ""), parse_vn_date(own_text(cells[1]))
+        issued = parse_vn_date(own_text(cells[1]))
+        number = parse_number(own_text(cells[0]), own_text(cells[1]))
         titles = [own_text(a) for a in cells[2].find_all("a", href=True) if doc_id(a["href"]) == docid]
-        if not issued or not titles or "/" not in number:
+        if not issued or not any(titles) or "/" not in number:
             continue
         seen.add(docid)
         pdfs = [u for a in cells[2].find_all("a", href=True) if is_pdf(u := urljoin(SITE, a["href"]))]
         docs.append({"id": docid, "number": number, "issued": issued.isoformat(),
-                     "title": titles[0], "pdf": main_pdf(pdfs)})
+                     "title": max(titles, key=len), "pdf": main_pdf(pdfs)})
     return docs
 
 
@@ -280,23 +303,23 @@ def collect(state, config):
     """Read the lists, then each new document on the chosen topics. Returns
     the notes the email should carry about anything that could not be read."""
     notes, found, failures = [], {}, []
+    lists = state["lists"] = {}  # for the run's log and state/status.json
     last_run = state.get("last_run")
     for label, url in LISTS.items():
         try:
             docs = parse_list(fetch(url, f"danh sách {label}").text)
-            if not docs:
-                raise SourceError(f"Trang danh sách {label} mở được nhưng không thấy bảng văn bản.")
+            good = recognised(docs, label)
         except SourceError as e:
             print(f"::warning::{e}")
             failures.append(e)
             notes.append(f"Tuần này chưa đọc được danh sách {label}.")
             continue
-        print(f"{label}: {len(docs)} documents, {docs[-1]['issued']} to {docs[0]['issued']}")
+        chosen = sum(bool(topic_of(d["title"], config)) for d in good)
+        lists[label] = {"rows": len(docs), "followed": len(good), "on_topic": chosen}
+        print(f"{label}: {lists[label]}, {docs[-1]['issued']} to {docs[0]['issued']}")
         if last_run and min(d["issued"] for d in docs) > last_run:
             notes.append(f"Danh sách {label} dài hơn 50 văn bản kể từ lần đọc trước, có thể sót văn bản cũ hơn.")
-        for d in docs:
-            if NUMBER.match(d["number"]):
-                found[d["id"]] = d
+        found.update({d["id"]: d for d in good})
     if len(failures) == len(LISTS):
         raise failures[0]
 
@@ -540,10 +563,7 @@ def cmd_due():
 def cmd_check():
     """One list, one page and the start of one PDF, with a plain verdict."""
     try:
-        docs = parse_list(fetch(LISTS["nghị định"], "danh sách nghị định", attempts=2).text)
-        if not docs:
-            raise SourceError("Trang danh sách mở được nhưng không thấy bảng văn bản (cổng đổi giao diện, "
-                              "hoặc trả về một trang chặn).")
+        docs = recognised(parse_list(fetch(LISTS["nghị định"], "danh sách nghị định", attempts=2).text), "nghị định")
         info = parse_detail(fetch(detail_url(docs[0]["id"]), "trang chi tiết", attempts=2).text)
         if not info.get("Ngày có hiệu lực"):
             raise SourceError("Trang chi tiết mở được nhưng không thấy dòng Ngày có hiệu lực.")
@@ -578,10 +598,11 @@ def cmd_generate():
     news = choose(state["documents"], config, now)
     for _, _, doc in news["old"]:  # already in force before the bot first saw it
         doc["told"] = True
+    lists = state.pop("lists")
     botkit.save_json(STATE_FILE, state)
     counts = {k: len(v) for k, v in news.items()}
     botkit.save_json(STATUS_FILE, {"status": "ok", "date": now.isoformat(),
-                                   "documents": len(state["documents"]), "news": counts, "notes": notes})
+                                   "documents": len(state["documents"]), "lists": lists, "news": counts, "notes": notes})
     told = [x for k in ("soon", "just", "later", "unknown") for x in news[k]]
     if not told:
         summary("Tuần này không có văn bản mới trong các chủ đề đang theo dõi, nên không gửi email.")
