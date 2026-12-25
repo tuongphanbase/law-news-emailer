@@ -10,7 +10,7 @@ chỉnh và đối tượng áp dụng. Bot không tóm tắt và không khuyên
 
 ## Bot làm gì
 
-1. Đọc bốn danh sách (luật, nghị định, thông tư, quyết định của Thủ tướng) trên
+1. Đọc bốn danh sách (Quốc hội, nghị định, thông tư, quyết định của Thủ tướng) trên
    [vanban.chinhphu.vn](https://vanban.chinhphu.vn), mỗi danh sách 50 văn bản
    mới nhất. Bỏ qua lệnh công bố, văn bản hợp nhất, dự thảo và văn bản cấp tỉnh.
 2. Giữ các văn bản có trích yếu khớp từ khóa trong `config.json`.

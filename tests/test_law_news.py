@@ -142,6 +142,12 @@ Luật này có hiệu lực thi hành từ ngày 01 tháng 7 năm 2027.”.
         d = doc(dates=["2027-03-01"], listed="2027-03-01", illegible=1)
         self.assertIn("không đọc được", law_news.date_note(d, ["2027-03-01"]))
 
+    def test_a_form_in_the_annex_is_not_the_documents_own_clause(self):
+        # Nghị định 436/2026: its annex is a form for a licensing decision.
+        text = ("Điều 31. Hiệu lực thi hành\nNghị định này có hiệu lực thi hành từ ngày 01 tháng 3 năm 2027.\n"
+                "Nơi nhận:\nPHỤ LỤC\nĐiều 3. Quyết định này có hiệu lực kể từ ngày ký.....(3)\n")
+        self.assertEqual(law_text.effective_clause(text, date(2026, 12, 5), "Nghị định")["main"], date(2027, 3, 1))
+
     def test_impossible_dates_are_dropped(self):
         text = "Điều 2. Hiệu lực\nThông tư này có hiệu lực từ ngày 31 tháng 02 năm 2027.\n"
         clause = law_text.effective_clause(text, date(2026, 12, 22))
@@ -152,9 +158,9 @@ Luật này có hiệu lực thi hành từ ngày 01 tháng 7 năm 2027.”.
 class RealScans(unittest.TestCase):
     """Whole path on pieces of real scans: PDF -> OCR -> dates -> check."""
 
-    def read(self, *names, issued, listed):
+    def read(self, *names, issued, listed, **more):
         from subprocess import run
-        d = doc(listed=listed, issued=issued)
+        d = doc(listed=listed, issued=issued, **more)
         with tempfile.TemporaryDirectory() as tmp:
             pdf = os.path.join(tmp, "doc.pdf")
             write_image_pdf(pdf, [os.path.join(DATA, n) for n in names])
@@ -174,11 +180,12 @@ class RealScans(unittest.TestCase):
         self.assertEqual([label for label, _ in d["scope"]], ["Phạm vi điều chỉnh (Điều 1)", "Đối tượng áp dụng (Điều 2)"])
 
     def test_law_43_has_an_earlier_part(self):
-        d = self.read("luat43-hieu-luc.jpg", issued="2026-11-20", listed="2027-07-01")
+        d = self.read("luat43-hieu-luc.jpg", issued="2026-11-20", listed="2027-07-01",
+                      number="43/2026/QH16", title="Luật Định danh và xác thực điện tử")
         self.assertEqual(law_news.effect_days(d), {"2027-07-01": True, "2027-03-01": True})
 
     def test_handwritten_date_falls_back_to_the_site_and_says_so(self):
-        d = self.read("113-ngay-viet-tay.jpg", issued="2026-12-22", listed="2027-02-06")
+        d = self.read("113-ngay-viet-tay.jpg", issued="2026-12-22", listed="2027-02-06", number="113/2026/TT-BGDĐT")
         self.assertEqual(d["check"], "chua_doc")
         self.assertIn("chưa đọc được", law_news.date_note(d, ["2027-02-06"]))
 
@@ -236,6 +243,19 @@ class Choosing(unittest.TestCase):
         news = law_news.choose({"47": land}, CONFIG, self.NOW)
         text = law_news.build(news, [], CONFIG, self.NOW)[2]
         self.assertIn("Từ 01/01/2027 chỉ một phần văn bản có hiệu lực. Ngày chính là 01/07/2027.", text)
+
+    def test_laws_and_resolutions_share_numbers(self):
+        def kind(number, title):
+            return law_news.kind_of({"number": number, "title": title})
+        self.assertEqual(kind("62/2026/QH16", "Luật sửa đổi, bổ sung một số điều của Luật Kế toán"), "Luật")
+        self.assertEqual(kind("62/2026/QH16", "Về việc điều chỉnh địa giới đơn vị hành chính"), "Nghị quyết")
+        self.assertEqual(kind("57/2026/QĐ-TTg", "Về"), "Quyết định")
+
+    def test_article_list_of_an_amending_document_is_left_out(self):
+        d = doc(scope=[["Các điều", "Điều 1. Sửa đỗi, bỗ sung Điều 4; Điều 2. Sửa đổi Điều 6"]])
+        self.assertEqual(law_news.excerpts(d), [])
+        d = doc(scope=[["Phạm vi điều chỉnh (Điều 1)", "Một. 4. […]"]])
+        self.assertEqual(law_news.excerpts(d), [("Phạm vi điều chỉnh (Điều 1)", ["Một. […]"])])
 
     def test_disagreement_is_shown(self):
         d = doc("6/2026/NĐ-CP", "2027-01-05", ["2027-01-15"])
@@ -308,6 +328,16 @@ class Commands(unittest.TestCase):
                 self.assertIn("không gửi email", self.run_command("generate"))
                 self.run_command("send")
             self.assertEqual(len(sent), 1)
+
+    def test_a_document_at_odds_with_the_site_is_read_once_more(self):
+        os.makedirs("state")
+        old = doc("111/2026/TT-BGDĐT", "2027-01-05", ["2026-12-18"], id="220775")
+        self.assertEqual(old["check"], "khac")
+        Path("state/documents.json").write_text(json.dumps({"documents": {"220775": old}}))
+        with mock.patch("requests.get", self.site), mock.patch("law_news.read_document", self.fake_read):
+            self.run_command("generate")
+        new = json.loads(Path("state/documents.json").read_text())["documents"]["220775"]
+        self.assertEqual((new["check"], new["tries"]), ("khop", 2))
 
     def test_refused_by_the_site(self):
         def refuse(url, **kwargs):

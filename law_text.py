@@ -18,6 +18,7 @@ SIGNED = r"(?P<signed>ngay\s+(?:ky|duoc\s+quoc\s+hoi\s+thong\s+qua|thong\s+qua))
 KIND = r"(?:bo\s+luat|luat|phap\s+lenh|nghi\s+dinh|nghi\s+quyet|thong\s+tu(?:\s+lien\s+tich)?|quyet\s+dinh)"
 APPLIES = r"(?:(?<!het )hieu\s+luc(?:\s+thi\s+hanh)?|ap\s+dung|thuc\s+hien|thi\s+hanh),?\s+(?:ke\s+)?tu\s+"
 
+SELF_EFFECT_OF = r"{kind}\s+nay\s+co\s+hieu\s+luc(?:\s+thi\s+hanh)?,?\s+(?:ke\s+)?tu"
 SELF_EFFECT = re.compile(rf"{KIND}\s+nay\s+co\s+hieu\s+luc(?:\s+thi\s+hanh)?,?\s+(?:ke\s+)?tu")
 EFFECT = re.compile(rf"{APPLIES}(?:{DATE}|{SIGNED})")
 # The same phrase followed by something that looks like a date but isn't legible.
@@ -137,16 +138,19 @@ def illegible_dates(paragraph, issued):
     return sum(m.start() not in good for m in MAYBE_EFFECT.finditer(low))
 
 
-def effective_clause(text, issued):
+def effective_clause(text, issued, kind=None):
     """{article, main, parts: [{date, text}], quotes, illegible} from the article that
     says when this document takes effect, or None if it can't be found.
 
     An amending document quotes other laws' effective clauses, so the LAST
-    article that says "<this document> này có hiệu lực ... từ" is the one."""
+    article that says "<this document> này có hiệu lực ... từ" is the one.
+    kind ("Nghị định") keeps out the forms annexed to a document, which are
+    often decisions with an effective clause of their own."""
+    own_effect = re.compile(SELF_EFFECT_OF.format(kind=fold(kind).replace(" ", r"\s+"))) if kind else SELF_EFFECT
     best = None
     for art in articles(text):
         units = [u for u in [art["title"], *art["body"]] if u]
-        if any(SELF_EFFECT.search(fold(u)) for u in units):
+        if any(own_effect.search(fold(u)) for u in units):
             best = (art, units)
     if not best:
         return None
@@ -154,7 +158,7 @@ def effective_clause(text, issued):
     parts, quotes, main, illegible = [], [], None, 0
     for unit in units:
         dates = effect_dates(unit, issued)
-        own = SELF_EFFECT.search(fold(unit))
+        own = own_effect.search(fold(unit))
         if own and main is None:
             after = effect_dates(unit[own.start():], issued)
             main = after[0] if after else None
@@ -193,4 +197,4 @@ def shorten(text, limit=520):
     cut = text[:limit]
     stop = max(cut.rfind(". "), cut.rfind("; "))
     cut = cut[:stop + 1] if stop > limit * 0.5 else cut.rsplit(" ", 1)[0]
-    return cut + " […]"
+    return re.sub(r"\s+\d{1,2}\.$", "", cut.rstrip()) + " […]"

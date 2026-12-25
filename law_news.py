@@ -33,7 +33,8 @@ import law_text
 
 SITE = "https://vanban.chinhphu.vn"
 LISTS = {  # each shows the 50 newest documents
-    "luật": f"{SITE}/he-thong-van-ban?classid=1&mode=1&typegroupid=3",
+    # By issuer: the list by type is half promulgation orders, so it holds fewer laws.
+    "văn bản của Quốc hội": f"{SITE}/he-thong-van-ban?classid=1&mode=1&orggroupid=1",
     "nghị định": f"{SITE}/he-thong-van-ban?classid=1&mode=1&typegroupid=4",
     "thông tư": f"{SITE}/he-thong-van-ban?classid=1&mode=1&typegroupid=6",
     "quyết định của Thủ tướng": f"{SITE}/he-thong-van-ban?classid=1&mode=1&orggroupid=3",
@@ -190,6 +191,15 @@ def detail_url(docid):
     return f"{SITE}/?pageid=27160&docid={docid}"
 
 
+def kind_of(doc):
+    """The National Assembly numbers its laws and its resolutions separately
+    but alike (62/2026/QH16 is both), so there the title decides."""
+    number, title = doc["number"], doc["title"].lower()
+    if "QH" in number.split("/")[-1]:
+        return next((k for k in ("Bộ luật", "Luật", "Pháp lệnh") if title.startswith(k.lower())), "Nghị quyết")
+    return {"NĐ": "Nghị định", "TT": "Thông tư", "QĐ": "Quyết định"}[number.split("/")[-1][:2]]
+
+
 # --- Reading the document ------------------------------------------------------
 
 
@@ -225,7 +235,7 @@ def read_pdf(pdf):
         return {"pages": list(pool.map(lambda n: ocr_page(pdf, n), range(1, count + 1))), "scanned": True}
 
 
-def read_again(pdf, pages, issued):
+def read_again(pdf, pages, issued, kind):
     """Read the pages about taking effect a second time, larger, and give the
     clause as that reading has it. OCR rarely makes the same slip twice, so a
     date both readings agree on is safe."""
@@ -233,7 +243,7 @@ def read_again(pdf, pages, issued):
     numbers = numbers or list(range(len(pages)))[-4:]
     with ThreadPoolExecutor(OCR_WORKERS) as pool:
         again = dict(zip(numbers, pool.map(lambda n: ocr_page(pdf, n + 1, dpi=300, psm=6), numbers)))
-    return law_text.effective_clause("\n".join(again.get(n, text) for n, text in enumerate(pages)), issued)
+    return law_text.effective_clause("\n".join(again.get(n, text) for n, text in enumerate(pages)), issued, kind)
 
 
 def read_document(doc, pdf_path):
@@ -242,12 +252,14 @@ def read_document(doc, pdf_path):
     listed = date.fromisoformat(doc["listed"]) if doc.get("listed") else None
     result = read_pdf(pdf_path)
     text = "\n".join(result["pages"])
-    clause = law_text.effective_clause(text, issued)
+    clause = law_text.effective_clause(text, issued, kind_of(doc))
+    for key in ("article", "quotes", "parts", "main", "illegible"):
+        doc.pop(key, None)  # from an earlier reading
     doc["scanned"] = result["scanned"]
     doc["scope"] = law_text.scope(text)
     safe = {p["date"] for p in clause["parts"]} if clause else set()
     if result["scanned"]:
-        second = read_again(pdf_path, result["pages"], issued)
+        second = read_again(pdf_path, result["pages"], issued, kind_of(doc))
         safe = (safe & {p["date"] for p in second["parts"]} if second else set()) | {listed}
         # Keep the reading that lost the least.
         clause = max((c for c in (clause, second) if c),
@@ -330,7 +342,9 @@ def collect(state, config):
             known[docid] = {**d, "topic": topic, "tries": 0, "check": "chua_doc", "told": False, "reminded": []}
 
     budget = PAGE_BUDGET
-    waiting = [d for d in known.values() if d["check"] == "chua_doc" and d["tries"] < MAX_ATTEMPTS and not d.get("read")]
+    # Not read yet, or read but at odds with the site: that one gets a second try.
+    waiting = [d for d in known.values() if (not d.get("read") and d["tries"] < MAX_ATTEMPTS)
+               or (d["check"] == "khac" and d["tries"] < 2 and not d["told"])]
     for doc in sorted(waiting, key=lambda d: d["issued"], reverse=True):
         if budget <= 0:
             notes.append("Còn văn bản chưa đọc kịp, bot sẽ đọc tiếp ở lần chạy sau.")
@@ -403,12 +417,7 @@ def short(day, now):
 
 
 def kind_and_number(doc):
-    number = doc["number"]
-    if "/QH" in number:
-        kind = "Bộ luật" if doc["title"].lower().startswith("bộ luật") else "Luật"
-    else:
-        kind = {"NĐ": "Nghị định", "TT": "Thông tư", "QĐ": "Quyết định"}.get(number.split("/")[-1][:2], "Văn bản")
-    return f"{kind} {number}"
+    return f"{kind_of(doc)} {doc['number']}"
 
 
 def date_note(doc, days):
@@ -441,7 +450,11 @@ def excerpts(doc):
     out = []
     if doc.get("quotes"):
         out.append((f"Hiệu lực (Điều {doc['article']})", [law_text.shorten(q) for q in doc["quotes"][:5]]))
-    return out + [(label, [quote]) for label, quote in doc.get("scope", [])]
+    for label, quote in doc.get("scope", []):
+        # The articles of an amending document only say "Sửa đổi Điều 14".
+        if not (label == "Các điều" and law_text.fold(quote).startswith("dieu 1. sua do")):
+            out.append((label, [re.sub(r"\s+\d{1,2}\.(?= \[…\]$)", "", quote)]))
+    return out
 
 
 def subject_line(news, now):
