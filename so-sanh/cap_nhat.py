@@ -287,27 +287,54 @@ def cmd_build():
 
 
 def cmd_probe():
-    """Keep the raw pages, so a person can see the search form and the
-    document page as the site really sends them."""
+    """Keep the raw pages, and print what matters in them to the log: the
+    search form, the document page's fields, and whether the keyword search
+    filters the list."""
+    from bs4 import BeautifulSoup
     ln = law()
     os.makedirs(PROBE_DIR, exist_ok=True)
-    pages = {"danh-sach.html": ln.LISTS["nghị định"],
-             "chi-tiet-436.html": None,
-             "tim-keyword.html": search_urls("52/2024/NĐ-CP")[0]}
-    listing = ln.fetch(pages["danh-sach.html"], "danh sách").text
+    listing = ln.fetch(ln.LISTS["nghị định"], "danh sách").text
     docs = ln.parse_list(listing)
     target = next((d for d in docs if d["number"].startswith("436/")), docs[0] if docs else None)
-    pages["chi-tiet-436.html"] = ln.detail_url(target["id"]) if target else None
-    for name, url in pages.items():
-        if not url:
-            continue
-        try:
-            resp = ln.fetch(url, name)
-            with open(os.path.join(PROBE_DIR, name), "w", encoding="utf-8") as f:
-                f.write(f"<!-- {url} HTTP {resp.status_code} -->\n{resp.text}")
-            print(f"{name}: {len(resp.text)} chars")
-        except ln.SourceError as e:
-            print(f"{name}: {e}")
+    pages = {"danh-sach": listing}
+    for name, url in [("chi-tiet", ln.detail_url(target["id"]) if target else None)] + \
+            [(f"tim-{n}", u) for n, u in enumerate(search_urls("52/2024/NĐ-CP"))] + \
+            [(f"thu-{n}", u) for n, u in enumerate(os.environ.get("PROBE_URLS", "").split())]:
+        if url:
+            try:
+                pages[name] = ln.fetch(url, name).text
+                print(f"== {name}: {url}")
+            except ln.SourceError as e:
+                print(f"== {name}: {e}")
+    for name, html in pages.items():
+        with open(os.path.join(PROBE_DIR, name + ".html"), "w", encoding="utf-8") as f:
+            f.write(html)
+        soup = BeautifulSoup(html, "html.parser")
+        print(f"\n===== {name} ({len(html)} chars)")
+        found = ln.parse_list(html)
+        print("list:", [d["number"] for d in found[:12]], len(found))
+        if name == "danh-sach":
+            for form in soup.find_all("form"):
+                print("FORM", form.get("action"), form.get("method"), form.get("id"))
+            for i in soup.find_all(["input", "select", "button"]):
+                opts = [o.get("value") for o in i.find_all("option")][:8] if i.name == "select" else ""
+                print(" ", i.name, i.get("type"), "name=", i.get("name"), "id=", i.get("id"),
+                      "value=", (i.get("value") or "")[:30], "onclick=", (i.get("onclick") or "")[:120], opts)
+            for sc in soup.find_all("script"):
+                t = sc.get_text()
+                for m in re.finditer(r"(?i)(keyword|search|timkiem|maxresults|location\.href|window\.location)", t):
+                    print("  JS:", " ".join(t[max(0, m.start() - 200):m.end() + 300].split()))
+            for a in soup.find_all("a", href=True):
+                if re.search(r"page=|pageindex|maxresults", a["href"], re.I):
+                    print("  PAGER", a["href"])
+                    break
+        if name == "chi-tiet":
+            for row in soup.find_all("tr"):
+                cells = row.find_all("td", recursive=False)
+                if len(cells) == 2 and not row.find("table"):
+                    links = [a["href"] for a in cells[1].find_all("a", href=True)][:6]
+                    print(" ", " ".join(cells[0].get_text(" ").split())[:40], "|",
+                          " ".join(cells[1].get_text(" ").split())[:200], links)
 
 
 COMMANDS = {"update": cmd_update, "build": cmd_build, "probe": cmd_probe}
