@@ -131,7 +131,11 @@ def search_page(number):
     ln = law()
     session = requests.Session()
     session.headers.update(ln.HEADERS)
-    url = ln.LISTS["nghị định"]
+    # Each list's form searches within that list's kind of document.
+    suffix = number.split("/")[-1]
+    kind = ("văn bản của Quốc hội" if "QH" in suffix else "thông tư" if suffix.startswith("TT")
+            else "quyết định của Thủ tướng" if suffix.startswith("QĐ") else "nghị định")
+    url = ln.LISTS[kind]
     page = session.get(url, timeout=60)
     page.raise_for_status()
     soup = BeautifulSoup(page.text, "html.parser")
