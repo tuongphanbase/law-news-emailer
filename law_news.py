@@ -525,6 +525,35 @@ def excerpts(doc):
     return out
 
 
+def unreadable_spots(news):
+    """[(doc, n)]: the documents whose text in this email holds [?], the
+    numbers no two OCR readings agreed on, in the email's order. Counted in
+    what the email shows: the title, and the quotes under a full entry."""
+    out, seen = [], set()
+    for key in ("soon", "just", "later", "unknown"):
+        for _, _, doc in news[key]:
+            if doc["id"] in seen:
+                continue
+            seen.add(doc["id"])
+            shown = [doc["title"]]
+            if key in ("soon", "just"):  # rows in the other sections show only the title
+                shown += [q for _, quotes in excerpts(doc) for q in quotes]
+            n = sum(x.count(ocr_repair.UNREADABLE) for x in shown)
+            if n:
+                out.append((doc, n))
+    return out
+
+
+def unreadable_line(spots):
+    """The sentence that counts the [?] in the email, or "" when there are none."""
+    if not spots:
+        return ""
+    total = sum(n for _, n in spots)
+    which = ", ".join(f"{kind_and_number(doc)} ({n} chỗ)" for doc, n in spots)
+    return (f"Có {total} chỗ [?] (chữ số máy đọc chưa chắc) ở {len(spots)} văn bản: {which}. "
+            "Nên mở bản gốc của các văn bản này trước khi dùng.")
+
+
 def subject_line(news, now):
     soon = news["soon"]
     if soon:
@@ -545,6 +574,14 @@ def build(news, notes, config, now):
 <div style="font-size:26px;font-weight:bold;line-height:1.25;margin-top:8px">{escape(subject.removeprefix("Luật mới: ").capitalize())}</div></div>
 <div style="padding:4px 24px 20px">''')
     t.append(f"{subject}\n{now:%d/%m/%Y}")
+    spots = unreadable_spots(news)
+    if spots:
+        which = ", ".join(f'<a href="{detail_url(doc["id"])}" style="color:{TEAL}">{escape(kind_and_number(doc))}</a> ({n} chỗ)'
+                          for doc, n in spots)
+        total = sum(n for _, n in spots)
+        p.append(f'<div style="font-size:14px;margin-top:16px;padding:8px 10px;background:#fff4cf">Có {total} chỗ [?] '
+                 f'(chữ số máy đọc chưa chắc) ở {len(spots)} văn bản: {which}. Nên mở bản gốc của các văn bản này trước khi dùng.</div>')
+        t.append(f"! {unreadable_line(spots)}")
 
     def heading(title):
         p.append(f'<h2 style="margin:24px 0 10px;font:bold 21px/1.25 Arial,Helvetica,sans-serif;color:{TEAL}">{title}</h2>')
@@ -699,6 +736,8 @@ def cmd_generate():
         "told": [doc["id"] for _, _, doc in told],
         "reminded": [[doc["id"], days] for _, days, doc in news["soon"]]})
     summary(f"Email đã soạn: {subject} ({counts})")
+    if line := unreadable_line(unreadable_spots(news)):
+        summary(line)
 
 
 def cmd_send():

@@ -65,6 +65,8 @@ Máy đọc đúng chữ cái nhưng hay nhầm dấu ("tô chức", "khoản Š
 - Vài cụm từ chỉ có một cách viết ("bổ sung", "tổ chức", "kể từ ngày") được sửa dấu
   theo danh sách `FIXED`, kể cả khi cả ba lần đọc đều sai.
 - Chữ số thì không đoán: không có hai lần đọc giống nhau thì hiện `[?]`.
+  Đầu email có một dòng đếm số chỗ `[?]` và kể tên văn bản có chúng, để biết
+  văn bản nào nên mở bản gốc xem lại (không có chỗ nào thì không có dòng này).
 
 Khi cách đọc tốt lên, tăng `READER` trong `law_news.py`: văn bản cũ còn mốc hiệu lực
 sắp tới sẽ được đọc lại, và giữ bản cũ nếu lần đọc mới ra ngày khác.

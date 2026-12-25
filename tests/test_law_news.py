@@ -275,6 +275,29 @@ class Choosing(unittest.TestCase):
         self.assertIn("Hiệu lực (Điều 9)", text)
 
 
+    def test_email_counts_the_unsure_numbers_and_names_the_documents(self):
+        unsure = doc("111/2026/TT-BTC", "2027-01-05", ["2027-01-05"],
+                     quotes=["Thông tư này có hiệu lực từ ngày 05 tháng 01 năm 2027.", "Bãi bỏ khoản [?] Điều [?]."],
+                     scope=[["Phạm vi điều chỉnh (Điều 1)", "Quy định mức phí tại [?] tỉnh."]])
+        sure = doc("8/2026/NĐ-CP", "2027-01-06", ["2027-01-06"])
+        later = doc("9/2026/NĐ-CP", "2027-03-01", ["2027-03-01"], title="Sửa Nghị định [?]/2025",
+                    quotes=["Không hiện trong email [?]."])
+        news = law_news.choose({d["id"]: d for d in (unsure, sure, later)}, CONFIG, self.NOW)
+        spots = law_news.unreadable_spots(news)
+        self.assertEqual([(d["id"], n) for d, n in spots], [("111", 3), ("9", 1)])  # a row's quotes aren't shown
+        subject, html, text = law_news.build(news, [], CONFIG, self.NOW)
+        line = ("Có 4 chỗ [?] (chữ số máy đọc chưa chắc) ở 2 văn bản: Thông tư 111/2026/TT-BTC (3 chỗ), "
+                "Nghị định 9/2026/NĐ-CP (1 chỗ). Nên mở bản gốc của các văn bản này trước khi dùng.")
+        self.assertIn("! " + line, text)
+        self.assertLess(text.index(line), text.index("== Sắp có hiệu lực =="))  # near the top
+        self.assertIn('docid=111" style="color:', html)
+        self.assertIn("(3 chỗ)", html)
+
+    def test_no_line_when_every_number_was_read(self):
+        news = law_news.choose({"8": doc("8/2026/NĐ-CP", "2027-01-06", ["2027-01-06"])}, CONFIG, self.NOW)
+        self.assertEqual(law_news.unreadable_spots(news), [])
+        self.assertNotIn("chữ số máy đọc chưa chắc", law_news.build(news, [], CONFIG, self.NOW)[2])
+
 class Commands(unittest.TestCase):
     def setUp(self):
         self.dir, self.old = tempfile.mkdtemp(), os.getcwd()
