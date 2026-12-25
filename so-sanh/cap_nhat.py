@@ -108,29 +108,53 @@ def read_lists(state):
 
 def search(number, state):
     """The site's entry for a document number, or None. Tries the catalog,
-    then the site's own search."""
+    then the site's own search form."""
     if number in state["catalog"]:
         return state["catalog"][number]
     ln = law()
-    for url in search_urls(number):
-        try:
-            html = ln.fetch(url, f"tìm {number}").text
-        except ln.SourceError as e:
-            print(f"::warning::{e}")
-            return None
-        for d in ln.parse_list(html):
-            state["catalog"].setdefault(d["number"], {k: d[k] for k in ("id", "title", "issued", "pdf")})
-        if number in state["catalog"]:
-            return state["catalog"][number]
-    return None
+    try:
+        html = search_page(number)
+    except Exception as e:  # requests errors, a changed form
+        print(f"::warning::Không tìm được {number} trên cổng: {e}")
+        return None
+    for d in ln.parse_list(html):
+        state["catalog"].setdefault(d["number"], {k: d[k] for k in ("id", "title", "issued", "pdf")})
+    return state["catalog"].get(number)
 
 
-def search_urls(number):
-    """Search pages of the site that may list a document. See README for how
-    these were found."""
-    from urllib.parse import quote
-    site = law().SITE
-    return [f"{site}/he-thong-van-ban?classid=1&mode=1&keyword={quote(number)}"]
+def search_page(number):
+    """The list the site shows after its search form is sent with the
+    number as keyword and its year chosen. The form is an ASP.NET postback:
+    every field of the page goes back with it."""
+    import requests
+    from bs4 import BeautifulSoup
+    ln = law()
+    session = requests.Session()
+    session.headers.update(ln.HEADERS)
+    url = ln.LISTS["nghị định"]
+    page = session.get(url, timeout=60)
+    page.raise_for_status()
+    soup = BeautifulSoup(page.text, "html.parser")
+    form = soup.find("form")
+    fields = {}
+    for i in form.find_all("input"):
+        if i.get("name") and i.get("type") in ("hidden", "text", None):
+            fields[i["name"]] = i.get("value") or ""
+    names = {n.rsplit("$", 1)[-1]: n for n in [i.get("name") for i in form.find_all(["input", "select"])] if n}
+    missing = [k for k in ("txtSearchKeyword", "btnSearch") if k not in names]
+    if missing:
+        raise ValueError(f"trang tìm kiếm không còn ô {', '.join(missing)}")
+    year = number.split("/")[1] if number.count("/") >= 2 else "0"
+    fields[names["txtSearchKeyword"]] = number
+    for key, value in (("drdDocYear", year), ("drdRecordPerPage", "50"), ("drdDocCategory", "0"), ("drdDocOrg", "0")):
+        if key in names:
+            fields[names[key]] = value
+    fields[names["btnSearch"]] = "Tìm kiếm"
+    time.sleep(ln.PAUSE)
+    resp = session.post(urljoin(url, form.get("action") or url), data=fields, timeout=90)
+    resp.raise_for_status()
+    time.sleep(ln.PAUSE)
+    return resp.text
 
 
 def text_of(entry, label, budget):
@@ -306,6 +330,12 @@ def cmd_probe():
                 print(f"== {name}: {url}")
             except ln.SourceError as e:
                 print(f"== {name}: {e}")
+    for number in ("52/2024/NĐ-CP", "84/2015/QH13", "26/2023/NĐ-CP"):
+        try:
+            pages[f"tim-{slug(number)}"] = search_page(number)
+            print(f"== tìm {number}: ok")
+        except Exception as e:
+            print(f"== tìm {number}: {type(e).__name__}: {e}")
     for name, html in pages.items():
         with open(os.path.join(PROBE_DIR, name + ".html"), "w", encoding="utf-8") as f:
             f.write(html)
@@ -328,6 +358,10 @@ def cmd_probe():
                 if re.search(r"page=|pageindex|maxresults", a["href"], re.I):
                     print("  PAGER", a["href"])
                     break
+        if name.startswith("tim-"):
+            print("  rows:", [(d["number"], d["id"], d["title"][:60], bool(d["pdf"])) for d in found[:8]])
+            box = soup.find(id=re.compile("txtSearch$"))
+            print("  data-link:", box.get("data-link") if box else None)
         if name == "chi-tiet":
             for row in soup.find_all("tr"):
                 cells = row.find_all("td", recursive=False)

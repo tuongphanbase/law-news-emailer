@@ -138,4 +138,5 @@ DOC_NUMBER = re.compile(r"\b(\d{1,4}[a-z]?/\d{4}/(?:QH\d{2}|UBTVQH\d{2}|NĐ-CP|Q
 
 
 def numbers_in(text):
-    return list(dict.fromkeys(DOC_NUMBER.findall(text.replace("NÐ", "NĐ").replace("ND-CP", "NĐ-CP"))))
+    text = text.translate(str.maketrans("АВСЕНКМОРТХІ", "ABCEHKMOPTXI")).replace("NÐ", "NĐ").replace("ND-CP", "NĐ-CP")
+    return list(dict.fromkeys(DOC_NUMBER.findall(text)))
