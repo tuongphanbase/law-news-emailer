@@ -6,7 +6,7 @@
     "văn bản của Quốc hội": {
       "rows": 50,
       "followed": 50,
-      "on_topic": 13
+      "on_topic": 10
     },
     "nghị định": {
       "rows": 50,
@@ -28,8 +28,8 @@
     "soon": 3,
     "just": 2,
     "later": 19,
-    "unknown": 3,
-    "old": 1
+    "unknown": 0,
+    "old": 0
   },
   "notes": []
 }
