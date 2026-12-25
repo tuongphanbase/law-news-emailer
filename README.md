@@ -4,7 +4,7 @@ Mỗi sáng thứ Hai, bot gửi một email về các văn bản pháp luật *
 trong 14 ngày tới** và các văn bản mới ban hành, theo những chủ đề bạn chọn.
 Miễn phí, không cần khóa API, không chạy gì trên máy của bạn.
 
-Bot **chỉ trích nguyên văn**: ngày hiệu lực, điều khoản hiệu lực, phạm vi điều
+Bot **chỉ trích từ văn bản**: ngày hiệu lực, điều khoản hiệu lực, phạm vi điều
 chỉnh và đối tượng áp dụng. Bot không tóm tắt và không khuyên bạn phải làm gì.
 Đây không phải tư vấn pháp lý.
 
@@ -15,8 +15,8 @@ chỉnh và đối tượng áp dụng. Bot không tóm tắt và không khuyên
    mới nhất. Bỏ qua lệnh công bố, văn bản hợp nhất, dự thảo và văn bản cấp tỉnh.
 2. Giữ các văn bản có trích yếu khớp từ khóa trong `config.json`.
 3. Với mỗi văn bản mới, tải bản PDF gốc. Phần lớn là bản quét, nên bot đọc chữ
-   bằng Tesseract (tiếng Việt), rồi tìm điều khoản hiệu lực. Trang có ngày hiệu
-   lực được đọc hai lần ở hai độ phóng khác nhau.
+   bằng Tesseract (tiếng Việt), rồi tìm điều khoản hiệu lực. Các trang được trích
+   được đọc ba lần rồi ghép lại (xem "Chữ từ bản quét").
 4. So ngày trong bản gốc với ngày ghi trên cổng. Hai ngày khác nhau, hoặc ngày
    không đọc chắc được (ví dụ viết tay), thì email nói rõ ngay dưới văn bản đó.
 5. Gửi email. Tuần không có gì mới thì **không gửi**.
@@ -42,8 +42,9 @@ lực của nó (nhiều luật có vài điều áp dụng sớm hơn phần c�
    - `LAW_RECIPIENT`: người nhận (nhiều địa chỉ thì cách nhau bằng dấu phẩy)
 
    Thiếu một trong ba thì bot vẫn đọc và soạn email, nhưng bỏ bước gửi và cảnh báo.
-3. **Chạy thử**: Actions -> Weekly law bulletin -> Run workflow. Trang của lần chạy
-   ghi rõ có đọc được cổng Chính phủ không; bản nháp email nằm ở mục Artifacts.
+3. **Chạy thử**: Actions -> Weekly law bulletin -> Run workflow. Ô "Chỉ soạn thử"
+   được chọn sẵn nên lần chạy này **không gửi email**; bản nháp nằm ở mục Artifacts.
+   Bỏ chọn ô đó thì email được gửi thật. Lần chạy theo lịch luôn gửi.
 
 ### Nếu bước "Kiểm tra nguồn" đỏ
 
@@ -53,6 +54,20 @@ Lần chạy đầu ngày 24/12/2026 cho thấy máy chủ GitHub đọc đượ
   chạy từ một máy ở Việt Nam (ví dụ self-hosted runner). Bot không tìm cách lách.
 - "không đọc được số hiệu nào" hoặc "không thấy bảng": cổng đã đổi giao diện, cần
   sửa `parse_list()` trong `law_news.py`.
+
+## Chữ từ bản quét
+
+Máy đọc đúng chữ cái nhưng hay nhầm dấu ("tô chức", "khoản Š"). `ocr_repair.py` xử lý:
+
+- Trang được trích đọc ba lần. Chỗ ba lần đọc khác nhau thì lấy chữ được nhiều lần
+  đọc thấy nhất, có tham khảo `tu_thuong_gap.txt`. Chữ được chọn luôn là chữ mà ít
+  nhất một lần đọc đã thấy.
+- Vài cụm từ chỉ có một cách viết ("bổ sung", "tổ chức", "kể từ ngày") được sửa dấu
+  theo danh sách `FIXED`, kể cả khi cả ba lần đọc đều sai.
+- Chữ số thì không đoán: không có hai lần đọc giống nhau thì hiện `[?]`.
+
+Khi cách đọc tốt lên, tăng `READER` trong `law_news.py`: văn bản cũ còn mốc hiệu lực
+sắp tới sẽ được đọc lại, và giữ bản cũ nếu lần đọc mới ra ngày khác.
 
 ## Đổi chủ đề
 

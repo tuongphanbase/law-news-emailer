@@ -9,7 +9,12 @@ on:
     - cron: "17 3 * * 1"    # Monday 10:17
     - cron: "17 7 * * 1"    # Monday 14:17
     - cron: "17 0 * * 2"    # Tuesday 07:17, the last try: fails loudly
-  workflow_dispatch: {}
+  workflow_dispatch:
+    inputs:
+      preview:
+        description: "Chỉ soạn thử, không gửi email (bỏ chọn để gửi thật)"
+        type: boolean
+        default: true
 
 permissions:
   contents: write   # commit state/ and latest.json
@@ -24,6 +29,8 @@ jobs:
     timeout-minutes: 120
     env:
       TIMEZONE: "Asia/Ho_Chi_Minh"
+      # Only a run started by hand can be a preview; scheduled runs always send.
+      PREVIEW: ${{ github.event_name == 'workflow_dispatch' && inputs.preview }}
       # Without the Gmail secrets the Send step is skipped with a warning.
       HAS_GMAIL: ${{ secrets.GMAIL_ADDRESS != '' && secrets.GMAIL_APP_PASSWORD != '' && secrets.LAW_RECIPIENT != '' }}
     steps:
@@ -70,7 +77,7 @@ jobs:
           retention-days: 14
 
       - name: Send email
-        if: steps.source.outputs.ok == 'true' && env.HAS_GMAIL == 'true'
+        if: steps.source.outputs.ok == 'true' && env.HAS_GMAIL == 'true' && env.PREVIEW != 'true'
         env:
           GMAIL_ADDRESS: ${{ secrets.GMAIL_ADDRESS }}
           GMAIL_APP_PASSWORD: ${{ secrets.GMAIL_APP_PASSWORD }}

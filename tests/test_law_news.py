@@ -20,6 +20,7 @@ sys.path.insert(0, ROOT)
 
 import law_news  # noqa: E402
 import law_text  # noqa: E402
+import ocr_repair  # noqa: E402
 
 DATA = os.path.join(HERE, "data")
 CONFIG = json.loads(Path(ROOT, "config.json").read_text(encoding="utf-8"))
@@ -269,6 +270,8 @@ class Choosing(unittest.TestCase):
         self.assertEqual(subject, "Luật mới: 1 văn bản áp dụng từ 5/1")
         self.assertIn("A &lt;b&gt; &amp; B", html)
         self.assertIn("docid=7", text)
+        # Georgia has no Vietnamese: Gmail showed "đê´n" and "Să´p" in headings.
+        self.assertNotRegex(html, r"Georgia|Times|(?<!sans-)serif")
         self.assertIn("Hiệu lực (Điều 9)", text)
 
 
@@ -339,6 +342,51 @@ class Commands(unittest.TestCase):
         new = json.loads(Path("state/documents.json").read_text())["documents"]["220775"]
         self.assertEqual((new["check"], new["tries"]), ("khop", 2))
 
+    def old_scan(self):
+        """A law told in an older version's email, with that reading's slips."""
+        os.makedirs("state")
+        old = doc("47/2026/QH16", "2027-01-05", ["2027-01-05"], id="1", told=True, scanned=True, article="109", read=True,
+                  title="Luật Đất đai", pdf="https://datafiles.chinhphu.vn/47.signed.pdf",
+                  quotes=["1. trừ khoản 4 và khoản Š Điều này, kê từ ngày 05 tháng 01 năm 2027."])
+        Path("state/documents.json").write_text(json.dumps({"documents": {"1": old}}))
+
+    def test_an_old_scan_is_read_again_before_its_reminder(self):
+        def better(d, path):
+            d.update(article="109", quotes=["1. trừ khoản 4 và khoản 5 Điều này."], reader=law_news.READER)
+            return 3
+        self.old_scan()
+        with mock.patch("requests.get", self.site), mock.patch("law_news.read_document", better):
+            self.run_command("generate")
+        self.assertIn("khoản 5 Điều này", Path("email/body.txt").read_text())
+        self.assertTrue(json.loads(Path("state/documents.json").read_text())["documents"]["1"]["told"])
+
+    def test_the_old_reading_stays_when_the_new_one_differs_or_fails(self):
+        def worse(d, path):
+            d.update(article="1", parts=[], quotes=["khác"], check="chua_doc", reader=law_news.READER)
+            return 3
+
+        def fails(d, path):
+            raise law_news.SourceError("hỏng")
+        for reading in (worse, fails):
+            shutil.rmtree("state", ignore_errors=True)
+            self.old_scan()
+            with mock.patch("requests.get", self.site), mock.patch("law_news.read_document", reading):
+                self.run_command("generate")
+            # Shown with the slips that have one possible reading put right.
+            self.assertIn("khoản [?] Điều này, kể từ ngày 05 tháng 01", Path("email/body.txt").read_text())
+
+    def test_a_preview_sends_nothing_and_marks_nothing(self):
+        sent = []
+        with mock.patch("requests.get", self.site), mock.patch("law_news.read_document", self.fake_read), \
+                mock.patch("botkit.send_email", lambda *a, **k: sent.append(a)), \
+                mock.patch.dict(os.environ, {"PREVIEW": "true"}):
+            self.run_command("generate")
+            self.assertTrue(os.path.exists("email/body.html"))
+            self.run_command("send")
+        self.assertEqual(sent, [])
+        self.assertFalse(os.path.exists("latest.json") or os.path.exists("state/week_done.json"))
+        self.assertFalse(json.loads(Path("state/documents.json").read_text())["documents"]["220775"]["told"])
+
     def test_refused_by_the_site(self):
         def refuse(url, **kwargs):
             resp = requests.Response()
@@ -369,6 +417,62 @@ class Commands(unittest.TestCase):
     def test_source_check_passes(self):
         with mock.patch("requests.get", self.site):
             self.assertIn("✅", self.run_command("check"))
+
+
+class Repair(unittest.TestCase):
+    def setUp(self):
+        self.usage = ocr_repair.Usage()
+
+    def merge(self, *readings):
+        return ocr_repair.polish(ocr_repair.merge(readings, self.usage), self.usage)
+
+    def test_slips_seen_in_the_first_email(self):
+        for seen, right in [
+                ("đại diện chủ SỞ hữu toàn dân", "đại diện chủ sở hữu toàn dân"),
+                ("Sửa đỗi, bỗ sung Điều 7", "Sửa đổi, bổ sung Điều 7"),
+                ("quy định chỉ tiết khoản 3", "quy định chi tiết khoản 3"),
+                ("có hiệu lực thi hành kê từ ngày 05 tháng I2 năm 2027", "có hiệu lực thi hành kể từ ngày 05 tháng 12 năm 2027"),
+                ("Cơ quan, tô chức, cá nhân", "Cơ quan, tổ chức, cá nhân"),
+                ("nhập khâu qua nên tảng thương mại", "nhập khẩu qua nền tảng thương mại"),
+                ("Bộ Quôc phòng", "Bộ Quốc phòng"),
+                ("(sau đây gọi là Nghị định sỐ 88/2026/NĐ- CP)", "(sau đây gọi là Nghị định số 88/2026/NĐ-CP)"),
+                ("trừ khoản 4 và khoản Š Điều này", "trừ khoản 4 và khoản [?] Điều này")]:
+            self.assertEqual(ocr_repair.polish(seen, self.usage), right)
+
+    def test_correct_text_is_left_alone(self):
+        for text in ["Luật này được ban hành để áp dụng từ ngày 01 tháng 01 năm 2028.",
+                     "a) Bộ trưởng Bộ Nội vụ, UBND cấp tỉnh; đ) Điểm đ khoản 1 Điều 5;",
+                     "Nghị định số 26/2023/NĐ-CP và Thông tư số 42/2021/TT-BGDĐT",
+                     "QUỸ BẢO HIỂM XÃ HỘI - MỨC ĐÓNG", "Chương II, Mục 1, Phụ lục IX"]:
+            self.assertEqual(self.merge(text, text, text), text)
+            self.assertEqual(ocr_repair.polish(text, self.usage), text)
+
+    def test_the_word_most_readings_saw(self):
+        self.assertEqual(self.merge("trừ khoản 4 và khoản Š Điều này", "trừ khoản 4 và khoản 5 Điều này",
+                                    "trừ khoản 4 và khoản 5 Điều này"), "trừ khoản 4 và khoản 5 Điều này")
+        # Two readings lost a mark; the usual spelling of the phrase decides.
+        self.assertEqual(self.merge("học phô thông", "học phổ thông", "học phô thông"), "học phổ thông")
+
+    def test_a_number_is_never_guessed(self):
+        self.assertEqual(self.merge("tại khoản 3 Điều 9", "tại khoản 8 Điều 9", "tại khoản 5 Điều 9"), "tại khoản [?] Điều 9")
+        self.assertEqual(self.merge("ngày 01 tháng 3 năm 2026", "ngày 01 tháng 3 năm 2096", "ngày 01 tháng 3 năm 2026"),
+                         "ngày 01 tháng 3 năm 2026")
+
+    def test_what_is_not_the_articles_own_text_is_cut(self):
+        text = """Điều 1. Phạm vi điều chỉnh
+Nghị định này quy định về: I. Hàng hóa.
+Điều 2. Đối tượng áp dụng
+I. Người lao động.
+2. Người sử dụng lao động theo
+Chương II Nghị định này.
+Chương II
+TỔ CHỨC VÀ HOẠT ĐỘNG
+Điều 9. Điều khoản thi hành 1.Nghị quyết này có hiệu lực thi hành từ ngày 21 tháng 11 năm 2026. .
+LZ Nghị quyết này được dìác hội nước Cộng hòa xã hội chủ nghĩa Việt Nam khóa XVI thông qua."""
+        scope = law_text.scope(text)
+        self.assertEqual(scope[1][1], "1. Người lao động. 2. Người sử dụng lao động theo Chương II Nghị định này.")
+        clause = law_text.effective_clause(text, date(2026, 11, 21), "Nghị quyết")
+        self.assertEqual(clause["quotes"], ["1. Nghị quyết này có hiệu lực thi hành từ ngày 21 tháng 11 năm 2026."])
 
 
 if __name__ == "__main__":

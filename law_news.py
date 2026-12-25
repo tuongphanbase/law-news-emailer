@@ -30,6 +30,7 @@ from bs4 import BeautifulSoup
 
 import botkit
 import law_text
+import ocr_repair
 
 SITE = "https://vanban.chinhphu.vn"
 LISTS = {  # each shows the 50 newest documents
@@ -53,9 +54,14 @@ JUST_IN_EFFECT_DAYS = 14   # a document first seen this long after its date is s
 PAUSE = 1.5                # seconds between requests
 MAX_PDF_BYTES = 60_000_000
 MAX_PAGES = 200            # per document
+READ_BETTER_SECONDS = 3600  # after this long, the rest of the re-reading waits
 PAGE_BUDGET = 1500         # scanned pages per run; the rest wait for the next run
 MAX_ATTEMPTS = 3           # tries at a document's PDF, one per run
 OCR_WORKERS = os.cpu_count() or 2
+STARTED = time.monotonic()
+# Raise this when reading gets better: scans with a date still to come are
+# then read again, so the reminder doesn't repeat the old reading's slips.
+READER = 4
 
 # Laws, decrees, circulars and the Prime Minister's numbered decisions. This
 # leaves out promulgation orders (L-CTN), provincial decisions and plans.
@@ -68,6 +74,11 @@ class SourceError(Exception):
 
 def today():
     return datetime.now(ZoneInfo(os.environ.get("TIMEZONE") or "Asia/Ho_Chi_Minh")).date()
+
+
+def previewing():
+    """True for a run that writes the email but must not send it."""
+    return os.environ.get("PREVIEW") == "true"
 
 
 # --- Reading the site ----------------------------------------------------------
@@ -235,15 +246,27 @@ def read_pdf(pdf):
         return {"pages": list(pool.map(lambda n: ocr_page(pdf, n), range(1, count + 1))), "scanned": True}
 
 
-def read_again(pdf, pages, issued, kind):
-    """Read the pages about taking effect a second time, larger, and give the
-    clause as that reading has it. OCR rarely makes the same slip twice, so a
-    date both readings agree on is safe."""
+def quoted_pages(pages):
+    """The pages the email quotes: about taking effect, and the opening ones."""
     numbers = [n for n, text in enumerate(pages) if "co hieu luc" in law_text.fold(" ".join(text.split()))][-8:]
     numbers = numbers or list(range(len(pages)))[-4:]
+    return numbers, sorted({*numbers, *range(min(4, len(pages)))})
+
+
+def read_again(pdf, pages, title, issued, kind):
+    """Read the quoted pages twice more, larger. Returns (second, best): the
+    effective clause as the second reading alone has it (OCR rarely makes the
+    same slip twice, so a date both readings agree on is safe), and the text
+    put together from all three readings, for quoting."""
+    about_effect, quoted = quoted_pages(pages)
     with ThreadPoolExecutor(OCR_WORKERS) as pool:
-        again = dict(zip(numbers, pool.map(lambda n: ocr_page(pdf, n + 1, dpi=300, psm=6), numbers)))
-    return law_text.effective_clause("\n".join(again.get(n, text) for n, text in enumerate(pages)), issued, kind)
+        larger = {psm: pool.map(lambda n, psm=psm: ocr_page(pdf, n + 1, dpi=300, psm=psm), quoted) for psm in (6, 4)}
+        block, column = (dict(zip(quoted, larger[psm])) for psm in (6, 4))
+    second = law_text.effective_clause(
+        "\n".join(block[n] if n in about_effect else text for n, text in enumerate(pages)), issued, kind)
+    usage = ocr_repair.Usage(f"{title}\n" + "\n".join(pages))
+    best = [ocr_repair.merge([text, block[n], column[n]], usage) if n in block else text for n, text in enumerate(pages)]
+    return second, ocr_repair.polish("\n".join(best), usage)
 
 
 def read_document(doc, pdf_path):
@@ -256,14 +279,21 @@ def read_document(doc, pdf_path):
     for key in ("article", "quotes", "parts", "main", "illegible"):
         doc.pop(key, None)  # from an earlier reading
     doc["scanned"] = result["scanned"]
-    doc["scope"] = law_text.scope(text)
+    best = text
     safe = {p["date"] for p in clause["parts"]} if clause else set()
     if result["scanned"]:
-        second = read_again(pdf_path, result["pages"], issued, kind_of(doc))
+        second, best = read_again(pdf_path, result["pages"], doc["title"], issued, kind_of(doc))
         safe = (safe & {p["date"] for p in second["parts"]} if second else set()) | {listed}
         # Keep the reading that lost the least.
         clause = max((c for c in (clause, second) if c),
                      key=lambda c: (len(c["parts"]), -c["illegible"]), default=None)
+        # Quote the three readings put together, if they say the same dates.
+        joined = law_text.effective_clause(best, issued, kind_of(doc))
+        if clause and joined and all(joined[k] == clause[k] for k in ("article", "main", "illegible")) \
+                and [p["date"] for p in joined["parts"]] == [p["date"] for p in clause["parts"]]:
+            clause = joined
+    doc["scope"] = law_text.scope(best)
+    doc["reader"] = READER
     if clause:
         doc["illegible"] = clause["illegible"]
         doc["article"], doc["quotes"] = clause["article"], clause["quotes"]
@@ -357,20 +387,56 @@ def collect(state, config):
             doc["pdf"] = info["pdf"] or doc["pdf"]
             if not doc["pdf"]:
                 raise SourceError(f"{doc['number']} không có tệp PDF.")
-            resp = fetch(doc["pdf"], f"tệp PDF của {doc['number']}")
-            if not resp.content.startswith(b"%PDF") or len(resp.content) > MAX_PDF_BYTES:
-                raise SourceError(f"Tệp của {doc['number']} không phải PDF đọc được.")
-            with tempfile.TemporaryDirectory() as tmp:
-                path = os.path.join(tmp, "doc.pdf")
-                with open(path, "wb") as f:
-                    f.write(resp.content)
-                budget -= read_document(doc, path)
+            budget -= read_pdf_of(doc)
             doc["read"] = True
             print(f"  {doc['number']}: {doc['check']}, {sorted(effect_days(doc))}")
         except (SourceError, subprocess.SubprocessError) as e:
             print(f"::warning::{doc['number']}: {e}")
+    if budget > 0:
+        read_better(known, budget)
     state["last_run"] = today().isoformat()
     return notes
+
+
+def read_better(known, budget):
+    """Read again the scans an older version of the reader read, if they will
+    be quoted in a later email. What was read before stays unless this reading
+    finds the same dates."""
+    day = today().isoformat()
+    old = [d for d in known.values() if d.get("read") and d.get("scanned") and d.get("reader", 0) < READER
+           and any(x >= day and x not in d["reminded"] for x in effect_days(d))]
+    for doc in sorted(old, key=lambda d: min(x for x in effect_days(d) if x >= day)):
+        if budget <= 0 or time.monotonic() - STARTED > READ_BETTER_SECONDS:
+            break
+        fresh = json.loads(json.dumps(doc))
+        try:
+            budget -= read_pdf_of(fresh)
+        except (SourceError, subprocess.SubprocessError) as e:
+            print(f"::warning::{doc['number']} (đọc lại): {e}")
+            continue
+        same = effect_days(fresh) == effect_days(doc)
+        print(f"  {doc['number']}: read again, {'better text' if same else 'other dates, kept the first reading'}")
+        doc.update(fresh if same else {**repaired(doc), "reader": READER})
+
+
+def repaired(doc):
+    """The quotes of a scan an older reader read, with the slips that have
+    only one possible reading put right."""
+    fix = ocr_repair.Usage()
+    return {"quotes": [ocr_repair.polish(q, fix) for q in doc.get("quotes", [])],
+            "scope": [[label, ocr_repair.polish(q, fix)] for label, q in doc.get("scope", [])]}
+
+
+def read_pdf_of(doc):
+    """Download doc's PDF and read it. Returns the number of scanned pages."""
+    resp = fetch(doc["pdf"], f"tệp PDF của {doc['number']}")
+    if not resp.content.startswith(b"%PDF") or len(resp.content) > MAX_PDF_BYTES:
+        raise SourceError(f"Tệp của {doc['number']} không phải PDF đọc được.")
+    with tempfile.TemporaryDirectory() as tmp:
+        path = os.path.join(tmp, "doc.pdf")
+        with open(path, "wb") as f:
+            f.write(resp.content)
+        return read_document(doc, path)
 
 
 # --- Choosing what to tell -----------------------------------------------------
@@ -448,6 +514,8 @@ def part_only(doc, day):
 def excerpts(doc):
     """[(label, [quote])] shown under a document."""
     out = []
+    if doc.get("scanned") and doc.get("reader", 0) < READER:  # not read again yet
+        doc = {**doc, **repaired(doc)}
     if doc.get("quotes"):
         out.append((f"Hiệu lực (Điều {doc['article']})", [law_text.shorten(q) for q in doc["quotes"][:5]]))
     for label, quote in doc.get("scope", []):
@@ -474,19 +542,19 @@ def build(news, notes, config, now):
     p.append(f'''<!doctype html><html lang="vi"><head><meta charset="utf-8"></head><body style="margin:0;padding:16px;background:#e6eeee;color:{INK};font:16px/1.55 Arial,Helvetica,sans-serif">
 <div style="max-width:640px;margin:0 auto;background:#ffffff">
 <div style="background:{TEAL};color:#ffffff;padding:24px"><div style="font-size:14px">Luật mới mỗi tuần, {WEEKDAYS[now.weekday()].lower()} {now:%d/%m/%Y}</div>
-<div style="font:28px/1.2 Georgia,'Times New Roman',serif;margin-top:8px">{escape(subject.removeprefix("Luật mới: ").capitalize())}</div></div>
+<div style="font-size:26px;font-weight:bold;line-height:1.25;margin-top:8px">{escape(subject.removeprefix("Luật mới: ").capitalize())}</div></div>
 <div style="padding:4px 24px 20px">''')
     t.append(f"{subject}\n{now:%d/%m/%Y}")
 
     def heading(title):
-        p.append(f'<h2 style="margin:24px 0 10px;font:23px/1.2 Georgia,\'Times New Roman\',serif;color:{TEAL}">{title}</h2>')
+        p.append(f'<h2 style="margin:24px 0 10px;font:bold 21px/1.25 Arial,Helvetica,sans-serif;color:{TEAL}">{title}</h2>')
         t.append(f"\n== {title} ==")
 
     def block(first, days, doc):
         note, link = date_note(doc, days), detail_url(doc["id"])
         when = date.fromisoformat(first)
         p.append(f'''<table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="width:100%;table-layout:fixed;border-top:1px solid {RULE}"><tr>
-<td width="76" valign="top" style="width:76px;vertical-align:top;padding:14px 10px 14px 0"><div style="font:27px/1.1 Georgia,serif;color:{TEAL}">{short(first, now)}</div><div style="font-size:13px;color:#4a5558">{WEEKDAYS[when.weekday()]}</div></td>
+<td width="76" valign="top" style="width:76px;vertical-align:top;padding:14px 10px 14px 0"><div style="font-size:25px;line-height:1.1;font-weight:bold;color:{TEAL}">{short(first, now)}</div><div style="font-size:13px;color:#4a5558">{WEEKDAYS[when.weekday()]}</div></td>
 <td valign="top" style="vertical-align:top;overflow-wrap:break-word;padding:14px 0"><div style="font-size:17px;font-weight:bold;line-height:1.35">{escape(doc["title"])}</div>
 <div style="font-size:14px;margin-top:4px"><a href="{link}" style="color:{TEAL}">{escape(kind_and_number(doc))}</a>, ban hành {parse_iso(doc["issued"])}</div>''')
         t.append(f"\n[{short(first, now)}] {doc['title']}\n{kind_and_number(doc)}, ban hành {parse_iso(doc['issued'])}\n{link}")
@@ -533,8 +601,8 @@ def build(news, notes, config, now):
     foot = list(notes)
     if starred:
         foot.append("* Ngày chưa đối chiếu được giữa trang thông tin và bản gốc.")
-    foot.append("Các đoạn trên trích nguyên văn, không phải tóm tắt. Chữ trong bản quét do máy đọc nên có thể sai dấu; "
-                "khi cần dùng, hãy đọc văn bản gốc. Đây không phải tư vấn pháp lý.")
+    foot.append("Các đoạn trên trích từ văn bản, không phải tóm tắt. Phần lớn văn bản là bản quét nên chữ do máy đọc và "
+                "máy sửa lỗi dấu, vẫn có thể sai; […] và [?] là chỗ máy không đọc được. Khi cần dùng, hãy đọc văn bản gốc. Đây không phải tư vấn pháp lý.")
     foot.append(f"Chủ đề đang theo dõi: {', '.join(config['chu_de'])}. Sửa trong config.json.")
     foot.append("Nguồn: www.chinhphu.vn.")
     p.append('<div style="margin-top:22px;padding-top:12px;border-top:1px solid ' + RULE + ';font-size:13px;color:#4a5558">'
@@ -619,7 +687,8 @@ def cmd_generate():
     told = [x for k in ("soon", "just", "later", "unknown") for x in news[k]]
     if not told:
         summary("Tuần này không có văn bản mới trong các chủ đề đang theo dõi, nên không gửi email.")
-        mark_week(now)
+        if not previewing():
+            mark_week(now)
         return
     subject, html, text = build(news, notes, config, now)
     os.makedirs(EMAIL_DIR, exist_ok=True)
@@ -633,6 +702,9 @@ def cmd_generate():
 
 
 def cmd_send():
+    if previewing():
+        print("A preview: nothing is sent.")
+        return
     draft = botkit.read_draft(EMAIL_DIR)
     if draft["meta"] is None:
         print("No email was generated - nothing to send.")

@@ -33,6 +33,20 @@ SYLLABLE = re.compile(r"(?:ngh|ng|nh|ch|gh|gi|kh|ph|qu|th|tr|[bcdghklmnpqrstvx])
 WORDS = re.compile(r"[^\W\d_]+")
 
 
+# "Luật này được Quốc hội nước Cộng hòa ... thông qua ngày ...": not a rule.
+PASSED = re.compile(r"\W*(?:\b\S{1,3}\s+)?\b(?:bo luat|luat|phap lenh|nghi quyet) nay (?:da )?duoc \S+ ?hoi nuoc cong hoa.*$")
+CHAPTER = re.compile(r"^\W{0,4}(?:chuong|muc)\s+[ivxl\d]{1,5}\b")
+
+
+def chapter_heading(paragraph):
+    """True for "Chương II TỔ CHỨC VÀ HOẠT ĐỘNG", not for a line of text that
+    happens to open with "Chương II Nghị định này"."""
+    if not CHAPTER.match(fold(paragraph)) or paragraph[0] in "“\"":
+        return False
+    letters = [c for c in paragraph[CHAPTER.match(fold(paragraph)).end():] if c.isalpha()]
+    return sum(c.isupper() for c in letters) >= 0.8 * len(letters) and not re.search(r"[.;,]$", paragraph)
+
+
 def garbled(line):
     """True for a line OCR made nonsense of (a stamp, a signature, a cut
     line): most of its words can't be Vietnamese syllables."""
@@ -98,13 +112,38 @@ def articles(text):
     for p in paragraphs(text):
         m = ARTICLE.match(p)
         if m:
-            current = {"no": m.group(1), "title": m.group(2).strip(), "body": []}
+            title, body = m.group(2).strip(), []
+            # "Điều khoản thi hành 1.Nghị định này ...": the heading's line
+            # break was lost.
+            glued = re.match(rf"(.{{8,80}}?\w)\s+1\.\s*(?=[{UPPER}])", title)
+            if glued and not re.search(r"\b(?:khoản|Điều|điểm|số)$", glued.group(1)):
+                title, body = glued.group(1), ["1. " + title[glued.end():]]
+            current = {"no": m.group(1), "title": title, "body": body}
             found.append(current)
-        elif END.match(p):
+        elif END.match(p) or chapter_heading(p):
             current = None
         elif current is not None:
-            current["body"].append(p)
+            whole = p
+            passed = PASSED.search(fold(p))
+            p = p[:passed.start()].rstrip() if passed else p
+            if p:
+                current["body"].append(p)
+            if p != whole and passed:
+                current = None
+    for art in found:
+        number_items(art["body"])
     return found
+
+
+def number_items(body):
+    """Drop specks at the end of each item, and put right the "1." read as "I." before a "2.", and the "c)" read as
+    "e)" straight after a "b)"."""
+    body[:] = [re.sub(r"\s*[|‹›«»~_]+\s*$|(?<=\.)\s+\.$", "", item) for item in body]
+    for i, (item, following) in enumerate(zip(body, body[1:])):
+        if re.match(r"[Il|]\.\s", item) and re.match(r"2\.\s", following):
+            body[i] = "1" + item[1:]
+        if re.match(r"b\)\s", item) and re.match(r"e\)\s", following):
+            body[i + 1] = "c" + following[1:]
 
 
 def effect_dates(paragraph, issued):
