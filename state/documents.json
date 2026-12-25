@@ -463,8 +463,8 @@
       "title": "Sửa đổi, bổ sung một số điều của Nghị định số 52/2024/NĐ-CP ngày 15 tháng 5 năm 2024 của Chính phủ quy định về thanh toán không dùng tiền mặt",
       "pdf": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/436_2026_ndcp_05122026-signed.signed.pdf",
       "topic": "Dữ liệu, mạng và thanh toán",
-      "tries": 1,
-      "check": "khac",
+      "tries": 2,
+      "check": "khop",
       "told": false,
       "reminded": [],
       "listed": "2027-03-01",
@@ -475,20 +475,20 @@
           "Điều 1. Sửa đổi, bỗ sung khoản 16, khoản 19 và khoản 20 Điều 3; Điều 2. Sửa đôi, bỗ sung khoản 3 Điều 5; Điều 3. Sửa đỗi, bổ sung khoản 3 Điều 6; Điều 4. Sửa đỗi, bố sung khoản 6 Điều 8; Điều 5. Sửa đổi, bỗ sung khoản 1 và khoản 2 Điều 12; và 31 điều khác"
         ]
       ],
+      "read": true,
       "illegible": 0,
-      "article": "3",
+      "article": "19",
       "quotes": [
-        "Quyết định này có hiệu lực kể từ ngày ký.....().. ..tiếp tục được cung ứng các dịch vụ trung gian thanh toán ....(2) theo Giây phép sô_.... ngày... tháng"
+        "Điều khoản thi hành 1.Nghị định này có hiệu lực thi hành từ ngày 01 tháng 3 năm 2027."
       ],
       "parts": [
         {
-          "date": "2026-12-05",
-          "text": "Quyết định này có hiệu lực kể từ ngày ký.....().. ..tiếp tục được cung ứng các dịch vụ trung gian thanh toán ....(2) theo Giây phép sô_.... ngày... tháng",
+          "date": "2027-03-01",
+          "text": "Điều khoản thi hành 1.Nghị định này có hiệu lực thi hành từ ngày 01 tháng 3 năm 2027.",
           "sure": true
         }
       ],
-      "main": "2026-12-05",
-      "read": true
+      "main": "2027-03-01"
     },
     "220529": {
       "id": "220529",
@@ -1101,7 +1101,167 @@
       ],
       "main": "2026-03-16",
       "read": true
+    },
+    "220517": {
+      "id": "220517",
+      "number": "63/2026/QH16",
+      "issued": "2026-11-21",
+      "title": "Về chính sách đặc thù xử lý nợ lệ phí môn bài và tiền chậm nộp để tháo gỡ khó khăn cho người nộp thuế",
+      "pdf": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/nghiquyet63xoanothue_fn.signed.pdf",
+      "topic": "Thuế",
+      "tries": 1,
+      "check": "khop",
+      "told": true,
+      "reminded": [],
+      "listed": "2026-11-21",
+      "scanned": true,
+      "scope": [
+        [
+          "Phạm vi điều chỉnh và đối tượng áp dụng (Điều 1)",
+          "1. Nghị quyết này quy định chính sách đặc thù về xử lý nợ lệ phí môn bài và tiền chậm nộp đối với người nộp thuế ngừng hoạt động nhưng chưa hoàn thành thủ tục chấm dứt hiệu lực mã số thuế hoặc không hoạt động tại địa chỉ đã đăng ký tính đến hết ngày 23 tháng 10 năm 2026 do cơ quan thuế xác định theo quy định của pháp luật về đăng ký kinh doanh, pháp luật về quản lý thuế. […]"
+        ]
+      ],
+      "illegible": 0,
+      "article": "6",
+      "quotes": [
+        "Nghị quyết này có hiệu lực thi hành từ ngày 21 tháng 11 năm 2026 đến hết ngày 30 tháng 6 năm 2028. LZ Nghị quyết này được dìác hội nước Cộng hòa xã hội chủ nghĩa Việt Nam khóa XI, Kỳ họp thứ 2 thông qua ngày 21 tháng 11 năm 2026."
+      ],
+      "parts": [
+        {
+          "date": "2026-11-21",
+          "text": "Nghị quyết này có hiệu lực thi hành từ ngày 21 tháng 11 năm 2026 đến hết ngày 30 tháng 6 năm 2028. LZ Nghị quyết này được dìác hội nước Cộng hòa xã hội chủ nghĩa Việt Nam khóa XI, Kỳ họp thứ 2 thông qua ngày 21 tháng 11 năm 2026.",
+          "sure": true
+        }
+      ],
+      "main": "2026-11-21",
+      "read": true
+    },
+    "220525": {
+      "id": "220525",
+      "number": "58/2026/QH16",
+      "issued": "2026-11-21",
+      "title": "Về chủ trương đầu tư Dự án đầu tư xây dựng đường bộ cao tốc Mộc Châu - Sơn La - Điện Biên, địa phận tỉnh Sơn La",
+      "pdf": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/d27_nq58_nqctdtdamc-sl-db.signed.pdf",
+      "topic": "Giao thông",
+      "tries": 1,
+      "check": "chua_doc",
+      "told": false,
+      "reminded": [],
+      "listed": null,
+      "scanned": true,
+      "scope": [],
+      "read": true
+    },
+    "220523": {
+      "id": "220523",
+      "number": "57/2026/QH16",
+      "issued": "2026-11-21",
+      "title": "Về chủ trương đầu tư Dự án đầu tư xây dựng đường bộ cao tốc Quảng Ngãi - Kon Tum",
+      "pdf": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/d28_nq57_nqctdtdaqn-kt.signed.pdf",
+      "topic": "Giao thông",
+      "tries": 1,
+      "check": "chua_doc",
+      "told": false,
+      "reminded": [],
+      "listed": null,
+      "scanned": true,
+      "scope": [],
+      "read": true
+    },
+    "220524": {
+      "id": "220524",
+      "number": "56/2026/QH16",
+      "issued": "2026-11-21",
+      "title": "Về chủ trương đầu tư Dự án đầu tư xây dựng đường bộ cao tốc Bảo Hà - Lai Châu, đoạn Bảo Hà - Tân Phong",
+      "pdf": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/d26_nq56_nqctdtdabaoha-laichau.signed.pdf",
+      "topic": "Giao thông",
+      "tries": 1,
+      "check": "chua_doc",
+      "told": false,
+      "reminded": [],
+      "listed": null,
+      "scanned": true,
+      "scope": [],
+      "read": true
+    },
+    "220656": {
+      "id": "220656",
+      "number": "43/2026/QH16",
+      "issued": "2026-11-20",
+      "title": "Luật Định danh và xác thực điện tử",
+      "pdf": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/luat43dinhdanhvaxacthucdientu.signed.pdf",
+      "topic": "Dữ liệu, mạng và thanh toán",
+      "tries": 1,
+      "check": "khop",
+      "told": false,
+      "reminded": [],
+      "listed": "2027-07-01",
+      "scanned": true,
+      "scope": [
+        [
+          "Phạm vi điều chỉnh (Điều 1)",
+          "Luật này quy định về định danh và xác thực điện tử; quyền, nghĩa vụ, trách nhiệm của cơ quan, tô chức và cá nhân có liên quan."
+        ],
+        [
+          "Đối tượng áp dụng (Điều 2)",
+          "1. Cơ quan, tổ chức, cá nhân Việt Nam; người gốc Việt Nam chưa xác định được quôc tịch đang sinh sông tại Việt Nam. 2. Tổ chức, cá nhân nước ngoài cư trú, hoạt động trên lãnh thổ Việt Nam. 3. Cơ quan, tổ chức, cá nhân nước ngoài trực tiếp tham gia hoặc có liên quan đến hoạt động định danh và xác thực điện tử của Việt Nam."
+        ]
+      ],
+      "illegible": 0,
+      "article": "44",
+      "quotes": [
+        "1. Luật này có hiệu lực thi hành từ ngày 01 tháng 7 năm 2027, trừ trường hợp quy định tại khoản 2 Điều này.",
+        "2. Việc cấp chứng thư chữ ký số công cộng bởi cơ quan quản lý định danh và xác thực điện tử quốc gia được thực hiện từ ngày 01 tháng 3 năm 2027."
+      ],
+      "parts": [
+        {
+          "date": "2027-07-01",
+          "text": "1. Luật này có hiệu lực thi hành từ ngày 01 tháng 7 năm 2027, trừ trường hợp quy định tại khoản 2 Điều này.",
+          "sure": true
+        },
+        {
+          "date": "2027-03-01",
+          "text": "2. Việc cấp chứng thư chữ ký số công cộng bởi cơ quan quản lý định danh và xác thực điện tử quốc gia được thực hiện từ ngày 01 tháng 3 năm 2027.",
+          "sure": true
+        }
+      ],
+      "main": "2027-07-01",
+      "read": true
+    },
+    "220652": {
+      "id": "220652",
+      "number": "39/2026/QH16",
+      "issued": "2026-11-20",
+      "title": "Luật An ninh dữ liệu",
+      "pdf": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/luat39.signed.pdf",
+      "topic": "Dữ liệu, mạng và thanh toán",
+      "tries": 1,
+      "check": "khop",
+      "told": false,
+      "reminded": [],
+      "listed": "2027-07-01",
+      "scanned": true,
+      "scope": [
+        [
+          "Phạm vi điều chỉnh và đối tượng áp dụng (Điều 1)",
+          "1. Luật này quy định về nguyên tắc, biện pháp bảo vệ an ninh dữ liệu; quyền, nghĩa vụ, trách nhiệm của cơ quan, tổ chức, cá nhân và quản lý nhà nước về an ninh dữ liệu. 2. Luật này áp dụng đối với: a) Cơ quan, tổ chức, cá nhân Việt Nam; b) Cơ quan, tô chức, cá nhân nước ngoài tại Việt Nam; e) Cơ quan, tô chức, cá nhân nước ngoài ở ngoài lãnh thổ nước Cộng hòa xã hội chủ nghĩa Việt Nam xử lý dữ liệu thuộc quyên tài phán của Việt Nam hoặc có hành vi xâm phạm an ninh dữ liệu của Việt Nam. […]"
+        ]
+      ],
+      "illegible": 0,
+      "article": "27",
+      "quotes": [
+        "1. Luật này có hiệu lực thi hành từ ngày 01 tháng 7 năm 2027."
+      ],
+      "parts": [
+        {
+          "date": "2027-07-01",
+          "text": "1. Luật này có hiệu lực thi hành từ ngày 01 tháng 7 năm 2027.",
+          "sure": true
+        }
+      ],
+      "main": "2027-07-01",
+      "read": true
     }
   },
-  "last_run": "2026-12-24"
+  "last_run": "2026-12-25"
 }

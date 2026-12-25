@@ -1,12 +1,12 @@
 {
   "status": "ok",
-  "date": "2026-12-24",
-  "documents": 30,
+  "date": "2026-12-25",
+  "documents": 36,
   "lists": {
-    "luật": {
+    "văn bản của Quốc hội": {
       "rows": 50,
-      "followed": 18,
-      "on_topic": 7
+      "followed": 50,
+      "on_topic": 13
     },
     "nghị định": {
       "rows": 50,
@@ -16,7 +16,7 @@
     "thông tư": {
       "rows": 50,
       "followed": 50,
-      "on_topic": 4
+      "on_topic": 3
     },
     "quyết định của Thủ tướng": {
       "rows": 50,
@@ -27,9 +27,9 @@
   "news": {
     "soon": 3,
     "just": 2,
-    "later": 17,
-    "unknown": 0,
-    "old": 8
+    "later": 19,
+    "unknown": 3,
+    "old": 1
   },
   "notes": []
 }
