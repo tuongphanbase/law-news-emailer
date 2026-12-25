@@ -1,0 +1,316 @@
+"""Builds the comparison pages: for each new amending document on
+vanban.chinhphu.vn, the old wording of every article it changes beside the
+new wording.
+
+  python cap_nhat.py update   read the lists, read new documents, rebuild site/data
+  python cap_nhat.py build    rebuild site/data from what is already read
+  python cap_nhat.py probe    save raw pages of the site to probe/, to see how it is built
+
+Uses the law bot's own reader (../law_news.py, ../law_text.py,
+../ocr_repair.py) for the site and for OCR; it does not change them.
+"""
+import json
+import os
+import re
+import subprocess
+import sys
+import tempfile
+import time
+from datetime import date, datetime
+from urllib.parse import urljoin
+from zoneinfo import ZoneInfo
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+ROOT = os.path.dirname(HERE)
+sys.path.insert(0, HERE)
+sys.path.insert(1, ROOT)
+
+import khac_biet  # noqa: E402
+import sua_doi  # noqa: E402
+import vanban  # noqa: E402
+
+STATE_FILE = os.path.join(HERE, "state.json")
+TEXT_DIR = os.path.join(HERE, "van-ban")
+DATA_DIR = os.path.join(HERE, "site", "data")
+PROBE_DIR = os.path.join(HERE, "probe")
+LAW_BOT_STATE = os.path.join(ROOT, "state", "documents.json")
+
+PAGE_BUDGET = int(os.environ.get("PAGE_BUDGET", "900"))  # scanned pages per run
+MAX_PAGES = 250                 # per document
+TIME_LIMIT = 100 * 60           # seconds; the rest waits for the next run
+MAX_TRIES = 3
+STARTED = time.monotonic()
+
+
+def law():
+    """The law bot's reader, imported only when the site is read."""
+    import law_news
+    return law_news
+
+
+def today():
+    return datetime.now(ZoneInfo("Asia/Ho_Chi_Minh")).date()
+
+
+def is_amending(title):
+    f = vanban.fold(title)
+    return bool(re.search(r"\bsua doi\b|\bbo sung mot so\b|\bbai bo mot so\b|\bthay the (phu luc|mot so)\b", f))
+
+
+def load_state():
+    if os.path.exists(STATE_FILE):
+        with open(STATE_FILE, encoding="utf-8") as f:
+            return json.load(f)
+    return {"docs": {}, "catalog": {}}
+
+
+def save_json(path, data):
+    os.makedirs(os.path.dirname(path), exist_ok=True)
+    with open(path, "w", encoding="utf-8") as f:
+        json.dump(data, f, ensure_ascii=False, indent=1, sort_keys=False)
+        f.write("\n")
+
+
+def slug(number):
+    return re.sub(r"[^0-9A-Za-z]+", "-", vanban.fold(number)).strip("-")
+
+
+# --- Reading the site -----------------------------------------------------------
+
+def read_lists(state):
+    """Add every document on the lists to the catalog, and the amending ones
+    to the documents to compare."""
+    ln = law()
+    found = 0
+    for label, url in ln.LISTS.items():
+        try:
+            docs = ln.recognised(ln.parse_list(ln.fetch(url, f"danh sách {label}").text), label)
+        except ln.SourceError as e:
+            print(f"::warning::{e}")
+            continue
+        for d in docs:
+            state["catalog"].setdefault(d["number"], {k: d[k] for k in ("id", "title", "issued", "pdf")})
+            if is_amending(d["title"]) and d["id"] not in state["docs"]:
+                state["docs"][d["id"]] = {**d, "status": "chờ đọc", "tries": 0}
+                found += 1
+    # Documents the law bot already knows (it keeps those it has emailed).
+    if os.path.exists(LAW_BOT_STATE):
+        with open(LAW_BOT_STATE, encoding="utf-8") as f:
+            for d in json.load(f).get("documents", {}).values():
+                if d.get("number") and d.get("pdf"):
+                    state["catalog"].setdefault(d["number"], {k: d.get(k) for k in ("id", "title", "issued", "pdf")})
+                    if is_amending(d.get("title", "")) and d["id"] not in state["docs"]:
+                        state["docs"][d["id"]] = {k: d.get(k) for k in ("id", "number", "title", "issued", "pdf")}
+                        state["docs"][d["id"]].update(status="chờ đọc", tries=0)
+                        found += 1
+    print(f"Lists: {len(state['catalog'])} documents known, {found} new amending ones.")
+
+
+def search(number, state):
+    """The site's entry for a document number, or None. Tries the catalog,
+    then the site's own search."""
+    if number in state["catalog"]:
+        return state["catalog"][number]
+    ln = law()
+    for url in search_urls(number):
+        try:
+            html = ln.fetch(url, f"tìm {number}").text
+        except ln.SourceError as e:
+            print(f"::warning::{e}")
+            return None
+        for d in ln.parse_list(html):
+            state["catalog"].setdefault(d["number"], {k: d[k] for k in ("id", "title", "issued", "pdf")})
+        if number in state["catalog"]:
+            return state["catalog"][number]
+    return None
+
+
+def search_urls(number):
+    """Search pages of the site that may list a document. See README for how
+    these were found."""
+    from urllib.parse import quote
+    site = law().SITE
+    return [f"{site}/he-thong-van-ban?classid=1&mode=1&keyword={quote(number)}"]
+
+
+def text_of(entry, label, budget):
+    """(text, scanned pages used) of a document, read once and kept in
+    van-ban/<id>.txt."""
+    path = os.path.join(TEXT_DIR, f"{entry['id']}.txt")
+    if os.path.exists(path):
+        with open(path, encoding="utf-8") as f:
+            return f.read(), 0
+    ln = law()
+    pdf = entry.get("pdf")
+    if not pdf:
+        info = ln.parse_detail(ln.fetch(ln.detail_url(entry["id"]), f"trang của {label}").text)
+        pdf = entry["pdf"] = info.get("pdf")
+    if not pdf:
+        raise ln.SourceError(f"Không thấy tệp PDF của {label}.")
+    resp = ln.fetch(pdf, f"tệp PDF của {label}")
+    if not resp.content.startswith(b"%PDF") or len(resp.content) > ln.MAX_PDF_BYTES:
+        raise ln.SourceError(f"Tệp của {label} không phải PDF đọc được.")
+    with tempfile.TemporaryDirectory() as tmp:
+        file = os.path.join(tmp, "doc.pdf")
+        with open(file, "wb") as f:
+            f.write(resp.content)
+        count = ln.page_count(file)
+        if count > MAX_PAGES:
+            raise ln.SourceError(f"{label} dài {count} trang, quá {MAX_PAGES} trang mỗi văn bản.")
+        result = ln.read_pdf(file)
+    import ocr_repair
+    import law_text
+    text = "\n".join(result["pages"])
+    if result["scanned"]:
+        text = ocr_repair.polish(text, ocr_repair.Usage(text))
+    text = "\n".join(l for l in text.split("\n") if not law_text.garbled(l))
+    os.makedirs(TEXT_DIR, exist_ok=True)
+    with open(path, "w", encoding="utf-8") as f:
+        f.write(text)
+    return text, (len(result["pages"]) if result["scanned"] else 0)
+
+
+def read_documents(state):
+    """Read the amending documents still to do, and their old documents,
+    within the page and time budget."""
+    budget = PAGE_BUDGET
+    todo = [d for d in state["docs"].values() if d["status"] in ("chờ đọc", "lỗi") and d.get("tries", 0) < MAX_TRIES]
+    for doc in sorted(todo, key=lambda d: d.get("issued") or "", reverse=True):
+        if budget <= 0 or time.monotonic() - STARTED > TIME_LIMIT:
+            print(f"Budget used up; {doc['number']} and older wait for the next run.")
+            break
+        doc["tries"] = doc.get("tries", 0) + 1
+        try:
+            text, used = text_of(doc, doc["number"], budget)
+            budget -= used
+            targets = []
+            for sec in sua_doi.sections(text) or [{"numbers": []}]:
+                numbers = sec["numbers"] or vanban.numbers_in(doc["title"])
+                for number in numbers[:1]:
+                    old = search(number, state)
+                    targets.append({"number": number, "id": old and old["id"]})
+                    if old and old.get("id"):
+                        try:
+                            _, used = text_of(old, number, budget)
+                            budget -= used
+                        except (law().SourceError, subprocess.SubprocessError) as e:
+                            print(f"::warning::{number}: {e}")
+            doc["targets"] = targets
+            doc["status"] = "xong"
+            doc.pop("error", None)
+            print(f"  {doc['number']}: read, amends {', '.join(t['number'] for t in targets) or '?'}")
+        except (law().SourceError, subprocess.SubprocessError) as e:
+            doc["status"], doc["error"] = "lỗi", str(e)
+            print(f"::warning::{doc['number']}: {e}")
+
+
+# --- Building the pages ------------------------------------------------------------
+
+def cached_text(doc_id):
+    path = os.path.join(TEXT_DIR, f"{doc_id}.txt")
+    if not doc_id or not os.path.exists(path):
+        return None
+    with open(path, encoding="utf-8") as f:
+        return f.read()
+
+
+def source_url(entry):
+    return f"https://vanban.chinhphu.vn/?pageid=27160&docid={entry['id']}" if entry.get("id") else None
+
+
+def compare(doc, state):
+    """The page data of one amending document."""
+    text = cached_text(doc["id"])
+    out = {"id": doc["id"], "number": doc["number"], "title": doc["title"], "issued": doc.get("issued"),
+           "pdf": doc.get("pdf"), "url": source_url(doc), "sections": []}
+    if text is None:
+        return out
+    for sec in sua_doi.sections(text):
+        number = (sec["numbers"] or vanban.numbers_in(doc["title"]) or [None])[0]
+        entry = state["catalog"].get(number) if number else None
+        part = {"heading": vanban.clean(sec["heading"]), "target": None, "articles": [], "instructions": []}
+        if entry:
+            part["target"] = {"number": number, "title": entry.get("title"), "pdf": entry.get("pdf"),
+                              "url": source_url(entry)}
+        elif number:
+            part["target"] = {"number": number, "title": None, "pdf": None, "url": None}
+        old_text = cached_text(entry and entry.get("id"))
+        if old_text:
+            old = vanban.articles(old_text)
+            new, results = sua_doi.apply(old, sec["instructions"])
+            part["articles"] = khac_biet.changed_articles(old, new)
+        else:
+            results = ["chưa có văn bản cũ"] * len(sec["instructions"])
+            part["articles"] = [only_new(ins) for ins in sec["instructions"] if ins["units"]]
+        part["instructions"] = [{"text": vanban.clean(i["text"]), "result": r}
+                                for i, r in zip(sec["instructions"], results)]
+        out["sections"].append(part)
+    return out
+
+
+def only_new(ins):
+    """The new wording alone, when the old document could not be read."""
+    rows = [{"old": None, "new": [["+", t]], "same": False} for _, t in ins["units"]]
+    return {"num": ins["targets"][0][0] if ins["targets"] else "?", "heading": vanban.clean(ins["text"]),
+            "status": "chỉ có chữ mới", "rows": rows}
+
+
+def build(state):
+    index = []
+    for doc in sorted(state["docs"].values(), key=lambda d: (d.get("issued") or "", d["number"]), reverse=True):
+        data = compare(doc, state) if doc["status"] == "xong" else None
+        if data:
+            save_json(os.path.join(DATA_DIR, f"{doc['id']}.json"), data)
+        ok = sum(r["result"].startswith("ok") for s in (data or {}).get("sections", []) for r in s["instructions"])
+        total = sum(len(s["instructions"]) for s in (data or {}).get("sections", []))
+        index.append({"id": doc["id"], "number": doc["number"], "title": doc["title"], "issued": doc.get("issued"),
+                      "status": doc["status"], "error": doc.get("error"),
+                      "amends": [s["target"]["number"] for s in (data or {}).get("sections", []) if s["target"]],
+                      "articles": sum(len(s["articles"]) for s in (data or {}).get("sections", [])),
+                      "applied": ok, "instructions": total})
+    save_json(os.path.join(DATA_DIR, "index.json"), {"updated": today().isoformat(), "documents": index})
+    print(f"Built {len(index)} entries.")
+
+
+# --- Commands ----------------------------------------------------------------------
+
+def cmd_update():
+    state = load_state()
+    read_lists(state)
+    read_documents(state)
+    save_json(STATE_FILE, state)
+    build(state)
+
+
+def cmd_build():
+    build(load_state())
+
+
+def cmd_probe():
+    """Keep the raw pages, so a person can see the search form and the
+    document page as the site really sends them."""
+    ln = law()
+    os.makedirs(PROBE_DIR, exist_ok=True)
+    pages = {"danh-sach.html": ln.LISTS["nghị định"],
+             "chi-tiet-436.html": None,
+             "tim-keyword.html": search_urls("52/2024/NĐ-CP")[0]}
+    listing = ln.fetch(pages["danh-sach.html"], "danh sách").text
+    docs = ln.parse_list(listing)
+    target = next((d for d in docs if d["number"].startswith("436/")), docs[0] if docs else None)
+    pages["chi-tiet-436.html"] = ln.detail_url(target["id"]) if target else None
+    for name, url in pages.items():
+        if not url:
+            continue
+        try:
+            resp = ln.fetch(url, name)
+            with open(os.path.join(PROBE_DIR, name), "w", encoding="utf-8") as f:
+                f.write(f"<!-- {url} HTTP {resp.status_code} -->\n{resp.text}")
+            print(f"{name}: {len(resp.text)} chars")
+        except ln.SourceError as e:
+            print(f"{name}: {e}")
+
+
+COMMANDS = {"update": cmd_update, "build": cmd_build, "probe": cmd_probe}
+
+if __name__ == "__main__":
+    COMMANDS[sys.argv[1] if len(sys.argv) > 1 else "update"]()

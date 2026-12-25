@@ -1,0 +1,60 @@
+:root {
+  --bg: #fbfaf7; --fg: #1d1d1b; --muted: #6b6a66; --line: #e2dfd8; --card: #fff;
+  --del-bg: #fde3e1; --del-fg: #8f1d14; --ins-bg: #dcf3e1; --ins-fg: #145a26; --accent: #1f5fa8;
+}
+@media (prefers-color-scheme: dark) {
+  :root { --bg: #161615; --fg: #ecebe7; --muted: #a09e98; --line: #34332f; --card: #1f1f1d;
+    --del-bg: #4a1f1c; --del-fg: #ffb4ab; --ins-bg: #173a22; --ins-fg: #a6e3b4; --accent: #8ab8f0; }
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--fg);
+  font: 16px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans", sans-serif; }
+header, main, footer { max-width: 1180px; margin: 0 auto; padding: 0 16px; }
+header { padding-top: 24px; }
+h1 { font-size: 1.6rem; margin: 0 0 4px; }
+h1 a { color: inherit; text-decoration: none; }
+h2 { font-size: 1.25rem; margin: 24px 0 4px; }
+h3 { font-size: 1.05rem; margin: 0; }
+a { color: var(--accent); }
+.lead, .muted { color: var(--muted); }
+.lead { margin-top: 0; }
+footer { border-top: 1px solid var(--line); margin-top: 40px; padding-top: 12px; padding-bottom: 32px; font-size: .9rem; color: var(--muted); }
+
+.search { width: 100%; padding: 10px 12px; font: inherit; border: 1px solid var(--line); border-radius: 8px; background: var(--card); color: var(--fg); margin: 8px 0 16px; }
+.doc { display: block; background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; margin-bottom: 10px; color: inherit; text-decoration: none; }
+.doc:hover { border-color: var(--accent); }
+.doc .num { font-weight: 600; }
+.doc .meta { color: var(--muted); font-size: .9rem; }
+.badge { display: inline-block; font-size: .78rem; padding: 1px 8px; border-radius: 99px; background: var(--line); color: var(--fg); margin-left: 6px; vertical-align: 1px; }
+.badge.sua { background: #fff1c7; color: #6b4b00; }
+.badge.moi { background: var(--ins-bg); color: var(--ins-fg); }
+.badge.bai { background: var(--del-bg); color: var(--del-fg); }
+@media (prefers-color-scheme: dark) { .badge.sua { background: #4a3c10; color: #ffe08a; } }
+
+.target { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 10px 14px; margin: 8px 0 16px; }
+.article { border: 1px solid var(--line); border-radius: 10px; margin: 14px 0; overflow: hidden; background: var(--card); }
+.article > .head { padding: 10px 14px; border-bottom: 1px solid var(--line); }
+.cols { display: grid; grid-template-columns: 1fr 1fr; }
+.cols .label { font-size: .8rem; text-transform: uppercase; letter-spacing: .04em; color: var(--muted); padding: 6px 14px; border-bottom: 1px solid var(--line); }
+.cell { padding: 8px 14px; border-bottom: 1px solid var(--line); white-space: pre-wrap; word-break: break-word; }
+.cell:nth-child(odd) { border-right: 1px solid var(--line); }
+.cell.empty { background: repeating-linear-gradient(135deg, transparent 0 6px, var(--line) 6px 7px); }
+.same { color: var(--muted); }
+del { background: var(--del-bg); color: var(--del-fg); text-decoration: line-through; text-decoration-thickness: 1px; }
+ins { background: var(--ins-bg); color: var(--ins-fg); text-decoration: none; }
+.fold { grid-column: 1 / -1; text-align: center; padding: 4px; border-bottom: 1px solid var(--line); }
+.fold button, .tools button { font: inherit; font-size: .88rem; background: none; border: 0; color: var(--accent); cursor: pointer; padding: 4px 8px; }
+details { margin: 10px 0; }
+details li { margin: 4px 0; }
+.bad { color: var(--del-fg); }
+.tools { margin: 6px 0; }
+
+@media (max-width: 720px) {
+  .cols { grid-template-columns: 1fr; }
+  .cols .label { display: none; }
+  .cell:nth-child(odd) { border-right: 0; }
+  .cell.empty { display: none; }
+  .cell::before { display: block; font-size: .75rem; text-transform: uppercase; letter-spacing: .04em; color: var(--muted); }
+  .cell.old::before { content: "Trước"; }
+  .cell.new::before { content: "Sau"; }
+}

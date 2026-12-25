@@ -1,0 +1,91 @@
+name: So sánh luật trước và sau sửa
+
+# Builds the page in so-sanh/site: reads new amending documents, compares
+# them with the documents they amend, and publishes the page to GitHub Pages.
+# It never sends email and does not touch the law bot's files.
+on:
+  schedule:
+    - cron: "47 2 * * 1"   # Monday 09:47 in Vietnam, after the weekly bulletin
+    - cron: "47 2 * * 4"   # Thursday 09:47, for what was missed or ran out of time
+  workflow_dispatch:
+    inputs:
+      command:
+        description: "update: đọc văn bản mới và dựng lại trang; build: chỉ dựng lại trang; probe: lưu trang gốc của cổng để xem"
+        type: choice
+        options: [update, build, probe]
+        default: update
+  push:
+    branches: [main]
+    paths: ["so-sanh/**", ".github/workflows/so-sanh.yml"]
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: so-sanh
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 150
+    env:
+      TIMEZONE: "Asia/Ho_Chi_Minh"
+      COMMAND: ${{ github.event_name == 'workflow_dispatch' && inputs.command || (github.event_name == 'push' && 'build' || 'update') }}
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+      - name: Install dependencies
+        run: |
+          sudo apt-get update -q
+          sudo apt-get install -y -q poppler-utils tesseract-ocr tesseract-ocr-vie
+          pip install -r requirements.txt
+      - id: cmd
+        run: echo "command=$COMMAND" >> "$GITHUB_OUTPUT"
+      - name: Tests
+        run: python -m unittest discover -s so-sanh/tests
+      - name: Run ${{ env.COMMAND }}
+        run: python so-sanh/cap_nhat.py "$COMMAND"
+      - name: Keep the probe pages
+        if: env.COMMAND == 'probe'
+        uses: actions/upload-artifact@v7
+        with:
+          name: probe
+          path: so-sanh/probe
+          retention-days: 7
+      - name: Commit what was read
+        if: env.COMMAND == 'update'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add so-sanh/state.json so-sanh/van-ban so-sanh/site/data
+          if ! git diff --cached --quiet; then
+            git commit -q -m "Update law comparisons [skip ci]"
+            for n in 1 2 3; do
+              git pull -q --rebase origin "$GITHUB_REF_NAME" && git push -q origin "HEAD:$GITHUB_REF_NAME" && break
+              sleep 10
+            done
+          fi
+      - uses: actions/upload-pages-artifact@v5
+        if: env.COMMAND != 'probe'
+        with:
+          path: so-sanh/site
+    outputs:
+      command: ${{ steps.cmd.outputs.command }}
+
+  deploy:
+    needs: build
+    if: needs.build.outputs.command != 'probe'
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/configure-pages@v6
+      - id: deployment
+        uses: actions/deploy-pages@v5
