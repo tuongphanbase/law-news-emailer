@@ -14,74 +14,596 @@
     "pdf": null,
     "url": null
    },
-   "articles": [],
-   "instructions": []
-  },
-  {
-   "heading": "Điều 2. Sửa đổi, bổ sung Điều 7",
-   "target": {
-    "number": "16/2020/TT-BYT",
-    "title": null,
-    "pdf": null,
-    "url": null
-   },
-   "articles": [],
-   "instructions": []
-  },
-  {
-   "heading": "Điều 3. Sửa đổi, bổ sung Điều 9",
-   "target": {
-    "number": "16/2020/TT-BYT",
-    "title": null,
-    "pdf": null,
-    "url": null
-   },
-   "articles": [],
-   "instructions": []
-  },
-  {
-   "heading": "Điều 4. Sửa đổi, bổ sung Điều 10",
-   "target": {
-    "number": "16/2020/TT-BYT",
-    "title": null,
-    "pdf": null,
-    "url": null
-   },
-   "articles": [],
-   "instructions": []
-  },
-  {
-   "heading": "Điều 5. Sửa đổi, bổ sung Điều 11",
-   "target": {
-    "number": "16/2020/TT-BYT",
-    "title": null,
-    "pdf": null,
-    "url": null
-   },
-   "articles": [],
-   "instructions": []
-  },
-  {
-   "heading": "Điều 6. Sửa đổi, bổ sung điểm b khoản 2 Điều 13",
-   "target": {
-    "number": "16/2020/TT-BYT",
-    "title": null,
-    "pdf": null,
-    "url": null
-   },
-   "articles": [],
-   "instructions": []
-  },
-  {
-   "heading": "Điều 7. Thay thế một số mẫu hồ sơ tại Phụ lục 2 ban hành kèm theo",
-   "target": {
-    "number": "16/2020/TT-BYT",
-    "title": null,
-    "pdf": null,
-    "url": null
-   },
-   "articles": [],
-   "instructions": []
+   "articles": [
+    {
+     "num": "2",
+     "heading": "Sửa đổi, bổ sung Điều 2",
+     "status": "chỉ có chữ mới",
+     "rows": [
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "Điều 2. Đối tượng áp dụng"
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "Thông tư này áp dụng đối với cá nhân là công dân Việt Nam có nhiều cống hiến, đóng góp cho hoạt động y dược cổ truyền, kết hợp y dược cổ truyền với y dược hiện đại; các cá nhân, tổ chức có liên quan."
+        ]
+       ],
+       "same": false
+      }
+     ]
+    },
+    {
+     "num": "7",
+     "heading": "Sửa đổi, bổ sung Điều 7",
+     "status": "chỉ có chữ mới",
+     "rows": [
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "Điều 7. Tiêu chuẩn chung"
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "1. Có thời gian công tác, cống hiến cho hoạt động phát triển y dược cổ truyền, kết hợp y dược cổ truyền với y dược hiện đại từ 15 năm trở lên."
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "2. Được một cơ quan, đoàn thể, tổ chức chính trị, tổ chức chính trị - xã hội, tổ chức xã hội - nghề nghiệp giới thiệu tham gia xét tặng giải thưởng."
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "3. Được tặng ít nhất 01 bằng khen cấp bộ, ban, ngành, tỉnh hoặc ít nhất 05 giấy khen của Thủ trưởng cơ quan, đơn vị có tư cách pháp nhân thuộc và trực thuộc Bộ, ban, ngành hoặc ít nhất 05 giấy khen của Thủ trưởng Cơ quan chuyên môn thuộc Ủy ban nhân dân cấp tỉnh và tương đương trong lĩnh vực y dược cổ truyền, kết hợp y dược cổ truyền với y dược hiện đại."
+        ]
+       ],
+       "same": false
+      }
+     ]
+    },
+    {
+     "num": "9",
+     "heading": "Sửa đổi, bổ sung Điều 9",
+     "status": "chỉ có chữ mới",
+     "rows": [
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "Điều 9. Tiêu chuẩn cụ thể"
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "1. Đối với cá nhân công tác tại các cơ sở y tế"
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "a) Bảo đảm các tiêu chuẩn chung quy định tại Điều 7 của Thông tư này;"
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "b) Đạt được một trong các tiêu chuẩn sau: - Có ít nhất 01 bài thuốc hoặc phương pháp chữa bệnh hoặc ít nhất 01 sáng kiến lĩnh vực y dược cổ truyền, kết hợp y dược cổ truyền với y dược hiện đại được cơ quan có thẩm quyền công nhận hiệu quả áp dụng và có khả năng nhân rộng trong các cơ sở khám bệnh, chữa bệnh cấp cơ bản trở lên. - Chủ nhiệm ít nhất 01 nhiệm vụ khoa học, công nghệ và đổi mới sáng tạo lĩnh vực y dược cổ truyền, kết hợp y dược cổ truyền với y dược hiện đại được cơ quan có thẩm quyền công nhận hiệu quả áp dụng, phạm vi ảnh hưởng trong bộ, ban, ngành, tỉnh trở lên. - Chủ nhiệm ít nhất 02 nhiệm vụ khoa học, công nghệ và đổi mới sáng tạo lĩnh vực y dược cổ truyền, kết hợp y dược cổ truyền với y dược hiện đại được người đứng đầu cơ quan, đơn vị công nhận hiệu quả áp dụng, phạm vi ảnh hưởng trong cơ quan, đơn vị. - Là thành viên chính hoặc là thư ký ít nhất 01 nhiệm vụ khoa học, công nghệ và đổi mới sáng tạo lĩnh vực y dược cổ truyền, kết hợp y dược cổ truyền với y dược hiện đại được cơ quan có thẩm quyền công nhận hiệu quả áp dụng, phạm vi ảnh hưởng toàn quốc. - Là thành viên chính hoặc là thư ký ít nhất 02 nhiệm vụ khoa học, công nghệ và đổi mới sáng tạo lĩnh vực y dược cổ truyền, kết hợp y dược cổ truyền với y dược hiện đại được cơ quan có thẩm quyền công nhận hiệu quả áp dụng, phạm vi ảnh hưởng trong bộ, ban, ngành, tỉnh."
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "2. Đối với cá nhân làm công tác nghiên cứu khoa học"
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "a) Bảo đảm các tiêu chuẩn chung quy định tại Điều 7 của Thông tư này;"
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "b) Đạt được một trong các tiêu chuẩn sau: - Chủ nhiệm ít nhất 01 nhiệm vụ khoa học, công nghệ và đổi mới sáng tạo lĩnh vực y dược cổ truyền, kết hợp y dược cổ truyền với y dược hiện đại được cơ\nquan có thẩm quyền công nhận hiệu quả áp dụng, phạm vi ảnh hưởng toàn quốc hoặc chủ nhiệm ít nhất 02 nhiệm vụ khoa học, công nghệ và đổi mới sáng tạo lĩnh vực y dược cổ truyền, kết hợp y dược cổ truyền với y dược hiện đại được cơ quan có thẩm quyền công nhận hiệu quả áp dụng, phạm vi ảnh hưởng trong bộ, ban, ngành, tỉnh hoặc chủ nhiệm ít nhất 03 nhiệm vụ khoa học, công nghệ và đổi mới sáng tạo lĩnh vực y dược cổ truyền, kết hợp y dược cổ truyền với y dược hiện đại được người đứng đầu cơ quan, đơn vị công nhận hiệu quả áp dụng, phạm vi ảnh hưởng trong cơ quan, đơn vị. - Là thành viên chính hoặc là thư ký ít nhất 02 nhiệm vụ khoa học, công nghệ và đổi mới sáng tạo lĩnh vực y dược cổ truyền, kết hợp y dược cổ truyền với y dược hiện đại được cơ quan có thẩm quyền công nhận hiệu quả áp dụng, phạm vi ảnh hưởng toàn quốc. - Là tác giả chính của ít nhất 02 công trình nghiên cứu về y dược cổ truyền được đăng trên các tạp chí khoa học được Hội đồng Giáo sư ngành, liên ngành tính điểm hoặc công nhận."
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "3. Đối với cá nhân làm công tác đào tạo"
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "a) Bảo đảm các tiêu chuẩn chung quy định tại Điều 7 của Thông tư này;"
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "b) Đạt được một trong các tiêu chuẩn sau: - Chủ biên hoặc là người biên soạn ít nhất 01 giáo trình đào tạo chuyên môn về y dược cổ truyền, kết hợp y dược cổ truyền với y dược hiện đại được nghiệm thu bởi Hội đồng khoa học do Thủ trưởng cơ sở giáo dục đại học quyết định thành lập. - Chủ biên ít nhất 01 sách tham khảo lĩnh vực y dược cổ truyền, kết hợp y dược cổ truyền với y dược hiện đại được nghiệm thu bởi Hội đồng khoa học do Thủ trưởng cơ sở giáo dục đại học quyết định thành lập hoặc là người biên soạn ít nhất 02 sách tham khảo lĩnh vực y dược cổ truyền, kết hợp y dược cổ truyền với y dược hiện đại được nghiệm thu bởi Hội đồng khoa học do Thủ trưởng cơ sở giáo dục đại học quyết định thành lập. - Có ít nhất 02 sáng kiến trong đào tạo được người đứng đầu nhà trường công nhận hiệu quả áp dụng và có khả năng nhân rộng. - Chủ nhiệm ít nhất 01 nhiệm vụ khoa học, công nghệ và đổi mới sáng tạo lĩnh vực y dược cổ truyền, kết hợp y dược cổ truyền với y dược hiện đại được cơ quan có thẩm quyền công nhận hiệu quả áp dụng, phạm vi ảnh hưởng trong bộ, ban, ngành, tỉnh hoặc chủ nhiệm ít nhất 02 nhiệm vụ khoa học, công nghệ và đổi mới sáng tạo lĩnh vực y dược cổ truyền, kết hợp y dược cổ truyền với y dược hiện đại được người đứng đầu cơ quan, đơn vị công nhận hiệu quả áp dụng, phạm vi ảnh hưởng trong cơ quan, đơn vị.\n- Là thành viên chính hoặc là thư ký ít nhất 01 nhiệm vụ khoa học, công nghệ và đổi mới sáng tạo lĩnh vực y dược cổ truyền, kết hợp y dược cổ truyền với y dược hiện đại được cơ quan có thẩm quyền công nhận hiệu quả áp dụng, phạm vi ảnh hưởng toàn quốc."
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "4. Đối với cá nhân làm việc tại các đơn vị nuôi trồng, thu hái, chế biến, phát triển dược liệu, thuốc dược liệu, thuốc cổ truyền"
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "a) Bảo đảm các tiêu chuẩn chung quy định tại Điều 7 của Thông tư này;"
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "b) Đạt một trong các tiêu chuẩn sau: - Có ít nhất 01 sáng kiến trong quá trình sản xuất, chế biến dược liệu, thuốc dược liệu, thuốc cổ truyền đã được cơ quan có thẩm quyền công nhận hiệu quả áp dụng, có khả năng nhân rộng trong phạm vi cấp tỉnh trở lên. - Xây dựng ít nhất 03 quy trình sản xuất thuốc dược liệu, thuốc cổ truyền đã được ứng dụng sản xuất tại cơ sở và được Bộ Y tế cấp giấy chứng nhận đăng ký lưu hành. - Chủ nhiệm hoặc là thư ký hoặc là thành viên chính ít nhất 01 nhiệm vụ khoa học, công nghệ và đổi mới sáng tạo trong lĩnh vực nuôi trồng, thu hái, chế biến, phát triển dược liệu, thuốc dược liệu, thuốc cổ truyền được cơ quan có thẩm quyền công nhận hiệu quả áp dụng, phạm vi ảnh hưởng trong bộ, ban, ngành, tỉnh."
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "5. Đối với cá nhân công tác tại cơ quan quản lý nhà nước thuộc bộ, ngành, địa phương"
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "a) Bảo đảm các tiêu chuẩn chung quy định tại Điều 7 của Thông tư này;"
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "b) Đạt được một trong các tiêu chuẩn sau: - Là thành viên tham gia xây dựng ít nhất 01 luật hoặc ít nhất 02 nghị định hoặc ít nhất 03 thông tư về y dược cổ truyền, kết hợp y dược cổ truyền với y dược hiện đại hoặc ít nhất 02 nghị quyết, chỉ thị, chương trình, đề án, dự án được Quốc hội, Chính phủ, Thủ tướng Chính phủ hoặc Bộ Y tế ban hành hoặc ít nhất 02 kế hoạch, chương trình, đề án, dự án liên quan đến phát triển ngành được cấp bộ, ngành ban hành hoặc ít nhất 05 tài liệu chuyên môn về y dược cổ truyền, kết hợp y dược cổ truyền với y dược hiện đại được Bộ Y tế phê duyệt. - Tham gia xây dựng ít nhất 02 trong số các văn bản sau: chương trình, đề án, dự án lĩnh vực y dược cổ truyền hoặc kết hợp y dược cổ truyền với y dược hiện đại và tổ chức thực hiện có hiệu quả tại địa phương được cơ quan có thẩm quyền phê duyệt. - Có ít nhất 02 sáng kiến lĩnh vực y dược cổ truyền, kết hợp y dược cổ truyền với y dược hiện đại đã được áp dụng hiệu quả và có khả năng nhân rộng trong bộ, ban, ngành, tỉnh được cơ quan có thẩm quyền công nhận."
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "6. Đối với lương y, lương dược, người hành nghề bằng bài thuốc gia truyền, phương pháp chữa bệnh gia truyền"
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "a) Bảo đảm các tiêu chuẩn chung quy định tại Điều 7 của Thông tư này;"
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "b) Có chứng chỉ hành nghề hoặc giấy phép hành nghề do cơ quan quản lý nhà nước cấp; là hội viên hội nghề nghiệp thuộc lĩnh vực y dược cổ truyền, được hội nghề nghiệp thuộc lĩnh vực y dược cổ truyền cấp tỉnh, thành phố xác nhận về đạo đức hành nghề và chuyên môn nghiệp vụ;"
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "c) Đạt một trong các tiêu chuẩn sau: - Tham gia biên soạn ít nhất 01 tài liệu giảng dạy, sách tham khảo hoặc ít nhất 01 sách về hướng dẫn sử dụng thuốc nam, bài thuốc nam, các cây thuốc sẵn tại địa phương theo lý luận của y dược cổ truyền được cơ quan có thẩm quyền thẩm định và công nhận. - Có ít nhất 01 bài thuốc hoặc phương pháp chữa bệnh bằng y dược cổ truyền, kết hợp y dược cổ truyền với y dược hiện đại được cơ quan có thẩm quyền công nhận hiệu quả áp dụng và khả năng nhân rộng trong các cơ sở khám bệnh, chữa bệnh cấp cơ bản trở lên. - Có ít nhất 01 bài thuốc gia truyền, phương pháp chữa bệnh gia truyền bằng y dược cổ truyền đã được Cơ quan chuyên môn về y tế thuộc Ủy ban nhân dân cấp tỉnh cấp giấy chứng nhận tối thiểu 10 năm tính đến thời điểm xét tặng, được áp dụng có hiệu quả tại địa phương."
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "7. Các đối tượng khác Các trường hợp được xem xét tặng giải thưởng Hải Thượng Lãn Ông mà không phải áp dụng các quy định tại khoản 1, khoản 3 Điều 7 và các quy định từ khoản 1 đến khoản 6 Điều này, bao gồm:"
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "a) Cá nhân có nhiều công lao cống hiến đặc biệt xuất sắc hoặc có nhiều đóng góp về vật chất mang lại giá trị, hiệu quả thiết thực cho sự nghiệp bảo tồn, phát triển y dược cổ truyền, cống hiến nhiều bài thuốc quý, phương pháp chữa bệnh gia truyền cho Nhà nước, được một cơ quan, đoàn thể, tổ chức chính trị, tổ chức chính trị - xã hội, tổ chức xã hội - nghề nghiệp giới thiệu tham gia xét tặng giải thưởng và được Ủy ban nhân dân tỉnh hoặc Bộ Y tế đề xuất."
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "b) Cá nhân hoạt động trong lĩnh vực y dược cổ truyền đã được Nhà nước phong tặng danh hiệu Thầy thuốc nhân dân, Thầy thuốc ưu tú, Nhà giáo nhân dân, Nhà giáo ưu tú, vẫn tiếp tục có nhiều thành tích nổi bật và đóng góp xuất sắc trong lĩnh vực y dược cổ truyền đến thời điểm xét tặng."
+        ]
+       ],
+       "same": false
+      }
+     ]
+    },
+    {
+     "num": "10",
+     "heading": "Sửa đổi, bổ sung Điều 10",
+     "status": "chỉ có chữ mới",
+     "rows": [
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "Điều 10. Hội đồng xét tặng giải thưởng"
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "1. Hội đồng xét tặng giải thưởng Hải Thượng Lãn Ông được tổ chức theo cấp Hội đồng xét chọn cấp cơ sở (sau đây gọi là Hội đồng cơ sở) và Hội đồng xét tặng cấp Bộ Y tế (sau đây gọi là Hội đồng cấp Bộ).\nHội đồng cơ sở thực hiện thủ tục xét tặng, hoàn thiện hồ sơ, đề nghị Hội đồng cấp Bộ thông qua Thường trực Hội đồng cấp Bộ (Cục Quản lý Y, Dược cổ truyền) để tổng hợp, tổ chức xét tặng, báo cáo Chủ tịch Hội đồng và Bộ trưởng Bộ Y tế xem xét quyết định tặng giải thưởng Hải Thượng Lãn Ông."
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "2. Hội đồng cơ sở"
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "a) Hội đồng cơ sở được thành lập như sau: - Tại cơ quan Bộ Y tế (bao gồm cả các cơ quan trung ương của các Hội nghề nghiệp lĩnh vực y dược cổ truyền): do Bộ trưởng Bộ Y tế quyết định thành lập; - Tại các đơn vị trực thuộc Bộ Y tế: do Thủ trưởng đơn vị trực thuộc Bộ Y tế quyết định thành lập; - Tại cơ quan quản lý về y tế của các bộ, ngành khác: do Thủ trưởng cơ quan quản lý về y tế tại các bộ, ngành hoặc Thủ trưởng cơ sở y tế trực thuộc các bộ, ngành quyết định thành lập; - Tại Cơ quan chuyên môn về y tế thuộc Ủy ban nhân dân cấp tỉnh: do Giám đốc Cơ quan chuyên môn về y tế cấp tỉnh quyết định thành lập."
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "b) Thành phần Hội đồng cơ sở có 07 đến 11 thành viên, bao gồm: - Chủ tịch Hội đồng là lãnh đạo các cơ quan, đơn vị được phép thành lập Hội đồng cơ sở; - Phó Chủ tịch Hội đồng là lãnh đạo phụ trách công tác thi đua, khen thưởng của các cơ quan, đơn vị quy định tại điểm a khoản 2 Điều này; - Thành viên Hội đồng cơ sở thành lập ở cơ quan Bộ Y tế bao gồm: đại diện lãnh đạo Cục Quản lý Y, Dược cổ truyền, Vụ Tổ chức cán bộ, Vụ Pháp chế, Cục Khoa học công nghệ và Đào tạo, Cục Quản lý Dược, Cục Quản lý Khám, chữa bệnh; đại diện Trung ương Hội Đông y; đại diện Trung ương Hội Châm cứu. Cục Quản lý Y, Dược cổ truyền là Thường trực và Thư ký Hội đồng; - Thành viên Hội đồng cơ sở thành lập ở các đơn vị trực thuộc Bộ Y tế bao gồm: đại diện lãnh đạo khoa, phòng, ban thuộc đơn vị; đại diện Công đoàn và đại diện các đơn vị khác có liên quan đến lĩnh vực y dược cổ truyền (nếu cần); - Thành viên Hội đồng cơ sở thành lập tại các cơ quan quản lý về y tế tại các bộ, ngành khác: do Chủ tịch Hội đồng cơ sở quyết định và thực hiện theo quy định của bộ, ngành chủ quản;\n- Thành viên Hội đồng cơ sở thuộc Cơ quan chuyên môn về y tế thuộc Ủy ban nhân dân cấp tỉnh bao gồm: Trưởng một số phòng thuộc Cơ quan chuyên môn về y tế thuộc Ủy ban nhân dân cấp tỉnh; lãnh đạo Bệnh viện Y học cổ truyền tỉnh; đại diện Hội nghề nghiệp lĩnh vực y dược cổ truyền cấp tỉnh và đại diện các đơn vị khác có liên quan (nếu cần). Đơn vị phụ trách công tác thi đua, khen thưởng tại Cơ quan chuyên môn về y tế thuộc Ủy ban nhân dân cấp tỉnh là Thường trực và Thư ký Hội đồng."
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "c) Nhiệm vụ của Hội đồng cơ sở - Tiếp nhận, xét chọn cá nhân có nhiều đóng góp trong lĩnh vực y dược cổ truyền, kết hợp y dược cổ truyền với y dược hiện đại xứng đáng được đề nghị tặng giải thưởng Hải Thượng Lãn Ông; - Chịu trách nhiệm trước Hội đồng cấp Bộ về đề xuất cá nhân xét tặng giải thưởng; bảo đảm xét đúng đối tượng, tiêu chuẩn và quy trình; - Tổ chức thông tin, tuyên truyền gương điển hình được tặng giải thưởng Hải Thượng Lãn Ông bằng các hình thức phù hợp; - Hội đồng cơ sở của cơ quan Bộ Y tế có nhiệm vụ tiếp nhận hồ sơ, tổ chức xét, tư vấn cho Chủ tịch Hội đồng và có văn bản (gửi kèm hồ sơ) trình Hội đồng cấp Bộ thông qua Thường trực Hội đồng cấp Bộ (Cục Quản lý Y, Dược cổ truyền) đối với những cá nhân hiện đang công tác tại các đơn vị thuộc Bộ Y tế, Trung ương Hội nghề nghiệp lĩnh vực y dược cổ truyền; - Hội đồng cơ sở của các đơn vị trực thuộc Bộ Y tế có nhiệm vụ tiếp nhận hồ sơ, tổ chức xét, tư vấn cho Chủ tịch Hội đồng và có văn bản (gửi kèm hồ sơ) trình Hội đồng cấp Bộ thông qua Thường trực Hội đồng cấp Bộ (Cục Quản lý Y, Dược cổ truyền) danh sách và hồ sơ những cá nhân thuộc sự quản lý của đơn vị; - Hội đồng cơ sở của các cơ quan quản lý về y tế của các bộ, ngành khác có nhiệm vụ tiếp nhận hồ sơ, tổ chức xét, tư vấn cho Chủ tịch Hội đồng và có văn bản (gửi kèm hồ sơ) trình Hội đồng cấp Bộ thông qua Thường trực Hội đồng cấp Bộ (Cục Quản lý Y, Dược cổ truyền) đối với những cá nhân hiện đang công tác tại các cơ quan, đơn vị y tế thuộc bộ, ngành đó quản lý; - Hội đồng cơ sở thuộc Cơ quan chuyên môn về y tế thuộc Ủy ban nhân dân cấp tỉnh có nhiệm vụ tiếp nhận hồ sơ, tổ chức xét, tư vấn cho Chủ tịch Hội đồng và có văn bản (gửi kèm hồ sơ) trình Hội đồng cấp Bộ thông qua Thường trực Hội đồng cấp Bộ (Cục Quản lý Y, Dược cổ truyền) danh sách và hồ sơ những cá nhân thuộc sự quản lý của Cơ quan chuyên môn về y tế thuộc Ủy ban nhân dân cấp tỉnh và những cá nhân thuộc các hội nghề nghiệp lĩnh vực y dược cổ truyền trên địa bàn tỉnh."
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "3. Hội đồng cấp Bộ"
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "a) Hội đồng cấp Bộ có 11 đến 13 thành viên do Bộ trưởng Bộ Y tế quyết định thành lập;"
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "b) Thành phần Hội đồng - Chủ tịch Hội đồng cấp Bộ: Lãnh đạo Bộ Y tế; - Phó Chủ tịch Hội đồng: Cục trưởng Cục Quản lý Y, Dược cổ truyền; Lãnh đạo Vụ Tổ chức cán bộ; - Thành viên Hội đồng: đại diện lãnh đạo Cục Quản lý Y, Dược cổ truyền, Vụ Pháp chế, Cục Khoa học công nghệ và Đào tạo, Cục Quản lý Dược, Cục Quản lý Khám, chữa bệnh; đại diện Trung ương Hội Đông y; đại diện Trung ương Hội Châm cứu; Công đoàn Y tế Việt Nam; đại diện lãnh đạo các cơ quan, đơn vị có liên quan và một số chuyên gia về lĩnh vực y dược cổ truyền. Cục Quản lý Y, Dược cổ truyền là Thường trực và Thư ký Hội đồng."
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "c) Nhiệm vụ của Hội đồng cấp Bộ - Thẩm định, xem xét, đánh giá hồ sơ của các cá nhân từ các Hội đồng cơ sở chuyển lên, chậm nhất trong 30 ngày kể từ ngày nhận được các hồ sơ đủ điều kiện; - Bảo đảm nguyên tắc xét tặng giải thưởng theo quy định tại Điều 3 của Thông tư này."
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "4. Nguyên tắc hoạt động của Hội đồng"
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "a) Hội đồng làm việc theo nguyên tắc công khai, dân chủ, quyết định theo đa số;"
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "b) Hội đồng cơ sở chỉ xem xét các trường hợp được hội nghị cơ sở đề nghị;"
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "c) Hội đồng cấp Bộ chỉ xem xét những trường hợp do Hội đồng cơ sở đề nghị;"
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "d) Các phiên họp Hội đồng chỉ hợp lệ khi có ít nhất 2/3 số thành viên Hội đồng đến dự và bỏ phiếu. Những thành viên Hội đồng vắng mặt trong phiên họp sẽ được xin ý kiến bằng phiếu và tổng hợp vào kết quả kiểm phiếu;"
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "đ) Cá nhân đang là đối tượng xét tặng giải thưởng Hải Thượng Lãn Ông không tham gia các cấp Hội đồng."
+        ]
+       ],
+       "same": false
+      }
+     ]
+    },
+    {
+     "num": "11",
+     "heading": "Sửa đổi, bổ sung Điều 11",
+     "status": "chỉ có chữ mới",
+     "rows": [
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "Điều 11. Hồ sơ xét tặng"
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "Cá nhân đề nghị xét tặng giải thưởng Hải Thượng Lãn Ông nộp 01 bộ hồ sơ trực tiếp hoặc qua dịch vụ bưu chính hoặc trực tuyến đến đơn vị trực tiếp quản lý; hồ sơ bao gồm:"
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "1. Bản báo cáo thành tích theo Mẫu số 01 quy định tại Phụ lục 2 ban hành kèm theo Thông tư này (bản chính). Báo cáo thành tích phải nêu rõ việc chấp hành chủ trương, chính sách của Đảng, pháp luật của Nhà nước, quá trình hành nghề và thâm niên công tác, năng lực và thành tích trong công tác y dược cổ truyền, có xác nhận của đơn vị công tác. Cá nhân cam kết chịu trách nhiệm trước pháp luật về tính chính xác, trung thực và tính pháp lý của hồ sơ đề nghị xét tặng."
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "2. Các giấy tờ chứng nhận hoặc chứng minh đạt tiêu chuẩn quy định tại Điều 7 và Điều 9 của Thông tư này (bản sao chứng thực hoặc xác nhận của cơ quan, tổ chức nghiệm thu, giới thiệu)."
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "3. Giấy giới thiệu của cơ quan, đoàn thể, tổ chức chính trị, tổ chức chính trị - xã hội, tổ chức xã hội - nghề nghiệp giới thiệu tham gia xét tặng giải thưởng.\nCác tổ chức chịu hoàn toàn trách nhiệm về việc đề xuất cá nhân đề nghị xét tặng giải thưởng (bản chính)."
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "4. Giấy xác nhận của đơn vị có thẩm quyền về thời gian công tác, năng lực chuyên môn và đạo đức hành nghề của cá nhân theo quy định tại Điều 8 của Thông tư này (bản chính)."
+        ]
+       ],
+       "same": false
+      }
+     ]
+    },
+    {
+     "num": "13",
+     "heading": "Sửa đổi, bổ sung điểm b khoản 2 Điều 13",
+     "status": "chỉ có chữ mới",
+     "rows": [
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "b) Tổ chức Hội nghị toàn thể công chức, viên chức và người lao động của đơn vị và tiến hành bỏ phiếu kín. - Đối với các đơn vị có số cán bộ, công chức, viên chức, người lao động dưới 200 người: Tổ chức Hội nghị công chức, viên chức và người lao động của toàn đơn vị; - Đối với các đơn vị có số cán bộ, công chức, viên chức, người lao động từ 200 người trở lên: Tổ chức Hội nghị công chức, viên chức và người lao động tại khoa/bộ phận/phòng nơi cá nhân trực tiếp công tác; - Hội nghị hợp lệ khi có ít nhất 80% số công chức, viên chức, người lao động có thời gian ký hợp đồng lao động từ 12 tháng trở lên có mặt bỏ phiếu; kết quả kiểm phiếu được lập thành biên bản."
+        ]
+       ],
+       "same": false
+      }
+     ]
+    }
+   ],
+   "instructions": [
+    {
+     "text": "Sửa đổi, bổ sung Điều 2",
+     "result": "chưa có văn bản cũ"
+    },
+    {
+     "text": "Sửa đổi, bổ sung Điều 7",
+     "result": "chưa có văn bản cũ"
+    },
+    {
+     "text": "Sửa đổi, bổ sung Điều 9",
+     "result": "chưa có văn bản cũ"
+    },
+    {
+     "text": "Sửa đổi, bổ sung Điều 10",
+     "result": "chưa có văn bản cũ"
+    },
+    {
+     "text": "Sửa đổi, bổ sung Điều 11",
+     "result": "chưa có văn bản cũ"
+    },
+    {
+     "text": "Sửa đổi, bổ sung điểm b khoản 2 Điều 13",
+     "result": "chưa có văn bản cũ"
+    }
+   ]
   }
  ]
 }

@@ -12,64 +12,23 @@
    "articles": [],
    "instructions": [
     {
-     "text": "Thay thế cụm từ “Vụ Dự báo, thống kê - Ôn định tiền tệ, tài chính” bằng cụm từ “Vụ Dự báo, thông kê”.",
+     "text": "Sửa đổi, bổ sung khoản 2 Điều 18",
      "result": "chưa có văn bản cũ"
     }
    ]
   },
   {
-   "heading": "Điều 2. Sửa đổi, bổ sung Điều 21",
-   "target": null,
-   "articles": [],
-   "instructions": []
-  },
-  {
-   "heading": "Điều 3. Bổ sung Điều 21a vào sau Điều 21",
-   "target": null,
-   "articles": [],
-   "instructions": []
-  },
-  {
-   "heading": "Điều 4. Sửa đổi, bổ sung khoản 2 Điều 22",
-   "target": null,
-   "articles": [],
-   "instructions": []
-  },
-  {
-   "heading": "Điều 5. Sửa đổi, bổ sung một số khoản của Điều 17 và Điều 20",
-   "target": null,
-   "articles": [],
-   "instructions": [
-    {
-     "text": "Thay thế cụm từ “Ngân hàng Nhà nước (Cơ quan Thanh tra, giám sát ngân hàng)” băng cụm từ “Ngân hàng Nhà nước (Cục Quản lý, giám sát tổ chức tín TH dụng hoặc Ngân hàng Nhà nước Khu vực theo đối tượng giám sát an toàn vi V",
-     "result": "chưa có văn bản cũ"
-    }
-   ]
-  },
-  {
-   "heading": "Điều 6. Sửa đổi, bổ sung Điều 24",
-   "target": null,
-   "articles": [],
-   "instructions": []
-  },
-  {
-   "heading": "Điều 7. Sửa đổi, bổ sung một số Phụ lục ban hành kèm theo Thông tư số 41/2016/T T-NHNN, được sửa đổi, bổ sung bởi Thông tư số 22/2023/TT-",
-   "target": null,
-   "articles": [],
-   "instructions": [
-    {
-     "text": "Thay thế cụm từ “Ngân hàng Nhà nước (Cơ quan Thanh tra, giám sát ngân hàng)” bằng cụm từ “Ngân hàng Nhà nước (Cục Quản lý, giám sát tổ chức tín dụng hoặc Ngân hàng Nhà nước Khu vực theo đối tượng giám sát an toàn vi mô)” tại Phụ lục 1, 2 và 4 ban hành kèm theo Thông tư số 41/2016/TT-NHNN, được sửa đổi, bổ sung bởi Thông tư số 22/2023/TT-NHNN.",
-     "result": "chưa có văn bản cũ"
-    }
-   ]
-  },
-  {
-   "heading": "Điều 8. Sửa đổi, bổ sung một số khoản của Điều 9",
-   "target": null,
+   "heading": "Chương II SỬA ĐỔI, BỔ SUNG MỘT SỐ ĐIỀU CỦA THÔNG TƯ SÓ 41/2016/TT- NHNN QUY ĐỊNH TỶ LỆ AN TOÀN VỐN ĐÓI VỚI NGÂN HÀNG, CHI NHÁNH NGÂN HÀNG NƯỚC NGOÀI, ĐƯỢC SỬA ĐỔI, BỔ SUNG BỞI",
+   "target": {
+    "number": "41/2016/TT-NHNN",
+    "title": null,
+    "pdf": null,
+    "url": null
+   },
    "articles": [
     {
-     "num": "?",
-     "heading": "Thay thế cụm từ “Cơ quan Thanh tra, giám sát ngân hàng” bằng cụm từ",
+     "num": "21",
+     "heading": "Sửa đổi, bổ sung Điều 21",
      "status": "chỉ có chữ mới",
      "rows": [
       {
@@ -77,7 +36,111 @@
        "new": [
         [
          "+",
-         "Cục Quản lý, giám sát tổ chức tín dụng” tại khoản 1 và khoản 4 Điều 9.\nĐiều 9. Sửa đổi, bổ sung Điều 11\n“Điều 11. Tổ chức thực hiện\nThủ trưởng các đơn vị có liên quan thuộc Ngân hàng Nhà nước, chỉ nhánh ngân hàng nước ngoài chịu trách nhiệm tổ chức thực hiện Thông tư này./."
+         "Điều 21. Trách nhiệm của Cục Quản lý, giám sát tổ chức tín dụng"
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "1. Giám sát việc chấp hành quy định tại Thông tư này của ngân hàng, một\nsố chỉ nhánh ngân hàng nước ngoài theo quy định của pháp luật và phân công của Thống đốc Ngân hàng Nhà nước."
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "2. Trình Thống đốc Ngân hàng Nhà nước quyết. định áp dụng tỷ lệ an toàn vốn theo quy định tại khoản 5 Điều 6 Thông tư này đối với ngân hàng."
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "3. Quyết định áp dụng tỷ lệ an toàn vốn theo quy định tại khoản 5 Điều 6 Thông tư này đôi với một sô chi nhánh ngân hàng nước ngoài theo phân công."
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "4. Phối hợp với Vụ Dự báo, thống kê xây dựng biểu mẫu báo cáo thống kê\nvề tỷ lệ an toàn vốn theo quy định của Thống đốc Ngân hàng Nhà nước về chế độ báo cáo thống kê."
+        ]
+       ],
+       "same": false
+      }
+     ]
+    },
+    {
+     "num": "21a",
+     "heading": "Bổ sung Điều 21a vào sau Điều 21",
+     "status": "chỉ có chữ mới",
+     "rows": [
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "Điều 21a. Trách nhiệm của Thanh tra Ngân hàng Nhà nước"
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "1. Thanh tra, kiểm tra việc chấp hành quy định tại Thông tư này của ngân\nhàng, một số chỉ nhánh ngân hàng nước ngoài theo quy định của pháp luật và phân công của Thông đốc Ngân hàng Nhà nước."
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "2. Trên cơ sở kết quả thanh tra, kiểm tra, tùy theo tính chất, mức độ rủi ro, thực hiện kiên nghị Cục Quản lý, giám sát tổ chức tín dụng hoặc Ngân hàng Nhà nước Khu vực thực hiện quy định tại khoản 5 Điều 6 Thông tư này."
+        ]
+       ],
+       "same": false
+      }
+     ]
+    },
+    {
+     "num": "24",
+     "heading": "Sửa đổi, bổ sung Điều 24",
+     "status": "chỉ có chữ mới",
+     "rows": [
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "Điều 24. Tổ chức thực hiện"
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "Thủ trưởng các đơn vị thuộc Ngân hàng Nhà nước, ngân hàng, chi nhánh ngân hàng nước ngoài, tổ chức và cá nhân có liên quan chịu trách nhiệm tổ chức thực hiện Thông tư này./."
         ]
        ],
        "same": false
@@ -87,18 +150,35 @@
    ],
    "instructions": [
     {
-     "text": "Thay thế cụm từ “Cơ quan Thanh tra, giám sát ngân hàng” bằng cụm từ",
+     "text": "Sửa đổi, bổ sung Điều 21",
+     "result": "chưa có văn bản cũ"
+    },
+    {
+     "text": "Bổ sung Điều 21a vào sau Điều 21",
+     "result": "chưa có văn bản cũ"
+    },
+    {
+     "text": "Sửa đổi, bổ sung khoản 2 Điều 22",
+     "result": "chưa có văn bản cũ"
+    },
+    {
+     "text": "Sửa đổi, bổ sung Điều 24",
      "result": "chưa có văn bản cũ"
     }
    ]
   },
   {
-   "heading": "Điều 10. sửa đổi, bổ sung một số khoản của Điều 4, Điều 6, Điều 7,",
-   "target": null,
+   "heading": "Chương HH SỬA ĐỔI, BỔ SUNG MỘT SÓ ĐIỀU CỦA THÔNG TƯ SỐ 27/2018/TT- NHNN QUY ĐỊNH CÁC TRƯỜNG HỢP PHONG TỎA, CHÁM DỨT PHONG TỎA VỐN VÀ TÀI SÁN CỦA CHI NHÁNH NGÂN HÀNG NƯỚC NGOÀI",
+   "target": {
+    "number": "27/2018/TT-NHNN",
+    "title": null,
+    "pdf": null,
+    "url": null
+   },
    "articles": [
     {
-     "num": "?",
-     "heading": "Thay thế cụm từ “Cơ quan Thanh tra, giám sát ngân hàng” bằng cụm từ",
+     "num": "11",
+     "heading": "Sửa đổi, bổ sung Điều 11",
      "status": "chỉ có chữ mới",
      "rows": [
       {
@@ -106,7 +186,17 @@
        "new": [
         [
          "+",
-         "Cục Quản lý, giám sát tổ chức tín dụng” tại khoản 5 Điều 4; khoản 4 Điều 6; điểm b khoản 1 Điều 7; khoản 3, khoản 5 Điều 15 và khoản 2 Điều 21.\nĐiều 11. Sửa đổi, bổ sung Điều 23\n“Điều 23. Tổ chức thực hiện\nThủ trưởng các đơn vị thuộc Ngân hàng Nhà nước, tổ chức tín dụng phi ngân hàng chịu trách nhiệm tổ chức thực hiện Thông tư này./."
+         "Điều 11. Tổ chức thực hiện"
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "Thủ trưởng các đơn vị có liên quan thuộc Ngân hàng Nhà nước, chỉ nhánh ngân hàng nước ngoài chịu trách nhiệm tổ chức thực hiện Thông tư này./."
         ]
        ],
        "same": false
@@ -116,13 +206,13 @@
    ],
    "instructions": [
     {
-     "text": "Thay thế cụm từ “Cơ quan Thanh tra, giám sát ngân hàng” bằng cụm từ",
+     "text": "Sửa đổi, bổ sung Điều 11",
      "result": "chưa có văn bản cũ"
     }
    ]
   },
   {
-   "heading": "Điều 12. Sửa đổi, bổ sung Phụ lục 1 ban hành kèm theo Thông tư số",
+   "heading": "Chương IV SỬA ĐỔI, BỔ SUNG MỘT SÓ ĐIÊU CỦA THÔNG TƯ SÓ 23/2020/TT- NHNN QUY ĐỊNH CÁC GIỚI HẠN, TỶ LỆ BẢO ĐẢM AN TOÀN TRONG HOẠT ĐỘNG CỦA TỔ CHỨC TÍN DỤNG PHI NGÂN HÀNG, ĐƯỢC SỬA ĐỔI, BỔ SUNG BỞI THÔNG TƯ SÓ 09/2024/TT-NHNN",
    "target": {
     "number": "23/2020/TT-NHNN",
     "title": null,
@@ -131,8 +221,8 @@
    },
    "articles": [
     {
-     "num": "?",
-     "heading": "Thay thế cụm từ “Cơ quan Thanh tra, giám sát ngân hàng” bằng cụm từ",
+     "num": "23",
+     "heading": "Sửa đổi, bổ sung Điều 23",
      "status": "chỉ có chữ mới",
      "rows": [
       {
@@ -140,7 +230,17 @@
        "new": [
         [
          "+",
-         "Cục Quản lý, giám sát tổ chức tín dụng” tại Mục 20 Phần I và Mục 19 Phần II Phụ lục 1 ban hành kèm theo Thông tư số 23/2020/TT-NHNN, được sửa đổi, bổ sung bởi Thông tư số 09/2024/TT-NHNN.\nChương V\nSỬA ĐỔI, BỔ SUNG MỘT SÓ ĐIỀU CỦA THÔNG TƯ SÓ 16/2024/TT- NHNN QUY ĐỊNH VÈ VIỆC XÂY DỰNG VÀ THỰC HIỆN LỘ TRÌNH ĐÈ BẢO ĐẢM TUÂN THỦ QUY ĐỊNH VÈ GIỚI HẠN GÓP VÓN, MUA CÓ PHẦN TẠI KHOẢN [?] Điều 137 LUẬT CÁC TỔ CHỨC TÍN DỰNG CỦA TỔ CHỨC TÍN DỤNG, CÔNG TY CON CỦA TỔ CHỨC TÍN DỤNG\nĐiều 13. Sửa đổi, bổ sung một số khoản của Điều 4, Điều [?], Điều 6,\nĐiều 7 và Điều 8\nThay thế cụm từ “Cơ quan Thanh tra, giám sát ngân hàng” bằng cụm từ\n“Cục Quản lý, giám sát tổ chức tín dụng” tại khoản 5 Điều 4; khoản 5 Điều 5; khoản 5 Điều 6; khoản 2, khoản 3 Điều 7 và khoản 2 Điều 8.\nĐiều 14. Sửa đổi, bổ sung Điều 10\n“Điều 10. Trách nhiệm tổ chức thực hiện\nThủ trưởng các đơn vị thuộc Ngân hàng Nhà nước, tổ chức tín dụng, tổ chức và cá nhân có liên quan chịu trách nhiệm tổ chức thực hiện Thông tư này."
+         "Điều 23. Tổ chức thực hiện"
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "Thủ trưởng các đơn vị thuộc Ngân hàng Nhà nước, tổ chức tín dụng phi ngân hàng chịu trách nhiệm tổ chức thực hiện Thông tư này./."
         ]
        ],
        "same": false
@@ -150,13 +250,13 @@
    ],
    "instructions": [
     {
-     "text": "Thay thế cụm từ “Cơ quan Thanh tra, giám sát ngân hàng” bằng cụm từ",
+     "text": "Sửa đổi, bổ sung Điều 23",
      "result": "chưa có văn bản cũ"
     }
    ]
   },
   {
-   "heading": "Điều 15. Sửa đổi, bổ sung Phụ lục ban hành kèm theo Thông tư số 16/2024/TT-NHNN",
+   "heading": "Chương V SỬA ĐỔI, BỔ SUNG MỘT SÓ ĐIỀU CỦA THÔNG TƯ SÓ 16/2024/TT- NHNN QUY ĐỊNH VÈ VIỆC XÂY DỰNG VÀ THỰC HIỆN LỘ TRÌNH ĐÈ BẢO ĐẢM TUÂN THỦ QUY ĐỊNH VÈ GIỚI HẠN GÓP VÓN, MUA CÓ PHẦN TẠI KHOẢN [?] Điều 137 LUẬT CÁC TỔ CHỨC TÍN DỰNG CỦA TỔ CHỨC TÍN DỤNG, CÔNG TY CON CỦA TỔ CHỨC TÍN DỤNG",
    "target": {
     "number": "16/2024/TT-NHNN",
     "title": null,
@@ -165,8 +265,8 @@
    },
    "articles": [
     {
-     "num": "?",
-     "heading": "Thay thế cụm từ “Cơ quan Thanh tra, giám sát ngân hàng” bằng cụm từ",
+     "num": "10",
+     "heading": "Sửa đổi, bổ sung Điều 10",
      "status": "chỉ có chữ mới",
      "rows": [
       {
@@ -174,7 +274,17 @@
        "new": [
         [
          "+",
-         "Cục Quản lý, giám sát tổ chức tín dụng” tại Phụ lục ban hành kèm theo Thông tư sô 16/2024/TT-NHNN.\nChương VI\nSỬA ĐỔI, BỔ SUNG MỘT SÓ ĐIỀU CỦA THÔNG TƯ SÓ 31/2024/TT- NHNN QUY ĐỊNH VÈ PHÂN LOẠI TÀI SÁN CÓ TRONG HOẠT ĐỘNG CỦA NGÂN HÀNG THƯƠNG MẠI, TỔ CHỨC TÍN DỤNG PHI NGÂN HÀNG, CHI NHÁNH NGÂN HÀNG NƯỚC NGOÀI, ĐƯỢC SỬA ĐỔI, BỔ SUNG BỞI THÔNG TƯ SÓ 37/2025/TT-NHNN\nĐiều 16. Sửa đổi, bổ sung khoản 2 Điều 14\nThay thế cụm từ “Vụ Dự báo, thống kê - Ôn định tiền tệ, tài chính” bằng cụm từ “Vụ Dự báo, thông kê"
+         "Điều 10. Trách nhiệm tổ chức thực hiện"
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "Thủ trưởng các đơn vị thuộc Ngân hàng Nhà nước, tổ chức tín dụng, tổ chức và cá nhân có liên quan chịu trách nhiệm tổ chức thực hiện Thông tư này."
         ]
        ],
        "same": false
@@ -184,75 +294,121 @@
    ],
    "instructions": [
     {
-     "text": "Thay thế cụm từ “Cơ quan Thanh tra, giám sát ngân hàng” bằng cụm từ",
+     "text": "Sửa đổi, bổ sung Điều 10",
      "result": "chưa có văn bản cũ"
     }
    ]
   },
   {
-   "heading": "Điều 17. Sửa đổi, bổ sung một số khoản của Điều 3, Điều 5 và Điều 7",
-   "target": null,
-   "articles": [
-    {
-     "num": "?",
-     "heading": "Thay thế cụm từ “Cơ quan Thanh tra, giám sát ngân hàng” bằng cụm từ",
-     "status": "chỉ có chữ mới",
-     "rows": [
-      {
-       "old": null,
-       "new": [
-        [
-         "+",
-         "Cục Quản lý, giám sát tổ chức tín dụng” tại khoản 6 Điều 3; khoản 2 Điều 5 và tên Điều 7.\nĐiều 18. Sửa đổi, bổ sung Điều 9\n“Điều 9. Trách nhiệm tổ chức thực hiện\n„ Thủ trưởng các đơn vị thuộc Ngân hàng Nhà nước, ngân hàng thương mại,\ntổ chức và cá nhân có liên quan chịu trách nhiệm tổ chức thực hiện Thông tư này./."
-        ]
-       ],
-       "same": false
-      }
-     ]
-    }
-   ],
+   "heading": "Chương VI SỬA ĐỔI, BỔ SUNG MỘT SÓ ĐIỀU CỦA THÔNG TƯ SÓ 31/2024/TT- NHNN QUY ĐỊNH VÈ PHÂN LOẠI TÀI SÁN CÓ TRONG HOẠT ĐỘNG CỦA NGÂN HÀNG THƯƠNG MẠI, TỔ CHỨC TÍN DỤNG PHI NGÂN HÀNG, CHI NHÁNH NGÂN HÀNG NƯỚC NGOÀI, ĐƯỢC SỬA ĐỔI, BỔ SUNG BỞI THÔNG TƯ SÓ 37/2025/TT-NHNN",
+   "target": {
+    "number": "31/2024/TT-NHNN",
+    "title": null,
+    "pdf": null,
+    "url": null
+   },
+   "articles": [],
    "instructions": [
     {
-     "text": "Thay thế cụm từ “Cơ quan Thanh tra, giám sát ngân hàng” bằng cụm từ",
+     "text": "Sửa đổi, bổ sung khoản 2 Điều 14",
      "result": "chưa có văn bản cũ"
     }
    ]
   },
   {
-   "heading": "Điều 19. Sửa đổi, bổ sung Phụ lục ban hành kèm theo Thông tư số 52/2024/TT-NHNN",
+   "heading": "Chương VI SỬA ĐỔI, BỔ SUNG MỘT SÓ ĐIỀU CỦA THÔNG TƯ SÓ 52/2024/TT- NHNN QUY ĐỊNH VIỆC NGÂN HÀNG THƯƠNG MẠI CÓ CÓ ĐÔNG,",
    "target": {
     "number": "52/2024/TT-NHNN",
     "title": "Quy định việc ngân hàng thương mại có cổ đông, cổ đông và người có liên quan sở hữu cổ phần vượt tỷ lệ quy định tại Điều 55 của Luật Các tổ chức tín dụng số 47/2010/QH12 đã được sửa đổi, bổ sung một số điều theo Luật số 17/2017/QH14 xây dựng và thực hiện lộ trình để bảo đảm tuân thủ các quy định tại Luật Các tổ chức tín dụng số 32/2014/QH15",
     "pdf": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2024/12/52-nhnn.pdf",
     "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=212001"
    },
-   "articles": [],
+   "articles": [
+    {
+     "num": "9",
+     "heading": "Điều 9. Trách nhiệm tổ chức thực hiện",
+     "status": "sửa",
+     "rows": [
+      {
+       "old": [
+        [
+         "=",
+         "Điều 9. Trách nhiệm tổ chức thực hiện"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "Điều 9. Trách nhiệm tổ chức thực hiện"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "-",
+         "Chánh Văn phòng, Chánh Thanh tra, giám sát ngân hàng,"
+        ],
+        [
+         "=",
+         " Thủ trưởng các đơn vị thuộc Ngân hàng Nhà nước, ngân hàng thương mại, tổ chức và cá nhân có liên quan chịu trách nhiệm tổ chức thực hiện Thông tư này."
+        ],
+        [
+         "-",
+         " b—"
+        ]
+       ],
+       "new": [
+        [
+         "+",
+         "„"
+        ],
+        [
+         "=",
+         " Thủ trưởng các đơn vị thuộc Ngân hàng Nhà nước, ngân hàng thương mại,\ntổ chức và cá nhân có liên quan chịu trách nhiệm tổ chức thực hiện Thông tư này."
+        ],
+        [
+         "+",
+         "/."
+        ]
+       ],
+       "same": false
+      }
+     ]
+    }
+   ],
    "instructions": [
     {
-     "text": "Thay thế cụm từ “Cơ quan Thanh tra, giám sát ngân hàng” bằng cụm từ",
-     "result": "không rõ điều nào"
+     "text": "Sửa đổi, bổ sung Điều 9",
+     "result": "ok"
     }
    ]
   },
   {
-   "heading": "Điều 21. Sửa đổi, bổ sung Phụ lục I ban hành kèm theo Thông tư số 14/2025/TT-NHNN",
+   "heading": "Chương IX SỬA ĐỔI, BỔ SUNG MỘT SÓ ĐIỀU CỦA THÔNG TƯ SÓ 31/2025/TT- NHNN QUY ĐỊNH VẺ HOẠT ĐỘNG CỦA CÔNG TY CON, CÔNG TY",
    "target": {
-    "number": "14/2025/TT-NHNN",
-    "title": "Quy định tỷ lệ an toàn vốn đối với ngân hàng thương mại, chi nhánh ngân hàng nước ngoài",
-    "pdf": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/7/14-nhnn.pdf",
-    "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=214640"
+    "number": "31/2025/TT-NHNN",
+    "title": null,
+    "pdf": null,
+    "url": null
    },
    "articles": [],
    "instructions": [
     {
-     "text": "Thay thế cụm từ “công ty con của tổ chức tín dụng khác” bằng cụm từ",
-     "result": "không rõ điều nào"
+     "text": "Sửa đổi, bổ sung khoản 4 Điều 13",
+     "result": "chưa có văn bản cũ"
     }
    ]
   },
   {
-   "heading": "Điều 23. Sửa đổi, bổ sung một số điểm, khoản của Điều 17",
-   "target": null,
+   "heading": "Chương X SỬA ĐỔI, BỔ SUNG MỘT SÓ ĐIỀU CỦA THÔNG TƯ SỐ 55/2025/TT- NHNN QUY ĐỊNH VẺ CÁP ĐỎI GIẦY PHÉP, CÁP BỔ SUNG NỘI DUNG HOẠT ĐỘNG VÀO GIẦY PHÉP VÀ TỔ CHỨC, HOẠT ĐỘNG CỦA TỔ CHỨC TÍN ¡ DỤNG PHI NGÂN HÀNG, ĐƯỢC SỬA ĐỔI, BỔ SUNG BỞI THÔNG TƯ SÓ 11/2026/TT-NHNN",
+   "target": {
+    "number": "55/2025/TT-NHNN",
+    "title": null,
+    "pdf": null,
+    "url": null
+   },
    "articles": [
     {
      "num": "17",
@@ -270,6 +426,23 @@
        "same": false
       }
      ]
+    },
+    {
+     "num": "17",
+     "heading": "Sửa đổi, bổ sung khoản 3 Điều 17 như sau:",
+     "status": "chỉ có chữ mới",
+     "rows": [
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "Thay thế cụm từ “Vụ Dự báo, thống kê - Ôn định tiền tệ, tài chính” bằng cụm từ “Vụ Dự báo, thống kê"
+        ]
+       ],
+       "same": false
+      }
+     ]
     }
    ],
    "instructions": [
@@ -280,31 +453,37 @@
     {
      "text": "Sửa đổi, bổ sung khoản 3 Điều 17 như sau:",
      "result": "chưa có văn bản cũ"
-    },
+    }
+   ]
+  },
+  {
+   "heading": "Chương XI SỬA ĐỔI, BỔ SUNG MỘT SÓ ĐIÈU CỦA THÔNG TƯ SÓ 68/2025/TT- NHNN QUY ĐỊNH VỀ PHÂN LOẠI TÀI SÁN CÓ VÀ CAM KÉT NGOẠI BẢNG CỦA NGÂN HÀNG PHÁT TRIÊN VIỆT NAM",
+   "target": {
+    "number": "68/2025/TT-NHNN",
+    "title": null,
+    "pdf": null,
+    "url": null
+   },
+   "articles": [],
+   "instructions": [
     {
-     "text": "Thay thế cụm từ “Vụ Dự báo, thống kê - Ôn định tiền tệ, tài chính” bằng cụm từ “Vụ Dự báo, thống kê”.",
+     "text": "Sửa đổi, bổ sung khoản 4 Điều 13 và Điều 14",
      "result": "chưa có văn bản cũ"
     }
    ]
   },
   {
-   "heading": "Điều 24. Sửa đổi, bổ sung khoản 4 Điều 13 và Điều 14",
-   "target": null,
+   "heading": "Chương XH SỬA ĐỔI, BỔ SUNG MỘT SÓ ĐIÊU CỦA THÔNG TƯ SÓ 01/2026/TT- NHNN QUY ĐỊNH VIỆC CUNG CÁP THÔNG TIN GIỮA NGÂN HÀNG NHÀ NƯỚC VIỆT NAM VÀ BẢO HIỂM TIỀN GỬI VIỆT NAM",
+   "target": {
+    "number": "01/2026/TT-NHNN",
+    "title": null,
+    "pdf": null,
+    "url": null
+   },
    "articles": [],
    "instructions": [
     {
-     "text": "Thay thế cụm từ “Vụ Dự báo, thống kê - Ôn định tiền tệ, tài chính” bằng cụm từ “Vụ Dự báo, thống kê”. `",
-     "result": "chưa có văn bản cũ"
-    }
-   ]
-  },
-  {
-   "heading": "Điều 25. Sửa đổi, bổ sung điểm đ khoản 2 Điều 10",
-   "target": null,
-   "articles": [],
-   "instructions": [
-    {
-     "text": "Thay thế cụm từ “Vụ Dự báo, thống kê - Ôn định tiền tệ, tài chính” bằng cụm từ “Vụ Dự báo, thông kê”.",
+     "text": "Sửa đổi, bổ sung điểm đ khoản 2 Điều 10",
      "result": "chưa có văn bản cũ"
     }
    ]

@@ -139,6 +139,39 @@ class AmendTest(unittest.TestCase):
         self.assertEqual(t["targets"], [("3", "1", None), ("9", None, None)])
 
 
+CHAPTERS = """Chương I
+
+SỬA ĐỔI, BỔ SUNG MỘT SÓ ĐIỀU CỦA NGHỊ ĐỊNH SỐ 52/2024/NĐ-CP
+
+Điều 1. Sửa đổi, bổ sung Điều 1
+“Điều 1. Phạm vi điều chỉnh
+Nghị định này quy định về thanh toán và ví điện tử.”.
+Điều 2. Sửa đổi, bổ sung một số khoản Điều 2
+1. Sửa đổi, bổ sung khoản 2 như sau:
+2. Các tổ chức cung ứng dịch vụ thanh toán và trung gian thanh toán.”.
+Chương HH
+SỬA ĐỔI, BỔ SUNG MỘT SỐ ĐIỀU CỦA NGHỊ ĐỊNH SỐ 24/2020/NĐ-
+CP
+Điều 3. Bãi bỏ khoản 3 Điều 9
+Chương III
+ĐIỀU KHOẢN THI HÀNH
+Điều 4. Hiệu lực thi hành
+"""
+
+
+class ChapterTest(unittest.TestCase):
+    def test_chapters(self):
+        secs = sua_doi.sections(CHAPTERS)
+        self.assertEqual([s["numbers"] for s in secs], [["52/2024/NĐ-CP"], ["24/2020/NĐ-CP"]])
+        first = secs[0]["instructions"]
+        self.assertEqual([(i["op"], i["targets"]) for i in first], [("sua", [("1", None, None)]), ("sua", [("2", "2", None)])])
+        self.assertIn("trung gian thanh toán", first[1]["units"][0][1])  # its opening quote was lost
+        self.assertEqual(secs[1]["instructions"][0]["targets"], [("9", "3", None)])
+        old = vanban.articles(OLD)
+        new, results = sua_doi.apply(old, first)
+        self.assertEqual(results, ["ok", "ok"])
+
+
 class DiffTest(unittest.TestCase):
     def test_word_diff(self):
         left, right = khac_biet.word_diff("Thời hạn là 10 ngày làm việc.", "Thời hạn là 05 ngày làm việc.")

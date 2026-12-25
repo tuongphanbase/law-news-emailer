@@ -9,16 +9,53 @@
   {
    "heading": "Điều 1. Sửa đổi, bổ sung một số điều của Nghị định số 26/2023/NĐ-",
    "target": {
-    "number": "21/2025/NĐ-CP",
-    "title": "Sửa đổi, bổ sung Điều 9 của Nghị định số 26/2023/NĐ-CP ngày 31 tháng 5 năm 2023 của Chính phủ về Biểu thuế xuất khẩu, Biểu thuế nhập khẩu ưu đãi, Danh mục hàng hóa và mức thuế tuyệt đối, thuế hỗn hợp, thuế nhập khẩu ngoài hạn ngạch thuế quan",
-    "pdf": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/01/21-cp.signed.pdf",
-    "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=212714"
+    "number": "26/2023/NĐ-CP",
+    "title": "Biểu thuế xuất khẩu, Biểu thuế nhập khẩu ưu đãi, Danh mục hàng hóa và mức thuế tuyệt đối, thuế hỗn hợp, thuế nhập khẩu ngoài hạn ngạch thuế quan",
+    "pdf": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2023/6/26-nd.signed.pdf",
+    "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=208020"
    },
    "articles": [
     {
+     "num": "4",
+     "heading": "Sửa đổi, bổ sung khoản 2 Điều 4 như sau:",
+     "status": "chỉ có chữ mới",
+     "rows": [
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "- “2, Các mặt hàng xuất khẩu thuộc nhóm có STT 211 tại Biểu thuế xuất khẩu đáp ứng đông thời 02 điêu kiện sau:"
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "a) Điều kiện 1: Vật tư, nguyên liệu, bán thành phẩm (gọi chung là hàng hoá) không thuộc các nhóm có STT từ 01 đến STT 210 tại Biểu thuế xuất khẩu."
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "b) Điều kiện 2: Được chế biến trực tiếp từ nguyên liệu chính là tài nguyên, khoáng sản có tổng giá trị tài nguyên, khoáng sản cộng với chỉ phí năng lượng chiếm từ 51% giá thành sản xuất sản phẩm trở lên. Việc xác định tông giá trị tài nguyên, khoáng sản cộng với chỉ phí năng lượng chiếm từ 51% giá thành sản xuất sản phẩm trở lên thực hiện theo quy định tại Phụ lục V Nghị định số 181/2025/NĐ-CP quy định chi tiết thi hành một số điều của Luật Thuế giá trị gia tăng và các văn bản sửa đổi, bổ sung, thay thế (nếu có)."
+        ]
+       ],
+       "same": false
+      }
+     ]
+    },
+    {
      "num": "8",
-     "heading": "Điều 8. Thuế suất thuế nhập khẩu ưu đãi đối với linh kiện ô tô nhập khẩu theo Chương trình ưu đãi thuế để sản xuất, lắp ráp xe ô tô (Chương trình ưu đãi thuế)",
-     "status": "mới",
+     "heading": "Sửa đổi, bổ sung Điều 8 như sau:",
+     "status": "chỉ có chữ mới",
      "rows": [
       {
        "old": null,
@@ -214,8 +251,8 @@
     },
     {
      "num": "8a",
-     "heading": "Điều 8a. Thuế suất thuế nhập khẩu ưu đãi đối với linh kiện nhập khẩu để sản xuất, lắp ráp xe mô tô, xe gắn máy điện chạy pin xuất khẩu (Chương trình ưu đãi thuế linh kiện xe mô tô, xe gắn máy điện chạy pin xuất khẩu)",
-     "status": "mới",
+     "heading": "Bổ sung Điều 8a như sau:",
+     "status": "chỉ có chữ mới",
      "rows": [
       {
        "old": null,
@@ -361,8 +398,8 @@
     },
     {
      "num": "9",
-     "heading": "Điều 9. Thuế suất thuế nhập khẩu ưu đãi đối với nguyên liệu, vật tư, linh kiện để sản xuất, gia công (ắp ráp) các sản phẩm công nghiệp hỗ trợ ưu tiên phát triển cho ngành sản xuất, lắp ráp ô tô (gọi tắt là Chương trình ưu đãi thuế công nghiệp hỗ trợ ô tô)",
-     "status": "mới",
+     "heading": "Sửa đổi, bổ sung Điều 9 như sau:",
+     "status": "chỉ có chữ mới",
      "rows": [
       {
        "old": null,
@@ -479,7 +516,7 @@
        "new": [
         [
          "+",
-         "4. Kỳ xét ưu đãi thuế\n__ Kỳ xét ưu đãi thuế tối đa không quá 06 tháng tính từ ngày 01 tháng 0Ï đến hết ngày 30 tháng 6 hoặc từ ngày 01 tháng 7 đên hết ngày 31 tháng 12 hàng năm.\n__: Thời hạn của Chương trình ưu đãi thuế công nghiệp hỗ trợ ô tô đến hết ngày 31 tháng 12 năm 2032."
+         "4. Kỳ xét ưu đãi thuế\nKỳ xét ưu đãi thuế tối đa không quá 06 tháng tính từ ngày 01 tháng 0Ï đến hết ngày 30 tháng 6 hoặc từ ngày 01 tháng 7 đên hết ngày 31 tháng 12 hàng năm.\n: Thời hạn của Chương trình ưu đãi thuế công nghiệp hỗ trợ ô tô đến hết ngày 31 tháng 12 năm 2032."
         ]
        ],
        "same": false
@@ -570,43 +607,21 @@
    "instructions": [
     {
      "text": "Sửa đổi, bổ sung khoản 2 Điều 4 như sau:",
-     "result": "không đọc được nội dung mới"
+     "result": "chưa có văn bản cũ"
     },
     {
      "text": "Sửa đổi, bổ sung Điều 8 như sau:",
-     "result": "ok"
+     "result": "chưa có văn bản cũ"
     },
     {
      "text": "Bổ sung Điều 8a như sau:",
-     "result": "ok"
+     "result": "chưa có văn bản cũ"
     },
     {
      "text": "Sửa đổi, bổ sung Điều 9 như sau:",
-     "result": "ok"
+     "result": "chưa có văn bản cũ"
     }
    ]
-  },
-  {
-   "heading": "Điều 2. Sửa đổi thuế suất thuế xuất khẩu của một số mặt hàng tại",
-   "target": {
-    "number": "26/2023/NĐ-CP",
-    "title": "Biểu thuế xuất khẩu, Biểu thuế nhập khẩu ưu đãi, Danh mục hàng hóa và mức thuế tuyệt đối, thuế hỗn hợp, thuế nhập khẩu ngoài hạn ngạch thuế quan",
-    "pdf": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2023/6/26-nd.signed.pdf",
-    "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=208020"
-   },
-   "articles": [],
-   "instructions": []
-  },
-  {
-   "heading": "Điều 3. Sửa đổi, bổ sung một số điểm của khoản 2.2 và khoản 3 Mục",
-   "target": {
-    "number": "26/2023/NĐ-CP",
-    "title": "Biểu thuế xuất khẩu, Biểu thuế nhập khẩu ưu đãi, Danh mục hàng hóa và mức thuế tuyệt đối, thuế hỗn hợp, thuế nhập khẩu ngoài hạn ngạch thuế quan",
-    "pdf": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2023/6/26-nd.signed.pdf",
-    "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=208020"
-   },
-   "articles": [],
-   "instructions": []
   },
   {
    "heading": "Điều 4. Bãi bỏ, thay thế một số quy định của Nghị định số 26/2023/NĐ-CP được sửa đổi, bổ sung bởi Nghị định số 201/2026/NĐ-CP",
@@ -620,14 +635,6 @@
    "instructions": [
     {
      "text": "Bãi bỏ các khoản 3, khoản 4 và khoản 5 Điều 12.",
-     "result": "chưa có văn bản cũ"
-    },
-    {
-     "text": "Thay thế Danh mục các Mẫu, biểu ban hành kèm theo Nghị định số 26/2023/NĐ-CP băng Danh mục các Mẫu, biểu tại Phụ lục II ban hành kèm theo Nghị định này.",
-     "result": "chưa có văn bản cũ"
-    },
-    {
-     "text": "Thay thế cụm từ “sản phẩm công nghệ thông tin trọng điểm”, “sản phẩm công nghệ thông tin (CNTT) trọng điểm” và “sản phẩm CNTT trọng điểm” tại điểm b. 8 khoản 2.2 Chương 98 Mục II Phụ lục H bằng cụm từ “sản phẩm công nghệ số trọng điểm”.",
      "result": "chưa có văn bản cũ"
     }
    ]

@@ -7,8 +7,13 @@
  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=220821",
  "sections": [
   {
-   "heading": "Điều 1. Sửa đổi, bổ sung khoản 3, khoản 4 của Điều 5",
-   "target": null,
+   "heading": "Chương I SỬA ĐỔI, BỔ SUNG MỘT SÓ ĐIỀU CỦA QUY CHẾ TỔ CHỨC VÀ HOẠT ĐỘNG CỦA TRƯỜNG PHÓ THÔNG DÂN TỘC BÁN TRÚ BAN HÀNH KÈM THEO THÔNG TƯ SÓ 03/2023/TT-BGDĐT NGÀY 06 THÁNG 02 NĂM2023 CỦA BỘ TRƯỞNG BỘ GIÁO DỤC VÀ ĐÀO TẠO",
+   "target": {
+    "number": "03/2023/TT-BGDĐT",
+    "title": null,
+    "pdf": null,
+    "url": null
+   },
    "articles": [
     {
      "num": "5",
@@ -83,9 +88,40 @@
        "same": false
       }
      ]
+    },
+    {
+     "num": "7",
+     "heading": "Sửa đổi, bổ sung Điều 7",
+     "status": "chỉ có chữ mới",
+     "rows": [
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "Điều 7. Phân cấp quản lý trường phổ thông dân tộc bán trú"
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "Trường PTDTBT tiểu học, trường PTDTBT trung học cơ sở, trường PTDTBT tiểu học và trung học cơ sở do Ủy ban nhân dân cấp xã quản lý."
+        ]
+       ],
+       "same": false
+      }
+     ]
     }
    ],
    "instructions": [
+    {
+     "text": "Sửa đổi, bổ sung khoản 3, khoản 4 của Điều 5",
+     "result": "chưa có văn bản cũ"
+    },
     {
      "text": "Sửa đổi, bổ sung khoản 3 Điều 5 như sau:",
      "result": "chưa có văn bản cũ"
@@ -93,31 +129,136 @@
     {
      "text": "Bổ sung khoản 4 Điều 5 như sau:",
      "result": "chưa có văn bản cũ"
+    },
+    {
+     "text": "Sửa đổi, bổ sung Điều 7",
+     "result": "chưa có văn bản cũ"
     }
    ]
   },
   {
-   "heading": "Điều 2. Sửa đổi, bổ sung Điều 7",
-   "target": null,
-   "articles": [],
-   "instructions": []
-  },
-  {
-   "heading": "Điều 3. Sửa đổi, bổ sung khoản 2 của Điều 2",
-   "target": null,
-   "articles": [],
-   "instructions": []
-  },
-  {
-   "heading": "Điều 4. Sửa đổi, bổ sung Điều 5",
-   "target": null,
-   "articles": [],
-   "instructions": []
-  },
-  {
-   "heading": "Điều 5. Sửa đổi, bổ sung khoản 1, khoản 2 của Điều 6",
-   "target": null,
+   "heading": "Chương II SỬA ĐỔI, BỔ SUNG MỘT SÓ ĐIÊU CỦA QUY CHẾ TỔ CHỨC VÀ HOẠT ĐỘNG CỦA TRƯỜNG PHÓ THÔNG DÂN TỘC NỘI TRÚ BAN HÀNH KÈM THEO THÔNG TƯ SÓ 04/2023/TT-BGDĐT NGÀY 23 THÁNG 02 NĂM2023 CỦA BỘ TRƯỞNG BỘ GIÁO DỤC VÀ ĐÀO TẠO",
+   "target": {
+    "number": "04/2023/TT-BGDĐT",
+    "title": null,
+    "pdf": null,
+    "url": null
+   },
    "articles": [
+    {
+     "num": "2",
+     "heading": "Sửa đổi, bổ sung khoản 2 của Điều 2",
+     "status": "chỉ có chữ mới",
+     "rows": [
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "2. Học sinh dân tộc nội trú là học sinh thuộc đối tượng quy định tại Điều 9 Quy chế này được tuyển vào học tại trường PTDTNT hoặc tại cơ sở giáo dục phổ thông được cấp có thẩm quyền giao nhiệm vụ giáo dục học sinh dân tộc nội trú."
+        ]
+       ],
+       "same": false
+      }
+     ]
+    },
+    {
+     "num": "5",
+     "heading": "Sửa đổi, bổ sung Điều 5",
+     "status": "chỉ có chữ mới",
+     "rows": [
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "Điều 5. Tên trường, biển tên trường"
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "1. Việc đặt tên trường PTDTNT được quy định như sau:\nTrường PTDTNT trung học cơ sở(rường PTDTNT trung học phổ thông/trường PTDTNT trung học cơ sở và trung học phô thông và tên riêng.\n2, Tên trường được ghi trên quyết định thành lập, biển tên trường, con dấu và giây tờ giao dịch của trường."
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "3. Biển tên trường ghi những nội dung sau:"
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "a) Góc phía trên bên trái:\n- Đối với trường PTDTNT trung học cơ sở: Ủy ban nhân dân cấp xã và tên đơn vị hành chính cấp xã.\n- Đối với trường PTDTNT có cấp học cao nhất là cấp trung học phổ thông:\nDòng thứ nhất: Ủy ban nhân dân tinh/thành phố (sau đây gọi chung là Ủy ban nhân dân cấp tỉnh) và tên tỉnh/thành phô;\nDòng thứ hai: Sở Giáo dục và Đào tạo."
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "b) Ở giữa ghi tên trường theo quy định tại khoản 1 của Điều này;"
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "e) Dưới cùng là địa chỉ, số điện thoại, email, website (nếu có) của nhà trường."
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "4. Tên trường và biển tên trường của trường PTDTNT có phân hiệu được quy định như sau: }."
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "a) Tại trường chính: Thực hiện theo quy định tại khoản 1, khoản 2 và khoản 3 Điều này;"
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "b) Tại phân hiệu: Biển tên thực hiện theo quy định tại điểm a, điểm b, điểm c khoản 3 Điều này; bên dưới tên trường ghi cụm từ “Phân hiệu” (trường hợp có từ hai phân hiệu\ntrở lên thì ghi thêm số thứ tự tương ứng); dưới cùng ghi địa chỉ, sô điện thoại của phân hiệu; địa chỉ email, website (nếu có) của nhà trường."
+        ]
+       ],
+       "same": false
+      }
+     ]
+    },
     {
      "num": "6",
      "heading": "Sửa đổi, bổ sung khoản 1 Điều 6 như sau:",
@@ -151,9 +292,189 @@
        "same": false
       }
      ]
+    },
+    {
+     "num": "9",
+     "heading": "Sửa đổi, bổ sung Điều 9",
+     "status": "chỉ có chữ mới",
+     "rows": [
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "Điều 9. Đối tượng tuyển sinh"
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "1. Học sinh là người dân tộc thiểu số mà bản thân và cha hoặc mẹ hoặc người giám hộ thường trú 36 tháng liên tục trở lên tính đến ngày nộp hồ sơ tuyển sinh tại:"
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "a) Thôn, xã đặc biệt khó khăn vùng đồng bảo dân tộc thiểu số và miền núi, vùng bãi ngang ven biển và hải đảo theo quy định của cấp có thẩm quyền (sau đây gọi chung là thôn, xã đặc biệt khó khăn);"
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "b) Thôn vùng đồng bào dân tộc thiểu số và miền núi; xã, phường, đặc khu thuộc khu vực II hoặc khu vực I vùng đồng bào ân tộc thiểu số và miền núi theo quy định của cấp có thẩm quyền."
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "2. Học sinh dân tộc thiểu số rất ít người được quy định tại Nghị định số 423/2026/NĐ-CP ngày 26 tháng 11 năm 2026 của Chính phủ Quy định chính sách ưu tiên tuyển sinh, hỗ trợ học tập đối với người học thuộc các dân tộc thiểu số rất ít người."
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "3. Học sinh là người dân tộc Kinh mà bản thân và cha hoặc mẹ hoặc người giám hộ thường trú 36 tháng liên tục trở lên tính đến ngày nộp hỗ sơ tuyển sinh tại các thôn, xã đặc biệt khó khăn. Trường PTDTNT được tuyển không quá 10% học sinh là người dân tộc Kinh trong tổng số chỉ tiêu tuyển mới hằng năm."
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "4. Trường hợp học sinh thuộc đối tượng tuyển sinh quy định tại khoản 1, khoản 2 và khoản 3 Điều này nhỏ hơn quy mô của trường PTDTNT trên địa bàn, Ủy ban nhân dân cấp tỉnh có thể quy định thêm vùng tạo nguôn đào tạo nhân lực cho các dân tộc để tuyển sinh đối tượng là người dân tộc thiêu số mà bản thân và cha hoặc mẹ hoặc người giám hộ thường trú từ 36 tháng liên tục trở lên tại vùng này tính đến ngày nộp hồ sơ tuyển sinh."
+        ]
+       ],
+       "same": false
+      }
+     ]
+    },
+    {
+     "num": "10",
+     "heading": "Sửa đổi, bổ sung khoản 2 của Điều 10",
+     "status": "chỉ có chữ mới",
+     "rows": [
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "2, Hồ sơ dự tuyển gồm:"
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "a) Bản kê khai thông tin học sinh bao gồm: Họ và tên, ngày tháng năm sinh, số Căn cước công dân/sô Căn cước, địa chỉ thường trú của học sinh, cha hoặc mẹ hoặc người giám hộ:\n3“"
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "b) Minh chứng hưởng chế độ ưu tiên (nếu có) do cơ quan có thẩm quyền cấp, trong trường hợp chưa khai thác được thông tin trên cơ sở dữ liệu."
+        ]
+       ],
+       "same": false
+      }
+     ]
+    },
+    {
+     "num": "11",
+     "heading": "Sửa đổi, bổ sung khoản 2 của Điều 11",
+     "status": "chỉ có chữ mới",
+     "rows": [
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "2, Tuyến thắng vào trường PTDTNT các đối tượng sau:"
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "a) Học sinh dân tộc thiểu số rất ít người quy định tại Nghị định số 423/2026/NĐ-CP ngày 26 tháng 11 năm 2026 của Chính phủ;"
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "b) Học sinh thuộc đối tượng tuyển sinh quy định tại Điều 9 của Quy chế này đáp ứng các điều kiện tuyển thắng theo quy định của Bộ Giáo dục và Đào tạo về tuyển sinh, tiếp nhận học sinh đầu cấp."
+        ]
+       ],
+       "same": false
+      }
+     ]
+    },
+    {
+     "num": "12",
+     "heading": "Sửa đổi điểm a khoản 2 của Điều 12",
+     "status": "chỉ có chữ mới",
+     "rows": [
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "a) Sở Giáo dục và Đào tạo hướng dẫn trường PTDINT có cấp học Cao nhất là trung học phổ thông tổ chức tuyển sinh; hướng dẫn Ủy ban nhân dân cấp xã có trường PTDTNT trung học cơ sở đặt trên địa bàn chủ trì, phối hợp với Ủy ban nhân dân cập xã có đối tượng học sinh tham gia tuyển sinh thực hiện tuyển sinh theo Kế hoạch tuyển sinh của tỉnh/thành phố."
+        ]
+       ],
+       "same": false
+      }
+     ]
     }
    ],
    "instructions": [
+    {
+     "text": "Sửa đổi, bổ sung khoản 2 của Điều 2",
+     "result": "chưa có văn bản cũ"
+    },
+    {
+     "text": "Sửa đổi, bổ sung Điều 5",
+     "result": "chưa có văn bản cũ"
+    },
+    {
+     "text": "Sửa đổi, bổ sung khoản 1, khoản 2 của Điều 6",
+     "result": "chưa có văn bản cũ"
+    },
     {
      "text": "Sửa đổi, bổ sung khoản 1 Điều 6 như sau:",
      "result": "chưa có văn bản cũ"
@@ -161,92 +482,37 @@
     {
      "text": "Sửa đổi, bổ sung khoản 2 Điều 6 như sau:",
      "result": "chưa có văn bản cũ"
+    },
+    {
+     "text": "Sửa đổi, bổ sung Điều 9",
+     "result": "chưa có văn bản cũ"
+    },
+    {
+     "text": "Sửa đổi, bổ sung khoản 2 của Điều 10",
+     "result": "chưa có văn bản cũ"
+    },
+    {
+     "text": "Sửa đổi, bổ sung khoản 2 của Điều 11",
+     "result": "chưa có văn bản cũ"
+    },
+    {
+     "text": "Sửa đổi điểm a khoản 2 của Điều 12",
+     "result": "chưa có văn bản cũ"
     }
    ]
   },
   {
-   "heading": "Điều 6. Sửa đổi, bổ sung Điều 9",
+   "heading": "Chương III SỬA ĐỔI, BỔ SUNG MỘT SÓ ĐIÊU CỦA THÔNG TƯ SÓ 23/2023/TT-BGDĐT NGÀY 08 THÁNG 12 NĂM 2023 CỦA BỘ TRƯỞNG BỘ GIÁO DỤC VÀ ĐÀO TẠO QUY ĐỊNH VÈ VIỆC DẠY VÀ HỌC TIẾNG VIỆT CHO TRẺ EM LÀ NGƯỜI DÂN TỘC THIẾU SÓ TRƯỚC KHI VÀO LỚP MỘT",
    "target": {
-    "number": "423/2026/NĐ-CP",
-    "title": "Quy định chính sách ưu tiên tuyển sinh, hỗ trợ học tập đối với người học thuộc các dân tộc thiểu số rất ít người",
-    "pdf": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/11/423_2026_ndcp_26112026-signed.signed.pdf",
-    "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=220426"
+    "number": "23/2023/TT-BGDĐT",
+    "title": null,
+    "pdf": null,
+    "url": null
    },
-   "articles": [],
-   "instructions": []
-  },
-  {
-   "heading": "Điều 7. Sửa đổi, bổ sung khoản 2 của Điều 10",
-   "target": null,
-   "articles": [],
-   "instructions": []
-  },
-  {
-   "heading": "Điều 8. Sửa đổi, bổ sung khoản 2 của Điều 11",
-   "target": null,
-   "articles": [],
-   "instructions": []
-  },
-  {
-   "heading": "Điều 9. Sửa đổi điểm a khoản 2 của Điều 12",
-   "target": null,
-   "articles": [],
-   "instructions": []
-  },
-  {
-   "heading": "Điều 10. Sửa đổi, bổ sung khoản 3 của Điều 20",
-   "target": null,
-   "articles": [],
-   "instructions": []
-  },
-  {
-   "heading": "Điều 11. Sửa đổi, bổ sung khoản 2 của Điều 21",
-   "target": null,
-   "articles": [],
-   "instructions": []
-  },
-  {
-   "heading": "Điều 12. Sửa đổi, bổ sung Điền 22",
-   "target": null,
-   "articles": [],
-   "instructions": []
-  },
-  {
-   "heading": "Điều 13. Sửa đổi, bổ sung Điều 23",
-   "target": null,
-   "articles": [],
-   "instructions": []
-  },
-  {
-   "heading": "Điều 14. Sửa đổi, bổ sung Điều 26",
-   "target": null,
-   "articles": [],
-   "instructions": []
-  },
-  {
-   "heading": "Điều 15. Sửa đổi, bổ sung khoản 4 của Điều 2",
-   "target": {
-    "number": "93/2026/NĐ-CP",
-    "title": "Quy định chi tiết và hướng dẫn thi hành một số điều của Luật Nhà giáo",
-    "pdf": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/4/93-ndcp.signed.pdf",
-    "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=217499"
-   },
-   "articles": [],
-   "instructions": []
-  },
-  {
-   "heading": "Điều 16. Sửa đổi, bổ sung khoản 1 của Điều 11",
-   "target": null,
-   "articles": [],
-   "instructions": []
-  },
-  {
-   "heading": "Điều 17. Sửa đổi, bổ sung khoản 2 và khoản 3 của Điều 12",
-   "target": null,
    "articles": [
     {
-     "num": "12",
-     "heading": "Sửa đổi, bổ sung khoản 2 Điều 12 như sau:",
+     "num": "20",
+     "heading": "Sửa đổi, bổ sung khoản 3 của Điều 20",
      "status": "chỉ có chữ mới",
      "rows": [
       {
@@ -254,7 +520,7 @@
        "new": [
         [
          "+",
-         "2, Chủ trì hướng dẫn về chuyên môn, nghiệp vụ; tổ chức hoặc phối hợp với các cơ quan, đơn vị có liên quan tổ chức bồi dưỡng, tập huấn kỹ năng dạy học trực tuyến cho giáo viên, cán bộ quản ý của các cơ sở giáo dục quy định tại khoản 2 Điều 1 của Thông tư này trên địa bàn."
+         "3, Chỉ đạo Ủy ban nhân dân cấp xã xây dựng kế hoạch triển khai thực hiện việc tổ chức dạy học tiếng Việt cho trẻ là người dân tộc thiểu số trước khi vào lớp Một trên địa bàn; bố trí nhân sự, bảo đảm cơ sở vật chất, nguồn lực, kinh phí để chuẩn bị các điều kiện triển khai thực hiện tổ chức dạy học tiếng Việt cho trẻ là người dân tộc thiểu số trước khi vào lớp Một theo thẩm quyền quy định."
         ]
        ],
        "same": false
@@ -262,8 +528,8 @@
      ]
     },
     {
-     "num": "12",
-     "heading": "Sửa đổi, bổ sung khoản 3 Điều 12 như sau:",
+     "num": "23",
+     "heading": "Sửa đổi, bổ sung Điều 23",
      "status": "chỉ có chữ mới",
      "rows": [
       {
@@ -271,7 +537,64 @@
        "new": [
         [
          "+",
-         "3, Hướng dẫn Ủy ban nhân dân cấp xã thực hiện trách nhiệm quy định tại Điều 13 của Thông tư này; chỉ đạo, hướng dẫn các cơ sở giáo dục quy định tại khoản 2 Điều 1 của Thông tư : này thuộc thẩm quyền quản lý của Sở Giáo dục và Đào tạo tổ chức dạy học trực tuyến; kiểm tra việc tuân thủ pháp luật về dạy học trực tuyến đối VỚI Các CƠ SỞ giáo dục thuộc thẩm quyền quản lý nhà nước của cấp xã; giải quyết theo thẩm quyền hoặc đề nghị cơ quan có thẩm quyền giải quyết khó khăn, vướng mắc trong quá trình thực hiện."
+         "Điều 23. Trách nhiệm của Hiệu trưởng các trường tiểu học"
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "1. Chịu trách nhiệm tuyên truyền, tổ chức thực hiện việc dạy học tiếng. Việt cho trẻ là người dân tộc thiểu số trước khi vào lớp Một tại đơn vị; tôn trọng quyền tự chủ của giáo viên trong việc thực hiện dạy học tiếng Việt cho trẻ là người dân tộc thiểu số trước khi vào lớp Một: thực hiện chỉ trả đầy đủ, kịp thời chế độ, chính sách đối với giáo viên và trẻ em là người dân tộc thiêu số tham gia dạy, học tiếng Việt cho trẻ em là người dân tộc thiêu số trước khi vào lớp Một theo quy định."
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "2. Chỉ đạo việc xây dựng và thực hiện kế hoạch dạy học; sắp xếp, bố trí nhân sự phù hợp để thực hiện nội dung dạy học tiếng Việt cho trẻ là người dân tộc thiểu số trước khi vào lớp Một theo quy định; thực hiện theo thẩm quyền và tham mưu cấp có thẩm quyền việc bố trí, sắp xếp cơ sở vật chất, thiết bị dạy học và các điều kiện cần thiết khác bảo đảm điều kiện thực hiện dạy học."
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "3. Giải trình, giải quyết thắc mắc, kiến nghị, nhận xét và đánh giá kết quả dạy học trong phạm vi quyền hạn của hiệu trưởng các trường tiểu học; báo cáo kết quả thực hiện về Sở Giáo dục và Đào tạo trước khi năm học mới bắt đầu."
+        ]
+       ],
+       "same": false
+      }
+     ]
+    },
+    {
+     "num": "26",
+     "heading": "Sửa đổi, bổ sung Điều 26",
+     "status": "chỉ có chữ mới",
+     "rows": [
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "Điều 26. Trách nhiệm thi hành"
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "Chủ tịch Ủy ban nhân dân các tỉnh, thành phó, Giám đốc các Sở Giáo dục và Đào tạo, Chủ tịch Ủy ban nhân dân cấp xã, Hiệu trưởng các trường tiểu học và các tổ chức, cá nhân có liên quan chịu trách nhiệm thi hành Thông tư này./."
         ]
        ],
        "same": false
@@ -281,45 +604,1419 @@
    ],
    "instructions": [
     {
-     "text": "Sửa đổi, bổ sung khoản 2 Điều 12 như sau:",
+     "text": "Sửa đổi, bổ sung khoản 3 của Điều 20",
      "result": "chưa có văn bản cũ"
     },
     {
-     "text": "Sửa đổi, bổ sung khoản 3 Điều 12 như sau:",
+     "text": "Sửa đổi, bổ sung khoản 2 của Điều 21",
+     "result": "chưa có văn bản cũ"
+    },
+    {
+     "text": "Sửa đổi, bổ sung Điều 23",
+     "result": "chưa có văn bản cũ"
+    },
+    {
+     "text": "Sửa đổi, bổ sung Điều 26",
      "result": "chưa có văn bản cũ"
     }
    ]
   },
   {
-   "heading": "Điều 18. Sửa đổi, bổ sung Điều 13",
-   "target": null,
+   "heading": "Chương IV SỬA ĐỔI, BỔ SUNG ĐIÈỀU 2 CỦA THÔNG TƯ SÓ 32/2021/TT-BGDĐT NGÀY 22 THÁNG 11 NĂM 2021 CỦA BỘ TRƯỞNG BỘ GIÁO DỤC VÀ ĐÀO TẠO HƯỚNG DẪN THỰC HIỆN MỘT SÓ ĐIỀU NGHỊ ĐỊNH SÓ 82/2010/NĐ- CP NGÀY 15 THÁNG 7 NĂM 2010 CỦA CHÍNH PHỦ QUY ĐỊNH VIỆC DẠY VÀ HỌC TIÊNG NÓI, CHỮ VIÉT CỦA DÂN TỘC THIẾU SÓ TRONG CÁC CƠ SỞ GIÁO DỤC PHỎ THÔNG VÀ TRUNG TÂM GIÁO DỤC THƯỜNG XUYÊN",
+   "target": {
+    "number": "32/2021/TT-BGDĐT",
+    "title": null,
+    "pdf": null,
+    "url": null
+   },
    "articles": [],
-   "instructions": []
+   "instructions": [
+    {
+     "text": "Sửa đổi, bổ sung khoản 4 của Điều 2",
+     "result": "chưa có văn bản cũ"
+    }
+   ]
   },
   {
-   "heading": "Điều 19. Sửa đổi, bổ sung khoản 6 của Điều 15",
-   "target": null,
-   "articles": [],
-   "instructions": []
-  },
-  {
-   "heading": "Điều 20. Sửa đổi, bổ sung Điều 19",
+   "heading": "Chương V SỬA ĐỔI, BỔ SUNG MỘT SÓ ĐIÊU CỦA THÔNG TƯ SÓ 09/2021/TT-BGDĐT NGÀY 30 THÁNG 3 NĂM 2021 CỦA BỌ TRƯỞNG BỘ GIÁO DỤC VÀ ĐÀO TẠO QUY ĐỊNH VỀ QUẢN LÝ VÀ TỎ CHỮ C DẠY HỌC TRỰC TUYẾN TRONG CƠ SỞ GIÁO DỤC PHỎ THÔNG VÀ CƠ SỞ GIÁO DỤC THƯỜNG XUYÊN",
    "target": {
     "number": "09/2021/TT-BGDĐT",
     "title": "Quy định về quản lý và tổ chức dạy học trực tuyến trong cơ sở giáo dục phổ thông và cơ sở giáo dục thường xuyên",
     "pdf": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2021/04/09-bgd.signed.pdf",
     "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=203106"
    },
-   "articles": [],
-   "instructions": []
+   "articles": [
+    {
+     "num": "11",
+     "heading": "Điều 11. Uýỹ ban nhân dân tỉnh, thành phố trực thuộc Trung ương",
+     "status": "sửa",
+     "rows": [
+      {
+       "old": [
+        [
+         "=",
+         "Điều 11. Uýỹ ban nhân dân tỉnh, thành phố trực thuộc Trung ương"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "Điều 11. Uýỹ ban nhân dân tỉnh, thành phố trực thuộc Trung ương"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "1"
+        ],
+        [
+         "-",
+         "."
+        ],
+        [
+         "=",
+         " Chỉ đạo các sở, ngành, Ủy ban nhân dân "
+        ],
+        [
+         "-",
+         "huyện, quận, thị"
+        ],
+        [
+         "=",
+         " xã"
+        ],
+        [
+         "-",
+         ", thành phố\n-_ thuộc tỉnh, thành phố thuộc thành phố trực thuộc Trung ương (sau đây gọi chung là Ủy ban nhân đân cấp huyện)"
+        ],
+        [
+         "=",
+         " và các cơ quan có liên quan "
+        ],
+        [
+         "-",
+         "triển"
+        ],
+        [
+         "=",
+         " khai dạy học\ntrực "
+        ],
+        [
+         "-",
+         "tuyến"
+        ],
+        [
+         "=",
+         " tại địa phương."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "1"
+        ],
+        [
+         "+",
+         ","
+        ],
+        [
+         "=",
+         " Chỉ đạo các sở, ngành, Ủy ban nhân dân "
+        ],
+        [
+         "+",
+         "cấp"
+        ],
+        [
+         "=",
+         " xã và các cơ quan có liên quan "
+        ],
+        [
+         "+",
+         "triên"
+        ],
+        [
+         "=",
+         " khai dạy học trực "
+        ],
+        [
+         "+",
+         "tuyên"
+        ],
+        [
+         "=",
+         " tại địa phương."
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "=",
+         "2. Xây dựng cơ chế, chính sách hỗ trợ về nguồn lực bảo đảm hạ tầng ở thuật để tổ chức dạy học trực tuyến. ."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "2. Xây dựng cơ chế, chính sách hỗ trợ về nguồn lực bảo đảm hạ tầng ở thuật để tổ chức dạy học trực tuyến. ."
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "3. Bế trí kinh phí đào tạo, bồi dưỡng, tập huấn nâng cao trình độ chuyên môn, kỹ năng dạy học trực tuyến cho giáo viên, cán bộ quản lý và đảm bảo, các\nđiều kiện kỹ thuật tổ chức đạy học trực tuyến."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "3. Bế trí kinh phí đào tạo, bồi dưỡng, tập huấn nâng cao trình độ chuyên môn, kỹ năng dạy học trực tuyến cho giáo viên, cán bộ quản lý và đảm bảo, các\nđiều kiện kỹ thuật tổ chức đạy học trực tuyến."
+        ]
+       ],
+       "same": true
+      }
+     ]
+    },
+    {
+     "num": "12",
+     "heading": "Điều 12. Sở Giáo dục và Đào tạo",
+     "status": "sửa",
+     "rows": [
+      {
+       "old": [
+        [
+         "=",
+         "Điều 12. Sở Giáo dục và Đào tạo"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "Điều 12. Sở Giáo dục và Đào tạo"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "1. Tham mưu Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương ban hành kế hoạch, bố trí nguồn lực, chỉ đạo các sở, ngành và các cơ quan có liên quan phối hợp với Sở Giáo dục và Đào tạo để tổ chức dạy học trực tuyến tại địa phương."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "1. Tham mưu Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương ban hành kế hoạch, bố trí nguồn lực, chỉ đạo các sở, ngành và các cơ quan có liên quan phối hợp với Sở Giáo dục và Đào tạo để tổ chức dạy học trực tuyến tại địa phương."
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "2"
+        ],
+        [
+         "-",
+         "."
+        ],
+        [
+         "=",
+         " Tổ chức bồi dưỡng, tập "
+        ],
+        [
+         "-",
+         "buần nâng cao trình độ chuyên môn,"
+        ],
+        [
+         "=",
+         " kỹ năng dạy học trực tuyến cho giáo viên, cán bộ quản "
+        ],
+        [
+         "-",
+         "lý"
+        ],
+        [
+         "=",
+         "."
+        ],
+        [
+         "-",
+         " ¬"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "2"
+        ],
+        [
+         "+",
+         ", Chủ trì hướng dẫn về chuyên môn, nghiệp vụ; tổ chức hoặc phối hợp với các cơ quan, đơn vị có liên quan"
+        ],
+        [
+         "=",
+         " tổ chức bồi dưỡng, tập "
+        ],
+        [
+         "+",
+         "huấn"
+        ],
+        [
+         "=",
+         " kỹ năng dạy học trực tuyến cho giáo viên, cán bộ quản "
+        ],
+        [
+         "+",
+         "ý của các cơ sở giáo dục quy định tại khoản 2 Điều 1 của Thông tư này trên địa bàn"
+        ],
+        [
+         "=",
+         "."
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "=",
+         "3"
+        ],
+        [
+         "-",
+         "."
+        ],
+        [
+         "=",
+         " Chỉ đạo, hướng dẫn các "
+        ],
+        [
+         "-",
+         "Phòng"
+        ],
+        [
+         "=",
+         " Giáo dục và Đào tạo "
+        ],
+        [
+         "-",
+         "và"
+        ],
+        [
+         "=",
+         " các cơ sở giáo dục "
+        ],
+        [
+         "-",
+         "phô"
+        ],
+        [
+         "=",
+         " "
+        ],
+        [
+         "-",
+         "thông"
+        ],
+        [
+         "=",
+         " "
+        ],
+        [
+         "-",
+         "thực"
+        ],
+        [
+         "=",
+         " "
+        ],
+        [
+         "-",
+         "hiện"
+        ],
+        [
+         "=",
+         " "
+        ],
+        [
+         "-",
+         "và"
+        ],
+        [
+         "=",
+         " "
+        ],
+        [
+         "-",
+         "tổ"
+        ],
+        [
+         "=",
+         " "
+        ],
+        [
+         "-",
+         "chức"
+        ],
+        [
+         "=",
+         " "
+        ],
+        [
+         "-",
+         "đạy"
+        ],
+        [
+         "=",
+         " "
+        ],
+        [
+         "-",
+         "học"
+        ],
+        [
+         "=",
+         " "
+        ],
+        [
+         "-",
+         "trực tuyến"
+        ],
+        [
+         "=",
+         ";"
+        ],
+        [
+         "-",
+         " kiểm tra, giám sát và"
+        ],
+        [
+         "=",
+         " giải quyết "
+        ],
+        [
+         "-",
+         "những"
+        ],
+        [
+         "=",
+         " vướng mắc trong quá trình "
+        ],
+        [
+         "-",
+         "tổ"
+        ],
+        [
+         "=",
+         " "
+        ],
+        [
+         "-",
+         "chức dạy học và kiểm tra, đánh giá kết quả học tập trực tuyến của các cơ sở giáo dục phổ thông thuộc phạm vi quản lý"
+        ],
+        [
+         "=",
+         "."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "3"
+        ],
+        [
+         "+",
+         ", Hướng dẫn Ủy ban nhân dân cấp xã thực hiện trách nhiệm quy định tại Điều 13 của Thông tư này;"
+        ],
+        [
+         "=",
+         " chỉ đạo, hướng dẫn các "
+        ],
+        [
+         "+",
+         "cơ sở giáo dục quy định tại khoản 2 Điều 1 của Thông tư : này thuộc thẩm quyền quản lý của Sở"
+        ],
+        [
+         "=",
+         " Giáo dục và Đào tạo "
+        ],
+        [
+         "+",
+         "tổ chức dạy học trực tuyến; kiểm tra việc tuân thủ pháp luật về dạy học trực tuyến đối VỚI"
+        ],
+        [
+         "=",
+         " Các CƠ SỞ giáo dục "
+        ],
+        [
+         "+",
+         "thuộc"
+        ],
+        [
+         "=",
+         " "
+        ],
+        [
+         "+",
+         "thẩm"
+        ],
+        [
+         "=",
+         " "
+        ],
+        [
+         "+",
+         "quyền"
+        ],
+        [
+         "=",
+         " "
+        ],
+        [
+         "+",
+         "quản"
+        ],
+        [
+         "=",
+         " "
+        ],
+        [
+         "+",
+         "lý"
+        ],
+        [
+         "=",
+         " "
+        ],
+        [
+         "+",
+         "nhà"
+        ],
+        [
+         "=",
+         " "
+        ],
+        [
+         "+",
+         "nước"
+        ],
+        [
+         "=",
+         " "
+        ],
+        [
+         "+",
+         "của"
+        ],
+        [
+         "=",
+         " "
+        ],
+        [
+         "+",
+         "cấp"
+        ],
+        [
+         "=",
+         " "
+        ],
+        [
+         "+",
+         "xã"
+        ],
+        [
+         "=",
+         "; giải quyết "
+        ],
+        [
+         "+",
+         "theo thẩm quyền hoặc đề nghị cơ quan có thẩm quyền giải quyết khó khăn,"
+        ],
+        [
+         "=",
+         " vướng mắc trong quá trình "
+        ],
+        [
+         "+",
+         "thực"
+        ],
+        [
+         "=",
+         " "
+        ],
+        [
+         "+",
+         "hiện"
+        ],
+        [
+         "=",
+         "."
+        ]
+       ],
+       "same": false
+      }
+     ]
+    },
+    {
+     "num": "13",
+     "heading": "Điều 13. Ủy ban nhân dân cấp xã",
+     "status": "sửa",
+     "rows": [
+      {
+       "old": [
+        [
+         "=",
+         "Điều 13. Ủy ban nhân dân cấp "
+        ],
+        [
+         "-",
+         "huyện"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "Điều 13. Ủy ban nhân dân cấp "
+        ],
+        [
+         "+",
+         "xã"
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "=",
+         "1. "
+        ],
+        [
+         "-",
+         "Chỉ"
+        ],
+        [
+         "=",
+         " "
+        ],
+        [
+         "-",
+         "đạo"
+        ],
+        [
+         "=",
+         " "
+        ],
+        [
+         "-",
+         "Phòng"
+        ],
+        [
+         "=",
+         " Giáo dục "
+        ],
+        [
+         "-",
+         "và"
+        ],
+        [
+         "=",
+         " "
+        ],
+        [
+         "-",
+         "Đào"
+        ],
+        [
+         "=",
+         " "
+        ],
+        [
+         "-",
+         "tạo"
+        ],
+        [
+         "=",
+         " và "
+        ],
+        [
+         "-",
+         "các"
+        ],
+        [
+         "=",
+         " "
+        ],
+        [
+         "-",
+         "cơ"
+        ],
+        [
+         "=",
+         " "
+        ],
+        [
+         "-",
+         "quan"
+        ],
+        [
+         "=",
+         " "
+        ],
+        [
+         "-",
+         "có"
+        ],
+        [
+         "=",
+         " "
+        ],
+        [
+         "-",
+         "liên"
+        ],
+        [
+         "=",
+         " "
+        ],
+        [
+         "-",
+         "quan"
+        ],
+        [
+         "=",
+         " "
+        ],
+        [
+         "-",
+         "triển"
+        ],
+        [
+         "=",
+         " "
+        ],
+        [
+         "-",
+         "khai"
+        ],
+        [
+         "=",
+         " "
+        ],
+        [
+         "-",
+         "-_"
+        ],
+        [
+         "=",
+         " dạy học trực tuyến tại "
+        ],
+        [
+         "-",
+         "địa"
+        ],
+        [
+         "=",
+         " "
+        ],
+        [
+         "-",
+         "phương"
+        ],
+        [
+         "=",
+         "."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "1. "
+        ],
+        [
+         "+",
+         "Ban"
+        ],
+        [
+         "=",
+         " "
+        ],
+        [
+         "+",
+         "hành"
+        ],
+        [
+         "=",
+         " "
+        ],
+        [
+         "+",
+         "kế hoạch triển khai dạy học trực tuyến đối với các cơ sở"
+        ],
+        [
+         "=",
+         " giáo dục "
+        ],
+        [
+         "+",
+         "quy"
+        ],
+        [
+         "=",
+         " "
+        ],
+        [
+         "+",
+         "định"
+        ],
+        [
+         "=",
+         " "
+        ],
+        [
+         "+",
+         "tại khoản 2 Điều 1 của Thông tư này thuộc thẩm quyền quản lý của cấp xã; bố\ntrí nguồn lực theo thẩm quyền"
+        ],
+        [
+         "=",
+         " và "
+        ],
+        [
+         "+",
+         "quy"
+        ],
+        [
+         "=",
+         " "
+        ],
+        [
+         "+",
+         "định"
+        ],
+        [
+         "=",
+         " "
+        ],
+        [
+         "+",
+         "của"
+        ],
+        [
+         "=",
+         " "
+        ],
+        [
+         "+",
+         "pháp"
+        ],
+        [
+         "=",
+         " "
+        ],
+        [
+         "+",
+         "luật"
+        ],
+        [
+         "=",
+         " "
+        ],
+        [
+         "+",
+         "để"
+        ],
+        [
+         "=",
+         " "
+        ],
+        [
+         "+",
+         "bảo"
+        ],
+        [
+         "=",
+         " "
+        ],
+        [
+         "+",
+         "đảm"
+        ],
+        [
+         "=",
+         " "
+        ],
+        [
+         "+",
+         "hạ tầng kỹ thuật phục vụ tổ chức"
+        ],
+        [
+         "=",
+         " dạy học trực tuyến tại "
+        ],
+        [
+         "+",
+         "các"
+        ],
+        [
+         "=",
+         " "
+        ],
+        [
+         "+",
+         "cơ sở giáo dục này"
+        ],
+        [
+         "=",
+         "."
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "-",
+         "2. Bố trí nguồn lực bảo đảm hạ tầng kỹ thuật để tổ chức dạy học trực tuyến trên địa bàn. :"
+        ]
+       ],
+       "new": null,
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "-",
+         "3. Bố trí kinh phí bảo đâm đào tạo, bồi dưỡng, tập huấn nâng cao trình độ chuyên môn, kỹ năng dạy học trực tuyến cho giáo viên, cán bộ quản lý."
+        ]
+       ],
+       "new": null,
+       "same": false
+      }
+     ]
+    },
+    {
+     "num": "15",
+     "heading": "Điều 15. Cơ sở giáo dục phỗ thông",
+     "status": "sửa",
+     "rows": [
+      {
+       "old": [
+        [
+         "=",
+         "Điều 15. Cơ sở giáo dục phỗ thông"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "Điều 15. Cơ sở giáo dục phỗ thông"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "1. Tổ chức dạy học trực tuyến\nNgười đứng đầu cơ sở giáo dục phố thông chịu trách nhiệm:"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "1. Tổ chức dạy học trực tuyến\nNgười đứng đầu cơ sở giáo dục phố thông chịu trách nhiệm:"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "a) Quyết định hình thức dạy học trực tuyến trên cơ sở hướng dẫn của cơ quan có thẩm quyền; xác định mục tiêu, mức độ hoặc yêu cầu cần đạt của nội dung dạy\nhọc trực tuyến để báo đâm chất lượng dạy học;"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "a) Quyết định hình thức dạy học trực tuyến trên cơ sở hướng dẫn của cơ quan có thẩm quyền; xác định mục tiêu, mức độ hoặc yêu cầu cần đạt của nội dung dạy\nhọc trực tuyến để báo đâm chất lượng dạy học;"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "b) Xây dựng kế hoạch dạy học trực tuyến phù hợp với điều kiện bảo đảm chất lượng của cơ sở giáo dục phổ thông;"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "b) Xây dựng kế hoạch dạy học trực tuyến phù hợp với điều kiện bảo đảm chất lượng của cơ sở giáo dục phổ thông;"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "c) Triển khai bồi dưỡng nâng cao trình độ chuyên môn, kỹ năng dạy học trực tuyến cho giáo viên, nhân viên thực hiện dạy học trực tuyến bảo đảm chất lượng;"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "c) Triển khai bồi dưỡng nâng cao trình độ chuyên môn, kỹ năng dạy học trực tuyến cho giáo viên, nhân viên thực hiện dạy học trực tuyến bảo đảm chất lượng;"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "đ) Phân công trách nhiệm cụ thể cho cán bộ quản lý, giáo viên, nhân viên, học sinh và phối hợp với phụ huynh học sinh trong tổ chức dạy học trực tuyến;"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "đ) Phân công trách nhiệm cụ thể cho cán bộ quản lý, giáo viên, nhân viên, học sinh và phối hợp với phụ huynh học sinh trong tổ chức dạy học trực tuyến;"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "đ) Xây dựng, lựa chọn và thẩm định học liệu sử dụng trong dạy học trực tuyến;"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "đ) Xây dựng, lựa chọn và thẩm định học liệu sử dụng trong dạy học trực tuyến;"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "e) Thông báo hình thức dạy học trực tuyến, kế hoạch tổ chức kiểm tra, đánh giá kết quả học tập trực tuyến cho học sinh và phụ huynh học sinh;"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "e) Thông báo hình thức dạy học trực tuyến, kế hoạch tổ chức kiểm tra, đánh giá kết quả học tập trực tuyến cho học sinh và phụ huynh học sinh;"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "g) Tổ chức và quản lý dạy học trực tuyến theo kế hoạch;"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "g) Tổ chức và quản lý dạy học trực tuyến theo kế hoạch;"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "h) Chỉ đạo thu nhận sản phẩm học tập, đánh giá kết quả học tập của học sinh;\n1) Quản lý hồ sơ tài khoản của học sinh và giáo viên dùng trong các phần\nmềm tổ chức dạy học trực tuyến được xác định theo mã số định danh cá nhân của học sinh và giáo viên từ cơ sở dữ liệu ngành Giáo dục."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "h) Chỉ đạo thu nhận sản phẩm học tập, đánh giá kết quả học tập của học sinh;\n1) Quản lý hồ sơ tài khoản của học sinh và giáo viên dùng trong các phần\nmềm tổ chức dạy học trực tuyến được xác định theo mã số định danh cá nhân của học sinh và giáo viên từ cơ sở dữ liệu ngành Giáo dục."
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "2. Bảo đảm các điều kiện về cơ sở vật chất, hạ tầng kỹ thuật dạy học trực tuyến, học liệu dạy học trực tuyến và đội ngũ giáo viên đáp ứng yêu cầu dạy học\ntrực tuyến."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "2. Bảo đảm các điều kiện về cơ sở vật chất, hạ tầng kỹ thuật dạy học trực tuyến, học liệu dạy học trực tuyến và đội ngũ giáo viên đáp ứng yêu cầu dạy học\ntrực tuyến."
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "3. Xây dựng các yêu cầu của dạy học trực tuyến và nội quy dạy học trực tuyến của cơ sở giáo dục phổ thông đảm bảo quy định tại Thông tư này."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "3. Xây dựng các yêu cầu của dạy học trực tuyến và nội quy dạy học trực tuyến của cơ sở giáo dục phổ thông đảm bảo quy định tại Thông tư này."
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "4. Công bố công khai những quy định liên quan đến dạy học trực tuyến, kế hoạch giáo dục, các điều kiện bảo đảm việc dạy học trực tuyến và thực hiện thu học phí theo quy định hiện hành."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "4. Công bố công khai những quy định liên quan đến dạy học trực tuyến, kế hoạch giáo dục, các điều kiện bảo đảm việc dạy học trực tuyến và thực hiện thu học phí theo quy định hiện hành."
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "5. Cử cán bộ quản lý, giáo viên, nhân viên có liên quan tham gia tập huấn, bồi dưỡng về phương pháp và kỹ năng cần thiết để tổ chức dạy học trực tuyến."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "5. Cử cán bộ quản lý, giáo viên, nhân viên có liên quan tham gia tập huấn, bồi dưỡng về phương pháp và kỹ năng cần thiết để tổ chức dạy học trực tuyến."
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "6. Kiểm tra, giám sát, đánh giá hiệu quả của việc tổ chức dạy học trực tuyến"
+        ],
+        [
+         "-",
+         ","
+        ],
+        [
+         "=",
+         " kịp thời "
+        ],
+        [
+         "-",
+         "xứ"
+        ],
+        [
+         "=",
+         " lý "
+        ],
+        [
+         "-",
+         "những"
+        ],
+        [
+         "=",
+         " vướng mắc trong quá trình triển khai dạy học trực tuyến"
+        ],
+        [
+         "-",
+         ";"
+        ],
+        [
+         "=",
+         " định kỳ mỗi năm hai lần, tại thời điểm kết thúc mỗi học kỳ, đánh giá, rút kinh nghiệm về tổ chức "
+        ],
+        [
+         "-",
+         "hoạt động. "
+        ],
+        [
+         "=",
+         "dạy học trực tuyến"
+        ],
+        [
+         "-",
+         " và"
+        ],
+        [
+         "=",
+         " tổng hợp"
+        ],
+        [
+         "-",
+         " những"
+        ],
+        [
+         "=",
+         " khó khăn, nguyên nhân, kiến nghị gửi"
+        ],
+        [
+         "-",
+         " về Phòng Giáo dục và Đào tạo,"
+        ],
+        [
+         "=",
+         " Sở Giáo dục và Đào\ntạo để báo cáo "
+        ],
+        [
+         "-",
+         "các"
+        ],
+        [
+         "=",
+         " "
+        ],
+        [
+         "-",
+         "cấp"
+        ],
+        [
+         "=",
+         " có thẩm quyền xem xét."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "6. Kiểm tra, giám sát, đánh giá hiệu quả của việc tổ chức dạy học trực tuyến"
+        ],
+        [
+         "+",
+         ";"
+        ],
+        [
+         "=",
+         " kịp thời "
+        ],
+        [
+         "+",
+         "xử"
+        ],
+        [
+         "=",
+         " lý "
+        ],
+        [
+         "+",
+         "khó khăn,"
+        ],
+        [
+         "=",
+         " vướng mắc trong quá trình triển khai dạy học trực tuyến"
+        ],
+        [
+         "+",
+         "."
+        ],
+        [
+         "=",
+         " Định kỳ mỗi năm hai lần, tại thời điểm kết thúc mỗi học kỳ, đánh giá, rút kinh nghiệm về tổ chức dạy học trực tuyến"
+        ],
+        [
+         "+",
+         ";"
+        ],
+        [
+         "=",
+         " tổng hợp khó khăn, nguyên nhân, kiến nghị gửi Sở Giáo dục và Đào tạo để báo cáo "
+        ],
+        [
+         "+",
+         "cơ"
+        ],
+        [
+         "=",
+         " "
+        ],
+        [
+         "+",
+         "quan"
+        ],
+        [
+         "=",
+         " có thẩm quyền xem xét"
+        ],
+        [
+         "+",
+         ", giải quyết"
+        ],
+        [
+         "=",
+         "."
+        ]
+       ],
+       "same": false
+      }
+     ]
+    },
+    {
+     "num": "19",
+     "heading": "Điều 19. Trách nhiệm thi hành",
+     "status": "sửa",
+     "rows": [
+      {
+       "old": [
+        [
+         "=",
+         "Điều 19. Trách nhiệm thi hành"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "Điều 19. Trách nhiệm thi hành"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "Chủ tịch Ủy ban nhân dân các tỉnh, thành "
+        ],
+        [
+         "-",
+         "phó trực thuộc Trung ương"
+        ],
+        [
+         "=",
+         ", Giám đốc"
+        ],
+        [
+         "-",
+         " các"
+        ],
+        [
+         "=",
+         " Sở Giáo dục và Đào tạo, Chủ tịch Ủy ban nhân dân cấp "
+        ],
+        [
+         "-",
+         "huyện, Trưởng Phòng Giáo dục và Đào tạo"
+        ],
+        [
+         "=",
+         ", người đứng đầu cơ sở giáo dục phổ thông, "
+        ],
+        [
+         "-",
+         "các"
+        ],
+        [
+         "=",
+         " tổ chức và cá nhân có liên quan chịu trách nhiệm thi hành Thông tư này."
+        ],
+        [
+         "-",
+         "\nKT. BỘ TRƯỞNG"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "Chủ tịch Ủy ban nhân dân các tỉnh, thành "
+        ],
+        [
+         "+",
+         "phố"
+        ],
+        [
+         "=",
+         ", Giám đốc Sở Giáo dục và Đào\ntạo, Chủ tịch Ủy ban nhân dân cấp "
+        ],
+        [
+         "+",
+         "xã"
+        ],
+        [
+         "=",
+         ", người đứng đầu cơ sở giáo dục phổ thông, "
+        ],
+        [
+         "+",
+         "Gấp cơ quan,"
+        ],
+        [
+         "=",
+         " tổ chức và cá nhân có liên quan chịu trách nhiệm thi hành Thông tư này."
+        ]
+       ],
+       "same": false
+      }
+     ]
+    }
+   ],
+   "instructions": [
+    {
+     "text": "Sửa đổi, bổ sung khoản 1 của Điều 11",
+     "result": "ok"
+    },
+    {
+     "text": "Sửa đổi, bổ sung khoản 2 và khoản 3 của Điều 12",
+     "result": "không đọc được nội dung mới"
+    },
+    {
+     "text": "Sửa đổi, bổ sung khoản 2 Điều 12 như sau:",
+     "result": "ok"
+    },
+    {
+     "text": "Sửa đổi, bổ sung khoản 3 Điều 12 như sau:",
+     "result": "ok"
+    },
+    {
+     "text": "Sửa đổi, bổ sung Điều 13",
+     "result": "ok"
+    },
+    {
+     "text": "Sửa đổi, bổ sung khoản 6 của Điều 15",
+     "result": "ok"
+    },
+    {
+     "text": "Sửa đổi, bổ sung Điều 19",
+     "result": "ok"
+    }
+   ]
   },
   {
    "heading": "Điều 22. Sửa đổi, bổ sung Điều 7",
    "target": null,
    "articles": [
     {
-     "num": "9a",
-     "heading": "Bổ sung Điều 9a vào sau Điều 9 của Thông tư số 29/2024/TT-BGDĐT ngày 30 tháng 12 năm 2024 của Bộ trưởng Bộ Giáo dục và Đào tạo như sau:",
+     "num": "7",
+     "heading": "Sửa đổi, bổ sung Điều 7",
      "status": "chỉ có chữ mới",
      "rows": [
       {
@@ -367,7 +2064,7 @@
    ],
    "instructions": [
     {
-     "text": "Bổ sung Điều 9a vào sau Điều 9 của Thông tư số 29/2024/TT-BGDĐT ngày 30 tháng 12 năm 2024 của Bộ trưởng Bộ Giáo dục và Đào tạo như sau:",
+     "text": "Sửa đổi, bổ sung Điều 7",
      "result": "chưa có văn bản cũ"
     }
    ]

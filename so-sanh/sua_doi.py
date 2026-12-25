@@ -117,6 +117,15 @@ def closes(p):
     return bool(re.search(r"[”\"»]\s*[\.;,]?\s*(\(\d+\))?$", p))
 
 
+def expects_wording(instr):
+    return instr["op"] in ("sua", "bosung") and bool(re.search(r"như sau\s*:?\s*$", instr["text"]))
+
+
+def shouting(p):
+    letters = [c for c in p if c.isalpha()]
+    return len(letters) > 8 and sum(c.isupper() for c in letters) > 0.8 * len(letters) and not SECTION.match(p)
+
+
 def looks_like_next(p):
     """A paragraph that can only be the next instruction or article of the
     amending document, never quoted wording."""
@@ -142,71 +151,142 @@ def unquote(paras):
     return [p for p in out if p]
 
 
+AMENDS_DOC = re.compile(r"(sua doi|bo sung|bai bo|thay the)[^.]{0,60}\b(cua|tai) (cac )?"
+                        r"(nghi dinh|luat|bo luat|thong tu|quyet dinh|nghi quyet|phap lenh)\b")
+CLOSING = re.compile(r"hieu luc|trach nhiem thi hanh|dieu khoan (thi hanh|chuyen tiep)|to chuc thuc hien|quy dinh chuyen tiep")
+
+
 def sections(text):
-    """[{"heading", "numbers", "instructions"}]: one per article of the
-    amending document that amends a document ("Điều 1. Sửa đổi, bổ sung một
-    số điều của Nghị định số 52/2024/NĐ-CP"). Quoted wording is kept with the
-    instruction it follows."""
+    """[{"heading", "numbers", "instructions"}]: one per document amended.
+    A section starts at an article or chapter of the amending document that
+    names a document ("Điều 1. Sửa đổi, bổ sung một số điều của Nghị định số
+    52/2024/NĐ-CP", "Chương I SỬA ĐỔI, BỔ SUNG MỘT SỐ ĐIỀU CỦA NGHỊ ĐỊNH SỐ
+    23/2025/NĐ-CP"). Instructions are numbered items, or the articles of the
+    amending document themselves ("Điều 3. Sửa đổi, bổ sung Điều 13"). Quoted
+    wording goes with the instruction before it."""
     paras = vanban.paragraphs(text)
-    out, current, context, last = [], None, None, None
+    out = []
+    state = {"current": None, "art": None, "item": None, "last": None}
+
+    def start(heading, numbers):
+        sec = {"heading": heading, "numbers": numbers, "instructions": []}
+        out.append(sec)
+        state.update(current=sec, art=None, item=None, last=None)
+        return sec
+
+    def add(instr, heading=None):
+        if state["current"] is None:
+            start(heading or "", [])
+        state["current"]["instructions"].append(instr)
+        state["last"] = instr
+
     i = 0
     while i < len(paras):
         p = paras[i]
-        if is_open(p) and last is not None:
-            j = i
-            while j < len(paras) - 1 and not closes(paras[j]):
-                if looks_like_next(paras[j + 1]):  # the closing quote was lost
-                    break
-                j += 1
-            block = paras[i:j + 1]
-            last["units"] += vanban.to_units(unquote(block))
-            i = j + 1
+        if is_open(p):
+            if state["last"] is not None:
+                j = i
+                while j < len(paras) - 1 and not closes(paras[j]):
+                    if looks_like_next(paras[j + 1]):  # the closing quote was lost
+                        break
+                    j += 1
+                state["last"]["units"] += vanban.to_units(unquote(paras[i:j + 1]))
+                i = j + 1
+            else:
+                i += 1
+            continue
+        if state["last"] is not None and not state["last"]["units"] and expects_wording(state["last"]) \
+                and not looks_like_next(p) and not SECTION.match(p) and not vanban.DIVISION.match(p) \
+                and not (HEADER.match(p) and verb_of(HEADER.match(p)[2])):
+            paras[i] = "“" + p  # the opening quote was lost
+            continue
+        fp = fold(p)
+        if vanban.DIVISION.match(p):
+            while len(p) < 40 and i + 1 < len(paras) and shouting(paras[i + 1]):
+                p = paras[i] = p + " " + paras.pop(i + 1)  # "Chương I" and its title on lines apart
+            fp = fold(p)
+            if re.search(r"\b(sua doi|bo sung|bai bo|thay the)\b", fp) and vanban.numbers_in(p):
+                start(p, vanban.numbers_in(p))
+            elif CLOSING.search(fp):
+                state.update(current=None, last=None)
+            i += 1
             continue
         m = SECTION.match(p)
-        if m and not is_open(p):
-            body = fold(m[2])
-            if re.search(r"\b(sua doi|bo sung|bai bo|thay the)\b", body):
-                current = {"heading": p, "numbers": vanban.numbers_in(p), "instructions": []}
-                out.append(current)
-                context, last = None, None
+        if m:
+            body, fb = m[2], fold(m[2])
+            state.update(art=None, item=None, last=None)
+            names_doc = AMENDS_DOC.search(fb) and not re.match(r"(sua doi|bo sung|bai bo|thay the)[^.]{0,30}\b(dieu|khoan|diem) \d", fb)
+            if names_doc:
+                start(p, vanban.numbers_in(body))
                 i += 1
                 continue
-            if current is not None and re.search(r"hieu luc|trach nhiem thi hanh|dieu khoan (thi hanh|chuyen tiep)", body):
-                current = None
-                last = None
+            instr = parse_header(body, None)
+            if instr is None:
+                if CLOSING.search(fb):
+                    state.update(current=None)
                 i += 1
                 continue
-        if current is not None:
-            hm = HEADER.match(p)
-            text_ = hm[2] if hm else p
+            nums = vanban.numbers_in(body)
+            cur = state["current"]
+            if nums and (cur is None or nums[0] not in cur["numbers"]):
+                cur = start(p, nums[:1])
+            heading_only = instr.pop("heading_only", False)
+            t = instr["targets"]
+            if heading_only or (instr["op"] in ("thay", "bo") and not instr["pairs"]):
+                nxt = paras[i + 1] if i + 1 < len(paras) else ""
+                if is_open(nxt) and t and instr["op"] in ("sua", "bosung"):
+                    add(instr, p)
+                state["art"] = (t[0][0], t[0][1]) if t else None
+            else:
+                add(instr, p)
+                if t and t[0][1] is None:
+                    state["art"] = (t[0][0], None)
+            i += 1
+            continue
+        if state["current"] is None and not out:
+            i += 1
+            continue
+        hm = HEADER.match(p)
+        if hm and state["current"] is not None:
+            letter = bool(re.match(r"[a-zđ]", hm[1], re.I)) and not hm[1][0].isdigit()
+            text_ = hm[2]
             if re.search(r"như sau\s*:\s*[“\"]", text_):  # header and quote on one line
                 head, rest = re.split(r"(?<=như sau:)\s*", text_, maxsplit=1)
                 paras[i:i + 1] = [p[:len(p) - len(text_)] + head, rest]
                 continue
-            sub = bool(hm and re.match(r"[a-zđ]", hm[1]))
-            instr = parse_header(text_, context if sub or (context and not mentions(text_)) else None)
+            ctx = state["item"] if letter and state["item"] else state["art"]
+            has_article = any(k == "dieu" for k, _ in mentions(text_))
+            instr = parse_header(text_, None if has_article else ctx)
             if instr:
-                if not sub:
-                    context = None
-                if instr.pop("heading_only", False) and instr["op"] in ("sua", "bosung") and not sub:
-                    # e.g. "Sửa đổi, bổ sung một số khoản của Điều 7 như sau:"
-                    t = instr["targets"]
-                    context = (t[0][0], t[0][1]) if t else None
+                if not letter:
+                    state["item"] = None
+                heading_only = instr.pop("heading_only", False)
+                t = instr["targets"]
+                if heading_only and instr["op"] in ("sua", "bosung"):
                     nxt = paras[i + 1] if i + 1 < len(paras) else ""
-                    if is_open(nxt) and t:  # it was a whole replacement after all
-                        current["instructions"].append(instr)
-                        last = instr
-                    else:
-                        last = None
+                    if is_open(nxt) and t:
+                        add(instr)
+                    elif not letter:
+                        state["item"] = (t[0][0], t[0][1]) if t else None
+                elif instr["op"] in ("thay", "bo") and not instr["pairs"]:
+                    pass
+                elif t:
+                    add(instr)
+                    if not letter and t[0][1] is None and instr["op"] in ("sua", "bosung"):
+                        state["item"] = (t[0][0], None)
                 else:
-                    if not sub and instr["targets"] and instr["targets"][0][1] is None and instr["op"] in ("sua", "bosung"):
-                        context = (instr["targets"][0][0], None)
-                    current["instructions"].append(instr)
-                    last = instr
-            elif not sub and current["instructions"] == [] and not current["numbers"]:
-                current["numbers"] = vanban.numbers_in(p)
+                    state["last"] = None
+            elif not state["current"]["numbers"] and not state["current"]["instructions"]:
+                state["current"]["numbers"] = vanban.numbers_in(p)
         i += 1
-    return out
+    merged = []
+    for sec in out:  # one document can come back in several chapters
+        same = next((m for m in merged if sec["numbers"] and m["numbers"][:1] == sec["numbers"][:1]), None)
+        if same:
+            same["instructions"] += sec["instructions"]
+        elif sec["instructions"]:
+            merged.append(sec)
+    return merged
 
 
 # --- Applying ----------------------------------------------------------------
@@ -295,19 +375,22 @@ def apply_one(doc, ins):
                     missing.append(f"“{old}” ở Điều {art_num}")
         return "ok" if not missing else "không thấy " + ", ".join(missing)
     if op == "bai":
+        missing = []
         for art_num, clause, point in targets:
             art = find_article(doc, art_num)
             if not art:
-                return f"không thấy Điều {art_num}"
+                missing.append(f"Điều {art_num}")
+                continue
             if clause is None and point is None:
                 art["units"] = []
                 art["removed"] = True
                 continue
             idx = unit_range(art["units"], clause, point)
             if not idx:
-                return f"không thấy {describe((art_num, clause, point))}"
+                missing.append(describe((art_num, clause, point)))
+                continue
             art["units"] = [u for n, u in enumerate(art["units"]) if n not in idx]
-        return "ok"
+        return "ok" if not missing else "không thấy " + ", ".join(missing)
     units = ins["units"]
     if not units:
         return "không đọc được nội dung mới"

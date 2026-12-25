@@ -36,7 +36,7 @@ PROBE_DIR = os.path.join(HERE, "probe")
 LAW_BOT_STATE = os.path.join(ROOT, "state", "documents.json")
 
 PAGE_BUDGET = int(os.environ.get("PAGE_BUDGET", "900"))  # scanned pages per run
-MAX_PAGES = 250                 # per document
+MAX_PAGES = 120                 # pages read per document
 TIME_LIMIT = 100 * 60           # seconds; the rest waits for the next run
 MAX_TRIES = 3
 STARTED = time.monotonic()
@@ -184,7 +184,12 @@ def text_of(entry, label, budget):
             f.write(resp.content)
         count = ln.page_count(file)
         if count > MAX_PAGES:
-            raise ln.SourceError(f"{label} dài {count} trang, quá {MAX_PAGES} trang mỗi văn bản.")
+            # Long documents are mostly annexes; the articles come first.
+            print(f"  {label}: {count} trang, chỉ đọc {MAX_PAGES} trang đầu")
+            ln.run(["pdfseparate", "-f", "1", "-l", str(MAX_PAGES), file, os.path.join(tmp, "p%d.pdf")])
+            short = os.path.join(tmp, "short.pdf")
+            ln.run(["pdfunite", *[os.path.join(tmp, f"p{n}.pdf") for n in range(1, MAX_PAGES + 1)], short])
+            file = short
         result = ln.read_pdf(file)
     import ocr_repair
     import law_text
@@ -198,38 +203,61 @@ def text_of(entry, label, budget):
     return text, (len(result["pages"]) if result["scanned"] else 0)
 
 
+def out_of_budget(budget):
+    return budget <= 0 or time.monotonic() - STARTED > TIME_LIMIT
+
+
 def read_documents(state):
-    """Read the amending documents still to do, and their old documents,
-    within the page and time budget."""
+    """Read the amending documents still to do, then the old documents they
+    amend, newest first, within the page and time budget."""
+    ln = law()
     budget = PAGE_BUDGET
-    todo = [d for d in state["docs"].values() if d["status"] in ("chờ đọc", "lỗi") and d.get("tries", 0) < MAX_TRIES]
-    for doc in sorted(todo, key=lambda d: d.get("issued") or "", reverse=True):
-        if budget <= 0 or time.monotonic() - STARTED > TIME_LIMIT:
+    errors = (ln.SourceError, subprocess.SubprocessError)
+    docs = sorted(state["docs"].values(), key=lambda d: d.get("issued") or "", reverse=True)
+    for doc in docs:
+        if doc["status"] not in ("chờ đọc", "lỗi") or doc.get("tries", 0) >= MAX_TRIES:
+            continue
+        if out_of_budget(budget):
             print(f"Budget used up; {doc['number']} and older wait for the next run.")
             break
         doc["tries"] = doc.get("tries", 0) + 1
         try:
-            text, used = text_of(doc, doc["number"], budget)
+            _, used = text_of(doc, doc["number"], budget)
             budget -= used
-            targets = []
-            for sec in sua_doi.sections(text) or [{"numbers": []}]:
-                numbers = sec["numbers"] or vanban.numbers_in(doc["title"])
-                for number in numbers[:1]:
-                    old = search(number, state)
-                    targets.append({"number": number, "id": old and old["id"]})
-                    if old and old.get("id"):
-                        try:
-                            _, used = text_of(old, number, budget)
-                            budget -= used
-                        except (law().SourceError, subprocess.SubprocessError) as e:
-                            print(f"::warning::{number}: {e}")
-            doc["targets"] = targets
             doc["status"] = "xong"
             doc.pop("error", None)
-            print(f"  {doc['number']}: read, amends {', '.join(t['number'] for t in targets) or '?'}")
-        except (law().SourceError, subprocess.SubprocessError) as e:
+        except errors as e:
             doc["status"], doc["error"] = "lỗi", str(e)
             print(f"::warning::{doc['number']}: {e}")
+    tries = state.setdefault("old_tries", {})
+    for doc in docs:
+        text = cached_text(doc["id"]) if doc["status"] == "xong" else None
+        if text is None:
+            continue
+        wanted = []
+        for sec in sua_doi.sections(text):
+            number = target_number(sec, doc)
+            if number and number not in wanted:
+                wanted.append(number)
+        doc["targets"] = wanted
+        for number in wanted:
+            entry = state["catalog"].get(number)
+            if entry and cached_text(entry.get("id")) is not None:
+                continue
+            if tries.get(number, 0) >= MAX_TRIES or out_of_budget(budget):
+                continue
+            tries[number] = tries.get(number, 0) + 1
+            entry = search(number, state)
+            if not entry:
+                print(f"  {number}: không thấy trên cổng (sửa bởi {doc['number']})")
+                continue
+            try:
+                _, used = text_of(entry, number, budget)
+                budget -= used
+                print(f"  {number}: read ({used} scanned pages)")
+            except errors as e:
+                print(f"::warning::{number}: {e}")
+    print(f"Pages left in the budget: {budget}")
 
 
 # --- Building the pages ------------------------------------------------------------
@@ -246,6 +274,17 @@ def source_url(entry):
     return f"https://vanban.chinhphu.vn/?pageid=27160&docid={entry['id']}" if entry.get("id") else None
 
 
+def target_number(sec, doc):
+    """The document a section amends: named in the section, or else in the
+    title. Of several in the title, one of the same kind as the amending
+    document comes first (a circular amends circulars)."""
+    if sec["numbers"]:
+        return sec["numbers"][0]
+    numbers = vanban.numbers_in(doc["title"])
+    kind = doc["number"].split("/")[-1]
+    return next((n for n in numbers if n.split("/")[-1] == kind), numbers[0] if numbers else None)
+
+
 def compare(doc, state):
     """The page data of one amending document."""
     text = cached_text(doc["id"])
@@ -254,7 +293,7 @@ def compare(doc, state):
     if text is None:
         return out
     for sec in sua_doi.sections(text):
-        number = (sec["numbers"] or vanban.numbers_in(doc["title"]) or [None])[0]
+        number = target_number(sec, doc)
         entry = state["catalog"].get(number) if number else None
         part = {"heading": vanban.clean(sec["heading"]), "target": None, "articles": [], "instructions": []}
         if entry:

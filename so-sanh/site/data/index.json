@@ -9,17 +9,11 @@
    "status": "xong",
    "error": null,
    "amends": [
-    "16/2020/TT-BYT",
-    "16/2020/TT-BYT",
-    "16/2020/TT-BYT",
-    "16/2020/TT-BYT",
-    "16/2020/TT-BYT",
-    "16/2020/TT-BYT",
     "16/2020/TT-BYT"
    ],
-   "articles": 0,
+   "articles": 6,
    "applied": 0,
-   "instructions": 0
+   "instructions": 6
   },
   {
    "id": "220870",
@@ -33,7 +27,7 @@
    ],
    "articles": 0,
    "applied": 0,
-   "instructions": 5
+   "instructions": 2
   },
   {
    "id": "220839",
@@ -43,12 +37,11 @@
    "status": "xong",
    "error": null,
    "amends": [
-    "47/2025/TT-BKHCN",
     "47/2025/TT-BKHCN"
    ],
    "articles": 3,
    "applied": 4,
-   "instructions": 6
+   "instructions": 4
   },
   {
    "id": "220833",
@@ -60,17 +53,13 @@
    "amends": [
     "119/2024/NĐ-CP",
     "161/2024/NĐ-CP",
-    "161/2024/NĐ-CP",
-    "161/2024/NĐ-CP",
-    "35/2024/QH15",
-    "35/2024/QH15",
     "165/2024/NĐ-CP",
     "94/2026/NĐ-CP",
-    "236/2026/NĐ-CP"
+    "151/2024/NĐ-CP"
    ],
-   "articles": 18,
-   "applied": 4,
-   "instructions": 22
+   "articles": 37,
+   "applied": 21,
+   "instructions": 38
   },
   {
    "id": "220798",
@@ -81,29 +70,12 @@
    "error": null,
    "amends": [
     "23/2025/NĐ-CP",
-    "23/2025/NĐ-CP",
-    "23/2025/NĐ-CP",
-    "23/2025/NĐ-CP",
-    "23/2025/NĐ-CP",
-    "23/2025/NĐ-CP",
-    "23/2025/NĐ-CP",
-    "23/2025/NĐ-CP",
-    "23/2025/NĐ-CP",
-    "23/2025/NĐ-CP",
-    "23/2025/NĐ-CP",
-    "23/2025/NĐ-CP",
-    "23/2025/NĐ-CP",
-    "23/2025/NĐ-CP",
-    "23/2025/NĐ-CP",
-    "23/2025/NĐ-CP",
-    "23/2025/NĐ-CP",
-    "23/2025/NĐ-CP",
-    "23/2025/NĐ-CP",
-    "23/2025/NĐ-CP"
+    "332/2025/NĐ-CP",
+    "101/2026/NĐ-CP"
    ],
-   "articles": 13,
-   "applied": 2,
-   "instructions": 7
+   "articles": 29,
+   "applied": 4,
+   "instructions": 22
   },
   {
    "id": "220821",
@@ -113,13 +85,15 @@
    "status": "xong",
    "error": null,
    "amends": [
-    "423/2026/NĐ-CP",
-    "93/2026/NĐ-CP",
+    "03/2023/TT-BGDĐT",
+    "04/2023/TT-BGDĐT",
+    "23/2023/TT-BGDĐT",
+    "32/2021/TT-BGDĐT",
     "09/2021/TT-BGDĐT"
    ],
-   "articles": 7,
-   "applied": 0,
-   "instructions": 7
+   "articles": 20,
+   "applied": 6,
+   "instructions": 26
   },
   {
    "id": "220807",
@@ -129,13 +103,19 @@
    "status": "xong",
    "error": null,
    "amends": [
+    "41/2016/TT-NHNN",
+    "27/2018/TT-NHNN",
     "23/2020/TT-NHNN",
     "16/2024/TT-NHNN",
+    "31/2024/TT-NHNN",
     "52/2024/TT-NHNN",
-    "14/2025/TT-NHNN"
+    "31/2025/TT-NHNN",
+    "55/2025/TT-NHNN",
+    "68/2025/TT-NHNN",
+    "01/2026/TT-NHNN"
    ],
-   "articles": 6,
-   "applied": 0,
+   "articles": 9,
+   "applied": 1,
    "instructions": 15
   },
   {
@@ -146,14 +126,12 @@
    "status": "xong",
    "error": null,
    "amends": [
-    "21/2025/NĐ-CP",
-    "26/2023/NĐ-CP",
     "26/2023/NĐ-CP",
     "26/2023/NĐ-CP"
    ],
-   "articles": 3,
-   "applied": 3,
-   "instructions": 7
+   "articles": 4,
+   "applied": 0,
+   "instructions": 5
   },
   {
    "id": "220797",
@@ -164,35 +142,11 @@
    "error": null,
    "amends": [
     "141/2024/NĐ-CP",
-    "141/2024/NĐ-CP",
-    "141/2024/NĐ-CP",
-    "141/2024/NĐ-CP",
-    "141/2024/NĐ-CP",
-    "141/2024/NĐ-CP",
-    "141/2024/NĐ-CP",
-    "141/2024/NĐ-CP",
-    "141/2024/NĐ-CP",
-    "141/2024/NĐ-CP",
-    "141/2024/NĐ-CP",
-    "141/2024/NĐ-CP",
-    "141/2024/NĐ-CP",
-    "141/2024/NĐ-CP",
-    "141/2024/NĐ-CP",
-    "141/2024/NĐ-CP",
-    "141/2024/NĐ-CP",
-    "141/2024/NĐ-CP",
-    "141/2024/NĐ-CP",
-    "141/2024/NĐ-CP",
-    "141/2024/NĐ-CP",
-    "141/2024/NĐ-CP",
-    "141/2024/NĐ-CP",
-    "141/2024/NĐ-CP",
-    "141/2024/NĐ-CP",
-    "141/2024/NĐ-CP"
+    "24/2020/NĐ-CP"
    ],
-   "articles": 11,
-   "applied": 0,
-   "instructions": 9
+   "articles": 39,
+   "applied": 12,
+   "instructions": 23
   },
   {
    "id": "220731",
@@ -203,15 +157,11 @@
    "error": null,
    "amends": [
     "110/2024/NĐ-CP",
-    "162/2025/NĐ-CP",
-    "110/2024/NĐ-CP",
-    "110/2024/NĐ-CP",
-    "110/2024/NĐ-CP",
-    "110/2024/NĐ-CP"
+    "162/2025/NĐ-CP"
    ],
-   "articles": 16,
-   "applied": 16,
-   "instructions": 27
+   "articles": 18,
+   "applied": 18,
+   "instructions": 20
   },
   {
    "id": "220759",
@@ -221,12 +171,16 @@
    "status": "xong",
    "error": null,
    "amends": [
-    "21/2019/NĐ-CP",
+    "24/2014/TT-BQP",
+    "105/2023/TT-BQP",
+    "24/2026/TT-BQP",
+    "30/2025/TT-BQP",
+    "41/2020/TT-BQP",
     "143/2023/TT-BQP"
    ],
-   "articles": 4,
+   "articles": 41,
    "applied": 0,
-   "instructions": 16
+   "instructions": 50
   },
   {
    "id": "220742",
@@ -235,13 +189,10 @@
    "issued": "2026-12-18",
    "status": "xong",
    "error": null,
-   "amends": [
-    "42/2020/TT-BTC",
-    "42/2020/TT-BTC"
-   ],
+   "amends": [],
    "articles": 0,
    "applied": 0,
-   "instructions": 9
+   "instructions": 0
   },
   {
    "id": "220724",

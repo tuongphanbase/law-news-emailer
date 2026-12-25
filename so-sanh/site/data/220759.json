@@ -9,15 +9,36 @@
   {
    "heading": "Điều 1. Sửa đổi, bổ sung khoản 1, khoản 2 Điều 4",
    "target": null,
-   "articles": [],
-   "instructions": []
-  },
-  {
-   "heading": "Điều 2. Sửa đổi, bổ sung một số điểm thuộc khoản 1, khoản 2 Điều 7",
-   "target": null,
    "articles": [
     {
-     "num": "?",
+     "num": "4",
+     "heading": "Sửa đổi, bổ sung khoản 1, khoản 2 Điều 4",
+     "status": "chỉ có chữ mới",
+     "rows": [
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "1. Cơ quan quân sự địa phương cấp tỉnh, các tổng cục, quân chủng, binh chủng, Bộ tư lệnh Pháo binh - Tên lửa, binh đoàn, tập đoàn, tống công ty tổ chức tập huấn cho các chức vụ chỉ huy Ban chỉ huy quân sự cấp xã, Ban chỉ huy quân sự cơ quan, tổ chức, tiêu đoàn, hải đoàn, đại đội, hải đội, thuyền trưởng, chỉ huy đơn vị tự vệ (nơi không có Ban chỉ huy quân sự cơ quan, tổ chức), trung đội trưởng, khâu đội trưởng Dân quân tự vệ pháo phòng không, pháo binh và tiêu đội trưởng, khẩu đội trưởng 12,7mm, 14,5mm, ĐKZ, SPG-9, cối 82mm, cối 60mm; Ban chỉ huy Bộ đội Biên phòng chỉ đạo các đơn vị Bộ đội Biên phòng thuộc quyền phối hợp với Ban chỉ huy quân sự cấp xã tổ chức tập huấn về nghiệp vụ biên phòng cho dân quân tự vệ."
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "2. Ban chỉ huy quân sự cấp xã tổ chức tập huấn cho thôn đội trưởng, trung đội „ trưởng, tiểu đội trưởng đơn vị dân quân thường trực, cơ động, tại chỗ ở cấp xãã."
+        ]
+       ],
+       "same": false
+      }
+     ]
+    },
+    {
+     "num": "7",
      "heading": "Sửa đổi, bổ sung điểm a như sau:",
      "status": "chỉ có chữ mới",
      "rows": [
@@ -34,7 +55,24 @@
      ]
     },
     {
-     "num": "?",
+     "num": "7",
+     "heading": "Sửa đổi, bổ sung điểm c như sau:",
+     "status": "chỉ có chữ mới",
+     "rows": [
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "#c) Ban chỉ huy quân sự cấp xã huấn luyện cho đơn vị Dân quân tự vệ năm thứ nhất, dân quân thường trực, cơ động, tại chỗ ở cấp xã;"
+        ]
+       ],
+       "same": false
+      }
+     ]
+    },
+    {
+     "num": "7",
      "heading": "Sửa đổi, bổ sung điểm đ như sau:",
      "status": "chỉ có chữ mới",
      "rows": [
@@ -49,9 +87,30 @@
        "same": false
       }
      ]
+    },
+    {
+     "num": "7",
+     "heading": "Sửa đổi điểm e khoản 2 như sau:",
+     "status": "chỉ có chữ mới",
+     "rows": [
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "e) Cấp xã, cơ quan tổ chức do Ban chỉ huy quân sự cấp xã, Ban chỉ huy quân sự cơ quan, tổ chức hoặc chỉ huy đơn vị tự vệ (nơi không có Ban chỉ huy quân sự cơ quan, tổ chức) xây dựng, trình Chỉ huy trưởng Bộ chỉ huy quân sự cấp tỉnh phê duyệt;”. l\nChương H\nSỬA ĐỔI, BÃI BỎ MỘT SÓ ĐIỀU CỦA THÔNG TƯ SÓ 29/2020/TT-BQP NGÀY 10 THÁNG 3 NĂM 2020 CỦA BỘ TRƯỞNG BỘ QUỐC PHÒNG QUY ĐỊNH MÓI QUAN HỆ CÔNG TÁC CỦA BAN CHỈ HUY QUÂN SỰ XÃ, PHƯỜNG, THỊ TRÁN VÀ BAN CHỈ HUY QUÂN SỰ CƠ QUAN, TỔ CHỨC; CHỨC TRÁCH, NHIỆM VỤ, MÓI QUAN HỆ CÔNG TÁC CỦA CÁC CHỨC VỤ CHỈ HUY DÂN QUÂN TỰ VỆ, ĐƯỢC SỬA ĐỔI, BỔ SUNG BỞI THÔNG TƯ SÓ 83/2025/TT- BQP\nĐiều 3. Sửa đổi tên Chương II\n“Chương II CHỨC TRÁCH, NHIỆM VỤ, MÓI QUAN HỆ CÔNG TÁC CỦA THÔN ĐỘI TRƯỞNG”. .\nĐiều 4. Bãi bỏ một số cụm từ và điều"
+        ]
+       ],
+       "same": false
+      }
+     ]
     }
    ],
    "instructions": [
+    {
+     "text": "Sửa đổi, bổ sung khoản 1, khoản 2 Điều 4",
+     "result": "chưa có văn bản cũ"
+    },
     {
      "text": "Sửa đổi, bổ sung điểm a như sau:",
      "result": "chưa có văn bản cũ"
@@ -67,22 +126,9 @@
     {
      "text": "Sửa đổi, bổ sung điểm đ như sau:",
      "result": "chưa có văn bản cũ"
-    }
-   ]
-  },
-  {
-   "heading": "Điều 3. Sửa đổi tên Chương II",
-   "target": null,
-   "articles": [],
-   "instructions": []
-  },
-  {
-   "heading": "Điều 4. Bãi bỏ một số cụm từ và điều",
-   "target": null,
-   "articles": [],
-   "instructions": [
+    },
     {
-     "text": "Bãi bỏ cụm từ “Ban chỉ huy quân sự xã, phường, đặc khu và” tại tên Thông tư và lời dân phân căn cứ ban hành Thông tư.",
+     "text": "Sửa đổi điểm e khoản 2 như sau:",
      "result": "chưa có văn bản cũ"
     },
     {
@@ -92,36 +138,96 @@
     {
      "text": "Bãi bỏ Điều 3, Điều 4, Điều 5, Điều 6 và Điều 7.",
      "result": "chưa có văn bản cũ"
-    },
+    }
+   ]
+  },
+  {
+   "heading": "Chương IH SỬA ĐỔI KHOẢN 3 Điều 21 THÔNG TƯ SÓ 24/2014/TT-BQP NGÀY 15 THÁNG 5 NĂM 2014 CỦA BỘ TRƯỞNG BỘ QUỐC PHÒNG QUY ĐỊNH NHIỆM VỤ, QUYỀN HẠN CỦA CƠ QUAN, ĐƠN VỊ THUỘC BỘ QUỐC PHÒNG, BAN CHỈ HUY QUÂN SỰ BỘ, NGÀNH TRUNG ƯƠNG VÈ GIÁO DỤC QUỐC PHÒNG VÀ AN NINH; BÒI DƯỠNG KIÊN THỨC QUỐC PHÒNG VÀ AN NINH TRONG QUÂN ĐỘI NHÂN DÂN VIỆT NAM, ĐƯỢC SỬA ĐỔI, BỔ SUNG BỞI THÔNG TƯ SÓ 83/2025/TT-BQP",
+   "target": {
+    "number": "24/2014/TT-BQP",
+    "title": null,
+    "pdf": null,
+    "url": null
+   },
+   "articles": [
     {
-     "text": "SỬA ĐỔI KHOẢN 3 Điều 21 THÔNG TƯ SÓ 24/2014/TT-BQP NGÀY 15 THÁNG 5 NĂM 2014 CỦA BỘ TRƯỞNG BỘ QUỐC PHÒNG QUY ĐỊNH NHIỆM VỤ, QUYỀN HẠN CỦA CƠ QUAN, ĐƠN VỊ THUỘC BỘ QUỐC PHÒNG, BAN CHỈ HUY QUÂN SỰ BỘ, NGÀNH TRUNG ƯƠNG VÈ GIÁO DỤC QUỐC PHÒNG VÀ AN NINH; BÒI DƯỠNG KIÊN THỨC QUỐC PHÒNG VÀ AN NINH TRONG QUÂN ĐỘI NHÂN DÂN VIỆT NAM, ĐƯỢC SỬA ĐỔI, BỔ SUNG BỞI THÔNG TƯ SÓ 83/2025/TT-BQP",
+     "num": "21",
+     "heading": "Sửa đổi khoản 3 Điều 21",
+     "status": "chỉ có chữ mới",
+     "rows": [
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "3. Lữ đoàn trưởng, trung đoàn trưởng và tương đương quyết định triệu tập, tổ chức bồi dưỡng kiến thức quốc phòng, an ninh cho đối tượng quy định tại khoản 3 Điều 20 Thông tư này."
+        ]
+       ],
+       "same": false
+      }
+     ]
+    }
+   ],
+   "instructions": [
+    {
+     "text": "Sửa đổi khoản 3 Điều 21",
      "result": "chưa có văn bản cũ"
     }
    ]
   },
   {
-   "heading": "Điều 5. Sửa đổi khoản 3 Điều 21",
-   "target": null,
-   "articles": [],
-   "instructions": []
-  },
-  {
-   "heading": "Điều 6. Sửa đổi, bổ sung điểm b khoản 4 Điều 13",
-   "target": null,
-   "articles": [],
-   "instructions": []
-  },
-  {
-   "heading": "Điều 7. Sửa đổi, bổ sung điểm b khoản 2 Điều 26",
-   "target": null,
-   "articles": [],
-   "instructions": []
-  },
-  {
-   "heading": "Điều 8. Thay thế, bãi bỏ một số cụm từ",
-   "target": null,
-   "articles": [],
+   "heading": "Chương IV SỬA ĐỔI, BỔ SUNG MỘT SÓ ĐIỀU CỦA THÔNG TƯ SÓ 105/2023/TT-BQP NGÀY 06 THÁNG 12 NĂM 2023 CỦA BỘ TRƯỞNG BỘ QUỐC PHÒNG QUY ĐỊNH TIỂU CHUẢN SỨC KHỎE, KHÁM SỨC KHỎE CHO CÁC ĐÓI TƯỢNG THUỘC PHẠM VI QUẢN LÝ CỦA BỘ QUỐC PHÒNG, ĐƯỢC SỬA ĐỔI, BỔ SUNG BỞI THÔNG TƯ SÓ 106/2025/TT-BQP",
+   "target": {
+    "number": "105/2023/TT-BQP",
+    "title": null,
+    "pdf": null,
+    "url": null
+   },
+   "articles": [
+    {
+     "num": "13",
+     "heading": "Sửa đổi, bổ sung điểm b khoản 4 Điều 13",
+     "status": "chỉ có chữ mới",
+     "rows": [
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "b) Căn cứ kế hoạch hiệp đồng giữa đơn vị nhận quân và địa phương, Ban chỉ huy quân sự cấp xã bàn giao Phiếu sức khỏe nghĩa vụ quân sự cùng với hồ sơ nghĩa vụ quân sự của các công dân đủ tiêu chuẩn sức khỏe cho đơn vị nhận quân;"
+        ]
+       ],
+       "same": false
+      }
+     ]
+    },
+    {
+     "num": "26",
+     "heading": "Sửa đổi, bổ sung điểm b khoản 2 Điều 26",
+     "status": "chỉ có chữ mới",
+     "rows": [
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "b) Chỉ đạo, giám sát Ban Chỉ huy quân sự cấp xã, Trạm y tế cấp xã sơ tuyển sức khỏe nghĩa vụ quân sự; giám sát Hội đồng khám sức khỏe khu vực triển khai khám sức khỏe thực hiện nghĩa vụ quân sự, khám sơ tuyển sức khỏe tuyển sinh quân sự theo quy định tại các Điều 7, 8, 9, 13 và Điều 16 Thông tư này và hướng dẫn của Cục Quân y/Tổng cục Hậu cần - Kỹ thuật; tổng hợp, báo cáo theo Mẫu 2c, 2g, 2l Phụ lục II ban hành kèm theo Thông tư này; tiếp nhận, quản lý kết quả khám sơ tuyến sức khỏe tuyển sinh quân sự từ Hội đồng khám sức khỏe khu vực; quản lý sức khỏe quân nhân dự bị, giám sát các Tổ kiểm tra sức khỏe quân nhân dự bị theo quy định tại Điều 14, Điều 15 Thông tư này;"
+        ]
+       ],
+       "same": false
+      }
+     ]
+    }
+   ],
    "instructions": [
+    {
+     "text": "Sửa đổi, bổ sung điểm b khoản 4 Điều 13",
+     "result": "chưa có văn bản cũ"
+    },
+    {
+     "text": "Sửa đổi, bổ sung điểm b khoản 2 Điều 26",
+     "result": "chưa có văn bản cũ"
+    },
     {
      "text": "Thay thế cụm từ “Ban chỉ huy phòng thủ khu vực” bằng cụm từ “Ban chỉ huy quân sự cấp xã” tại điểm d khoản 1 Điều 8; điểm a, điểm c khoản 2 và điểm b khoản 4 Điều 13; khoản 1, điểm b khoản 2 và khoản 4 Điều 14; khoản 1 Điều 15.",
      "result": "chưa có văn bản cũ"
@@ -133,36 +239,127 @@
     {
      "text": "Bãi bỏ cụm từ “hoặc Ban chỉ huy phòng thủ khu vực” tại khoản 1, điểm b khoản 3 và khoản 4 Điều 10.",
      "result": "chưa có văn bản cũ"
-    },
+    }
+   ]
+  },
+  {
+   "heading": "Chương V SỬA ĐỔI ĐIỂM D KHOẢN 2 Điều 55 ĐIỀU LỆNH QUẢN LÝ BỘ ĐỘI QUẦN ĐỘI NHÂN DẪN VIỆT NAM BAN HÀNH KÈM THEO THÔNG TƯ SÓ 24/2026/TT-BQP NGÀY 01 THÁNG 4 NĂM 2026 CỦA BỘ TRƯỞNG BỘ QUỐC PHÒNG",
+   "target": {
+    "number": "24/2026/TT-BQP",
+    "title": null,
+    "pdf": null,
+    "url": null
+   },
+   "articles": [
     {
-     "text": "SỬA ĐỔI ĐIỂM D KHOẢN 2 Điều 55 ĐIỀU LỆNH QUẢN LÝ BỘ ĐỘI QUẦN ĐỘI NHÂN DẪN VIỆT NAM BAN HÀNH KÈM THEO THÔNG TƯ SÓ 24/2026/TT-BQP NGÀY 01 THÁNG 4 NĂM 2026 CỦA BỘ TRƯỞNG BỘ QUỐC PHÒNG",
+     "num": "55",
+     "heading": "Sửa đổi điểm đ khoản 2 Điều 55",
+     "status": "chỉ có chữ mới",
+     "rows": [
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "đ) Ban chỉ huy bộ đội biên phòng, đồn biên phòng phải tổ chức chào cờ một lần vào sáng thứ Hai tuần đầu tháng:"
+        ]
+       ],
+       "same": false
+      }
+     ]
+    }
+   ],
+   "instructions": [
+    {
+     "text": "Sửa đổi điểm đ khoản 2 Điều 55",
      "result": "chưa có văn bản cũ"
     }
    ]
   },
   {
-   "heading": "Điều 9. Sửa đổi điểm đ khoản 2 Điều 55",
-   "target": null,
-   "articles": [],
-   "instructions": []
-  },
-  {
-   "heading": "Điều 10. Sửa đổi, bổ sung điểm a khoản 3 và khoản 4 Điều 15",
-   "target": null,
-   "articles": [],
-   "instructions": []
-  },
-  {
-   "heading": "Điều 11. Sửa đổi, bổ sung khoản 5 Điều 16",
-   "target": null,
-   "articles": [],
-   "instructions": []
-  },
-  {
-   "heading": "Điều 12. Sửa đổi, bổ sung khoản 1 Điều 21",
-   "target": null,
-   "articles": [],
+   "heading": "Chương VI SỬA ĐỔI, BỔ SUNG MỘT SÓ ĐIỀU CỦA THÔNG TƯ SÓ 30/2025/TT-BQP NGÀY 15 THÁNG 5 NĂM 2025 CỦA BỘ TRƯỞNG BỘ QUỐC PHÒNG QUY ĐỊNH VẺ TRỌNG ĐIỂM PHÒNG KHÔNG NHÂN DÂN; THÀNH",
+   "target": {
+    "number": "30/2025/TT-BQP",
+    "title": null,
+    "pdf": null,
+    "url": null
+   },
+   "articles": [
+    {
+     "num": "15",
+     "heading": "Sửa đổi, bổ sung điểm a khoản 3 và khoản 4 Điều 15",
+     "status": "chỉ có chữ mới",
+     "rows": [
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "a) Lực lượng phòng không nhân dân nòng cốt theo quy định tại điểm b khoản 1 và điểm b khoản 2 Điều 11 Thông tư này;"
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "4. Ban chỉ huy quân sự cơ quan, tổ chức, doanh nghiệp, chỉ huy tự vệ nơi không có Ban chỉ huy quân sự quản lý lực lượng phòng nen nhân dân nòng cốt thuộc quyền theo quy định tại Điều 12 và Điều 13 Thông tư này."
+        ]
+       ],
+       "same": false
+      }
+     ]
+    },
+    {
+     "num": "16",
+     "heading": "Sửa đổi, bổ sung khoản 5 Điều 16",
+     "status": "chỉ có chữ mới",
+     "rows": [
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "5, Công trình nằm trong phạm vỉ ảnh hưởng và tiếp giáp với các khu vực bố trí trận địa phòng không trước khi phê duyệt, cấp phép xây dựng phải có văn bản đông ý của Cục Tác chiên/Bộ Tông Tham mưu Quân đội nhân dân Việt Nam; những công trình năm ngoài phạm vi ảnh hưởng, tiêp giáp khu vực trận địa phòng không phải có ý kiến của Bộ chỉ huy quân sự cấp tỉnh, Ban chỉ huy quân sự cập xã và chỉ huy các đơn vị phòng không nhân dân trên địa bàn để thống nhất về bề mặt giới hạn chướng ngại vật phòng không."
+        ]
+       ],
+       "same": false
+      }
+     ]
+    },
+    {
+     "num": "21",
+     "heading": "Sửa đổi, bổ sung khoản 1 Điều 21",
+     "status": "chỉ có chữ mới",
+     "rows": [
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "1. Tham mưu với Bộ trưởng Bộ Quốc phòng giúp Chính phủ thực hiện chức năng quản lý nhà nước về phòng không nhân dân trên địa bàn; tham mưu, chỉ đạo xây dựng thế trận phòng không nhân dân trong tác chiến phòng thủ quân khu và khu vực phòng thủ cấp tỉnh, cập xã."
+        ]
+       ],
+       "same": false
+      }
+     ]
+    }
+   ],
    "instructions": [
+    {
+     "text": "Sửa đổi, bổ sung điểm a khoản 3 và khoản 4 Điều 15",
+     "result": "chưa có văn bản cũ"
+    },
+    {
+     "text": "Sửa đổi, bổ sung khoản 5 Điều 16",
+     "result": "chưa có văn bản cũ"
+    },
+    {
+     "text": "Sửa đổi, bổ sung khoản 1 Điều 21",
+     "result": "chưa có văn bản cũ"
+    },
     {
      "text": "Bãi bỏ khoản 4 Điều 8, khoản 4 Điều 9, khoản 3 Điều 11, khoản 2 Điều 15 và khoản 2 Điều 24.",
      "result": "chưa có văn bản cũ"
@@ -174,22 +371,77 @@
    ]
   },
   {
-   "heading": "Điều 14. Sửa đổi, bổ sung Điều 1",
+   "heading": "Chương VII SỬA ĐỔI, BỔ SUNG MỘT SỐ ĐIỀU CỦA THÔNG TƯ SÓ 41/2020/TT-BQP NGÀY 31 THÁNG 3 NĂM 2020 CỦA BỘ TRƯỞNG BỘ QUỐC PHÒNG QUY ĐỊNH THỰC HIỆN MỘT SÓ ĐIỀU CỦA NGHỊ ĐỊNH SÓ 21/2019/NĐ-CP NGÀY 22 THÁNG 02 NĂM 2019 CỦA CHÍNH PHỦ VÈ KHU VỰC PHÒNG THỦ ĐƯỢC SỬA ĐỔI, BỔ SUNG BỞI THÔNG TƯ",
    "target": {
-    "number": "21/2019/NĐ-CP",
+    "number": "41/2020/TT-BQP",
     "title": null,
     "pdf": null,
     "url": null
    },
-   "articles": [],
-   "instructions": []
-  },
-  {
-   "heading": "Điều 15. Sửa đổi, bổ sung một số điểm, khoản của Điều 3",
-   "target": null,
    "articles": [
     {
-     "num": "?",
+     "num": "1",
+     "heading": "Sửa đổi, bổ sung Điều 1",
+     "status": "chỉ có chữ mới",
+     "rows": [
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "Điều 1. Phạm vi điều chỉnh"
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "Thông tư này quy định thực hiện một số điều của Nghị định số 21/2019/NĐ-CP của Chính phủ về khu vực phòng thủ, được sửa đổi, bổ sung bởi Nghị định số 220/2025/NĐ-CP và Nghị định số 434/2026/NĐ-CP (sau đây viết gọn là Nghị định số 21/2019/NĐ-CP), bao gồm: Ban Chỉ đạo quân khu về phòng thủ quân khu và khu vực phòng thủ, Hội đồng cung cấp khu vực phòng thủ; trình tự xây dựng, hình thức, nội dung kế hoạch phòng thủ quân khu; thẩm định, phê duyệt kế hoạch xây dựng thế trận quân sự trong khu vực phòng thủ, khu vực phòng thủ cấp tỉnh, cấp xã; quy hoạch khu sơ tán các ban, bộ, ngành Trung ương; diễn tập khu vực phòng thủ; nội dung, quy mô sơ kết, tổng kết thực hiện nhiệm vụ phòng thủ quân khu và khu vực phòng thủ; trách nhiệm của các cơ quan, đơn vị."
+        ]
+       ],
+       "same": false
+      }
+     ]
+    },
+    {
+     "num": "3",
+     "heading": "Sửa đổi, bổ sung điểm c khoản 1 như sau: -",
+     "status": "chỉ có chữ mới",
+     "rows": [
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "c) Các uỷ viên gồm: Phó Tham mưu trưởng quân khu (phụ trách tác chiến); Chủ nhiệm Chính trị, Chủ nhiệm Hậu cần - Kỹ thuật quân khu; Tư lệnh Bộ Tư lệnh Thành phố Hồ Chí Minh (đối với Quân khu 7), Chỉ huy trưởng Bộ Chỉ huy quân sự và Giám độc Công an cấp tỉnh trên địa bàn quân khu; đại diện Chỉ huy Bộ Tư lệnh Bộ đội Biên phòng; đại diện Chỉ huy Bộ Tư lệnh vùng Hải quân, Bộ Tư lệnh vùng Cảnh sát biển (đối với các Quân khu 3, 4, 5, 7, 9);"
+        ]
+       ],
+       "same": false
+      }
+     ]
+    },
+    {
+     "num": "3",
+     "heading": "Sửa đổi, bổ sung khoản 2 như sau:",
+     "status": "chỉ có chữ mới",
+     "rows": [
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "2. Chức năng\nGiúp Đảng ủy, Bộ Tư lệnh quân khu lãnh đạo, chỉ đạo, chỉ huy, điều hành, hướng dẫn, kiểm tra, đôn đốc Ban Chỉ đạo khu vực phòng thủ các địa phương trên địa bàn quân khu phôi hợp với các đơn vị trực thuộc Bộ Quốc phòng, Bộ Công an, các bộ, ngành Trung ương trên địa bàn triển khai thực hiện nhiệm vụ phòng thủ quân khu, xây dựng và hoạt động của khu vực phòng thủ cấp tỉnh, cấp xã trên địa bàn quân khu."
+        ]
+       ],
+       "same": false
+      }
+     ]
+    },
+    {
+     "num": "3",
      "heading": "Sửa đổi, bổ sung điểm a như sau:",
      "status": "chỉ có chữ mới",
      "rows": [
@@ -206,7 +458,7 @@
      ]
     },
     {
-     "num": "?",
+     "num": "3",
      "heading": "Sửa đổi, bổ sung điểm d như sau:",
      "status": "chỉ có chữ mới",
      "rows": [
@@ -221,9 +473,465 @@
        "same": false
       }
      ]
+    },
+    {
+     "num": "3",
+     "heading": "Sửa đổi, bổ sung điểm b và điểm e khoản 4 như sau:",
+     "status": "chỉ có chữ mới",
+     "rows": [
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "b) Đôn đốc, kiểm tra, thanh tra việc thực hiện kế hoạch, phương án, biện pháp xây dựng, hoạt động của khu vực phòng thủ cấp tỉnh, cấp xã trên địa bàn quân khu;"
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "c) Chỉ đạo tổ chức sơ kết, tổng kết và công tác thi đua, khen thưởng trong thực hiện nhiệm vụ phòng thủ quân khu và khu vực phòng thủ cấp tỉnh, cấp xã theo quy định của pháp luật về thi đua khen thưởng;"
+        ]
+       ],
+       "same": false
+      }
+     ]
+    },
+    {
+     "num": "va",
+     "heading": "Sửa đổi, bổ sung điểm a khoản 1 như sau:",
+     "status": "chỉ có chữ mới",
+     "rows": [
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "a) Chủ tịch Ủy ban nhân dân cấp tỉnh, cấp xã quyết định thành lập và ban hành quy chê hoạt động của Hội đông cung cấp khu vực phòng thủ cập mình từ thời bình (sau đây việt gọn là Hội đồng cung cấp);"
+        ]
+       ],
+       "same": false
+      }
+     ]
+    },
+    {
+     "num": "va",
+     "heading": "Sửa đổi, bổ sung khoản 2 như sau:",
+     "status": "chỉ có chữ mới",
+     "rows": [
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "2. Thành phần"
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "a) Hội đồng cung cấp cấp tỉnh\n- Chủ tịch Hội đồng do một Phó Chủ tịch Ủy ban nhân dân cấp tỉnh phụ trách kinh tê đảm nhiệm.\n- Phó Chủ tịch thường trực do Phó Chỉ huy trưởng Bộ Chỉ huy quân sự (Bộ Tư lệnh Thú đô Hà Nội và Bộ Tư lệnh Thành phô Hồ Chí Minh do Phó Tư lệnh) đảm nhiệm.\n- Phó Chủ tịch do Giám đốc Sở Tài chính đảm nhiệm.\n- Các Ủy viên Hội đồng gồm: Phó Chánh Văn phòng Ủy ban nhân dân; Phó Giám độc các Sở: Y tê, Công Thương, Xây dựng, Nông nghiệp và Môi trường;\nChủ nhiệm Hậu cần - Kỹ thuật Bộ Chỉ huy quân sự, Bộ Tư lệnh Thủ đô Hà Nội, Bộ Tư lệnh Thành phô Hô Chí Minh; Phó Chỉ huy trưởng Ban Chỉ huy Bộ đội\n§\nBiên phòng cấp tỉnh phụ trách công tác hậu cần, kỹ thuật (nếu có); Phó Giám độc Công an tỉnh phụ trách công tác hậu cân, kỹ thuật.\n- Bộ phận thường trực Hội đồng cung cấp gồm một số cán bộ cấp phòng của Bộ Chỉ huy quân sự, Bộ Tư lệnh Thành phố Hồ Chí Minh, cấp cục đối với Bộ Tư lệnh Thủ đô Hà Nội, Sở Tài chính, Văn phòng Ủy ban nhân dân. Trưởng bộ phận thường trực là Phó Chủ tịch thường trực Hội đồng cung cấp; Thư ký Hội đồng cung cấp là Chủ nhiệm Hậu cần - Kỹ thuật Bộ Chỉ huy quân sự, Bộ Tư lệnh Thủ đô Hà Nội, Bộ Tư lệnh Thành phố Hồ Chí Minh.\n- Căn cứ tình hình thực tế địa phương, Chủ tịch Ủy ban nhân dân cấp tỉnh quyết định bổ sung thành phần tham gia Hội đồng cung cấp để đáp ứng yêu câu, nhiệm vụ bảo đảm quốc phòng, quân sự địa phương."
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "b) Hội đồng cung cấp cấp xã - Chủ tịch Hội đồng do một Phó Chú tịch Ủy ban nhân dân phụ trách kinh tê đảm nhiệm. .- ~ Phó Chủ tịch thường trực do một Phó Chỉ huy trưởng Ban Chỉ huy quân sự cấp xã đâm nhiệm.\n- Phó Chủ tịch do Trưởng phòng Kinh tế (hoặc Phòng Kinh tế, Hạ tầng và Đô thị) đảm nhiệm.\n- Các Ủy viên Hội đồng gồm: Phó Chánh Văn phòng Hội đồng nhân dân và Ủy ban.nhân dân; Phó Trưởng phòng Văn hoá - Xã hội; Phớ Trưởng phòng Nông nghiệp và Môi trường (nếu có); Phó Giám đốc Trung tâm phục vụ hành chính công; sĩ quan, quân nhân chuyên nghiệp phụ trách công tác hậu cần, kỹ thuật Ban Chỉ huy quân sự cấp xã; Phó trưởng Công an cấp xã phụ trách công tác hậu cần, kỹ thuật.\n- Bộ phận thường trực Hội đồng cung cấp gồm một số cán bộ của cơ quan quân sự; Phòng Kinh tế (hoặc Phòng Kinh tế, Hạ tầng và Đô thị). Trưởng bộ phận thường trực là Phó Chủ tịch thường trực Hội đồng cung cấp; Thư ký Hội đồng cung cấp là sĩ quan, quân nhân chuyên nghiệp phụ trách công tác hậu cần, kỹ thuật Ban Chỉ huy quân sự cấp xã. -\n- Căn cứ tình hình thực tế địa phương, Chủ tịch Ủy ban nhân dân cấp xã quyết định bổ sung thành phần tham gia Hội đồng cung cấp để đáp ứng yêu cầu, nhiệm vụ bảo đảm quốc phòng, quân sự địa phương."
+        ]
+       ],
+       "same": false
+      }
+     ]
+    },
+    {
+     "num": "5",
+     "heading": "Sửa đổi, bổ sung khoản 2 Điều 5",
+     "status": "chỉ có chữ mới",
+     "rows": [
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "2, Căn cứ Kế hoạch phòng thủ quân khu, Tư lệnh quân khu chỉ đạo Bộ Chỉ huy quân sự cấp tỉnh thuộc quyền (Bộ Tư lệnh Thành phố Hồ Chí Minh của Quân khu 7) tham mưu với Trưởng Ban chỉ đạo khu vực phòng thủ cấp mình xây dựng kê hoạch phòng thủ và triên khai thực hiện nhiệm vụ phòng thủ trong thế trận phòng thủ quân khu. Các cơ quan quân khu hướng dẫn xây dựng\nvăn kiện tác chiến, văn kiện bảo đảm tác chiến phòng thủ và triển khai đến Ban Chỉ huy quân sự cập xã thuộc quyên xây dựng kê hoạch phòng thủ trong thê trận khu vực phòng thủ của cấp trên. Định kỳ đâu và giữa nhiệm kỳ bổ sung, điều chỉnh cho phù hợp với tình hình."
+        ]
+       ],
+       "same": false
+      }
+     ]
+    },
+    {
+     "num": "va",
+     "heading": "Sửa đổi, bổ sung tên Điều và mật số điểm của Điều 6",
+     "status": "chỉ có chữ mới",
+     "rows": [
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "Điều 6. Thâm định, phê duyệt kế hoạch xây dựng thế trận quân sự trong khu vực phòng thủ cấp tỉnh, cấp xã"
+        ]
+       ],
+       "same": false
+      }
+     ]
+    },
+    {
+     "num": "va",
+     "heading": "Sửa đổi, bổ sung điểm b, điểm c khoản 1 như sau:",
+     "status": "chỉ có chữ mới",
+     "rows": [
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "b) Bộ Tham mưu các quân khu chủ trì, phối hợp với các cơ quan có liên quan thẩm định kế hoạch xây dựng thế trận quân sự khu vực phòng thủ cấp tỉnh thuộc địa bàn quân khu (trừ cấp tỉnh trọng điểm về quốc phòng) và cấp xã trọng điểm về quốc phòng;"
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "c) Phòng Tham mưu Bộ Chỉ huy quân sự cấp tỉnh chủ trì, phối hợp với các cơ quan liên quan thâm định kế hoạch xây dựng thế trận quân sự khu vực phòng thủ cấp xã thuộc quyền (trừ cấp xã trọng điểm về quốc phòng);"
+        ]
+       ],
+       "same": false
+      }
+     ]
+    },
+    {
+     "num": "va",
+     "heading": "Sửa đổi, bổ sung điểm a khoản 2 như sau:",
+     "status": "chỉ có chữ mới",
+     "rows": [
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "a) Hồ sơ thâm định gồm: Tờ trình đề nghị phê duyệt kế hoạch xây dựng thế trận quân sự trong khu.vực phòng thủ; văn bản thuyết minh kèm theo bản đổ, sơ đồ; báo cáo tóm tắt kế hoạch và các văn bản pháp lý có liên quan do Chủ tịch Ủy ban nhân dân cấp tỉnh, cấp xã ký chịu trách nhiệm;"
+        ]
+       ],
+       "same": false
+      }
+     ]
+    },
+    {
+     "num": "va",
+     "heading": "Sửa đổi, bổ sung điểm a khoản 4 như sau:",
+     "status": "chỉ có chữ mới",
+     "rows": [
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "a) Trong thời hạn không quá 15 ngày đối với cấp xã và 25 ngày đối với cấp tỉnh, kể từ ngày cơ quan chủ trì thâm định nhận đủ hồ sơ hợp lệ theo quy định tại điểm a khoản 2 Điều này;"
+        ]
+       ],
+       "same": false
+      }
+     ]
+    },
+    {
+     "num": "va",
+     "heading": "Sửa đổi, bổ sung điểm a khoản 5 như sau:",
+     "status": "chỉ có chữ mới",
+     "rows": [
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "a) Bộ trưởng Bộ Quốc phòng phê duyệt kế hoạch xây dựng thế trận quân sự khu vực phòng thủ cấp tỉnh trọng điểm; Tư lệnh quân khu phê duyệt kế hoạch xây dựng thế trận quân sự khu vực phòng thủ cấp tỉnh còn lại và cấp xã trọng điểm; Chỉ huy trưởng Bộ Chỉ huy quân sự cấp tỉnh, Tư lệnh Bộ Tư lệnh Thủ đô Hà Nội, Tư lệnh Bộ Tư lệnh Thành phố Hồ Chí Minh phê duyệt kế hoạch xây dựng thể trận quân sự khu vực phòng thủ cấp xã còn lại;"
+        ]
+       ],
+       "same": false
+      }
+     ]
+    },
+    {
+     "num": "va",
+     "heading": "Sửa đổi, bổ sung điểm c khoản 1 như sau:",
+     "status": "chỉ có chữ mới",
+     "rows": [
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "c) Chủ tịch Ủy ban nhân dân cấp tỉnh quyết định thành lập Ban Chỉ đạo, cơ quan Ban Chỉ đạo diễn tập và làm Trưởng ban, để chỉ đạo diễn tập khu vực phòng thủ cập xã thuộc địa bàn tỉnh;"
+        ]
+       ],
+       "same": false
+      }
+     ]
+    },
+    {
+     "num": "va",
+     "heading": "Sửa đổi, bổ sung khoản 2 như sau:",
+     "status": "chỉ có chữ mới",
+     "rows": [
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "2, Tư lệnh quân khu, Chủ tịch Ủy ban nhân dân cấp tỉnh, cấp xã, được giao nhiệm vụ diễn tập phòng thủ quân khu, diễn tập khu vực _phòng thủ cấp tỉnh, cấp xã quyết định thành lập Ban Tổ chức, cơ quan Ban Tổ chức diễn tập và làm Trưởng ban để triển khai diễn tập."
+        ]
+       ],
+       "same": false
+      }
+     ]
+    },
+    {
+     "num": "va",
+     "heading": "Sửa đổi, bổ sung điểm b khoản 3 như sau:",
+     "status": "chỉ có chữ mới",
+     "rows": [
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "b) Bộ Chỉ huy quân sự cấp tỉnh chủ trì, phối hợp với các ban, sở, ngành, đoàn thể địa phương cùng cấp tham mưu cho Trưởng Ban Chỉ đạo diễn tập khu vực phòng thủ thành lập Tổ công tác gồm cán bộ cấp phòng, ban, để hướng dẫn, kiếm tra, đôn độc cơ quan quân sự và các cơ quan, ban, ngành cấp xã thực hiện nhiệm vụ diễn tập theo chuyên ngành;"
+        ]
+       ],
+       "same": false
+      }
+     ]
+    },
+    {
+     "num": "9",
+     "heading": "Sửa đổi, bổ sung điểm a khoản 1 như sau:",
+     "status": "chỉ có chữ mới",
+     "rows": [
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "a) Đánh giá việc vận hành cơ chế lãnh đạo, chỉ đạo, chỉ huy; mối quan hệ phối hợp; kết quả xây dựng tiềm lực, thế trận; công: tác bảo đảm phòng thủ quân khu, xây dựng khu vực phòng thủ của ban, bộ, ngành, cơ quan, tổ chức ở Trung ương, Bộ Tư lệnh các quân khu, Ủy ban nhân dân cấp tỉnh, cấp xã; rút ra nguyên nhân, bài học kính nghiệm trong quá trình triên khai thực hiện nhiệm vụ phòng thủ; đề xuất chủ trương, giải pháp tiếp theo;"
+        ]
+       ],
+       "same": false
+      }
+     ]
+    },
+    {
+     "num": "9",
+     "heading": "Sửa đổi, bổ sung điểm a, điểm b khoản 2 như sau:",
+     "status": "chỉ có chữ mới",
+     "rows": [
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "a) Sơ kết, tống kết phòng thủ quân khu và khu vực phòng thủ được tổ chức từ cấp xã đến cấp Trung ương;"
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "b) Cấp tỉnh, cấp xã do Ủy ban nhân dân chủ trì tổ chức, cơ quan quân sự cùng cấp tham mưu triển khai thực hiện;"
+        ]
+       ],
+       "same": false
+      }
+     ]
+    },
+    {
+     "num": "10",
+     "heading": "Sửa đổi, bổ sung khoản 2 Điều 10",
+     "status": "chỉ có chữ mới",
+     "rows": [
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "2, Hướng dẫn các quân khu chỉ đạo cơ quan quân sự cấp tỉnh, cấp xã tham mưu giúp Ủy ban nhân dân cùng cấp thành lập Ban Chỉ đạo, Hội đồng cung cấp khu vực phòng thủ đảm bảo thống nhất trên phạm vi cả nước."
+        ]
+       ],
+       "same": false
+      }
+     ]
+    },
+    {
+     "num": "11",
+     "heading": "Sửa đổi, bổ sung khoản 1, khoản 2, khoản 3 Điều 11",
+     "status": "chỉ có chữ mới",
+     "rows": [
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "1, Tham mưu cho Quân ủy Trung ương ban hành các văn bản lãnh đạo, chỉ đạo, hướng dẫn thực hiện nhiệm vụ phòng thủ quân khu, khu vực phòng thủ cấp tỉnh, cấp xã; phối hợp, tham mưu chỉ đạo, hướng dẫn vận hành cơ chế: Cấp\nủy chỉ đạo, chính quyền quản lý, điều hành, các ban, ngành, Mặt trận Tổ quốc địa phương, nòng cốt là cơ quan quân sự, công an tham mưu và tổ chức thực hiện trong xây dựng, hoạt động khu vực phòng thủ cấp tỉnh, cấp xã."
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "2. Chủ trì, phối hợp đề xuất Bộ trưởng Bộ Quốc phòng tham mưu cho Trưởng Ban chỉ đạo Trung ương chỉ đạo, hướng dẫn xây dựng tiềm lực chính trị, tỉnh thần trong phòng thủ quân khu; xây đựng, hoạt động khu vực phòng thủ cấp tỉnh, cấp xã."
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "3. Chỉ đạo, hướng dẫn Cục Chính trị các Quân khu, Bộ Tư lệnh Bộ đội Biên phòng, Bộ Tư lệnh Thủ đô Hà Nội phối hợp tham mưu chỉ đạo, hướng dẫn công tác đảng, công tác chính trị trong phòng thủ quân khu; xây dựng, hoạt động khu vực phòng thủ cấp tỉnh, cấp xã."
+        ]
+       ],
+       "same": false
+      }
+     ]
+    },
+    {
+     "num": "12",
+     "heading": "Sửa đổi, bổ sung khoản 1, khoản 2, khoản 4 Điều 12",
+     "status": "chỉ có chữ mới",
+     "rows": [
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "1, Chủ trì, phối hợp với các cơ quan Bộ Quốc phòng hướng dẫn Cục Hậu cần - Kỹ thuật các quân khu, Bộ Tư lệnh Thủ đô Hà Nội, Phòng Hậu cần - Kỹ thuật Bộ Chỉ huy quân sự cấp tỉnh, Ban Chỉ huy quân sự cấp xã tham mưu thành lập và ban hành quy chế hoạt động của Hội đồng cung cấp khu vực phòng thủ - cấp tỉnh, cấp xã theo quy định tại Điều 4 Thông tư này. Chủ trì kiểm tra, đôn đốc việc thành lập và duy trì hoạt động của Hội đồng cung cấp khu vực phòng thủ cấp tỉnh, cấp xã."
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "2. Hướng dẫn nội dung xây dựng kế hoạch hậu cần, kỹ thuật trong diễn tập phòng thủ quân khu, diễn tập khu vực phòng thủ cấp tỉnh, cấp xã."
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "4. Phối hợp với các cơ quan Bộ Quốc phòng kiểm tra, đôn đốc Cục Hậu cần - Kỹ thuật quân khu, Bộ Tư lệnh Thủ đô Hà Nội, Phòng Hậu cần - Kỹ thuật Bộ Chỉ huy quân sự cấp tỉnh sơ kết, tổng kết việc thực hiện xây dựng và hoạt động hậu cần, kỹ thuật trong phòng thủ quân khu; khu vực phòng thủ cấp tỉnh, cấp Xã."
+        ]
+       ],
+       "same": false
+      }
+     ]
+    },
+    {
+     "num": "13",
+     "heading": "Sửa đổi, bổ sung khoản 2, khoản 5 Điều 13",
+     "status": "chỉ có chữ mới",
+     "rows": [
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "2. Chỉ đạo Bộ Tham mưu quân khu chủ trì, phối hợp với các cơ quan quân khu, tổ chức xây dựng kế hoạch và thực hiện nhiệm vụ phòng thủ quân khu; hướng dẫn cơ quan quân sự cấp tỉnh thuộc quyền xây dựng và thực hiện kế hoạch khu vực phòng thủ; chịu trách nhiệm trước Bộ Quốc phòng về hiệu quả\nthực hiện nhiệm vụ phòng thủ quân khu và khu vực phòng thủ cấp tỉnh, cấp xã trên địa bàn quân khu."
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "S, Phối hợp với Ủy ban nhân dân cấp tỉnh trên địa bàn và các ban, bộ, ngành Trung ương thống nhất vị trí sơ tán của các ban, bộ, ngành trên địa bản; hằng năm, chỉ đạo các cơ quan quân khu phối hợp với các cơ quan của các ban, bộ, ngành Trung ương hướng dẫn, đạo diễn diễn tập khu vực phòng thủ cấp tỉnh và phối hợp với các ban, sở, ngành cấp tỉnh hướng dẫn, đạo diễn diễn tập cấp xã thuộc quân khu."
+        ]
+       ],
+       "same": false
+      }
+     ]
+    },
+    {
+     "num": "14",
+     "heading": "Sửa đổi, bổ sung khoản 3 Điều 14",
+     "status": "chỉ có chữ mới",
+     "rows": [
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "43. Thâm định, phê duyệt kế hoạch phòng thủ cấp xã thuộc quyền và kế hoạch tác chiến phòng thủ của Ban Chỉ huy Bộ đội Biên phòng, đồn Biên phòng (nếu có) trong thế trận của khu vực phòng thủ; hướng dẫn Ban Chỉ huy quân sự cấp xã xây dựng kế hoạch và thực hiện nhiệm vụ khu vực phòng thủ."
+        ]
+       ],
+       "same": false
+      }
+     ]
+    },
+    {
+     "num": "15",
+     "heading": "Sửa đổi, bổ sung khoản 3 Điều 15",
+     "status": "chỉ có chữ mới",
+     "rows": [
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "3, Hướng dẫn, thâm định, phê duyệt kế hoạch phòng thủ cấp xã thuộc quyền trong thế trận khu vực phòng thủ Thành phố Hà Nội."
+        ]
+       ],
+       "same": false
+      }
+     ]
     }
    ],
    "instructions": [
+    {
+     "text": "Sửa đổi, bổ sung Điều 1",
+     "result": "chưa có văn bản cũ"
+    },
+    {
+     "text": "Sửa đổi, bổ sung điểm c khoản 1 như sau: -",
+     "result": "chưa có văn bản cũ"
+    },
+    {
+     "text": "Sửa đổi, bổ sung khoản 2 như sau:",
+     "result": "chưa có văn bản cũ"
+    },
+    {
+     "text": "Sửa đổi, bổ sung điểm a, điểm d khoản 3 như sau:",
+     "result": "chưa có văn bản cũ"
+    },
     {
      "text": "Sửa đổi, bổ sung điểm a như sau:",
      "result": "chưa có văn bản cũ"
@@ -231,103 +939,195 @@
     {
      "text": "Sửa đổi, bổ sung điểm d như sau:",
      "result": "chưa có văn bản cũ"
+    },
+    {
+     "text": "Sửa đổi, bổ sung điểm b và điểm e khoản 4 như sau:",
+     "result": "chưa có văn bản cũ"
+    },
+    {
+     "text": "Sửa đổi, bổ sung điểm a khoản 1 như sau:",
+     "result": "chưa có văn bản cũ"
+    },
+    {
+     "text": "Sửa đổi, bổ sung khoản 2 như sau:",
+     "result": "chưa có văn bản cũ"
+    },
+    {
+     "text": "Sửa đổi, bổ sung khoản 2 Điều 5",
+     "result": "chưa có văn bản cũ"
+    },
+    {
+     "text": "Sửa đổi, bổ sung tên Điều và mật số điểm của Điều 6",
+     "result": "chưa có văn bản cũ"
+    },
+    {
+     "text": "Sửa đổi, bổ sung điểm b, điểm c khoản 1 như sau:",
+     "result": "chưa có văn bản cũ"
+    },
+    {
+     "text": "Sửa đổi, bổ sung điểm a khoản 2 như sau:",
+     "result": "chưa có văn bản cũ"
+    },
+    {
+     "text": "Sửa đổi, bổ sung điểm a khoản 4 như sau:",
+     "result": "chưa có văn bản cũ"
+    },
+    {
+     "text": "Sửa đổi, bổ sung điểm a khoản 5 như sau:",
+     "result": "chưa có văn bản cũ"
+    },
+    {
+     "text": "Sửa đổi, bổ sung điểm c khoản 1 như sau:",
+     "result": "chưa có văn bản cũ"
+    },
+    {
+     "text": "Sửa đổi, bổ sung khoản 2 như sau:",
+     "result": "chưa có văn bản cũ"
+    },
+    {
+     "text": "Sửa đổi, bổ sung điểm b khoản 3 như sau:",
+     "result": "chưa có văn bản cũ"
+    },
+    {
+     "text": "Sửa đổi, bổ sung điểm a khoản 1 như sau:",
+     "result": "chưa có văn bản cũ"
+    },
+    {
+     "text": "Sửa đổi, bổ sung điểm a, điểm b khoản 2 như sau:",
+     "result": "chưa có văn bản cũ"
+    },
+    {
+     "text": "Sửa đổi, bổ sung khoản 2 Điều 10",
+     "result": "chưa có văn bản cũ"
+    },
+    {
+     "text": "Sửa đổi, bổ sung khoản 1, khoản 2, khoản 3 Điều 11",
+     "result": "chưa có văn bản cũ"
+    },
+    {
+     "text": "Sửa đổi, bổ sung khoản 1, khoản 2, khoản 4 Điều 12",
+     "result": "chưa có văn bản cũ"
+    },
+    {
+     "text": "Sửa đổi, bổ sung khoản 2, khoản 5 Điều 13",
+     "result": "chưa có văn bản cũ"
+    },
+    {
+     "text": "Sửa đổi, bổ sung khoản 3 Điều 14",
+     "result": "chưa có văn bản cũ"
+    },
+    {
+     "text": "Sửa đổi, bổ sung khoản 3 Điều 15",
+     "result": "chưa có văn bản cũ"
     }
    ]
   },
   {
-   "heading": "Điều 16. Sửa đổi, bổ sung tên Điều và một số điểm, khoản của Điều 4",
-   "target": null,
-   "articles": [],
-   "instructions": []
-  },
-  {
-   "heading": "Điều 17. Sửa đổi, bổ sung khoản 2 Điều 5",
-   "target": null,
-   "articles": [],
-   "instructions": []
-  },
-  {
-   "heading": "Điều 18. Sửa đổi, bổ sung tên Điều và mật số điểm của Điều 6",
-   "target": null,
-   "articles": [],
-   "instructions": []
-  },
-  {
-   "heading": "Điều 19. Sửa đổi, bổ sung tên Điều và một số điểm, khoản của Điều 8",
-   "target": null,
-   "articles": [],
-   "instructions": []
-  },
-  {
-   "heading": "Điều 20. Sửa đổi, bổ sung một số điểm thuộc khoản 1, khoản 2 Điều 9",
-   "target": null,
-   "articles": [],
-   "instructions": []
-  },
-  {
-   "heading": "Điều 21. Sửa đổi, bổ sung khoản 2 Điều 10",
-   "target": null,
-   "articles": [],
-   "instructions": []
-  },
-  {
-   "heading": "Điều 22. Sửa đổi, bổ sung khoản 1, khoản 2, khoản 3 Điều 11",
-   "target": null,
-   "articles": [],
-   "instructions": []
-  },
-  {
-   "heading": "Điều 23. Sửa đổi, bổ sung khoản 1, khoản 2, khoản 4 Điều 12",
-   "target": null,
-   "articles": [],
-   "instructions": []
-  },
-  {
-   "heading": "Điều 24. Sửa đổi, bổ sung khoản 2, khoản 5 Điều 13",
-   "target": null,
-   "articles": [],
-   "instructions": []
-  },
-  {
-   "heading": "Điều 25. Sửa đổi, bổ sung khoản 3 Điều 14",
-   "target": null,
-   "articles": [],
-   "instructions": []
-  },
-  {
-   "heading": "Điều 26. Sửa đổi, bổ sung khoản 3 Điều 15",
+   "heading": "Chương VII ¬ SỬA ĐỔI, BỔ SUNG MỘT SÓ ĐIÈU CỦA THÔNG TƯ SÓ 143/2023/TT-BQP NGÀY 27 THÁNG 12 NĂM 2023 CỦA BỘ TRƯỞNG BỘ QUỐC PHÒNG QUY ĐỊNH XỬ LÝ KỶ LUẬT TRONG QUẦN ĐỘI NHÂN DÂN VIỆT NAM",
    "target": {
     "number": "143/2023/TT-BQP",
     "title": null,
     "pdf": null,
     "url": null
    },
-   "articles": [],
-   "instructions": []
-  },
-  {
-   "heading": "Điều 27. Sửa đổi, bổ sung điểm b khoản 1 Điều 6",
-   "target": null,
-   "articles": [],
-   "instructions": []
-  },
-  {
-   "heading": "Điều 28. Sửa đổi, bổ sung điểm e khoản 9 Điều 12",
-   "target": null,
-   "articles": [],
-   "instructions": []
-  },
-  {
-   "heading": "Điều 29. Sửa đổi, bổ sung khoản 2, khoản 3 Điều 52",
-   "target": null,
-   "articles": [],
-   "instructions": []
-  },
-  {
-   "heading": "Điều 30. Sửa đổi, bổ sung điểm a khoản 2 Điều 54",
-   "target": null,
-   "articles": [],
-   "instructions": []
+   "articles": [
+    {
+     "num": "6",
+     "heading": "Sửa đổi, bổ sung điểm b khoản 1 Điều 6",
+     "status": "chỉ có chữ mới",
+     "rows": [
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "b) Trong thời gian điều trị có xác nhận của cơ sở quân y cấp trung đoàn trở lên hoặc bệnh viện, trung tâm y tế từ tuyến xã trở lên;"
+        ]
+       ],
+       "same": false
+      }
+     ]
+    },
+    {
+     "num": "12",
+     "heading": "Sửa đổi, bổ sung điểm e khoản 9 Điều 12",
+     "status": "chỉ có chữ mới",
+     "rows": [
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "c) Giáng chức, cách chức đến trung đoàn trưởng, lữ đoàn trưởng; chỉnh ủy trung đoàn, lữ đoàn và tương đương;"
+        ]
+       ],
+       "same": false
+      }
+     ]
+    },
+    {
+     "num": "52",
+     "heading": "Sửa đổi, bổ sung khoản 2, khoản 3 Điều 52",
+     "status": "chỉ có chữ mới",
+     "rows": [
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "2. Trường hợp bị kỷ luật tước danh hiệu quân nhân, buộc thôi việc thì sau khi công bố quyết định kỷ luật, chỉ huy đơn vị quản lý quân nhân, công chức, công nhân và viên chức quốc phòng từ cấp trung đoàn và tương đương trở lên phải cử cán bộ đưa người bị kỷ luật cùng toàn bộ hỗ sơ có liên quan bàn giao cho.Ủy ban nhân dân cấp xã nơi cư trú (trừ trường hợp đào ngũ không trở lại đơn vị hoặc bị tòa án tuyên án phạt tù)."
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "3. Trường hợp quân nhân đào ngũ bị xử lý ký luật vắng mặt, đơn vị gửi văn bản đến Bộ Chỉ huy quân sự cấp tỉnh và Ủy ban nhân cấp xã nơi quân nhân cư trú và gia đình quân nhân thông báo hình thức xử lý và yêu cầu quân nhân vi phạm trở lại đơn vị. Nếu sau 30 ngày, kể từ ngày thông báo mà quân nhân vi phạm không trở lại đơn vị công tác hoặc chưa đến 30 ngày, quân nhân trở về đơn vị nhưng sau đó tiếp tục bỏ đơn vị từ 2 (hai) lần trở lên mà không được cấp có thẩm quyền cho phép thì bị coi là đã bị xử lý kỷ luật về hành vi này mà còn vi phạm."
+        ]
+       ],
+       "same": false
+      }
+     ]
+    },
+    {
+     "num": "54",
+     "heading": "Sửa đổi, bổ sung điểm a khoản 2 Điều 54",
+     "status": "chỉ có chữ mới",
+     "rows": [
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "a) Lưu học sinh quân sự, lưu học sinh cơ yêu về nước chậm 15 ngày đến dưới 30 ngày so với thời gian quy định thì đơn vị quản lý học viên xem xét kỷ luật, dừng cấp các chế độ, gửi thông báo (lần 1) về cho gia đình, Bộ Chỉ huy quân sự cấp tỉnh, Ủy ban nhân dân cấp xã nơi cư trú (gọi tắt là địa phương) cơ quan tùy viên quốc phòng Việt Nam tại nước sở tại yêu cầu lưu học sinh về nước theo quy định;"
+        ]
+       ],
+       "same": false
+      }
+     ]
+    }
+   ],
+   "instructions": [
+    {
+     "text": "Sửa đổi, bổ sung điểm b khoản 1 Điều 6",
+     "result": "chưa có văn bản cũ"
+    },
+    {
+     "text": "Sửa đổi, bổ sung điểm e khoản 9 Điều 12",
+     "result": "chưa có văn bản cũ"
+    },
+    {
+     "text": "Sửa đổi, bổ sung khoản 2, khoản 3 Điều 52",
+     "result": "chưa có văn bản cũ"
+    },
+    {
+     "text": "Sửa đổi, bổ sung điểm a khoản 2 Điều 54",
+     "result": "chưa có văn bản cũ"
+    }
+   ]
   }
  ]
 }

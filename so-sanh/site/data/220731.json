@@ -545,6 +545,283 @@
      ]
     },
     {
+     "num": "36",
+     "heading": "Điều 36. Tổ chức việc thực hành công tác xã hội",
+     "status": "sửa",
+     "rows": [
+      {
+       "old": [
+        [
+         "=",
+         "Điều 36. Tổ chức việc thực hành công tác xã hội"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "Điều 36. Tổ chức việc thực hành công tác xã hội"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "1. Tiếp nhận người thực hành:"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "1. Tiếp nhận người thực hành:"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "a) Người thực hành phải nộp giấy đề nghị thực hành theo Mẫu số 03 tại Phụ lục ban hành kèm theo Nghị định này "
+        ],
+        [
+         "-",
+         "và nộp bản sao, xuất trình bản chính văn bằng, chứng chỉ, chứng nhận (nếu có) chuyên môn liên quan với"
+        ],
+        [
+         "=",
+         " đơn vị, cơ sở có cung cấp dịch vụ công tác xã hội nơi đăng ký thực hành"
+        ],
+        [
+         "-",
+         "."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "a) Người thực hành phải nộp giấy đề nghị thực hành theo Mẫu số 03 tại Phụ lục "
+        ],
+        [
+         "+",
+         "I "
+        ],
+        [
+         "=",
+         "ban hành kèm theo Nghị định này "
+        ],
+        [
+         "+",
+         "cho"
+        ],
+        [
+         "=",
+         " đơn vị, cơ sở có cung cấp dịch vụ công tác xã hội nơi đăng ký thực hành"
+        ],
+        [
+         "+",
+         ";"
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "=",
+         "b) Người đứng đầu của đơn vị, cơ sở có cung cấp dịch vụ công tác xã hội có trách nhiệm tiếp nhận người thực hành trong "
+        ],
+        [
+         "-",
+         "03"
+        ],
+        [
+         "=",
+         " ngày làm việc, kể từ ngày nhận hồ sơ. Trường hợp không tiếp nhận người thực hành công tác xã hội thì trong thời "
+        ],
+        [
+         "-",
+         "gian"
+        ],
+        [
+         "=",
+         " 01 ngày làm việc người đứng đầu của đơn vị, cơ sở có cung cấp"
+        ],
+        [
+         "-",
+         " -"
+        ],
+        [
+         "=",
+         " dịch vụ công tác xã hội phải trả lời bằng văn bản và nêu rõ lý do."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "b) Người đứng đầu của đơn vị, cơ sở có cung cấp dịch vụ công tác xã hội có trách nhiệm tiếp nhận người thực hành trong "
+        ],
+        [
+         "+",
+         "02"
+        ],
+        [
+         "=",
+         " ngày làm việc, kể từ ngày nhận hồ sơ. Trường hợp không tiếp nhận người thực hành công tác xã hội thì trong thời "
+        ],
+        [
+         "+",
+         "hạn"
+        ],
+        [
+         "=",
+         " 01 ngày làm việc"
+        ],
+        [
+         "+",
+         ","
+        ],
+        [
+         "=",
+         " người đứng đầu của đơn vị, cơ sở có cung cấp dịch vụ công tác xã hội phải trả lời bằng văn bản và nêu rõ lý do."
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "=",
+         "2. Phân công người hướng dẫn thực hành:\nNgười đứng đầu đơn vị, cơ sở ra quyết định phân công người hướng dẫn thực hành theo Mẫu số 04 tại Phụ lục ban hành kèm theo Nghị định này. Một người hướng dẫn thực hành chỉ được hướng dẫn tối đa 5 người thực hành trong cùng một thời điểm."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "2. Phân công người hướng dẫn thực hành:\nNgười đứng đầu đơn vị, cơ sở ra quyết định phân công người hướng dẫn thực hành theo Mẫu số 04 tại Phụ lục ban hành kèm theo Nghị định này. Một người hướng dẫn thực hành chỉ được hướng dẫn tối đa 5 người thực hành trong cùng một thời điểm."
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "3. Người hướng dẫn thực hành phải đáp ứng các điều kiện sau đây:"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "3. Người hướng dẫn thực hành phải đáp ứng các điều kiện sau đây:"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "a) Có phạm vỉ hoạt động chuyên môn phù hợp với nội dung, lĩnh vực thực hành công tác xã hội; có thời gian làm việc tại đơn vị, cơ sở cung cấp dịch vụ công tác xã hội từ 3 năm trở lên."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "a) Có phạm vỉ hoạt động chuyên môn phù hợp với nội dung, lĩnh vực thực hành công tác xã hội; có thời gian làm việc tại đơn vị, cơ sở cung cấp dịch vụ công tác xã hội từ 3 năm trở lên."
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "b) Có trình độ đào tạo tương đương hoặc cao hơn người thực hành."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "b) Có trình độ đào tạo tương đương hoặc cao hơn người thực hành."
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "4. Trách nhiệm của người hướng dẫn thực hành:"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "4. Trách nhiệm của người hướng dẫn thực hành:"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "a) Hướng dẫn thực hành công tác xã hội cho người thực hành."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "a) Hướng dẫn thực hành công tác xã hội cho người thực hành."
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "b) Trong thời gian 02 ngày làm việc, kể từ ngày kết thúc thời gian thực hành phải có nhận xét bằng văn bản về quá trình thực hành, năng lực, trình độ chuyên môn, kỹ năng thực hành, tiêu chuân đạo đức nghề công tác xã hội và đề nghị người đứng đầu đơn vị, cơ sở có cung cấp dịch vụ công tác xã hội cấp giấy xác nhận quá trình thực hành."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "b) Trong thời gian 02 ngày làm việc, kể từ ngày kết thúc thời gian thực hành phải có nhận xét bằng văn bản về quá trình thực hành, năng lực, trình độ chuyên môn, kỹ năng thực hành, tiêu chuân đạo đức nghề công tác xã hội và đề nghị người đứng đầu đơn vị, cơ sở có cung cấp dịch vụ công tác xã hội cấp giấy xác nhận quá trình thực hành."
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "c) Chịu trách nhiệm trong trường hợp người thực hành gây sai sót chuyên môn trong quá trình thực hành, gây ảnh hưởng đến sức khỏe, quyền lợi của đối tượng đo lỗi của người hướng dẫn thực hành."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "c) Chịu trách nhiệm trong trường hợp người thực hành gây sai sót chuyên môn trong quá trình thực hành, gây ảnh hưởng đến sức khỏe, quyền lợi của đối tượng đo lỗi của người hướng dẫn thực hành."
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "-",
+         "5. Cấp giấy xác nhận quá trình thực hành: Trong thời gian 05 ngày làm việc kể từ ngày nhận được văn bản nhận xét của người hướng dẫn thực hành, người đứng đầu đơn vị, cơ sở có cung cấp dịch vụ ì công tác xã hội cấp Giấy xác nhận quá trình thực hành công tác xã hội theo Mẫu số 05 tại Phụ lục ban hành kèm theo Nghị định này."
+        ]
+       ],
+       "new": null,
+       "same": false
+      }
+     ]
+    },
+    {
      "num": "37",
      "heading": "Điều 37. Đào tạo, bồi dưỡng người hành nghề công tác xã hội và người làm công tác xã hội",
      "status": "sửa",
@@ -1964,6 +2241,73 @@
        "same": false
       }
      ]
+    },
+    {
+     "num": "47",
+     "heading": "Điều 47. Hiệu lực thi hành",
+     "status": "sửa",
+     "rows": [
+      {
+       "old": [
+        [
+         "=",
+         "Điều 47. Hiệu lực thi hành"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "Điều 47. Hiệu lực thi hành"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "1. Nghị định này có hiệu lực thi hành từ ngày 15 tháng 10 năm 2024."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "1. Nghị định này có hiệu lực thi hành từ ngày 15 tháng 10 năm 2024."
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "-",
+         "2. Kể từ ngày 01 tháng 01 năm 2027, người hành nghề công tác xã hội\nphải có giấy chứng nhận đăng ký hành nghề công tác xã hội theo quy định tại Nghị định này."
+        ]
+       ],
+       "new": null,
+       "same": false
+      },
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "T2 Kể từ ngày 01 tháng 01 năm 2028, người hành nghề công tác xã hội phải có giấy chứng nhận đăng ký hành nghề công tác xã hội theo quy định tại Nghị định này."
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "Bộ Y tế” tại khoản 2 Điều 30, khoản 7 Điều 34 và khoản 5 Điều 46."
+        ]
+       ],
+       "same": false
+      }
+     ]
     }
    ],
    "instructions": [
@@ -1981,15 +2325,7 @@
     },
     {
      "text": "Sửa đổi, bổ sung điểm a, điểm b khoản 1 và khoản 5 Điều 36 như sau:",
-     "result": "không đọc được nội dung mới"
-    },
-    {
-     "text": "Sửa đổi, bổ sung điểm a và điểm b khoản 1 như sau:",
-     "result": "không rõ điều nào"
-    },
-    {
-     "text": "Sửa đổi, bổ sung khoản 5 như sau:",
-     "result": "không rõ điều nào"
+     "result": "ok"
     },
     {
      "text": "Sửa đổi, bổ sung Điều 37 như sau:",
@@ -2020,20 +2356,8 @@
      "result": "ok"
     },
     {
-     "text": "Bộ Tư pháp chủ trì, hướng dẫn về công tác xã hội trong lĩnh vực tư pháp, nuôi con nuôi và các nhiệm vụ khác theo chức năng, nhiệm vụ quản lý nhà nước của bộ; phối hợp với Bộ Y tế hoàn thiện cơ chế, chính sách phát triển công tác xã hội.",
-     "result": "không rõ điều nào"
-    },
-    {
      "text": "Sửa đổi, bổ sung khoản 2 Điều 47 như sau:",
-     "result": "không đọc được nội dung mới"
-    },
-    {
-     "text": "Thay cụm từ “Bộ Lao động - Thương binh và Xã hội” bằng cụm từ",
-     "result": "không rõ điều nào"
-    },
-    {
-     "text": "Thay thế Mẫu số 03, Mẫu số 06, Mẫu số 07 và Mẫu số 08 quy định tại Phụ lục ban hành kèm theo Nghị định số 110/2024/NĐ-CP bằng các mẫu tương ứng quy định tại Phụ lục I ban hành kèm theo Nghị định này.",
-     "result": "không rõ điều nào"
+     "result": "ok"
     }
    ]
   },
@@ -2094,7 +2418,7 @@
        "old": [
         [
          "-",
-         "__. Chủ tịch"
+         ". Chủ tịch"
         ],
         [
          "=",
@@ -2195,13 +2519,13 @@
        "old": [
         [
          "=",
-         "__ 1, Đơn đề nghị cấp Giấy phép thành lập cơ sở hỗ trợ nạn nhân theo Mẫu sô 08 quy định tại Phụ lục ban hành kèm theo Nghị định này."
+         "1, Đơn đề nghị cấp Giấy phép thành lập cơ sở hỗ trợ nạn nhân theo Mẫu sô 08 quy định tại Phụ lục ban hành kèm theo Nghị định này."
         ]
        ],
        "new": [
         [
          "=",
-         "__ 1, Đơn đề nghị cấp Giấy phép thành lập cơ sở hỗ trợ nạn nhân theo Mẫu sô 08 quy định tại Phụ lục ban hành kèm theo Nghị định này."
+         "1, Đơn đề nghị cấp Giấy phép thành lập cơ sở hỗ trợ nạn nhân theo Mẫu sô 08 quy định tại Phụ lục ban hành kèm theo Nghị định này."
         ]
        ],
        "same": true
@@ -3147,6 +3471,724 @@
        "same": false
       }
      ]
+    },
+    {
+     "num": "40",
+     "heading": "Điều 40. Hồ sơ, trình tự thực hiện cấp Giấy phép hoạt động hỗ trợ nạn nhần",
+     "status": "sửa",
+     "rows": [
+      {
+       "old": [
+        [
+         "=",
+         "Điều 40. Hồ sơ, trình tự thực hiện cấp Giấy phép hoạt động hỗ trợ nạn nhần"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "Điều 40. Hồ sơ, trình tự thực hiện cấp Giấy phép hoạt động hỗ trợ nạn nhần"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "1. Hồ sơ đề nghị cấp Giấy phép hoạt động gồm:"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "1. Hồ sơ đề nghị cấp Giấy phép hoạt động gồm:"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "a) Đơn đề nghị cấp Giấy phép hoạt động theo Mẫu số 19 quy định tại Phụ lục ban hành kèm theo Nghị định này;"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "a) Đơn đề nghị cấp Giấy phép hoạt động theo Mẫu số 19 quy định tại Phụ lục ban hành kèm theo Nghị định này;"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "b) Giấy phép thành lập"
+        ],
+        [
+         "-",
+         "/"
+        ],
+        [
+         "=",
+         "Giấy phép hoạt động đã được cơ quan, tổ chức có thẩm quyền cấp theo quy định của pháp luật;"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "b)"
+        ],
+        [
+         "+",
+         " Thông tin về"
+        ],
+        [
+         "=",
+         " Giấy phép thành lập"
+        ],
+        [
+         "+",
+         ", "
+        ],
+        [
+         "=",
+         "Giấy phép hoạt động đã được cơ quan, tổ chức có thẩm quyền cấp theo quy định của pháp luật"
+        ],
+        [
+         "+",
+         " hoặc Thông báo về việc hoạt động của cơ sở"
+        ],
+        [
+         "=",
+         ";"
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "=",
+         "c) "
+        ],
+        [
+         "-",
+         "Các"
+        ],
+        [
+         "=",
+         " văn bằng, chứng chỉ"
+        ],
+        [
+         "-",
+         " về"
+        ],
+        [
+         "=",
+         " chuyên môn của nhân sự thực hiện dịch vụ mà cơ sở đăng ký hoạt động"
+        ],
+        [
+         "-",
+         ";\nCác giấy tờ quy định tại khoản 1 Điều này là bản chính, bản sao có chứng thực hoặc bản sao điện tử"
+        ],
+        [
+         "=",
+         "."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "c) "
+        ],
+        [
+         "+",
+         "Thông tin về"
+        ],
+        [
+         "=",
+         " văn bằng, chứng chỉ chuyên môn của nhân sự thực hiện dịch vụ mà cơ sở đăng ký hoạt động."
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "=",
+         "2. Trình tự thực hiện:"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "2. Trình tự thực hiện:"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "a) Tổ chức, cá nhân đề nghị cấp phép hoạt động hỗ trợ nạn nhân gửi 01 bộ hồ sơ quy định tại khoản 1 Điều này tới Sở [?] tê nơi cơ sở đặt trụ sở;"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "a) Tổ chức, cá nhân đề nghị cấp phép hoạt động hỗ trợ nạn nhân gửi 01 bộ hồ sơ quy định tại khoản 1 Điều này tới Sở [?] tê nơi cơ sở đặt trụ sở;"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "b) Trong thời hạn 05 ngày làm việc, kể từ ngày tiếp nhận đủ hồ sơ hợp lệ, Sở [?] tế có trách nhiệm xem xét thâm định hỗ sơ, các điều kiện hoạt động và trinh Chủ tịch Ủy ban nhân dân cấp tỉnh xem xét, quyết định;\n©) Trong thời hạn 03 ngày làm việc kể từ ngày nhận được hồ sơ đề nghị của Sở [?] tê, Chủ tịch Ủy ban nhân dân cấp tỉnh xem xét, quyết định cập Giây\nphép hoạt động hỗ trợ nạn nhân theo Mẫu số 20 quy định tại Phụ lục ban hành kèm theo Nghị định này. Trường hợp không cấp Giây phép hoạt động, Chủ tịch Ủy ban nhân dân cấp tỉnh trả lời bằng văn bản và nêu rõ lý do."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "b) Trong thời hạn 05 ngày làm việc, kể từ ngày tiếp nhận đủ hồ sơ hợp lệ, Sở [?] tế có trách nhiệm xem xét thâm định hỗ sơ, các điều kiện hoạt động và trinh Chủ tịch Ủy ban nhân dân cấp tỉnh xem xét, quyết định;\n©) Trong thời hạn 03 ngày làm việc kể từ ngày nhận được hồ sơ đề nghị của Sở [?] tê, Chủ tịch Ủy ban nhân dân cấp tỉnh xem xét, quyết định cập Giây\nphép hoạt động hỗ trợ nạn nhân theo Mẫu số 20 quy định tại Phụ lục ban hành kèm theo Nghị định này. Trường hợp không cấp Giây phép hoạt động, Chủ tịch Ủy ban nhân dân cấp tỉnh trả lời bằng văn bản và nêu rõ lý do."
+        ]
+       ],
+       "same": true
+      }
+     ]
+    },
+    {
+     "num": "41",
+     "heading": "Điều 41. Cấp lại, sửa đổi, bổ sung Giấy phép hoạt động hỗ trợ nạn nhân",
+     "status": "sửa",
+     "rows": [
+      {
+       "old": [
+        [
+         "=",
+         "Điều 41. Cấp lại, sửa đổi, bổ sung Giấy phép hoạt động hỗ trợ nạn nhân"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "Điều 41. Cấp lại, sửa đổi, bổ sung Giấy phép hoạt động hỗ trợ nạn nhân"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "1. Điều kiện cấp lại, sửa đổi, bổ sung Giấy phép hoạt động"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "1. Điều kiện cấp lại, sửa đổi, bổ sung Giấy phép hoạt động"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "a) Đối với trường hợp cấp lại:\nGiấy phép hoạt động bị mất, bị hư hỏng hoặc bị tiêu hủy do hỏa hoạn, thiên tai;"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "a) Đối với trường hợp cấp lại:\nGiấy phép hoạt động bị mất, bị hư hỏng hoặc bị tiêu hủy do hỏa hoạn, thiên tai;"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "b) Đối với trường hợp sửa đổi, bổ sung:\nThay đổi người đại diện/người đứng đầu/giám đốc cơ sở;\nThay đối địa điểm đặt trụ sở;\nThay đổi tên gọi, phạm vi cung cấp dịch vụ hỗ trợ."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "b) Đối với trường hợp sửa đổi, bổ sung:\nThay đổi người đại diện/người đứng đầu/giám đốc cơ sở;\nThay đối địa điểm đặt trụ sở;\nThay đổi tên gọi, phạm vi cung cấp dịch vụ hỗ trợ."
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "2. Hồ sơ đề nghị cấp lại, sửa đổi, bổ sung Giấy phép hoạt động gồm:"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "2. Hồ sơ đề nghị cấp lại, sửa đổi, bổ sung Giấy phép hoạt động gồm:"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "a) Đơn đề nghị cấp lại, sửa đổi, bổ sung Giấy phép hoạt động theo Mẫu số 19 quy định tại Phụ lục ban hành kèm theo Nghị định này;"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "a) Đơn đề nghị cấp lại, sửa đổi, bổ sung Giấy phép hoạt động theo Mẫu số 19 quy định tại Phụ lục ban hành kèm theo Nghị định này;"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "b) "
+        ],
+        [
+         "-",
+         "Các"
+        ],
+        [
+         "=",
+         " văn bằng chứng chỉ chứng minh trình độ chuyên môn của người "
+        ],
+        [
+         "-",
+         ". "
+        ],
+        [
+         "=",
+         "đại diện"
+        ],
+        [
+         "-",
+         "/"
+        ],
+        [
+         "=",
+         "người đứng đầu"
+        ],
+        [
+         "-",
+         "/"
+        ],
+        [
+         "=",
+         "giám đốc cơ sở đối với trường hợp đề nghị sửa đổi, bổ sung Giấy phép hoạt động do thay đổi người đại diện"
+        ],
+        [
+         "-",
+         "/"
+        ],
+        [
+         "=",
+         "người đứng đầu"
+        ],
+        [
+         "-",
+         "/"
+        ],
+        [
+         "=",
+         "giám đốc cơ sở;"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "b) "
+        ],
+        [
+         "+",
+         "Thông tin về"
+        ],
+        [
+         "=",
+         " văn bằng"
+        ],
+        [
+         "+",
+         ","
+        ],
+        [
+         "=",
+         " chứng chỉ chứng minh trình độ chuyên môn của người đại diện"
+        ],
+        [
+         "+",
+         ", "
+        ],
+        [
+         "=",
+         "người đứng đầu"
+        ],
+        [
+         "+",
+         " hoặc "
+        ],
+        [
+         "=",
+         "giám đốc cơ sở đối với trường hợp đề nghị sửa đổi, bổ sung Giấy phép hoạt động do thay đổi người đại diện"
+        ],
+        [
+         "+",
+         ", "
+        ],
+        [
+         "=",
+         "người đứng đầu"
+        ],
+        [
+         "+",
+         ", "
+        ],
+        [
+         "=",
+         "giám đốc cơ sở;"
+        ],
+        [
+         "+",
+         "\n.e) Thông tin về giấy tờ hợp pháp chứng minh quyền sử dụng đất, quyền sở hữu tài sản gắn liền với đất phục vụ hoạt động hỗ trợ nạn nhân đối với trường hợp thay đổi địa điểm đặt trụ sở;"
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "d) Thông tin về văn bằng, chứng chỉ chứng minh trình độ chuyên môn của nhân sự dự kiến làm việc tại cơ sở đối với trường hợp thay đổi phạm vi cung cấp dịch vụ hỗ trợ."
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "Ủy ban nhân dân cấp tỉnh” tại các điểm, khoản, điều sau đây:"
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "a) Điểm c khoản 1 và khoản 2 Điều 33;"
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "b) Điểm c và điểm d khoản 3 Điều 34;"
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "=",
+         "c) "
+        ],
+        [
+         "-",
+         "Giấy"
+        ],
+        [
+         "=",
+         " "
+        ],
+        [
+         "-",
+         "tờ hợp pháp về quyền sử dụng đất"
+        ],
+        [
+         "=",
+         ","
+        ],
+        [
+         "-",
+         " quyền sở hữu nhà ở hoặc tài sản gắn liền với đất phục vụ cho hoạt động hỗ trợ nạn nhân đối với trường hợp thay đổi địa điểm đặt trụ sở;\n® Các văn bằng chứng chỉ chứng minh trình độ chuyên môn của nhân sự làm việc dự kiến tại cơ sở đối với trường hợp thay đổi phạm vi cung cấp dịch vụ hỗ trợ.\nCác giấy tờ quy định tại"
+        ],
+        [
+         "=",
+         " khoản "
+        ],
+        [
+         "-",
+         "này là bản chính"
+        ],
+        [
+         "=",
+         ", "
+        ],
+        [
+         "-",
+         "bản"
+        ],
+        [
+         "=",
+         " "
+        ],
+        [
+         "-",
+         "sao"
+        ],
+        [
+         "=",
+         " "
+        ],
+        [
+         "-",
+         "có"
+        ],
+        [
+         "=",
+         " "
+        ],
+        [
+         "-",
+         "chứng"
+        ],
+        [
+         "=",
+         " "
+        ],
+        [
+         "-",
+         "thực"
+        ],
+        [
+         "=",
+         " "
+        ],
+        [
+         "-",
+         "hoặc"
+        ],
+        [
+         "=",
+         " "
+        ],
+        [
+         "-",
+         "bản sao điện tử."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "c) "
+        ],
+        [
+         "+",
+         "Khoản"
+        ],
+        [
+         "=",
+         " "
+        ],
+        [
+         "+",
+         "1"
+        ],
+        [
+         "=",
+         ", khoản "
+        ],
+        [
+         "+",
+         "2"
+        ],
+        [
+         "=",
+         ", "
+        ],
+        [
+         "+",
+         "khoản"
+        ],
+        [
+         "=",
+         " "
+        ],
+        [
+         "+",
+         "3"
+        ],
+        [
+         "=",
+         " "
+        ],
+        [
+         "+",
+         "và"
+        ],
+        [
+         "=",
+         " "
+        ],
+        [
+         "+",
+         "khoản"
+        ],
+        [
+         "=",
+         " "
+        ],
+        [
+         "+",
+         "4"
+        ],
+        [
+         "=",
+         " "
+        ],
+        [
+         "+",
+         "Điều"
+        ],
+        [
+         "=",
+         " "
+        ],
+        [
+         "+",
+         "35;"
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "d) Điểm b, điểm c và điểm đ khoản 3 Điều 36;"
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "đ) Điểm b và điểm c khoản 2 Điều 40;"
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "e) Điểm c và điểm d khoản 3 Điều 41;\nø) Khoản 1, khoản 2, khoản 3 và khoản 4 Điều 42."
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "10. Thay: thế Mẫu số 01, Mẫu số 02, Mẫu số 03, Mẫu số 05, Mẫu số 0ó, Mẫu số 07, Mẫu số 08, Mẫu số 10, Mẫu số, 11,Mẫu số, 12, Mẫu số 14, Mẫu số 15, Mẫu số 16, Mẫu số 17, Mẫu số 18, Mẫu số 19, Mẫu số 20, Mẫu số 21 và Mẫu số 22 quy định tại Phụ lục ban hành kèm theo Nghị định số 162/2025/NĐ-CP bằng các mẫu tương ứng quy định tại Phụ lục II ban hành kèm theo Nghị định này."
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "=",
+         "3. Trình tự, thủ tục cấp lại, sửa đổi, bổ sung Giấy phép hoạt động"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "3. Trình tự, thủ tục cấp lại, sửa đổi, bổ sung Giấy phép hoạt động"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "a) Tổ chức, cá nhân đề nghị cấp lại Giấy phép hoạt động hỗ trợ nạn nhân\ngửi 01 bộ hồ sơ quy định tại điểm a khoản 2 Điều này tới Sở [?] tế nơi cơ sở đặt trụ SỞ;"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "a) Tổ chức, cá nhân đề nghị cấp lại Giấy phép hoạt động hỗ trợ nạn nhân\ngửi 01 bộ hồ sơ quy định tại điểm a khoản 2 Điều này tới Sở [?] tế nơi cơ sở đặt trụ SỞ;"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "b) Tổ chức, cá nhân đề nghị sửa đổi, bổ sung Giấy phép hoạt động hễ trợ nạn nhân, tùy trường hợp quy định tại điểm b khoản 1 Điều này gửi 01 bộ hỗ sơ theo quy định tương ứng tại khoản 2 Điều này đến Sở [?] tế nơi cơ sở đặt trụ sở;\n©) Trong thời hạn 03 ngày làm việc, kể từ ngày tiếp nhận đủ hồ sơ hợp lệ, Sở [?] tế xem xét nội dung đề nghị cấp lại, sửa đổi, bổ sung Giấy phép hoạt động và đối chiếu hồ sơ ' gôc; hoàn thiện hỗ sơ và trình Chủ tịch Ủy ban nhân dân cập tỉnh xem xét, quyết định;"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "b) Tổ chức, cá nhân đề nghị sửa đổi, bổ sung Giấy phép hoạt động hễ trợ nạn nhân, tùy trường hợp quy định tại điểm b khoản 1 Điều này gửi 01 bộ hỗ sơ theo quy định tương ứng tại khoản 2 Điều này đến Sở [?] tế nơi cơ sở đặt trụ sở;\n©) Trong thời hạn 03 ngày làm việc, kể từ ngày tiếp nhận đủ hồ sơ hợp lệ, Sở [?] tế xem xét nội dung đề nghị cấp lại, sửa đổi, bổ sung Giấy phép hoạt động và đối chiếu hồ sơ ' gôc; hoàn thiện hỗ sơ và trình Chủ tịch Ủy ban nhân dân cập tỉnh xem xét, quyết định;"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "đ) Trong thời hạn 03 ngày làm việc kể từ khi nhận được hồ sơ đề nghị cấp lại, sửa đổi, bổ sung Giấy phép hoạt động hỗ trợ nạn nhân của Sở [?] tế, Chủ tịch Ủy ban nhân dân cấp tỉnh xem xét, quyết định cấp lại, sửa đổi, bổ sung Giấy phép hoạt động theo Mẫu số 20 quy định tại Phụ lục ban hành kèm theo Nghị định này. Trường hợp không cấp lại, sửa đổi, bổ sung Giấy phép hoạt ” động, Chủ tịch Ủy ban nhân dân cấp tỉnh trả lời bằng văn bản và nêu rõ lý do."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "đ) Trong thời hạn 03 ngày làm việc kể từ khi nhận được hồ sơ đề nghị cấp lại, sửa đổi, bổ sung Giấy phép hoạt động hỗ trợ nạn nhân của Sở [?] tế, Chủ tịch Ủy ban nhân dân cấp tỉnh xem xét, quyết định cấp lại, sửa đổi, bổ sung Giấy phép hoạt động theo Mẫu số 20 quy định tại Phụ lục ban hành kèm theo Nghị định này. Trường hợp không cấp lại, sửa đổi, bổ sung Giấy phép hoạt ” động, Chủ tịch Ủy ban nhân dân cấp tỉnh trả lời bằng văn bản và nêu rõ lý do."
+        ]
+       ],
+       "same": true
+      }
+     ]
     }
    ],
    "instructions": [
@@ -3173,275 +4215,16 @@
     {
      "text": "Sửa đổi, bổ sung Điều 39 như sau:",
      "result": "không đọc được nội dung mới"
-    }
-   ]
-  },
-  {
-   "heading": "Điều 39. Thẩm quyền cấp, cấp lại, sửa đổi, bổ sung, đình chỉ, thu hồi",
-   "target": {
-    "number": "110/2024/NĐ-CP",
-    "title": "Về công tác xã hội",
-    "pdf": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2024/9/110-nd.signed.pdf",
-    "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=211080"
-   },
-   "articles": [
-    {
-     "num": "40",
-     "heading": "Điều 40. Hồ sơ đề nghị cấp mới giấy chứng nhận đăng ký hành nghề công tác xã hội",
-     "status": "sửa",
-     "rows": [
-      {
-       "old": [
-        [
-         "=",
-         "Điều 40. Hồ sơ đề nghị cấp mới giấy chứng nhận đăng ký hành nghề công tác xã hội"
-        ]
-       ],
-       "new": [
-        [
-         "=",
-         "Điều 40. Hồ sơ đề nghị cấp mới giấy chứng nhận đăng ký hành nghề công tác xã hội"
-        ]
-       ],
-       "same": true
-      },
-      {
-       "old": [
-        [
-         "=",
-         "1. Tờ khai đăng ký hành nghề công tác xã hội theo Mẫu số 07 tại Phụ lục ban hành kèm theo Nghị định này (sau đây gọi tắt là Tờ khai đăng ký hành nghề)."
-        ]
-       ],
-       "new": [
-        [
-         "=",
-         "1. Tờ khai đăng ký hành nghề công tác xã hội theo Mẫu số 07 tại Phụ lục ban hành kèm theo Nghị định này (sau đây gọi tắt là Tờ khai đăng ký hành nghề)."
-        ]
-       ],
-       "same": true
-      },
-      {
-       "old": null,
-       "new": [
-        [
-         "+",
-         "b) Thông tin về Giấy phép thành lập, Giấy phép hoạt động đã được cơ quan, tổ chức có thẩm quyền cấp theo quy định của pháp luật hoặc Thông báo về việc hoạt động của cơ sở;"
-        ]
-       ],
-       "same": false
-      },
-      {
-       "old": null,
-       "new": [
-        [
-         "+",
-         "c) Thông tin về văn bằng, chứng chỉ chuyên môn của nhân sự thực hiện dịch vụ mà cơ sở đăng ký hoạt động."
-        ]
-       ],
-       "same": false
-      },
-      {
-       "old": [
-        [
-         "=",
-         "2. Giấy chứng nhận đạt kết quả thực hành nghề công tác xã hội."
-        ]
-       ],
-       "new": [
-        [
-         "=",
-         "2. Giấy chứng nhận đạt kết quả thực hành nghề công tác xã hội."
-        ]
-       ],
-       "same": true
-      },
-      {
-       "old": [
-        [
-         "=",
-         "3. Bản sao văn bằng, chứng chỉ, chứng nhận chuyên môn về chuyên ngành công tác xã hội, xã hội học, tâm lý học, giáo dục đặc biệt hoặc chuyên ngành khoa học xã hội khác theo quy định của pháp luật."
-        ]
-       ],
-       "new": [
-        [
-         "=",
-         "3. Bản sao văn bằng, chứng chỉ, chứng nhận chuyên môn về chuyên ngành công tác xã hội, xã hội học, tâm lý học, giáo dục đặc biệt hoặc chuyên ngành khoa học xã hội khác theo quy định của pháp luật."
-        ]
-       ],
-       "same": true
-      },
-      {
-       "old": [
-        [
-         "=",
-         "4. Giấy chứng nhận sức khỏe do cơ quan y tế có thẩm quyền cấp mà thời điểm cấp giấy chứng nhận sức khỏe tính đến ngày nộp hồ sơ đề nghị cấp chứng chỉ hành nghề không quá 12 tháng."
-        ]
-       ],
-       "new": [
-        [
-         "=",
-         "4. Giấy chứng nhận sức khỏe do cơ quan y tế có thẩm quyền cấp mà thời điểm cấp giấy chứng nhận sức khỏe tính đến ngày nộp hồ sơ đề nghị cấp chứng chỉ hành nghề không quá 12 tháng."
-        ]
-       ],
-       "same": true
-      },
-      {
-       "old": [
-        [
-         "=",
-         "5. 02 ảnh màu 04 em x 06 cm được chụp trên nền trắng trong thời gian không quá 06 tháng, tính đến ngày nộp hồ sơ."
-        ]
-       ],
-       "new": [
-        [
-         "=",
-         "5. 02 ảnh màu 04 em x 06 cm được chụp trên nền trắng trong thời gian không quá 06 tháng, tính đến ngày nộp hồ sơ."
-        ]
-       ],
-       "same": true
-      }
-     ]
     },
     {
-     "num": "41",
-     "heading": "Điều 41. Thủ tục cấp giấy chứng nhận đăng ký hành nghề công tác xã hội",
-     "status": "sửa",
-     "rows": [
-      {
-       "old": [
-        [
-         "=",
-         "Điều 41. Thủ tục cấp giấy chứng nhận đăng ký hành nghề công tác xã hội"
-        ]
-       ],
-       "new": [
-        [
-         "=",
-         "Điều 41. Thủ tục cấp giấy chứng nhận đăng ký hành nghề công tác xã hội"
-        ]
-       ],
-       "same": true
-      },
-      {
-       "old": [
-        [
-         "=",
-         "1. Người đề nghị cấp giấy chứng nhận đăng ký hành nghề. công tác xã hội\nnộp 01 bộ hồ sơ trực tiếp hoặc trực tuyến theo quy định tại Điều 40 Nghị định này cho cơ quan có thẩm quyền."
-        ]
-       ],
-       "new": [
-        [
-         "=",
-         "1. Người đề nghị cấp giấy chứng nhận đăng ký hành nghề. công tác xã hội\nnộp 01 bộ hồ sơ trực tiếp hoặc trực tuyến theo quy định tại Điều 40 Nghị định này cho cơ quan có thẩm quyền."
-        ]
-       ],
-       "same": true
-      },
-      {
-       "old": [
-        [
-         "=",
-         "2. Trong thời hạn 07 ngày làm việc, kể từ ngày nhận đủ hồ sơ theo quy định, cơ quan có thẩm quyền cấp giấy chứng nhận đăng ký hành nghề công tác xã hội; trường hợp hồ sơ không hợp lệ, trong thời hạn không quá 03 ngày làm việc phải có văn bản trả lời, nêu rõ lý do."
-        ]
-       ],
-       "new": [
-        [
-         "=",
-         "2. Trong thời hạn 07 ngày làm việc, kể từ ngày nhận đủ hồ sơ theo quy định, cơ quan có thẩm quyền cấp giấy chứng nhận đăng ký hành nghề công tác xã hội; trường hợp hồ sơ không hợp lệ, trong thời hạn không quá 03 ngày làm việc phải có văn bản trả lời, nêu rõ lý do."
-        ]
-       ],
-       "same": true
-      },
-      {
-       "old": null,
-       "new": [
-        [
-         "+",
-         "b) Thông tin về văn bằng, chứng chỉ chứng minh trình độ chuyên môn của người đại diện, người đứng đầu hoặc giám đốc cơ sở đối với trường hợp đề nghị sửa đổi, bổ sung Giấy phép hoạt động do thay đổi người đại diện, người đứng đầu, giám đốc cơ sở;\n.e) Thông tin về giấy tờ hợp pháp chứng minh quyền sử dụng đất, quyền sở hữu tài sản gắn liền với đất phục vụ hoạt động hỗ trợ nạn nhân đối với trường hợp thay đổi địa điểm đặt trụ sở;"
-        ]
-       ],
-       "same": false
-      },
-      {
-       "old": null,
-       "new": [
-        [
-         "+",
-         "d) Thông tin về văn bằng, chứng chỉ chứng minh trình độ chuyên môn của nhân sự dự kiến làm việc tại cơ sở đối với trường hợp thay đổi phạm vi cung cấp dịch vụ hỗ trợ."
-        ]
-       ],
-       "same": false
-      },
-      {
-       "old": [
-        [
-         "=",
-         "3. Sở Lao động - Thương binh và Xã hội phải công bố, công khai danh sách người. hành nghề công tác xã hội trên Công thông tin điện tử của Ủy ban nhân dân cấp tỉnh và Sở Lao động - Thương binh và Xã hội nơi cấp chứng nhận đăng ký hành nghề công tác xã hội."
-        ]
-       ],
-       "new": [
-        [
-         "=",
-         "3. Sở Lao động - Thương binh và Xã hội phải công bố, công khai danh sách người. hành nghề công tác xã hội trên Công thông tin điện tử của Ủy ban nhân dân cấp tỉnh và Sở Lao động - Thương binh và Xã hội nơi cấp chứng nhận đăng ký hành nghề công tác xã hội."
-        ]
-       ],
-       "same": true
-      }
-     ]
-    }
-   ],
-   "instructions": [
-    {
      "text": "Sửa đổi, bổ sung điểm b và điểm c khoản 1 Điều 40 như sau:",
-     "result": "ok (khoản mới)"
+     "result": "ok"
     },
     {
      "text": "Sửa đổi, bổ sung điểm b, điểm c và điểm d khoản 2 Điều 41 như sau:",
-     "result": "ok (khoản mới)"
-    },
-    {
-     "text": "Thay cụm từ “Chủ tịch Ủy ban nhân dân cấp tỉnh” bằng cụm từ",
-     "result": "không rõ điều nào"
+     "result": "ok"
     }
    ]
-  },
-  {
-   "heading": "Điều 2. Cơ sở hỗ trợ nạn nhân ...Š... có trách nhiệm tổ chức triển khai các nội dung được sửa đổi, bổ sung theo đúng quy định pháp luật và báo cáo kết quả thực hiện về cơ quan quản lý nhà nước có thẩm quyền theo quy định.",
-   "target": {
-    "number": "110/2024/NĐ-CP",
-    "title": "Về công tác xã hội",
-    "pdf": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2024/9/110-nd.signed.pdf",
-    "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=211080"
-   },
-   "articles": [],
-   "instructions": []
-  },
-  {
-   "heading": "Điều 1. Sửa đổi, bỗổ sung Giấy TT thành lập cơ sở hỗ bụ nạn nhân theo Quyết định số ....QĐÐ-UBND ngày . . tháng.. .. đã cấp cho......., như sau:",
-   "target": {
-    "number": "110/2024/NĐ-CP",
-    "title": "Về công tác xã hội",
-    "pdf": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2024/9/110-nd.signed.pdf",
-    "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=211080"
-   },
-   "articles": [],
-   "instructions": [
-    {
-     "text": "Thay đổi người quản lý CƠ SỞ (hỉ TÔ).",
-     "result": "không rõ điều nào"
-    }
-   ]
-  },
-  {
-   "heading": "Điều 1. Cấp (cấp lại, sửa đổi, bổ sung) Giấy phép hoạt động hỗ trợ nạn nhân gồm",
-   "target": {
-    "number": "110/2024/NĐ-CP",
-    "title": "Về công tác xã hội",
-    "pdf": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2024/9/110-nd.signed.pdf",
-    "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=211080"
-   },
-   "articles": [],
-   "instructions": []
   }
  ]
 }

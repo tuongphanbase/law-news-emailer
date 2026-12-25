@@ -31,6 +31,8 @@ def clean(text):
     lines = []
     for line in text.split("\n"):
         line = " ".join(line.split())
+        line = re.sub(r"^[_~`|]+\s*", "", line)  # OCR specks before a clause number
+        line = re.sub(r"^([a-zđ]{1,2}\d?)\s*[}\]]\s", r"\1) ", line)  # "b}" for "b)"
         if re.fullmatch(r"[-–—\s]*\d{1,3}[-–—\s]*", line):  # a page number
             continue
         lines.append(line)
@@ -40,7 +42,7 @@ def clean(text):
 ARTICLE = re.compile(r"^Đi[êề]u\s+(\d{1,3}[a-zđ]?)\s*[\.:]\s*(.*)$", re.I)
 CLAUSE = re.compile(r"^(\d{1,3}[a-zđ]?)\s*\.\s+(?=\S)")
 POINT = re.compile(r"^([a-zđ]{1,2}\d?)\s*\)\s*(?=\S)")
-DIVISION = re.compile(r"^(Chương|Mục|Phần|Tiểu mục)\s+([IVXLC]+|\d+)\b", re.I)
+DIVISION = re.compile(r"^(Chương|Mục|Phần|Tiểu mục)\s+([IVXLCHl1|]+|\d+)(?=[\s`.:]|$)")
 END = re.compile(r"^(Nơi nhận|TM\.\s*CHÍNH PHỦ|TM\.\s*ỦY BAN|CHỦ TỊCH QUỐC HỘI|KT\.\s*THỦ TƯỚNG|THỦ TƯỚNG)\b", re.I)
 
 
@@ -139,4 +141,6 @@ DOC_NUMBER = re.compile(r"\b(\d{1,4}[a-z]?/\d{4}/(?:QH\d{2}|UBTVQH\d{2}|NĐ-CP|Q
 
 def numbers_in(text):
     text = text.translate(str.maketrans("АВСЕНКМОРТХІ", "ABCEHKMOPTXI")).replace("NÐ", "NĐ").replace("ND-CP", "NĐ-CP")
+    text = re.sub(r"(\d/\d{4}/[A-ZĐ]+)\s*-\s+([A-ZĐ])", r"\1-\2", text)  # "NĐ-\nCP"
+    text = re.sub(r"(\d)\s*/\s*(\d{4})\s*/\s*([A-ZĐ])", r"\1/\2/\3", text)
     return list(dict.fromkeys(DOC_NUMBER.findall(text)))
