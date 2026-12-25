@@ -1,5 +1,7 @@
 # Luật mới mỗi tuần -> Email (chạy trên GitHub Actions)
 
+Trang web: https://tuongphanbase.github.io/law-news-emailer/
+
 Mỗi sáng thứ Hai, bot gửi một email về các văn bản pháp luật **sắp có hiệu lực
 trong 14 ngày tới** và các văn bản mới ban hành, theo những chủ đề bạn chọn.
 Miễn phí, không cần khóa API, không chạy gì trên máy của bạn.
