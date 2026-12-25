@@ -1,0 +1,3130 @@
+{
+ "id": "220798",
+ "number": "450/2026/NĐ-CP",
+ "title": "Sửa đổi, bổ sung một số điều của Nghị định số 23/2025/NĐ-CP, Nghị định số 332/2025/NĐ-CP và Nghị định số 101/2026/NĐ-CP để phân cấp, cắt giảm, đơn giản hóa thủ tục hành chính, điều kiện kinh doanh thuộc phạm vi quản lý nhà nước của Bộ Khoa học và Công nghệ",
+ "issued": "2026-12-22",
+ "pdf": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/450_2026_ndcp_22122026_3-signed.signed.pdf",
+ "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=220798",
+ "sections": [
+  {
+   "heading": "Điều 1. Sửa đổi, bổ sung Điều 19",
+   "target": {
+    "number": "23/2025/NĐ-CP",
+    "title": "Quy định về chữ ký điện tử và dịch vụ tin cậy",
+    "pdf": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/02/23-cp.signed.pdf",
+    "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=212829"
+   },
+   "articles": [],
+   "instructions": []
+  },
+  {
+   "heading": "Điều 2. Sửa đổi, bổ sung Điều 20",
+   "target": {
+    "number": "23/2025/NĐ-CP",
+    "title": "Quy định về chữ ký điện tử và dịch vụ tin cậy",
+    "pdf": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/02/23-cp.signed.pdf",
+    "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=212829"
+   },
+   "articles": [],
+   "instructions": []
+  },
+  {
+   "heading": "Điều 3. Sửa đổi, bổ sung Điều 21",
+   "target": {
+    "number": "23/2025/NĐ-CP",
+    "title": "Quy định về chữ ký điện tử và dịch vụ tin cậy",
+    "pdf": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/02/23-cp.signed.pdf",
+    "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=212829"
+   },
+   "articles": [],
+   "instructions": []
+  },
+  {
+   "heading": "Điều 4. Thay thế, bãi bỏ một số cụm từ, biểu mẫu",
+   "target": {
+    "number": "23/2025/NĐ-CP",
+    "title": "Quy định về chữ ký điện tử và dịch vụ tin cậy",
+    "pdf": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/02/23-cp.signed.pdf",
+    "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=212829"
+   },
+   "articles": [
+    {
+     "num": "3",
+     "heading": "Điều 3. Giải thích từ ngữ",
+     "status": "sửa",
+     "rows": [
+      {
+       "old": [
+        [
+         "=",
+         "Điều 3. Giải thích từ ngữ"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "Điều 3. Giải thích từ ngữ"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "Trong Nghị định này, các từ ngữ dưới đây được hiểu như Sau:"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "Trong Nghị định này, các từ ngữ dưới đây được hiểu như Sau:"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "1. “Khóa” là một chuỗi các số nhị phân (0 và 1) dùng trong các hệ thống mật mã.\n2.“Ký số [?] là việc đưa khóa bí mật vào một chương trình phần mềm để tự động tạo và gắn chữ ký số vào thông điệp đữ liệu."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "1. “Khóa” là một chuỗi các số nhị phân (0 và 1) dùng trong các hệ thống mật mã.\n2.“Ký số [?] là việc đưa khóa bí mật vào một chương trình phần mềm để tự động tạo và gắn chữ ký số vào thông điệp đữ liệu."
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "3. “Chứng thư chữ ký số có hiệu lực” là chứng thư chữ ký số chưa hết hạn, không bị tạm dừng hoặc bị thu hồi.\nỊ"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "3. “Chứng thư chữ ký số có hiệu lực” là chứng thư chữ ký số chưa hết hạn, không bị tạm dừng hoặc bị thu hồi.\nỊ"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "4. “Mã bảo đảm toàn vẹn thông điệp dữ liệu” là một dãy ký tự được sử dụng để kiểm tra được tính toàn vẹn của thông điệp dữ liệu."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "4. “Mã bảo đảm toàn vẹn thông điệp dữ liệu” là một dãy ký tự được sử dụng để kiểm tra được tính toàn vẹn của thông điệp dữ liệu."
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "5. “Thuê bao” là cơ quan, tổ chức, cá nhân giao kết hợp đồng cung cấp và sử dụng dịch vụ tin cậy với tổ chức cung cấp dịch vụ tỉn cậy."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "5. “Thuê bao” là cơ quan, tổ chức, cá nhân giao kết hợp đồng cung cấp và sử dụng dịch vụ tin cậy với tổ chức cung cấp dịch vụ tỉn cậy."
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "6. “Tổ chức cung cấp dịch vụ chứng thực điện tử quốc gia” là Trung tâm Chứng thực điện tử quốc gia trực thuộc Bộ "
+        ],
+        [
+         "-",
+         "Thông"
+        ],
+        [
+         "=",
+         " "
+        ],
+        [
+         "-",
+         "tin"
+        ],
+        [
+         "=",
+         " và "
+        ],
+        [
+         "-",
+         "Truyền"
+        ],
+        [
+         "=",
+         " "
+        ],
+        [
+         "-",
+         "thông"
+        ],
+        [
+         "=",
+         "."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "6. “Tổ chức cung cấp dịch vụ chứng thực điện tử quốc gia” là Trung tâm Chứng thực điện tử quốc gia trực thuộc Bộ "
+        ],
+        [
+         "+",
+         "Khoa"
+        ],
+        [
+         "=",
+         " "
+        ],
+        [
+         "+",
+         "học"
+        ],
+        [
+         "=",
+         " và "
+        ],
+        [
+         "+",
+         "Công"
+        ],
+        [
+         "=",
+         " "
+        ],
+        [
+         "+",
+         "nghệ"
+        ],
+        [
+         "=",
+         "."
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "=",
+         "7. “Quy chế chứng thực” là văn bản về chính sách và quy trình, thủ tục cấp, quản lý chứng thư chữ ký điện tử hoặc chứng thư chữ ký sô, sử dụng chữ ký điện tử chuyên dùng bảo đảm an toàn hoặc dịch vụ tin cậy của tổ chức cung cấp dịch vụ chứng thực điện tử quốc gia, tổ chức cung cấp dịch vụ tin cậy, tổ chức tạo lập chữ ký điện tử chuyên dùng bảo đảm an toàn."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "7. “Quy chế chứng thực” là văn bản về chính sách và quy trình, thủ tục cấp, quản lý chứng thư chữ ký điện tử hoặc chứng thư chữ ký sô, sử dụng chữ ký điện tử chuyên dùng bảo đảm an toàn hoặc dịch vụ tin cậy của tổ chức cung cấp dịch vụ chứng thực điện tử quốc gia, tổ chức cung cấp dịch vụ tin cậy, tổ chức tạo lập chữ ký điện tử chuyên dùng bảo đảm an toàn."
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "8. “Phí dịch vụ duy trì hệ thống kiểm tra trạng thái chứng thư chữ ký số” là khoản tiền để duy trì hệ thống thông tin phục vụ việc kiểm tra trạng thái chứng thư chữ ký sô đối với dịch vụ chứng thực chữ ký số công cộng, dịch vụ cấp dấu thời gian, dịch vụ chứng thực thông điệp dữ liệu.\n9, “Phương tiện lưu khóa bí mật” là phương tiện chứa khóa bí mật của thuê bao.\nChương H CHỮ KÝ ĐIỆN TỬ\n„ Mục 1 : :\nCHỨNG THƯ CHỮ KÝ ĐIỆN TỬ"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "8. “Phí dịch vụ duy trì hệ thống kiểm tra trạng thái chứng thư chữ ký số” là khoản tiền để duy trì hệ thống thông tin phục vụ việc kiểm tra trạng thái chứng thư chữ ký sô đối với dịch vụ chứng thực chữ ký số công cộng, dịch vụ cấp dấu thời gian, dịch vụ chứng thực thông điệp dữ liệu.\n9, “Phương tiện lưu khóa bí mật” là phương tiện chứa khóa bí mật của thuê bao.\nChương H CHỮ KÝ ĐIỆN TỬ\n„ Mục 1 : :\nCHỨNG THƯ CHỮ KÝ ĐIỆN TỬ"
+        ]
+       ],
+       "same": true
+      }
+     ]
+    },
+    {
+     "num": "8",
+     "heading": "Điều 8. Định dạng chứng thư chữ ký điện tủ, chứng thư chữ ký số",
+     "status": "sửa",
+     "rows": [
+      {
+       "old": [
+        [
+         "=",
+         "Điều 8. Định dạng chứng thư chữ ký điện tủ, chứng thư chữ ký số"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "Điều 8. Định dạng chứng thư chữ ký điện tủ, chứng thư chữ ký số"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "Khi cấp, phát hành chứng thư chữ ký điện tử, chứng thư chữ ký SỐ, cơ quan, tổ chức tạo lập chữ ký điện tử chuyên dùng, các tổ chức cung cập dịch vụ tin cậy phải tuân thủ quy định về định dạng chứng thư chữ ký điện tử, định dạng chứng thư chữ ký số theo quy định cửa Bộ trưởng Bộ "
+        ],
+        [
+         "-",
+         "Thông"
+        ],
+        [
+         "=",
+         " "
+        ],
+        [
+         "-",
+         "tin"
+        ],
+        [
+         "=",
+         " và "
+        ],
+        [
+         "-",
+         "Truyền"
+        ],
+        [
+         "=",
+         " "
+        ],
+        [
+         "-",
+         "thông"
+        ],
+        [
+         "=",
+         "."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "Khi cấp, phát hành chứng thư chữ ký điện tử, chứng thư chữ ký SỐ, cơ quan, tổ chức tạo lập chữ ký điện tử chuyên dùng, các tổ chức cung cập dịch vụ tin cậy phải tuân thủ quy định về định dạng chứng thư chữ ký điện tử, định dạng chứng thư chữ ký số theo quy định cửa Bộ trưởng Bộ "
+        ],
+        [
+         "+",
+         "Khoa"
+        ],
+        [
+         "=",
+         " "
+        ],
+        [
+         "+",
+         "học"
+        ],
+        [
+         "=",
+         " và "
+        ],
+        [
+         "+",
+         "Công"
+        ],
+        [
+         "=",
+         " "
+        ],
+        [
+         "+",
+         "nghệ"
+        ],
+        [
+         "=",
+         "."
+        ]
+       ],
+       "same": false
+      }
+     ]
+    },
+    {
+     "num": "11",
+     "heading": "Điều 11. Quy trình tiếp nhận, giải quyết hồ sơ cấp, cấp lại chứng nhận chữ ký điện tử chuyên dùng bảo đảm an toàn",
+     "status": "sửa",
+     "rows": [
+      {
+       "old": [
+        [
+         "=",
+         "Điều 11. Quy trình tiếp nhận, giải quyết hồ sơ cấp, cấp lại chứng nhận chữ ký điện tử chuyên dùng bảo đảm an toàn"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "Điều 11. Quy trình tiếp nhận, giải quyết hồ sơ cấp, cấp lại chứng nhận chữ ký điện tử chuyên dùng bảo đảm an toàn"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "1. Cơ quan, tổ chức chuẩn bị 01 bộ hồ sơ tương ứng với đề nghị cấp, cấp lại tại Điều 10 của Nghị định này."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "1. Cơ quan, tổ chức chuẩn bị 01 bộ hồ sơ tương ứng với đề nghị cấp, cấp lại tại Điều 10 của Nghị định này."
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "2. Hồ sơ đề nghị được nộp trực tiếp tại Bộ "
+        ],
+        [
+         "-",
+         "Thông"
+        ],
+        [
+         "=",
+         " "
+        ],
+        [
+         "-",
+         "tin"
+        ],
+        [
+         "=",
+         " và "
+        ],
+        [
+         "-",
+         "Truyền"
+        ],
+        [
+         "=",
+         " "
+        ],
+        [
+         "-",
+         "thông"
+        ],
+        [
+         "=",
+         " hoặc gửi qua đường bưu chính hoặc qua hệ thống dịch vụ công trực tuyến (Cổng Dịch vụ công quốc gia, https://dichvucong.gov.vn hoặc Cổng dịch vụ công của Bộ "
+        ],
+        [
+         "-",
+         "Thông"
+        ],
+        [
+         "=",
+         " "
+        ],
+        [
+         "-",
+         "tin"
+        ],
+        [
+         "=",
+         " và "
+        ],
+        [
+         "-",
+         "Truyền"
+        ],
+        [
+         "=",
+         " "
+        ],
+        [
+         "-",
+         "thông"
+        ],
+        [
+         "=",
+         ", https://dichvucong.mic.gov.vn)."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "2. Hồ sơ đề nghị được nộp trực tiếp tại Bộ "
+        ],
+        [
+         "+",
+         "Khoa"
+        ],
+        [
+         "=",
+         " "
+        ],
+        [
+         "+",
+         "học"
+        ],
+        [
+         "=",
+         " và "
+        ],
+        [
+         "+",
+         "Công"
+        ],
+        [
+         "=",
+         " "
+        ],
+        [
+         "+",
+         "nghệ"
+        ],
+        [
+         "=",
+         " hoặc gửi qua đường bưu chính hoặc qua hệ thống dịch vụ công trực tuyến (Cổng Dịch vụ công quốc gia, https://dichvucong.gov.vn hoặc Cổng dịch vụ công của Bộ "
+        ],
+        [
+         "+",
+         "Khoa"
+        ],
+        [
+         "=",
+         " "
+        ],
+        [
+         "+",
+         "học"
+        ],
+        [
+         "=",
+         " và "
+        ],
+        [
+         "+",
+         "Công"
+        ],
+        [
+         "=",
+         " "
+        ],
+        [
+         "+",
+         "nghệ"
+        ],
+        [
+         "=",
+         ", https://dichvucong.mic.gov.vn)."
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "=",
+         "3. Việc kiểm tra tính hợp lệ của hỗ sơ được thực hiện dựa trên các tiêu chí sau:"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "3. Việc kiểm tra tính hợp lệ của hỗ sơ được thực hiện dựa trên các tiêu chí sau:"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "a) Hồ sơ được lập theo đúng quy định tại khoản 1 Điều này;"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "a) Hồ sơ được lập theo đúng quy định tại khoản 1 Điều này;"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "b) Hồ sơ phải được làm bằng tiếng Việt. Hồ sơ phải có đủ dấu xác nhận của cơ quan, tổ chức, dâu chứng thực bản sao; các tài liệu bản In do cơ quan, tổ chức lập có từ 02 tờ văn bản trở lên thì phải đóng dâu giáp lai."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "b) Hồ sơ phải được làm bằng tiếng Việt. Hồ sơ phải có đủ dấu xác nhận của cơ quan, tổ chức, dâu chứng thực bản sao; các tài liệu bản In do cơ quan, tổ chức lập có từ 02 tờ văn bản trở lên thì phải đóng dâu giáp lai."
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "4. Trong thời hạn 07 ngày làm việc kể từ ngày nhận được hồ sơ cấp, cấp lại chứng nhận chữ ký điện tử chuyên dùng bảo đảm an toàn, Bộ "
+        ],
+        [
+         "-",
+         "Thông"
+        ],
+        [
+         "=",
+         " "
+        ],
+        [
+         "-",
+         "tin"
+        ],
+        [
+         "=",
+         " và "
+        ],
+        [
+         "-",
+         "Truyền"
+        ],
+        [
+         "=",
+         " "
+        ],
+        [
+         "-",
+         "thông"
+        ],
+        [
+         "=",
+         " kiêm tra tính hợp lệ của hồ sơ theo quy định tại khoản 3 Điều này."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "4. Trong thời hạn 07 ngày làm việc kể từ ngày nhận được hồ sơ cấp, cấp lại chứng nhận chữ ký điện tử chuyên dùng bảo đảm an toàn, Bộ "
+        ],
+        [
+         "+",
+         "Khoa"
+        ],
+        [
+         "=",
+         " "
+        ],
+        [
+         "+",
+         "học"
+        ],
+        [
+         "=",
+         " và "
+        ],
+        [
+         "+",
+         "Công"
+        ],
+        [
+         "=",
+         " "
+        ],
+        [
+         "+",
+         "nghệ"
+        ],
+        [
+         "=",
+         " kiêm tra tính hợp lệ của hồ sơ theo quy định tại khoản 3 Điều này."
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "=",
+         "a) Trường hợp chưa hợp lệ, Bộ "
+        ],
+        [
+         "-",
+         "Thông"
+        ],
+        [
+         "=",
+         " "
+        ],
+        [
+         "-",
+         "tin"
+        ],
+        [
+         "=",
+         " và "
+        ],
+        [
+         "-",
+         "Truyền"
+        ],
+        [
+         "=",
+         " "
+        ],
+        [
+         "-",
+         "thông"
+        ],
+        [
+         "=",
+         " gửi thông báo và nêu rõ lý do;"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "a) Trường hợp chưa hợp lệ, Bộ "
+        ],
+        [
+         "+",
+         "Khoa"
+        ],
+        [
+         "=",
+         " "
+        ],
+        [
+         "+",
+         "học"
+        ],
+        [
+         "=",
+         " và "
+        ],
+        [
+         "+",
+         "Công"
+        ],
+        [
+         "=",
+         " "
+        ],
+        [
+         "+",
+         "nghệ"
+        ],
+        [
+         "=",
+         " gửi thông báo và nêu rõ lý do;"
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "=",
+         "b) Trường hợp hồ sơ hợp lệ, Bộ "
+        ],
+        [
+         "-",
+         "Thông"
+        ],
+        [
+         "=",
+         " "
+        ],
+        [
+         "-",
+         "tin"
+        ],
+        [
+         "=",
+         " và "
+        ],
+        [
+         "-",
+         "Truyền"
+        ],
+        [
+         "=",
+         " "
+        ],
+        [
+         "-",
+         "thông"
+        ],
+        [
+         "=",
+         " đề nghị phối hợp thẩm tra hô sơ với Bộ Công an, Ban Cơ yếu Chính phủ và cơ quan, tổ chức có liên quan. Trong thời hạn 15 ngày kể từ ngày nhận được đề nghị phối hợp thẩm tra hồ sơ, Bộ Công an, Ban Cơ yếu Chính phủ và cơ quan, tổ chức có liên quan có trách nhiệm trả lời bằng văn bản;"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "b) Trường hợp hồ sơ hợp lệ, Bộ "
+        ],
+        [
+         "+",
+         "Khoa"
+        ],
+        [
+         "=",
+         " "
+        ],
+        [
+         "+",
+         "học"
+        ],
+        [
+         "=",
+         " và "
+        ],
+        [
+         "+",
+         "Công"
+        ],
+        [
+         "=",
+         " "
+        ],
+        [
+         "+",
+         "nghệ"
+        ],
+        [
+         "=",
+         " đề nghị phối hợp thẩm tra hô sơ với Bộ Công an, Ban Cơ yếu Chính phủ và cơ quan, tổ chức có liên quan. Trong thời hạn 15 ngày kể từ ngày nhận được đề nghị phối hợp thẩm tra hồ sơ, Bộ Công an, Ban Cơ yếu Chính phủ và cơ quan, tổ chức có liên quan có trách nhiệm trả lời bằng văn bản;"
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "=",
+         "c) Trong thời hạn 20 ngày kể từ ngày nhận được đầy đủ ý kiến phối hợp thâm tra quy định tại điểm b khoản nảy, Bộ "
+        ],
+        [
+         "-",
+         "Thông"
+        ],
+        [
+         "=",
+         " "
+        ],
+        [
+         "-",
+         "tin"
+        ],
+        [
+         "=",
+         " và "
+        ],
+        [
+         "-",
+         "Truyền"
+        ],
+        [
+         "=",
+         " "
+        ],
+        [
+         "-",
+         "thông"
+        ],
+        [
+         "=",
+         " thấm tra, đánh giá thực tế hệ thống thông tin tạo lập và cấp, cấp lại chứng nhận chữ ký điện tử chuyên dùng bảo đảm an toàn cho cơ quan, tổ chức. Mẫu chứng nhận chữ ký điện tử chuyên dùng bảo đảm an toàn quy định theo Mẫu số 02 tại Phụ lục ban hành kèm theo Nghị định này. Trường hợp từ chối, Bộ "
+        ],
+        [
+         "-",
+         "Thông"
+        ],
+        [
+         "=",
+         " "
+        ],
+        [
+         "-",
+         "tin"
+        ],
+        [
+         "=",
+         " và "
+        ],
+        [
+         "-",
+         "Truyền"
+        ],
+        [
+         "=",
+         " "
+        ],
+        [
+         "-",
+         "thông"
+        ],
+        [
+         "=",
+         " có văn bản thông báo và nêu rõ lý do. Chứng nhận chữ ký điện tử chuyên dùng bảo đảm an toàn của cơ quan, tổ chức có thời hạn tối đa là 10 năm."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "c) Trong thời hạn 20 ngày kể từ ngày nhận được đầy đủ ý kiến phối hợp thâm tra quy định tại điểm b khoản nảy, Bộ "
+        ],
+        [
+         "+",
+         "Khoa"
+        ],
+        [
+         "=",
+         " "
+        ],
+        [
+         "+",
+         "học"
+        ],
+        [
+         "=",
+         " và "
+        ],
+        [
+         "+",
+         "Công"
+        ],
+        [
+         "=",
+         " "
+        ],
+        [
+         "+",
+         "nghệ"
+        ],
+        [
+         "=",
+         " thấm tra, đánh giá thực tế hệ thống thông tin tạo lập và cấp, cấp lại chứng nhận chữ ký điện tử chuyên dùng bảo đảm an toàn cho cơ quan, tổ chức. Mẫu chứng nhận chữ ký điện tử chuyên dùng bảo đảm an toàn quy định theo Mẫu số 02 tại Phụ lục ban hành kèm theo Nghị định này. Trường hợp từ chối, Bộ "
+        ],
+        [
+         "+",
+         "Khoa"
+        ],
+        [
+         "=",
+         " "
+        ],
+        [
+         "+",
+         "học"
+        ],
+        [
+         "=",
+         " và "
+        ],
+        [
+         "+",
+         "Công"
+        ],
+        [
+         "=",
+         " "
+        ],
+        [
+         "+",
+         "nghệ"
+        ],
+        [
+         "=",
+         " có văn bản thông báo và nêu rõ lý do. Chứng nhận chữ ký điện tử chuyên dùng bảo đảm an toàn của cơ quan, tổ chức có thời hạn tối đa là 10 năm."
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "=",
+         "5. Trường hợp cơ quan, tổ chức lựa chọn thực hiện thủ tục cấp, cấp lại chứng nhận chữ ký điện tử chuyên dùng bảo đảm an toàn trên môi trường điện tử, việc tiếp nhận và xử lý hồ sơ thực hiện theo quy định của Chính phủ về thực hiện thủ tục hành chính trên môi trường điện tử, cung cấp dịch vụ công trực tuyến của cơ quan nhà nước trên môi trường mạng và pháp luật về giao dịch điện tử, trừ trường hợp đánh giá thực tế quy định tại điểm c khoản 4 Điều này."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "5. Trường hợp cơ quan, tổ chức lựa chọn thực hiện thủ tục cấp, cấp lại chứng nhận chữ ký điện tử chuyên dùng bảo đảm an toàn trên môi trường điện tử, việc tiếp nhận và xử lý hồ sơ thực hiện theo quy định của Chính phủ về thực hiện thủ tục hành chính trên môi trường điện tử, cung cấp dịch vụ công trực tuyến của cơ quan nhà nước trên môi trường mạng và pháp luật về giao dịch điện tử, trừ trường hợp đánh giá thực tế quy định tại điểm c khoản 4 Điều này."
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "6. Trường hợp chữ ký điện tử chuyên dùng bảo đâm an toànkhông đáp ứng # một trong các yêu cầu quy định tại khoản 2 Điều 22 Luật Giao dịch điện tử, Bộ "
+        ],
+        [
+         "-",
+         "Thông"
+        ],
+        [
+         "=",
+         " "
+        ],
+        [
+         "-",
+         "tin"
+        ],
+        [
+         "=",
+         " và "
+        ],
+        [
+         "-",
+         "Truyền"
+        ],
+        [
+         "=",
+         " "
+        ],
+        [
+         "-",
+         "thông"
+        ],
+        [
+         "=",
+         " thu hồi chứng nhận chứng nhận chữ ký điện tử chuyên dùng bảo đảm an toàn và công bố trên trang thông tin điện tử (https:/rootca.gov.vn/) về việc chữ ký điện tử chuyên dùng không bảo đảm an toàn.\nMục3 CHỮ KY SỐ"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "6. Trường hợp chữ ký điện tử chuyên dùng bảo đâm an toànkhông đáp ứng # một trong các yêu cầu quy định tại khoản 2 Điều 22 Luật Giao dịch điện tử, Bộ "
+        ],
+        [
+         "+",
+         "Khoa"
+        ],
+        [
+         "=",
+         " "
+        ],
+        [
+         "+",
+         "học"
+        ],
+        [
+         "=",
+         " và "
+        ],
+        [
+         "+",
+         "Công"
+        ],
+        [
+         "=",
+         " "
+        ],
+        [
+         "+",
+         "nghệ"
+        ],
+        [
+         "=",
+         " thu hồi chứng nhận chứng nhận chữ ký điện tử chuyên dùng bảo đảm an toàn và công bố trên trang thông tin điện tử (https:/rootca.gov.vn/) về việc chữ ký điện tử chuyên dùng không bảo đảm an toàn. Mục3 CHỮ KY SỐ"
+        ]
+       ],
+       "same": false
+      }
+     ]
+    },
+    {
+     "num": "22",
+     "heading": "Điều 22. Tạm đình chỉ giấy phép",
+     "status": "sửa",
+     "rows": [
+      {
+       "old": [
+        [
+         "=",
+         "Điều 22. Tạm đình chỉ giấy phép"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "Điều 22. Tạm đình chỉ giấy phép"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "1. Tổ chức cung cấp dịch vụ tin cậy bị tạm đình chỉ giấy phép không quá 06 tháng khi thuộc một trong các trường hợp sau:"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "1. Tổ chức cung cấp dịch vụ tin cậy bị tạm đình chỉ giấy phép không quá 06 tháng khi thuộc một trong các trường hợp sau:"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "a) Cung cấp dịch vụ sai với nội dung ghi trên giấy phép;"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "a) Cung cấp dịch vụ sai với nội dung ghi trên giấy phép;"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "b) Không đáp ứng được một trong các điều kiện kinh doanh quy định tại Điều 18 của Nghị định này kể từ thời điểm bắt đầu cung cấp dịch vụ;"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "b) Không đáp ứng được một trong các điều kiện kinh doanh quy định tại Điều 18 của Nghị định này kể từ thời điểm bắt đầu cung cấp dịch vụ;"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "c) Không thực hiện đúng, đủ trách nhiệm kê khai, nộp phí dịch vụ duy trì hệ thống kiểm tra trạng thái chứng thư chữ ký số theo quy định của pháp luật về phí và lệ phí quá 06 tháng."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "c) Không thực hiện đúng, đủ trách nhiệm kê khai, nộp phí dịch vụ duy trì hệ thống kiểm tra trạng thái chứng thư chữ ký số theo quy định của pháp luật về phí và lệ phí quá 06 tháng."
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "2. Thủ tục tạm đình chỉ giấy phép, tạm dừng chứng thư chữ ký số"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "2. Thủ tục tạm đình chỉ giấy phép, tạm dừng chứng thư chữ ký số"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "a) Bộ "
+        ],
+        [
+         "-",
+         "Thông"
+        ],
+        [
+         "=",
+         " "
+        ],
+        [
+         "-",
+         "tin"
+        ],
+        [
+         "=",
+         " và "
+        ],
+        [
+         "-",
+         "Truyền"
+        ],
+        [
+         "=",
+         " "
+        ],
+        [
+         "-",
+         "thông"
+        ],
+        [
+         "=",
+         " tổ chức làm việc và lập biên bản làm việc với tổ chức cung cấp dịch vụ tin cậy thuộc một trong các trường hợp quy định tại khoản 1 Điều này. Trong vòng 07 ngày làm việc kể từ ngày phát hành biên bản, Bộ "
+        ],
+        [
+         "-",
+         "Thông"
+        ],
+        [
+         "=",
+         " "
+        ],
+        [
+         "-",
+         "tin"
+        ],
+        [
+         "=",
+         " và "
+        ],
+        [
+         "-",
+         "Truyền"
+        ],
+        [
+         "=",
+         " "
+        ],
+        [
+         "-",
+         "thông"
+        ],
+        [
+         "=",
+         " xem xét, ban hành quyết định tạm đình chỉ;"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "a) Bộ "
+        ],
+        [
+         "+",
+         "Khoa"
+        ],
+        [
+         "=",
+         " "
+        ],
+        [
+         "+",
+         "học"
+        ],
+        [
+         "=",
+         " và "
+        ],
+        [
+         "+",
+         "Công"
+        ],
+        [
+         "=",
+         " "
+        ],
+        [
+         "+",
+         "nghệ"
+        ],
+        [
+         "=",
+         " tổ chức làm việc và lập biên bản làm việc với tổ chức cung cấp dịch vụ tin cậy thuộc một trong các trường hợp quy định tại khoản 1 Điều này. Trong vòng 07 ngày làm việc kể từ ngày phát hành biên bản, Bộ "
+        ],
+        [
+         "+",
+         "Khoa"
+        ],
+        [
+         "=",
+         " "
+        ],
+        [
+         "+",
+         "học"
+        ],
+        [
+         "=",
+         " và "
+        ],
+        [
+         "+",
+         "Công"
+        ],
+        [
+         "=",
+         " "
+        ],
+        [
+         "+",
+         "nghệ"
+        ],
+        [
+         "=",
+         " xem xét, ban hành quyết định tạm đình chỉ;"
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "=",
+         "b) Trong thời hạn 05 ngày làm việc, tổ chức cung cấp dịch vụ chứng thực điện tử quốc gia tạm dừng chứng thư chữ ký số của tổ chức cung cấp dịch vụ tin cậy và công bố trên trang thông tin điện tử (https://rootca.gov.vn/) trong trường hợp giây phép kinh doanh dịch vụ tin cậy bị tạm đình chỉ hoặc hệ thống thông tin cung cấp dịch vụ tin cậy không đáp ứng các quy định về kiểm toán kỹ thuật."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "b) Trong thời hạn 05 ngày làm việc, tổ chức cung cấp dịch vụ chứng thực điện tử quốc gia tạm dừng chứng thư chữ ký số của tổ chức cung cấp dịch vụ tin cậy và công bố trên trang thông tin điện tử (https://rootca.gov.vn/) trong trường hợp giây phép kinh doanh dịch vụ tin cậy bị tạm đình chỉ hoặc hệ thống thông tin cung cấp dịch vụ tin cậy không đáp ứng các quy định về kiểm toán kỹ thuật."
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "3. Trong thời gian bị tạm đình chỉ giấy phép, trường hợp tổ chức cung cấp dịch vụ tin cậy khắc phục xong lý do bị tạm đình chỉ, Bộ "
+        ],
+        [
+         "-",
+         "Thông"
+        ],
+        [
+         "=",
+         " "
+        ],
+        [
+         "-",
+         "tin"
+        ],
+        [
+         "=",
+         " và "
+        ],
+        [
+         "-",
+         "Truyền"
+        ],
+        [
+         "=",
+         " "
+        ],
+        [
+         "-",
+         "thông"
+        ],
+        [
+         "=",
+         " sẽ cho phép tổ chức cung cập dịch vụ tin cậy được tiếp tục cung cấp dịch vụ; phục hồi chứng thư chữ ký sô trong thời hạn 07 ngày làm việc kể từ ngày khắc phục lý do bị tạm dừng."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "3. Trong thời gian bị tạm đình chỉ giấy phép, trường hợp tổ chức cung cấp dịch vụ tin cậy khắc phục xong lý do bị tạm đình chỉ, Bộ "
+        ],
+        [
+         "+",
+         "Khoa"
+        ],
+        [
+         "=",
+         " "
+        ],
+        [
+         "+",
+         "học"
+        ],
+        [
+         "=",
+         " và "
+        ],
+        [
+         "+",
+         "Công"
+        ],
+        [
+         "=",
+         " "
+        ],
+        [
+         "+",
+         "nghệ"
+        ],
+        [
+         "=",
+         " sẽ cho phép tổ chức cung cập dịch vụ tin cậy được tiếp tục cung cấp dịch vụ; phục hồi chứng thư chữ ký sô trong thời hạn 07 ngày làm việc kể từ ngày khắc phục lý do bị tạm dừng."
+        ]
+       ],
+       "same": false
+      }
+     ]
+    },
+    {
+     "num": "23",
+     "heading": "Điều 23. Thu hồi giấy phép",
+     "status": "sửa",
+     "rows": [
+      {
+       "old": [
+        [
+         "=",
+         "Điều 23. Thu hồi giấy phép"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "Điều 23. Thu hồi giấy phép"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "1. Tổ chức cung cấp dịch vụ tin cậy bị thu hồi giấy phép trong các trường hợp sau đây:"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "1. Tổ chức cung cấp dịch vụ tin cậy bị thu hồi giấy phép trong các trường hợp sau đây:"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "a) Không muốn tiếp tục cung cấp dịch vụ;\nl§"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "a) Không muốn tiếp tục cung cấp dịch vụ;\nl§"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "b) Giải thể, chấm dứt hoạt động;"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "b) Giải thể, chấm dứt hoạt động;"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "c) Bị Tòa án ra quyết định tuyên bố phá sản;"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "c) Bị Tòa án ra quyết định tuyên bố phá sản;"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "d) Bị sáp nhập, hợp nhất;"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "d) Bị sáp nhập, hợp nhất;"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "đ) Trong vòng 01 năm kể từ khi được cấp phép, tổ chức cung cấp dịch vụ tin cậy không triển khai trên thực tế các điều kiện quy định tại Điều 18 của Nghị định này, trừ sự kiện bất khả kháng hoặc trở ngại khách quan theo quy định của pháp luật mà tổ chức cung cấp dịch vụ tin cậy đã có báo cáo bằng văn bản tới Bộ Thông tin và Truyền thông;"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "đ) Trong vòng 01 năm kể từ khi được cấp phép, tổ chức cung cấp dịch vụ tin cậy không triển khai trên thực tế các điều kiện quy định tại Điều 18 của Nghị định này, trừ sự kiện bất khả kháng hoặc trở ngại khách quan theo quy định của pháp luật mà tổ chức cung cấp dịch vụ tin cậy đã có báo cáo bằng văn bản tới Bộ Thông tin và Truyền thông;"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "-",
+         "e) Có hành vi giả mạo các văn bản trong hồ sơ đề nghị cấp, gia hạn, cấp lại giây phép hoặc tây xóa, sửa chữa nội dung giây phép đã được cấp;\nø) Không khắc phục lý đo bị tạm đình chỉ quy định tại khoản 1 Điều 22 của Nghị định này sau thời hạn tạm đình chỉ ấn định của cơ quan có thẩm quyền;"
+        ]
+       ],
+       "new": null,
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "=",
+         "h) Thực hiện các hành vi bị nghiêm cắm theo quy định tại Điều 6 Luật Giao dịch điện tử."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "h) Thực hiện các hành vi bị nghiêm cắm theo quy định tại Điều 6 Luật Giao dịch điện tử."
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "2. Thủ tục thu hồi giấy phép kinh doanh dịch vụ tin cậy của tổ chức cung cấp dịch vụ tin cậy được thực hiện như sau:"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "2. Thủ tục thu hồi giấy phép kinh doanh dịch vụ tin cậy của tổ chức cung cấp dịch vụ tin cậy được thực hiện như sau:"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "a) Bộ "
+        ],
+        [
+         "-",
+         "Thông"
+        ],
+        [
+         "=",
+         " "
+        ],
+        [
+         "-",
+         "tin"
+        ],
+        [
+         "=",
+         " và "
+        ],
+        [
+         "-",
+         "Truyền"
+        ],
+        [
+         "=",
+         " "
+        ],
+        [
+         "-",
+         "thông"
+        ],
+        [
+         "=",
+         " tổ chức làm việc và lập biên bản làm việc với tổ chức cung cấp dịch vụ tin cậy thuộc một trong các trường hợp quy định tại khoản 1 Điều này. Trong vòng 30 ngày kể từ ngày phát hành biên bản,\nBộ "
+        ],
+        [
+         "-",
+         "Thông"
+        ],
+        [
+         "=",
+         " "
+        ],
+        [
+         "-",
+         "tin"
+        ],
+        [
+         "=",
+         " và "
+        ],
+        [
+         "-",
+         "Truyền"
+        ],
+        [
+         "=",
+         " "
+        ],
+        [
+         "-",
+         "thông"
+        ],
+        [
+         "=",
+         " xem xét, ra quyết định thu hồi, đồng thời yêu.. cầu tổ chức cung cấp địch vụ tin cậy: đừng ngay việc giao kết hợp đồng kinh --- doanh dịch vụ tin cậy; thực hiện bản giao với tổ chức cung cấp dịch vụ tin cậy khác theo thỏa thuận hoặc theo chỉ định của Bộ "
+        ],
+        [
+         "-",
+         "Thông"
+        ],
+        [
+         "=",
+         " "
+        ],
+        [
+         "-",
+         "tin"
+        ],
+        [
+         "=",
+         " và "
+        ],
+        [
+         "-",
+         "Truyền"
+        ],
+        [
+         "=",
+         " "
+        ],
+        [
+         "-",
+         "thông"
+        ],
+        [
+         "=",
+         " hồ\nSơ, cơ sở dữ liệu sau có liên quan đến hoạt động cung cấp dịch vụ:\nĐối với dịch vụ chứng thực chữ ký số công cộng: thông tin thuê bao, hồ sơ thuê bao, đữ liệu chứng thư chữ ký số (danh sách công bố chứng thư chữ ký số, toàn bộ danh sách thu hồi chứng thư chữ ký số trong thời gian cung cấp dịch vụ);\nĐối với dịch vụ chứng thực thông điệp dữ liệu: thông tin thuê bao, hồ sơ thuê bao, thông tin xác nhận người nhận, người gửi (dựa trên thông tin thuê bao đăng ký); thông tin về thời gian gửi, nhận thông điệp đữ liệu; thông điệp dữ liệu; mã bảo đảm toàn vẹn thông điệp dữ liệu;\nĐối với địch vụ cấp dấu thời gian: thông tin thuê bao, hồ sơ thuê bao, mã bảo đảm toàn vẹn thông điệp dữ liệu để phục vụ việc xác nhận."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "a) Bộ "
+        ],
+        [
+         "+",
+         "Khoa"
+        ],
+        [
+         "=",
+         " "
+        ],
+        [
+         "+",
+         "học"
+        ],
+        [
+         "=",
+         " và "
+        ],
+        [
+         "+",
+         "Công"
+        ],
+        [
+         "=",
+         " "
+        ],
+        [
+         "+",
+         "nghệ"
+        ],
+        [
+         "=",
+         " tổ chức làm việc và lập biên bản làm việc với tổ chức cung cấp dịch vụ tin cậy thuộc một trong các trường hợp quy định tại khoản 1 Điều này. Trong vòng 30 ngày kể từ ngày phát hành biên bản, Bộ "
+        ],
+        [
+         "+",
+         "Khoa"
+        ],
+        [
+         "=",
+         " "
+        ],
+        [
+         "+",
+         "học"
+        ],
+        [
+         "=",
+         " và "
+        ],
+        [
+         "+",
+         "Công"
+        ],
+        [
+         "=",
+         " "
+        ],
+        [
+         "+",
+         "nghệ"
+        ],
+        [
+         "=",
+         " xem xét, ra quyết định thu hồi, đồng thời yêu.. cầu tổ chức cung cấp địch vụ tin cậy: đừng ngay việc giao kết hợp đồng kinh --- doanh dịch vụ tin cậy; thực hiện bản giao với tổ chức cung cấp dịch vụ tin cậy khác theo thỏa thuận hoặc theo chỉ định của Bộ "
+        ],
+        [
+         "+",
+         "Khoa"
+        ],
+        [
+         "=",
+         " "
+        ],
+        [
+         "+",
+         "học"
+        ],
+        [
+         "=",
+         " và "
+        ],
+        [
+         "+",
+         "Công"
+        ],
+        [
+         "=",
+         " "
+        ],
+        [
+         "+",
+         "nghệ"
+        ],
+        [
+         "=",
+         " hồ Sơ, cơ sở dữ liệu sau có liên quan đến hoạt động cung cấp dịch vụ: Đối với dịch vụ chứng thực chữ ký số công cộng: thông tin thuê bao, hồ sơ thuê bao, đữ liệu chứng thư chữ ký số (danh sách công bố chứng thư chữ ký số, toàn bộ danh sách thu hồi chứng thư chữ ký số trong thời gian cung cấp dịch vụ); Đối với dịch vụ chứng thực thông điệp dữ liệu: thông tin thuê bao, hồ sơ thuê bao, thông tin xác nhận người nhận, người gửi (dựa trên thông tin thuê bao đăng ký); thông tin về thời gian gửi, nhận thông điệp đữ liệu; thông điệp dữ liệu; mã bảo đảm toàn vẹn thông điệp dữ liệu; Đối với địch vụ cấp dấu thời gian: thông tin thuê bao, hồ sơ thuê bao, mã bảo đảm toàn vẹn thông điệp dữ liệu để phục vụ việc xác nhận."
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "=",
+         "b) Trong thời hạn 05 ngày làm việc, tổ chức cung cấp dịch vụ chứng thực điện tử quốc gia thu hồi chứng thư chữ ký số của tổ chức cung cấp dịch vụ tin cậy và công bố trên trang thông tin điện tử (https://rootca.gov.vn/) thuộc một trong các trường hợp: giây phép kinh doanh dịch vụ tin cậy bị thu hồi; chứng thư chữ ký số hết hạn sử dụng: yêu cầu bằng văn bản từ cơ quan có thẩm quyền; yêu cầu bằng văn bản của tổ chức cung cấp dịch vụ tin cậy trong đó nêu rõ lý do thu hồi."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "b) Trong thời hạn 05 ngày làm việc, tổ chức cung cấp dịch vụ chứng thực điện tử quốc gia thu hồi chứng thư chữ ký số của tổ chức cung cấp dịch vụ tin cậy và công bố trên trang thông tin điện tử (https://rootca.gov.vn/) thuộc một trong các trường hợp: giây phép kinh doanh dịch vụ tin cậy bị thu hồi; chứng thư chữ ký số hết hạn sử dụng: yêu cầu bằng văn bản từ cơ quan có thẩm quyền; yêu cầu bằng văn bản của tổ chức cung cấp dịch vụ tin cậy trong đó nêu rõ lý do thu hồi."
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "3. Doanh nghiệp không được cấp giấy phép trong thời hạn 03 năm, kể từ ngày bị thu hồi giầy phép vì vi phạm các nội dung quy định tại các điểm đ, e và g khoản 1 Điều này."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "3. Doanh nghiệp không được cấp giấy phép trong thời hạn 03 năm, kể từ ngày bị thu hồi giầy phép vì vi phạm các nội dung quy định tại các điểm đ, e và g khoản 1 Điều này."
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "4. Bộ Thông tin và “Truyền thông giám sát và hướng dẫn việc bàn giao giữa các tổ chức cung cấp dịch vụ tin cậy. đề bảo đảm việc sử dụng dịch vụ không bị gián đoạn của các thuê bao; yêu cầu tổ chức cung cấp dịch vụ tin cậy bị thu hồi phải hoàn tất thủ tục về bảo hiểm hoặc ký quỹ để giải quyết rủi ro và các khoản đền bù xảy ra và thanh toán chi phí tiếp nhận, duy trì cơ sở dữ liệu thông tin liên quan đến hoạt động cung cấp dịch vụ."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "4. Bộ Thông tin và “Truyền thông giám sát và hướng dẫn việc bàn giao giữa các tổ chức cung cấp dịch vụ tin cậy. đề bảo đảm việc sử dụng dịch vụ không bị gián đoạn của các thuê bao; yêu cầu tổ chức cung cấp dịch vụ tin cậy bị thu hồi phải hoàn tất thủ tục về bảo hiểm hoặc ký quỹ để giải quyết rủi ro và các khoản đền bù xảy ra và thanh toán chi phí tiếp nhận, duy trì cơ sở dữ liệu thông tin liên quan đến hoạt động cung cấp dịch vụ."
+        ]
+       ],
+       "same": true
+      }
+     ]
+    },
+    {
+     "num": "27",
+     "heading": "Điều 27. Kiểm toán kỹ thuật",
+     "status": "sửa",
+     "rows": [
+      {
+       "old": [
+        [
+         "=",
+         "Điều 27. Kiểm toán kỹ thuật"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "Điều 27. Kiểm toán kỹ thuật"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "1. Kiểm toán kỹ thuật là hoạt động đánh giá độc lập, khách quan đôi với hệ thống thông tin, quy trình cung cấp dịch vụ nhằm xác định việc đáp ứng tiêu chuẩn kỹ thuật bắt buộc áp dụng, quy chuẩn kỹ thuật, yêu cầu kỹ thuật của chữ ký điện tử bảo đảm an toàn, chứng thư chữ ký điện tử bảo đảm an toàn, chữ ký SỐ, chứng thư chữ ký số và địch vụ tin cậy."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "1. Kiểm toán kỹ thuật là hoạt động đánh giá độc lập, khách quan đôi với hệ thống thông tin, quy trình cung cấp dịch vụ nhằm xác định việc đáp ứng tiêu chuẩn kỹ thuật bắt buộc áp dụng, quy chuẩn kỹ thuật, yêu cầu kỹ thuật của chữ ký điện tử bảo đảm an toàn, chứng thư chữ ký điện tử bảo đảm an toàn, chữ ký SỐ, chứng thư chữ ký số và địch vụ tin cậy."
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "2. Bộ "
+        ],
+        [
+         "-",
+         "Thông"
+        ],
+        [
+         "=",
+         " "
+        ],
+        [
+         "-",
+         "tin"
+        ],
+        [
+         "=",
+         " và "
+        ],
+        [
+         "-",
+         "Truyền"
+        ],
+        [
+         "=",
+         " "
+        ],
+        [
+         "-",
+         "thông"
+        ],
+        [
+         "=",
+         " quy định kiểm toán kỹ thuật theo quy định tại khoản 1 Điều này phù hợp với pháp luật về tiêu chuẩn, quy chuẩn kỹ thuật."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "2. Bộ "
+        ],
+        [
+         "+",
+         "Khoa"
+        ],
+        [
+         "=",
+         " "
+        ],
+        [
+         "+",
+         "học"
+        ],
+        [
+         "=",
+         " và "
+        ],
+        [
+         "+",
+         "Công"
+        ],
+        [
+         "=",
+         " "
+        ],
+        [
+         "+",
+         "nghệ"
+        ],
+        [
+         "=",
+         " quy định kiểm toán kỹ thuật theo quy định tại khoản 1 Điều này phù hợp với pháp luật về tiêu chuẩn, quy chuẩn kỹ thuật."
+        ]
+       ],
+       "same": false
+      }
+     ]
+    },
+    {
+     "num": "28",
+     "heading": "Điều 28. Mã quản lý thiết bị",
+     "status": "sửa",
+     "rows": [
+      {
+       "old": [
+        [
+         "=",
+         "Điều 28. Mã quản lý thiết bị"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "Điều 28. Mã quản lý thiết bị"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "1. Mã quản lý thiết bị là một dãy số hoặc chữ hoặc ký hiệu được sử dụng để định danh thiết bị trong hệ thống thông tin dịch vụ tin cậy theo quy định tại khoản 2 Điều này phục vụ công tác quản lý nhà nước.\nMã quản lý bao gồm các trường thông tin: tên, cấu hình, số sê-ri của thiết bị; địa điểm đặt thiết bị và chức năng của thiết bị."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "1. Mã quản lý thiết bị là một dãy số hoặc chữ hoặc ký hiệu được sử dụng để định danh thiết bị trong hệ thống thông tin dịch vụ tin cậy theo quy định tại khoản 2 Điều này phục vụ công tác quản lý nhà nước.\nMã quản lý bao gồm các trường thông tin: tên, cấu hình, số sê-ri của thiết bị; địa điểm đặt thiết bị và chức năng của thiết bị."
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "2. Các thiết bị trong hệ thống thông tin cung cấp dịch vụ tin cậy phải gắn mã bao gồm: máy chủ; thiết bị thuộc thành phần quản lý vòng đời chứng thư chữ ký số; thiết bị lưu khóa bí mật; thiết bị lưu trữ; thiết bị mạng và bảo mật."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "2. Các thiết bị trong hệ thống thông tin cung cấp dịch vụ tin cậy phải gắn mã bao gồm: máy chủ; thiết bị thuộc thành phần quản lý vòng đời chứng thư chữ ký số; thiết bị lưu khóa bí mật; thiết bị lưu trữ; thiết bị mạng và bảo mật."
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "3. Cấp mã quản lý"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "3. Cấp mã quản lý"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "a) Phương thức thực hiện được hướng dẫn và đăng ký tự động qua hệ thống dịch vụ công trực tuyến (Cổng Dịch vụ công quốc gia, https://dichvucong.gov.vn hoặc Công dịch vụ công của Bộ "
+        ],
+        [
+         "-",
+         "Thông"
+        ],
+        [
+         "=",
+         " "
+        ],
+        [
+         "-",
+         "tin"
+        ],
+        [
+         "=",
+         " và "
+        ],
+        [
+         "-",
+         "Truyền"
+        ],
+        [
+         "=",
+         " "
+        ],
+        [
+         "-",
+         "thông"
+        ],
+        [
+         "=",
+         ", https: //dichvucong.mic.gov.vn hoặc công dịch vụ công của Trung tâm Chứng thực điện tử quốc gia, https://neac.gov.vn);"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "a) Phương thức thực hiện được hướng dẫn và đăng ký tự động qua hệ thống dịch vụ công trực tuyến (Cổng Dịch vụ công quốc gia, https://dichvucong.gov.vn hoặc Công dịch vụ công của Bộ "
+        ],
+        [
+         "+",
+         "Khoa"
+        ],
+        [
+         "=",
+         " "
+        ],
+        [
+         "+",
+         "học"
+        ],
+        [
+         "=",
+         " và "
+        ],
+        [
+         "+",
+         "Công"
+        ],
+        [
+         "=",
+         " "
+        ],
+        [
+         "+",
+         "nghệ"
+        ],
+        [
+         "=",
+         ", https: //dichvucong.mic.gov.vn hoặc công dịch vụ công của Trung tâm Chứng thực điện tử quốc gia, https://neac.gov.vn);"
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "=",
+         "b) Thời điểm đăng ký và gắn mã quản lý trước khi hệ thống bắt đầu cung cấp dịch vụ tin cậy và ngay khi thay đổi bất kỳ thiết bị gắn mã;"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "b) Thời điểm đăng ký và gắn mã quản lý trước khi hệ thống bắt đầu cung cấp dịch vụ tin cậy và ngay khi thay đổi bất kỳ thiết bị gắn mã;"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "c) Thời hạn cấp mã quản lý: trong vòng 08 giờ làm việc kế từ khi nhận được thông báo tự động hoàn tất đăng ký."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "c) Thời hạn cấp mã quản lý: trong vòng 08 giờ làm việc kế từ khi nhận được thông báo tự động hoàn tất đăng ký."
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "4. Tổ chức cung cấp dịch vụ tin cậy có trách nhiệm đăng ký và gắn mã được cấp tự động vào thiết bị theo quy định tại khoản 2 và khoản 3 Điều này."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "4. Tổ chức cung cấp dịch vụ tin cậy có trách nhiệm đăng ký và gắn mã được cấp tự động vào thiết bị theo quy định tại khoản 2 và khoản 3 Điều này."
+        ]
+       ],
+       "same": true
+      }
+     ]
+    },
+    {
+     "num": "29",
+     "heading": "Điều 29. Quy chế chứng thực mẫu",
+     "status": "sửa",
+     "rows": [
+      {
+       "old": [
+        [
+         "=",
+         "Điều 29. Quy chế chứng thực mẫu"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "Điều 29. Quy chế chứng thực mẫu"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "1. Quy chế chứng thực mẫu bao gồm tối thiểu các nội dung về chính sách chứng thư chữ ký điện tử, phạm vi, mục đích sử dụng, đối tượng được cấp, phát hành, yêu cầu đối với vòng đời hoạt động của chứng thư chữ ký điện tử/chứng thư chữ ký số."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "1. Quy chế chứng thực mẫu bao gồm tối thiểu các nội dung về chính sách chứng thư chữ ký điện tử, phạm vi, mục đích sử dụng, đối tượng được cấp, phát hành, yêu cầu đối với vòng đời hoạt động của chứng thư chữ ký điện tử/chứng thư chữ ký số."
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "2. Bộ "
+        ],
+        [
+         "-",
+         "Thông"
+        ],
+        [
+         "=",
+         " "
+        ],
+        [
+         "-",
+         "tin"
+        ],
+        [
+         "=",
+         " và "
+        ],
+        [
+         "-",
+         "Truyền"
+        ],
+        [
+         "=",
+         " "
+        ],
+        [
+         "-",
+         "thông"
+        ],
+        [
+         "=",
+         " ban hành quy chế chứng thực mẫu theo quy định tại khoản 1 Điều này."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "2. Bộ "
+        ],
+        [
+         "+",
+         "Khoa"
+        ],
+        [
+         "=",
+         " "
+        ],
+        [
+         "+",
+         "học"
+        ],
+        [
+         "=",
+         " và "
+        ],
+        [
+         "+",
+         "Công"
+        ],
+        [
+         "=",
+         " "
+        ],
+        [
+         "+",
+         "nghệ"
+        ],
+        [
+         "=",
+         " ban hành quy chế chứng thực mẫu theo quy định tại khoản 1 Điều này."
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "=",
+         "3. Tổ chức cung cấp dịch vụ chứng thực điện tử quốc gia, tổ chức cung cấp dịch vụ tin cậy và tổ chức tạo lập chữ ký điện tử chuyên dùng bảo đảm an toàn có trách nhiệm xây dựng, công khai, thực hiện quy chế chứng thực trên cơ sở quy chế chứng thực mẫu. Khi có sự thay đổi thông tin trong quy chế chứng thực phải thông báo bằng văn bản đến Bộ "
+        ],
+        [
+         "-",
+         "Thông"
+        ],
+        [
+         "=",
+         " "
+        ],
+        [
+         "-",
+         "tin"
+        ],
+        [
+         "=",
+         " và "
+        ],
+        [
+         "-",
+         "Truyền"
+        ],
+        [
+         "=",
+         " "
+        ],
+        [
+         "-",
+         "thông"
+        ],
+        [
+         "=",
+         " (Trung tâm Chứng thực điện tử quốc gia)."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "3. Tổ chức cung cấp dịch vụ chứng thực điện tử quốc gia, tổ chức cung cấp dịch vụ tin cậy và tổ chức tạo lập chữ ký điện tử chuyên dùng bảo đảm an toàn có trách nhiệm xây dựng, công khai, thực hiện quy chế chứng thực trên cơ sở quy chế chứng thực mẫu. Khi có sự thay đổi thông tin trong quy chế chứng thực phải thông báo bằng văn bản đến Bộ "
+        ],
+        [
+         "+",
+         "Khoa"
+        ],
+        [
+         "=",
+         " "
+        ],
+        [
+         "+",
+         "học"
+        ],
+        [
+         "=",
+         " và "
+        ],
+        [
+         "+",
+         "Công"
+        ],
+        [
+         "=",
+         " "
+        ],
+        [
+         "+",
+         "nghệ"
+        ],
+        [
+         "=",
+         " (Trung tâm Chứng thực điện tử quốc gia)."
+        ]
+       ],
+       "same": false
+      }
+     ]
+    },
+    {
+     "num": "30",
+     "heading": "Điều 30. Liên thông với tổ chức cung cấp dịch vụ chứng thực điện tử quốc gia",
+     "status": "sửa",
+     "rows": [
+      {
+       "old": [
+        [
+         "=",
+         "Điều 30. Liên thông với tổ chức cung cấp dịch vụ chứng thực điện tử quốc gia"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "Điều 30. Liên thông với tổ chức cung cấp dịch vụ chứng thực điện tử quốc gia"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "Việc liên thông của tổ chức cung cấp dịch vụ chứng thực điện tử quốc gia với tổ chức cung cấp dịch vụ chứng thực chữ ký số công cộng, với tổ chức cung cấp dịch vụ chứng thực chữ ký sô chuyên dùng công vụ; việc cập nhật trạng thái của chứng thư chữ ký điện tử nước ngoài vào hệ thống chứng thực dịch vụ tin cậy phải bảo đảm các yêu cầu sau theo quy định của Bộ "
+        ],
+        [
+         "-",
+         "Thông"
+        ],
+        [
+         "=",
+         " "
+        ],
+        [
+         "-",
+         "tin"
+        ],
+        [
+         "=",
+         " và "
+        ],
+        [
+         "-",
+         "Truyền"
+        ],
+        [
+         "=",
+         " "
+        ],
+        [
+         "-",
+         "thông"
+        ],
+        [
+         "=",
+         ":"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "Việc liên thông của tổ chức cung cấp dịch vụ chứng thực điện tử quốc gia với tổ chức cung cấp dịch vụ chứng thực chữ ký số công cộng, với tổ chức cung cấp dịch vụ chứng thực chữ ký sô chuyên dùng công vụ; việc cập nhật trạng thái của chứng thư chữ ký điện tử nước ngoài vào hệ thống chứng thực dịch vụ tin cậy phải bảo đảm các yêu cầu sau theo quy định của Bộ "
+        ],
+        [
+         "+",
+         "Khoa"
+        ],
+        [
+         "=",
+         " "
+        ],
+        [
+         "+",
+         "học"
+        ],
+        [
+         "=",
+         " và "
+        ],
+        [
+         "+",
+         "Công"
+        ],
+        [
+         "=",
+         " "
+        ],
+        [
+         "+",
+         "nghệ"
+        ],
+        [
+         "=",
+         ":"
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "=",
+         "1. Hệ thống thông tin phải bảo đảm cho việc kiểm tra trạng thái chứng thư chữ ký điện tử, chứng thư chữ ký sô và kiêm tra hiệu lực chữ ký sô."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "1. Hệ thống thông tin phải bảo đảm cho việc kiểm tra trạng thái chứng thư chữ ký điện tử, chứng thư chữ ký sô và kiêm tra hiệu lực chữ ký sô."
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "2. Hệ thống thông tin phải có công cụ, biện pháp để bảo vệ dữ liệu và xác thực dữ liệu trong quá trình kết nối liên thông."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "2. Hệ thống thông tin phải có công cụ, biện pháp để bảo vệ dữ liệu và xác thực dữ liệu trong quá trình kết nối liên thông."
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "3. Các điều kiện kỹ thuật phục vụ liên thông, kết nối cung cấp thông tin để kiểm tra trạng thái chứng thư chữ ký điện tử, chứng thư chữ ký sô và kiểm tra hiệu lực chữ ký số."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "3. Các điều kiện kỹ thuật phục vụ liên thông, kết nối cung cấp thông tin để kiểm tra trạng thái chứng thư chữ ký điện tử, chứng thư chữ ký sô và kiểm tra hiệu lực chữ ký số."
+        ]
+       ],
+       "same": true
+      }
+     ]
+    },
+    {
+     "num": "43",
+     "heading": "Điều 43. Cung cấp thông tin",
+     "status": "sửa",
+     "rows": [
+      {
+       "old": [
+        [
+         "=",
+         "Điều 43. Cung cấp thông tin"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "Điều 43. Cung cấp thông tin"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "1. Công bố thông tin:\nTổ chức cung cấp dịch vụ chứng thực chữ ký số công cộng phải công khai và duy trì thông tin 24 giờ trong ngày và 07 ngày trong tuân trên trang thông tin điện tử của mình những thông tin sau:"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "1. Công bố thông tin:\nTổ chức cung cấp dịch vụ chứng thực chữ ký số công cộng phải công khai và duy trì thông tin 24 giờ trong ngày và 07 ngày trong tuân trên trang thông tin điện tử của mình những thông tin sau:"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "a) Quy chế chứng thực và chứng thư chữ ký số của mình;"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "a) Quy chế chứng thực và chứng thư chữ ký số của mình;"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "b) Danh sách chứng thư số công cộng có hiệu lực, bị tạm dừng, bị thu hồi của thuê bao;"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "b) Danh sách chứng thư số công cộng có hiệu lực, bị tạm dừng, bị thu hồi của thuê bao;"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "c) Những thông tin cần thiết theo quy định của pháp luật."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "c) Những thông tin cần thiết theo quy định của pháp luật."
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "2. Cập nhật thông tin:\nTổ chức cung cấp dịch vụ chứng thực chữ ký số công cộng phải cập nhật các thông tin quy định tại khoản 1 Điều này trong vòng 24 giờ khi có thay đổi."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "2. Cập nhật thông tin:\nTổ chức cung cấp dịch vụ chứng thực chữ ký số công cộng phải cập nhật các thông tin quy định tại khoản 1 Điều này trong vòng 24 giờ khi có thay đổi."
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "3. Cung cấp thông tin:\nTổ chức cung cấp dịch vụ chứng thực chữ ký số công cộng phải cung cấp trực tuyến theo thời gian thực cho tổ chức cung cập dịch vụ chứng thực điện tử quốc gia thông tin về số lượng chứng thư chữ ký số công cộng đang có hiệu lực, bị tạm dừng, bị thu hồi để phục vụ công tác quản lý nhà nước về dịch vụ chứng thực chữ ký số công cộng."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "3. Cung cấp thông tin:\nTổ chức cung cấp dịch vụ chứng thực chữ ký số công cộng phải cung cấp trực tuyến theo thời gian thực cho tổ chức cung cập dịch vụ chứng thực điện tử quốc gia thông tin về số lượng chứng thư chữ ký số công cộng đang có hiệu lực, bị tạm dừng, bị thu hồi để phục vụ công tác quản lý nhà nước về dịch vụ chứng thực chữ ký số công cộng."
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "4. Lưu trữ thông tin:"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "4. Lưu trữ thông tin:"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "a) Tổ chức cung cấp dịch vụ chứng thực chữ ký số công cộng có trách nhiệm bảo đảm các điểm tiếp nhận, phần mềm, ứng dụng đề nghị phát hành chứng thư chữ ký số công cộng tuân thủ đầy đủ các quy định về xác thực và lưu trữ thông tin thuê bao; hoàn toàn chịu trách nhiệm trước pháp luật về việc thông tin thuê bao được xác thực, lưu trữ, quản lý đúng quy định tại các điểm tiếp nhận, phần mềm, ứng dụng đề nghị phát hành chứng thư chữ ký số công cộng;"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "a) Tổ chức cung cấp dịch vụ chứng thực chữ ký số công cộng có trách nhiệm bảo đảm các điểm tiếp nhận, phần mềm, ứng dụng đề nghị phát hành chứng thư chữ ký số công cộng tuân thủ đầy đủ các quy định về xác thực và lưu trữ thông tin thuê bao; hoàn toàn chịu trách nhiệm trước pháp luật về việc thông tin thuê bao được xác thực, lưu trữ, quản lý đúng quy định tại các điểm tiếp nhận, phần mềm, ứng dụng đề nghị phát hành chứng thư chữ ký số công cộng;"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "b) Tổ chức cung cấp dịch vụ chứng thực chữ ký số công cộng có trách nhiệm xây dựng hệ thống thông tin cung cập dịch vụ tin cậy, cơ sở dữ liệu thông tin thuê bao tập trung để nhập, lưu trữ, quản lý thông tin trong, suốt thời gian sử dụng dịch vụ của thuê bao, bao gồm: thông tin về hồ sơ đề nghị phát hành chứng thư chữ ký số công cộng theo quy định tại Điều 34 của Nghị định này, ngày bắt đầu sử dụng dịch vụ, ngày chấm dứt sử dụng dịch vụ đối với thuê bao đã chấm dứt sử dụng dịch vụ; đối với các thuê bao đã chấm dứt sử dụng dịch vụ, phải tiếp tục lưu trữ thông tin thuê bao trong cơ sở dữ liệu theo pháp luật lưu trữ và tôi thiểu 02 năm.\nTổ chức cung cấp dịch vụ chứng thực chữ ký số công cộng có trách nhiệm lưu trữ toàn bộ thông tin liên quan đến việc tạm đình chỉ hoặc thu hồi giấy phép và các cơ sở dữ liệu thông tin thuê bao, chứng thư chữ ký số công cộng theo pháp luật lưu trữ và tối thiểu 05 năm, kể từ khi giấy phép bị tạm đình chỉ hoặc thu hồi hoặc không được cấp lại;"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "b) Tổ chức cung cấp dịch vụ chứng thực chữ ký số công cộng có trách nhiệm xây dựng hệ thống thông tin cung cập dịch vụ tin cậy, cơ sở dữ liệu thông tin thuê bao tập trung để nhập, lưu trữ, quản lý thông tin trong, suốt thời gian sử dụng dịch vụ của thuê bao, bao gồm: thông tin về hồ sơ đề nghị phát hành chứng thư chữ ký số công cộng theo quy định tại Điều 34 của Nghị định này, ngày bắt đầu sử dụng dịch vụ, ngày chấm dứt sử dụng dịch vụ đối với thuê bao đã chấm dứt sử dụng dịch vụ; đối với các thuê bao đã chấm dứt sử dụng dịch vụ, phải tiếp tục lưu trữ thông tin thuê bao trong cơ sở dữ liệu theo pháp luật lưu trữ và tôi thiểu 02 năm.\nTổ chức cung cấp dịch vụ chứng thực chữ ký số công cộng có trách nhiệm lưu trữ toàn bộ thông tin liên quan đến việc tạm đình chỉ hoặc thu hồi giấy phép và các cơ sở dữ liệu thông tin thuê bao, chứng thư chữ ký số công cộng theo pháp luật lưu trữ và tối thiểu 05 năm, kể từ khi giấy phép bị tạm đình chỉ hoặc thu hồi hoặc không được cấp lại;"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "c) Tổ chức cung cấp dịch vụ chứng thực chữ ký số công cộng có trách nhiệm kết nối cơ sở dữ liệu thông tin thuê bao tập trung của tổ chức với Cơ sở dữ liệu của Bộ "
+        ],
+        [
+         "-",
+         "Thông"
+        ],
+        [
+         "=",
+         " "
+        ],
+        [
+         "-",
+         "tin"
+        ],
+        [
+         "=",
+         " và "
+        ],
+        [
+         "-",
+         "Truyền"
+        ],
+        [
+         "=",
+         " "
+        ],
+        [
+         "-",
+         "thông"
+        ],
+        [
+         "=",
+         " để phục vụ công tác quản lý nhà nước về giao dịch điện tử; kết nối với Cơ sở dữ liệu quốc gia về dân cư để tham chiếu, xác thực thông tin thuê bao bảo đảm được định danh đúng chủ thể và thực hiện xác thực danh tính theo quy định của pháp luật về định danh và xác thực điện tử;"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "c) Tổ chức cung cấp dịch vụ chứng thực chữ ký số công cộng có trách nhiệm kết nối cơ sở dữ liệu thông tin thuê bao tập trung của tổ chức với Cơ sở dữ liệu của Bộ "
+        ],
+        [
+         "+",
+         "Khoa"
+        ],
+        [
+         "=",
+         " "
+        ],
+        [
+         "+",
+         "học"
+        ],
+        [
+         "=",
+         " và "
+        ],
+        [
+         "+",
+         "Công"
+        ],
+        [
+         "=",
+         " "
+        ],
+        [
+         "+",
+         "nghệ"
+        ],
+        [
+         "=",
+         " để phục vụ công tác quản lý nhà nước về giao dịch điện tử; kết nối với Cơ sở dữ liệu quốc gia về dân cư để tham chiếu, xác thực thông tin thuê bao bảo đảm được định danh đúng chủ thể và thực hiện xác thực danh tính theo quy định của pháp luật về định danh và xác thực điện tử;"
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "=",
+         "d) Tổ chức cung cấp dịch vụ chứng thực chữ ký số công cộng có trách nhiệm cung cấp đầy đủ thông tin; chứng mình thông tin thuê bao trong cơ sở dữ liệu tập trung của tổ chức đã được đối chiếu, xác thực, nhập, lưu trữ, quản lý theo quy định của pháp luật."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "d) Tổ chức cung cấp dịch vụ chứng thực chữ ký số công cộng có trách nhiệm cung cấp đầy đủ thông tin; chứng mình thông tin thuê bao trong cơ sở dữ liệu tập trung của tổ chức đã được đối chiếu, xác thực, nhập, lưu trữ, quản lý theo quy định của pháp luật."
+        ]
+       ],
+       "same": true
+      }
+     ]
+    },
+    {
+     "num": "44",
+     "heading": "Điều 44. Kết nối đến Công kết nối dịch vụ chứng thực chữ ký số công cộng",
+     "status": "sửa",
+     "rows": [
+      {
+       "old": [
+        [
+         "=",
+         "Điều 44. Kết nối đến Công kết nối dịch vụ chứng thực chữ ký số công cộng"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "Điều 44. Kết nối đến Công kết nối dịch vụ chứng thực chữ ký số công cộng"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "1. Các tổ chức cung cấp dịch vụ chứng thực chữ ký số công cộng có trách nhiệm kết nối đến Cổng kết nối dịch vụ chứng thực chữ ký số công cộng."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "1. Các tổ chức cung cấp dịch vụ chứng thực chữ ký số công cộng có trách nhiệm kết nối đến Cổng kết nối dịch vụ chứng thực chữ ký số công cộng."
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "2. Các hệ thống thông tin phục vụ giao dịch điện tử sử dụng chữ ký số có trách nhiệm tích hợp với Cổng kết nối dịch vụ chứng thực chữ ký số công cộng để bảo đảm tính xác thực, tính toàn vẹn và tính chống chối bỏ của thông điệp dữ liệu."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "2. Các hệ thống thông tin phục vụ giao dịch điện tử sử dụng chữ ký số có trách nhiệm tích hợp với Cổng kết nối dịch vụ chứng thực chữ ký số công cộng để bảo đảm tính xác thực, tính toàn vẹn và tính chống chối bỏ của thông điệp dữ liệu."
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "3. Bộ "
+        ],
+        [
+         "-",
+         "Thông"
+        ],
+        [
+         "=",
+         " "
+        ],
+        [
+         "-",
+         "tin"
+        ],
+        [
+         "=",
+         " và "
+        ],
+        [
+         "-",
+         "Truyền"
+        ],
+        [
+         "=",
+         " "
+        ],
+        [
+         "-",
+         "thông"
+        ],
+        [
+         "=",
+         " hướng dẫn chỉ tiết việc thực hiện kết nối quy định tại khoản 1 và khoản 2 Điều này."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "3. Bộ "
+        ],
+        [
+         "+",
+         "Khoa"
+        ],
+        [
+         "=",
+         " "
+        ],
+        [
+         "+",
+         "học"
+        ],
+        [
+         "=",
+         " và "
+        ],
+        [
+         "+",
+         "Công"
+        ],
+        [
+         "=",
+         " "
+        ],
+        [
+         "+",
+         "nghệ"
+        ],
+        [
+         "=",
+         " hướng dẫn chỉ tiết việc thực hiện kết nối quy định tại khoản 1 và khoản 2 Điều này."
+        ]
+       ],
+       "same": false
+      }
+     ]
+    }
+   ],
+   "instructions": [
+    {
+     "text": "Thay thế cụm từ “Bộ Thông tin và Truyền thông” bằng cụm từ “Bộ Khoa học và Công nghệ” tại khoản 6 Điều 3, Điều 8, khoản 2, khoản 4 và khoản 6 Điều 11, khoản 4 Điều 17, điểm a khoản 2 và khoản 3 Điều 22, điểm đ khoản 1, điểm a khoản 2 và khoản 4 Điều 23, khoản 2 Điều 27, điểm a khoản 3 Điều 28, khoản 2 và khoản 3 Điều 29, Điều 30, điểm d khoản 1 Điều 41, điểm c khoản 2 Điều 42, điểm c khoản 4 Điều 43, khoản 3 Điều 44 của Nghị định số 23/2025/NĐ-CP và tại các Mẫu số 01, 02, 03, 04, 07, 08 của Phụ lục ban hành kèm theo Nghị định số 23/2025/NĐ-CP.",
+     "result": "không thấy Điều 17, “Bộ Thông tin và Truyền thông” ở Điều 23, “Bộ Thông tin và Truyền thông” ở Điều 23, “Bộ Thông tin và Truyền thông” ở Điều 41, “Bộ Thông tin và Truyền thông” ở Điều 42"
+    },
+    {
+     "text": "Thay thế đoạn “Cơ quan tiếp nhận, giải quyết thủ tục hành chính có trách nhiệm chủ động khai thác, sử dụng thông tin đã có trong các cơ sở dữ liệu được cơ quan chủ quản cơ sở dữ liệu công bố để thay thế thành phần hồ sơ giải quyết thủ tục hành chính. Trường hợp không khai thác được thông tin hoặc thông tin khai thác được không đầy đủ, chính xác thì cơ quan có thẩm quyền tiếp nhận, giải quyết thủ tục hành chính gửi ngay văn bản để yêu cầu cá nhân, tổ chức bổ sung thành phần hồ sơ và nêu rõ lý do. Thời gian yêu cầu và bổ sung hồ sơ không tính vào thời hạn giải quyết thủ tục hành chính.” tại điểm b khoản 1 Điều 10 Nghị định số 23/2025/NĐ-CP được sửa đổi, bổ sung tại Điều 42 Nghị định số 15/2026/NĐ-CP bằng đoạn “Cơ quan tiếp nhận, giải quyết thủ tục hành chính có trách nhiệm khai thác, sử dụng thông tin, dữ liệu đã có trong các cơ sở dữ liệu để thay thế thành phần hồ sơ giải quyết thủ tục hành chính quy định tại điểm này; không yêu cầu tổ chức, cá nhân cung cấp thành phần hồ sơ giải quyết thủ tục hành chính mà các thông tin trong thành phần hồ sơ đã có dữ liệu trong các cơ sở dữ liệu được cơ quan chủ quản cơ sở dữ liệu công bố, kết nối chia sẻ theo quy định. Trường hợp không khai thác được dữ liệu do sự cố, thảm họa hoặc thông tin chưa chính xác để giải quyết thủ tục hành chính thì cơ quan tiếp nhận, giải quyết thủ tục hành chính được yêu cầu tổ chức, cá nhân bổ sung thông tin, giấy tờ cần thiết theo quy định.”.",
+     "result": "không đọc được cụm từ"
+    },
+    {
+     "text": "Thay thế các Mẫu số 05 và 06 tại Phụ lục ban hành kèm theo Nghị định số 23/2025/NĐ-CP bằng các Mẫu số 05 và 06 tương ứng tại Phụ lục I ban hành kèm theo Nghị định này.",
+     "result": "không rõ điều nào"
+    },
+    {
+     "text": "Bãi bỏ cụm từ “gia hạn” tại điểm e khoản 1 Điều 23 của Nghị định số 23/2025/NĐ-CP. Bãi bỏ cụm từ “10. Mã số thuế:” tại Mẫu số 04 và Mẫu số 07 của Phụ lục ban hành kèm theo Nghị định số 23/2025/NĐ-CP.",
+     "result": "ok"
+    }
+   ]
+  },
+  {
+   "heading": "Điều 5. Sửa đổi, bổ sung khoản 1 và 2 Điều 49",
+   "target": {
+    "number": "23/2025/NĐ-CP",
+    "title": "Quy định về chữ ký điện tử và dịch vụ tin cậy",
+    "pdf": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/02/23-cp.signed.pdf",
+    "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=212829"
+   },
+   "articles": [],
+   "instructions": []
+  },
+  {
+   "heading": "Điều 6. Sửa đổi, bổ sung điểm b khoản 4 Điều 50",
+   "target": {
+    "number": "23/2025/NĐ-CP",
+    "title": "Quy định về chữ ký điện tử và dịch vụ tin cậy",
+    "pdf": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/02/23-cp.signed.pdf",
+    "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=212829"
+   },
+   "articles": [],
+   "instructions": []
+  },
+  {
+   "heading": "Điều 7. Sửa đổi, bổ sung khoản 1 và khoản 2 Điều 53",
+   "target": {
+    "number": "23/2025/NĐ-CP",
+    "title": "Quy định về chữ ký điện tử và dịch vụ tin cậy",
+    "pdf": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/02/23-cp.signed.pdf",
+    "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=212829"
+   },
+   "articles": [],
+   "instructions": []
+  },
+  {
+   "heading": "Điều 8. Sửa đổi, bổ sung điểm c khoản 1 Điều 55",
+   "target": {
+    "number": "23/2025/NĐ-CP",
+    "title": "Quy định về chữ ký điện tử và dịch vụ tin cậy",
+    "pdf": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/02/23-cp.signed.pdf",
+    "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=212829"
+   },
+   "articles": [],
+   "instructions": []
+  },
+  {
+   "heading": "Điều 9. Sửa đổi, bổ sung khoản 1 Điều 58",
+   "target": {
+    "number": "23/2025/NĐ-CP",
+    "title": "Quy định về chữ ký điện tử và dịch vụ tin cậy",
+    "pdf": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/02/23-cp.signed.pdf",
+    "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=212829"
+   },
+   "articles": [],
+   "instructions": []
+  },
+  {
+   "heading": "Điều 10. Sửa đổi, bổ sung khoản 1 và khoản 2 Điều 61",
+   "target": {
+    "number": "23/2025/NĐ-CP",
+    "title": "Quy định về chữ ký điện tử và dịch vụ tin cậy",
+    "pdf": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/02/23-cp.signed.pdf",
+    "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=212829"
+   },
+   "articles": [],
+   "instructions": []
+  },
+  {
+   "heading": "Điều 11. Sửa đổi, bổ sung khoản 1 và điểm a khoản 2 Điều 62",
+   "target": {
+    "number": "23/2025/NĐ-CP",
+    "title": "Quy định về chữ ký điện tử và dịch vụ tin cậy",
+    "pdf": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/02/23-cp.signed.pdf",
+    "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=212829"
+   },
+   "articles": [],
+   "instructions": []
+  },
+  {
+   "heading": "Điều 12. Sửa đổi, bổ sung điểm a khoản 1 Điều 74",
+   "target": {
+    "number": "23/2025/NĐ-CP",
+    "title": "Quy định về chữ ký điện tử và dịch vụ tin cậy",
+    "pdf": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/02/23-cp.signed.pdf",
+    "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=212829"
+   },
+   "articles": [],
+   "instructions": []
+  },
+  {
+   "heading": "Điều 13. Sửa đổi, bổ sung điểm a khoản 2 Điều 75",
+   "target": {
+    "number": "23/2025/NĐ-CP",
+    "title": "Quy định về chữ ký điện tử và dịch vụ tin cậy",
+    "pdf": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/02/23-cp.signed.pdf",
+    "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=212829"
+   },
+   "articles": [],
+   "instructions": []
+  },
+  {
+   "heading": "Điều 14. Sửa đổi, bổ sung điểm a khoản 2 Điều 76",
+   "target": {
+    "number": "23/2025/NĐ-CP",
+    "title": "Quy định về chữ ký điện tử và dịch vụ tin cậy",
+    "pdf": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/02/23-cp.signed.pdf",
+    "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=212829"
+   },
+   "articles": [],
+   "instructions": []
+  },
+  {
+   "heading": "Điều 15. Sửa đổi, bổ sung điểm a khoản 1 Điều 77",
+   "target": {
+    "number": "23/2025/NĐ-CP",
+    "title": "Quy định về chữ ký điện tử và dịch vụ tin cậy",
+    "pdf": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/02/23-cp.signed.pdf",
+    "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=212829"
+   },
+   "articles": [],
+   "instructions": []
+  },
+  {
+   "heading": "Điều 16. Sửa đổi, bổ sung khoản 1 Điều 78",
+   "target": {
+    "number": "23/2025/NĐ-CP",
+    "title": "Quy định về chữ ký điện tử và dịch vụ tin cậy",
+    "pdf": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/02/23-cp.signed.pdf",
+    "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=212829"
+   },
+   "articles": [],
+   "instructions": []
+  },
+  {
+   "heading": "Điều 17. Bãi bỏ một số điều và mẫu tại Phụ lục IX; bổ sung, thay thế một số mẫu tại Phụ lục VII, Phụ lục VIII và một số cụm từ",
+   "target": {
+    "number": "23/2025/NĐ-CP",
+    "title": "Quy định về chữ ký điện tử và dịch vụ tin cậy",
+    "pdf": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/02/23-cp.signed.pdf",
+    "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=212829"
+   },
+   "articles": [
+    {
+     "num": "26",
+     "heading": "Điều 26. Dịch vụ chứng thực chữ ký số công cộng",
+     "status": "bãi bỏ",
+     "rows": [
+      {
+       "old": [
+        [
+         "-",
+         "Điều 26. Dịch vụ chứng thực chữ ký số công cộng"
+        ]
+       ],
+       "new": null,
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "-",
+         "1. Dịch vụ chứng thực chữ ký số công cộng là dịch vụ do tổ chức cung cấp dịch vụ chứng thực chữ ký số công cộng cung cấp để xác thực chủ thể ký số trên thông điệp đữ liệu, bảo đâm tính chống chối bỏ của chủ thể ký với thông điệp dữ liệu và bảo đảm tính toàn vẹn của thông điệp dữ liệu được ký. Dịch vụ chứng thực chữ ký số công cộng gồm: ị"
+        ]
+       ],
+       "new": null,
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "-",
+         "a) Dịch vụ chứng thực chữ ký số công cộng theo mô hình ký số trên các phương tiện lưu khóa bí mật bằng thiết bị phân cứng; | Ỉ"
+        ]
+       ],
+       "new": null,
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "-",
+         "b) Dịch vụ chứng thực chữ ký số công cộng theo mô hình ký số trên thiết bị di động;"
+        ]
+       ],
+       "new": null,
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "-",
+         "c) Dịch vụ chứng thực chữ ký số công cộng theo mô hình ký số từ xa."
+        ]
+       ],
+       "new": null,
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "-",
+         "2. Dịch vụ chứng thực chữ ký số công cộng do tổ chức cung cấp dịch vụ tin cậy cung cấp bao gồm các hoạt động quy định tại các Điều 35, 36, 37, 38, 39, 40, 41, 42, 43 và 44 của Nghị định này."
+        ]
+       ],
+       "new": null,
+       "same": false
+      }
+     ]
+    },
+    {
+     "num": "40",
+     "heading": "Điều 40. Thay đỗi cặp khóa cho thuê bao",
+     "status": "bãi bỏ",
+     "rows": [
+      {
+       "old": [
+        [
+         "-",
+         "Điều 40. Thay đỗi cặp khóa cho thuê bao"
+        ]
+       ],
+       "new": null,
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "-",
+         "Trong trường hợp thuê bao có nhu cầu thay đổi cặp khóa, thuê bao phải có giấy đề nghị thay đôi cặp khóa. Việc tạo khóa, phân phối khóa và công bố chứng thư chữ ký sô công cộng với khóa công khai mới thực hiện theo các quy định tại Điều 37 và Điều 38 của Nghị định này."
+        ]
+       ],
+       "new": null,
+       "same": false
+      }
+     ]
+    }
+   ],
+   "instructions": [
+    {
+     "text": "Bãi bỏ Điều 26, Điều 40 và Mẫu số 12 tại Phụ lục IX và Mẫu số 04 tại Phụ lục VIII ban hành kèm theo Nghị định số 332/2025/NĐ-CP.",
+     "result": "ok"
+    },
+    {
+     "text": "Thay thế Mẫu số 01, 02, 03, 05, 06, 07, 08, 09, 10, 11, 12 tại Phụ lục VIII ban hành kèm theo Nghị định số 332/2025/NĐ-CP bằng Mẫu số 01, 02,",
+     "result": "không rõ điều nào"
+    },
+    {
+     "text": "Thay thế cụm từ “10 ngày” thành “7 ngày làm việc” tại điểm b khoản 13 Điều 22.",
+     "result": "không thấy “10 ngày” ở Điều 22"
+    }
+   ]
+  },
+  {
+   "heading": "Điều 18. Sửa đổi, bổ sung Điều 56",
+   "target": {
+    "number": "23/2025/NĐ-CP",
+    "title": "Quy định về chữ ký điện tử và dịch vụ tin cậy",
+    "pdf": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/02/23-cp.signed.pdf",
+    "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=212829"
+   },
+   "articles": [],
+   "instructions": []
+  },
+  {
+   "heading": "Điều 19. Sửa đổi, bổ sung Điều 59",
+   "target": {
+    "number": "23/2025/NĐ-CP",
+    "title": "Quy định về chữ ký điện tử và dịch vụ tin cậy",
+    "pdf": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/02/23-cp.signed.pdf",
+    "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=212829"
+   },
+   "articles": [],
+   "instructions": []
+  },
+  {
+   "heading": "Điều 20. Sửa đổi, bổ sung điểm d khoản 2 Điều 64",
+   "target": {
+    "number": "23/2025/NĐ-CP",
+    "title": "Quy định về chữ ký điện tử và dịch vụ tin cậy",
+    "pdf": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/02/23-cp.signed.pdf",
+    "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=212829"
+   },
+   "articles": [],
+   "instructions": []
+  }
+ ]
+}

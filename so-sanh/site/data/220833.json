@@ -1,0 +1,3696 @@
+{
+ "id": "220833",
+ "number": "452/2026/NĐ-CP",
+ "title": "Sửa đổi, bổ sung một số điều của các Nghị định trong lĩnh vực đường bộ",
+ "issued": "2026-12-23",
+ "pdf": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/452_2026_ndcp_23122026-signed.signed.pdf",
+ "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=220833",
+ "sections": [
+  {
+   "heading": "Điều 1. Sửa đổi, bổ sung một số khoản Điều 30",
+   "target": null,
+   "articles": [],
+   "instructions": []
+  },
+  {
+   "heading": "Điều 2. Thay thế một số cụm từ tại các điểm, khoản, điều của Nghị định số 119/2024/NĐ-CP",
+   "target": {
+    "number": "119/2024/NĐ-CP",
+    "title": "Quy định về thanh toán điện tử giao thông đường bộ",
+    "pdf": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2024/9/119-cp.signed.pdf",
+    "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=211303"
+   },
+   "articles": [
+    {
+     "num": "3",
+     "heading": "Điều 3. Giải thích từ ngữ",
+     "status": "sửa",
+     "rows": [
+      {
+       "old": [
+        [
+         "=",
+         "Điều 3. Giải thích từ ngữ"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "Điều 3. Giải thích từ ngữ"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "Trong Nghị định này, các từ ngữ dưới đây được hiểu như sau:"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "Trong Nghị định này, các từ ngữ dưới đây được hiểu như sau:"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "1. Phương tiện giao thông đường bộ (sau đây gọi tắt là phương tiện) là phương tiện giao thông cơ giới đường bộ, xe máy chuyên dùng và các loại xe tương tự thuộc đối tượng phải thu các loại phí, giá, tiền dịch vụ liên quan đến hoạt động giao thông của phương tiện."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "1. Phương tiện giao thông đường bộ (sau đây gọi tắt là phương tiện) là phương tiện giao thông cơ giới đường bộ, xe máy chuyên dùng và các loại xe tương tự thuộc đối tượng phải thu các loại phí, giá, tiền dịch vụ liên quan đến hoạt động giao thông của phương tiện."
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "2. Chủ phương tiện là chủ sở hữu phương tiện hoặc cá nhân, tổ chức khác được chủ sở hữu phương tiện giao quyền chiếm hữu, sử dụng phương tiện thuộc đối tượng phải thu các loại phí, giá, tiền dịch vụ liên quan đến hoạt động giao thông của phương tiện. Chủ phương tiện đồng thời là chủ tài khoản giao thông, chủ phương tiện thanh toán được quy định tại Nghị định này."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "2. Chủ phương tiện là chủ sở hữu phương tiện hoặc cá nhân, tổ chức khác được chủ sở hữu phương tiện giao quyền chiếm hữu, sử dụng phương tiện thuộc đối tượng phải thu các loại phí, giá, tiền dịch vụ liên quan đến hoạt động giao thông của phương tiện. Chủ phương tiện đồng thời là chủ tài khoản giao thông, chủ phương tiện thanh toán được quy định tại Nghị định này."
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "3. Thẻ đầu cuối là thiết bị điện tử được gắn trên phương tiện đê giao tiếp thông tin với hệ thống thiết bị lắp đặt tại các điểm thu theo tiêu chuẩn về nhận dạng tần số vô tuyến thụ động cho việc giao tiếp không dây và lưu trữ các thông trn liên quan đến kiểm định an toàn kỹ thuật và bảo vệ môi trường của phương tiện."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "3. Thẻ đầu cuối là thiết bị điện tử được gắn trên phương tiện đê giao tiếp thông tin với hệ thống thiết bị lắp đặt tại các điểm thu theo tiêu chuẩn về nhận dạng tần số vô tuyến thụ động cho việc giao tiếp không dây và lưu trữ các thông trn liên quan đến kiểm định an toàn kỹ thuật và bảo vệ môi trường của phương tiện."
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "4. Phí, giá, tiền dịch vụ liên quan đến hoạt động giao thông của phương tiện bao gồm:"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "4. Phí, giá, tiền dịch vụ liên quan đến hoạt động giao thông của phương tiện bao gồm:"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "a) Tiền sử dụng đường bộ bao gồm tiền dịch vụ sử dụng đường bộ theo pháp luật về giá và phí sử dụng đường cao tốc thu đối với phương tiện lưu thông trên tuyến đường cao tốc do Nhà nước đầu tư, sở hữu, quản lý và khai thác;"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "a) Tiền sử dụng đường bộ bao gồm tiền dịch vụ sử dụng đường bộ theo pháp luật về giá và phí sử dụng đường cao tốc thu đối với phương tiện lưu thông trên tuyến đường cao tốc do Nhà nước đầu tư, sở hữu, quản lý và khai thác;"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "b) Phí, giá, tiền dịch vụ khác liên quan đến hoạt động giao thông của phương tiện.\n5, Cơ quan có thẩm quyền bao gồm:"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "b) Phí, giá, tiền dịch vụ khác liên quan đến hoạt động giao thông của phương tiện.\n5, Cơ quan có thẩm quyền bao gồm:"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "a) Bộ Giao thông vận tải đối với các dự án đầu tư kết cấu hạ tầng đường bộ có thu tiền sử dụng đường bộ do Bộ Giao thông vận tải quản lý, các dự án của Tổng công ty Đầu tư phát triển đường cao tốc Việt Nam và các dịch vụ liên quan đến hoạt động giao thông của phương tiện do Bộ Giao thông vận tải quản lý;"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "a) Bộ Giao thông vận tải đối với các dự án đầu tư kết cấu hạ tầng đường bộ có thu tiền sử dụng đường bộ do Bộ Giao thông vận tải quản lý, các dự án của Tổng công ty Đầu tư phát triển đường cao tốc Việt Nam và các dịch vụ liên quan đến hoạt động giao thông của phương tiện do Bộ Giao thông vận tải quản lý;"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "b) Các bộ, ngành khác đối với các dịch vụ khác liên quan đến hoạt động giao thông của phương tiện do bộ, ngành quản lý;"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "b) Các bộ, ngành khác đối với các dịch vụ khác liên quan đến hoạt động giao thông của phương tiện do bộ, ngành quản lý;"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "c) Ủy | ban nhân dân cấp tỉnh đối với các dự án đầu tư kết cấu hạ tầng đường bộ có thu tiền sử dụng đường bộ và các dịch vụ liên quan đến hoạt động giao thông của phương tiện do địa phương quản lý."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "c) Ủy | ban nhân dân cấp tỉnh đối với các dự án đầu tư kết cấu hạ tầng đường bộ có thu tiền sử dụng đường bộ và các dịch vụ liên quan đến hoạt động giao thông của phương tiện do địa phương quản lý."
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "6. Nhà cung cấp dịch vụ thanh toán tiền sử dụng đường bộ là đơn vị được cơ quan có thẩm quyền lựa chọn để cung cấp dịch vụ thanh toán điện tử\n¬\ngiao thông đường bộ đối với các loại phí, giá, tiền dịch vụ được quy định tại khoản 4 Điều này."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "6. Nhà cung cấp dịch vụ thanh toán tiền sử dụng đường bộ là đơn vị được cơ quan có thẩm quyền lựa chọn để cung cấp dịch vụ thanh toán điện tử\n¬\ngiao thông đường bộ đối với các loại phí, giá, tiền dịch vụ được quy định tại khoản 4 Điều này."
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "7. Nhà cung cấp ‹ dịch vụ thanh toán giao thông đường bộ là đơn vị được cơ quan có thẩm quyền hoặc đơn vị quản lý thu lựa chọn để cung cấp dịch vụ thanh toán điện tử giao thông đường bộ đối với các loại phí, giá, tiền địch vụ được quy định tại điểm b khoản 4 Điều này."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "7. Nhà cung cấp ‹ dịch vụ thanh toán giao thông đường bộ là đơn vị được cơ quan có thẩm quyền hoặc đơn vị quản lý thu lựa chọn để cung cấp dịch vụ thanh toán điện tử giao thông đường bộ đối với các loại phí, giá, tiền địch vụ được quy định tại điểm b khoản 4 Điều này."
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "8. Đơn vị quản lý thu là tổ chức được cơ quan có thẩm quyền giao quyên thu hoặc có quyền thu các loại phí, giá, tiền dịch vụ liên quan đến hoạt động giao thông của phương tiện.\n9, Đơn vị vận hành thu là tổ chức được đơn vị quản lý thu lựa chọn để vận hành hệ thống thiết bị lắp đặt tại các điểm thu."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "8. Đơn vị quản lý thu là tổ chức được cơ quan có thẩm quyền giao quyên thu hoặc có quyền thu các loại phí, giá, tiền dịch vụ liên quan đến hoạt động giao thông của phương tiện.\n9, Đơn vị vận hành thu là tổ chức được đơn vị quản lý thu lựa chọn để vận hành hệ thống thiết bị lắp đặt tại các điểm thu."
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "10. Điểm thu là nơi đặt trạm thu phí đường bộ hoặc là nơi lắp đặt các hệ thống thiết bị để tương tác với phương tiện, đọc các thông tin của phương tiện, thẻ đầu cuối và xử lý giao dịch thanh toán điện tử giao thông đường bộ hoặc các hình thức thanh\ntoán khác đối với phương tiện được đơn vị quản lý thu chấp thuận."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "10. Điểm thu là nơi đặt trạm thu phí đường bộ hoặc là nơi lắp đặt các hệ thống thiết bị để tương tác với phương tiện, đọc các thông tin của phương tiện, thẻ đầu cuối và xử lý giao dịch thanh toán điện tử giao thông đường bộ hoặc các hình thức thanh\ntoán khác đối với phương tiện được đơn vị quản lý thu chấp thuận."
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "11. Hệ thống quản lý cơ sở dữ liệu thanh toán điện tử giao thông đường bộ lả một thành phần của hệ thống quản lý cơ sở dữ liệu đường bộ do Bộ "
+        ],
+        [
+         "-",
+         "Giao"
+        ],
+        [
+         "=",
+         " "
+        ],
+        [
+         "-",
+         "thông vận tải"
+        ],
+        [
+         "=",
+         " đầu tư, tổ chức quản lý, vận hành, khai thác để quân lý tập trung cơ sở dữ liệu thanh toán điện tử giao thông đường bộ."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "11. Hệ thống quản lý cơ sở dữ liệu thanh toán điện tử giao thông đường bộ lả một thành phần của hệ thống quản lý cơ sở dữ liệu đường bộ do Bộ "
+        ],
+        [
+         "+",
+         "Xây"
+        ],
+        [
+         "=",
+         " "
+        ],
+        [
+         "+",
+         "dựng"
+        ],
+        [
+         "=",
+         " đầu tư, tổ chức quản lý, vận hành, khai thác để quân lý tập trung cơ sở dữ liệu thanh toán điện tử giao thông đường bộ."
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "=",
+         "12. Hệ thống điều hành và trung tâm dữ liệu của Nhà cung cấp dịch vụ thanh toán tiên sử dụng đường bộ hoặc của Nhà cung cấp dịch vụ thanh toán giao thông đường đường bộ (sau đây gọi chung là Nhà cung cấp dịch vụ thanh toán điện tử giao thông) bao gồm các phân hệ, hệ thống phần cứng, phần mềm đặt tại trung tâm dữ liệu, phục vụ các yêu câu, quy trình nghiệp vụ thanh toán điện tử giao thông. Hệ thống điều hành và trung tâm dữ liệu của Nhà cung cấp dịch vụ thanh toán điện tử giao thông thực hiện thu nhận, xử lý các giao dịch được gửi về từ hệ thống thiết bị lắp đặt tại điểm thu và thực hiện các chức năng được quy định tại Nghị định này."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "12. Hệ thống điều hành và trung tâm dữ liệu của Nhà cung cấp dịch vụ thanh toán tiên sử dụng đường bộ hoặc của Nhà cung cấp dịch vụ thanh toán giao thông đường đường bộ (sau đây gọi chung là Nhà cung cấp dịch vụ thanh toán điện tử giao thông) bao gồm các phân hệ, hệ thống phần cứng, phần mềm đặt tại trung tâm dữ liệu, phục vụ các yêu câu, quy trình nghiệp vụ thanh toán điện tử giao thông. Hệ thống điều hành và trung tâm dữ liệu của Nhà cung cấp dịch vụ thanh toán điện tử giao thông thực hiện thu nhận, xử lý các giao dịch được gửi về từ hệ thống thiết bị lắp đặt tại điểm thu và thực hiện các chức năng được quy định tại Nghị định này."
+        ]
+       ],
+       "same": true
+      }
+     ]
+    },
+    {
+     "num": "7",
+     "heading": "Điều 7. Thẻ đầu cuối gắn trên các phương tiện",
+     "status": "sửa",
+     "rows": [
+      {
+       "old": [
+        [
+         "=",
+         "Điều 7. Thẻ đầu cuối gắn trên các phương tiện"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "Điều 7. Thẻ đầu cuối gắn trên các phương tiện"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "1. Phương tiện phải được gắn thẻ đầu cuối để mở tài khoản giao thông. Việc gắn thẻ đầu cuối và kích hoạt thẻ đầu cuối do Nhà cung cấp dịch vụ thanh toán tiên sử dụng đường bộ thực hiện theo các quy định tại Nghị định này."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "1. Phương tiện phải được gắn thẻ đầu cuối để mở tài khoản giao thông. Việc gắn thẻ đầu cuối và kích hoạt thẻ đầu cuối do Nhà cung cấp dịch vụ thanh toán tiên sử dụng đường bộ thực hiện theo các quy định tại Nghị định này."
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "2. Bộ Công an, Bộ Quốc phòng phối hợp với Bộ "
+        ],
+        [
+         "-",
+         "Giao"
+        ],
+        [
+         "=",
+         " "
+        ],
+        [
+         "-",
+         "thông vận tải"
+        ],
+        [
+         "=",
+         " và Nhà cung cấp dịch vụ thanh toán tiên sử dụng đường bộ thực hiện gắn thẻ đầu cuối cho các phương tiện phục vụ an ninh, quốc phòng tham gia giao thông."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "2. Bộ Công an, Bộ Quốc phòng phối hợp với Bộ "
+        ],
+        [
+         "+",
+         "Xây"
+        ],
+        [
+         "=",
+         " "
+        ],
+        [
+         "+",
+         "dựng"
+        ],
+        [
+         "=",
+         " và Nhà cung cấp dịch vụ thanh toán tiên sử dụng đường bộ thực hiện gắn thẻ đầu cuối cho các phương tiện phục vụ an ninh, quốc phòng tham gia giao thông."
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "=",
+         "3. Chủ phương tiện phải trả chi phí gắn thẻ đầu cuối cho Nhà cung cấp dịch vụ thanh toán tiền sử dụng đường bộ. Thẻ đầu cuối được Nhà cung cấp dịch vụ thanh toán tiền sử dụng đường bộ bảo hành trong thời gian tối thiểu là 12 tháng kế từ thời điểm gắn thẻ."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "3. Chủ phương tiện phải trả chi phí gắn thẻ đầu cuối cho Nhà cung cấp dịch vụ thanh toán tiền sử dụng đường bộ. Thẻ đầu cuối được Nhà cung cấp dịch vụ thanh toán tiền sử dụng đường bộ bảo hành trong thời gian tối thiểu là 12 tháng kế từ thời điểm gắn thẻ."
+        ]
+       ],
+       "same": true
+      }
+     ]
+    },
+    {
+     "num": "12",
+     "heading": "Điều 12. Sử dụng tài khoản giao thông",
+     "status": "sửa",
+     "rows": [
+      {
+       "old": [
+        [
+         "=",
+         "Điều 12. Sử dụng tài khoản giao thông"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "Điều 12. Sử dụng tài khoản giao thông"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "____ 1, Chủ phương tiện phải bảo đảm đủ tiền trong phương tiện thanh toán được kết nối với tài khoản giao thông khi thực hiện thanh toán điện tử giao thông đường bộ."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "____ 1, Chủ phương tiện phải bảo đảm đủ tiền trong phương tiện thanh toán được kết nối với tài khoản giao thông khi thực hiện thanh toán điện tử giao thông đường bộ."
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "2. Trường hợp số tiền trong phương tiện thanh toán được kết nối với tài khoản giao thông không đủ để thực hiện thanh toán tiền sử dụng đường bộ trên đường cao tốc thì phương tiện không được đi qua trạm thu phí đường bộ trên đường cao tốc."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "2. Trường hợp số tiền trong phương tiện thanh toán được kết nối với tài khoản giao thông không đủ để thực hiện thanh toán tiền sử dụng đường bộ trên đường cao tốc thì phương tiện không được đi qua trạm thu phí đường bộ trên đường cao tốc."
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "3. Trường hợp số tiền trong phương tiện thanh toán được kết nối với tài khoản giao thông không đủ để thực hiện thanh toán tiền sử dụng đường bộ thì phương tiện phải sử dụng làn thu phí hỗn hợp tại trạm thu phí đường bộ, trừ trường hợp quy định tại khoản 2 Điều này."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "3. Trường hợp số tiền trong phương tiện thanh toán được kết nối với tài khoản giao thông không đủ để thực hiện thanh toán tiền sử dụng đường bộ thì phương tiện phải sử dụng làn thu phí hỗn hợp tại trạm thu phí đường bộ, trừ trường hợp quy định tại khoản 2 Điều này."
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "4. Trường hợp số tiền trong phương tiện thanh toán được kết nối với tài khoản giao thông không đủ để thực hiện thanh toán điện tử giao thông đường bộ, trừ trường hợp quy định tại khoản 2, khoản 3 Điều này thì thực hiện các hình thức thanh toán khác tại điểm thu."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "4. Trường hợp số tiền trong phương tiện thanh toán được kết nối với tài khoản giao thông không đủ để thực hiện thanh toán điện tử giao thông đường bộ, trừ trường hợp quy định tại khoản 2, khoản 3 Điều này thì thực hiện các hình thức thanh toán khác tại điểm thu."
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "5. Nhà cung cấp dịch vụ thanh toán tiền sử dụng đường bộ sử dụng trực tiếp các tài khoản giao thông do mình quản lý để thực hiện thanh toán điện tử giao thông đường bộ đối với các dịch vụ do Nhà cung cấp dịch vụ thanh toán tiền sử dụng đường bộ cung cấp."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "5. Nhà cung cấp dịch vụ thanh toán tiền sử dụng đường bộ sử dụng trực tiếp các tài khoản giao thông do mình quản lý để thực hiện thanh toán điện tử giao thông đường bộ đối với các dịch vụ do Nhà cung cấp dịch vụ thanh toán tiền sử dụng đường bộ cung cấp."
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "6. Khi có yêu cầu hoặc được sự đồng ý của chủ tài khoản giao thông, Nhà cung cấp dịch vụ thanh toán giao thông đường bộ sử dụng thông tin tài khoản giao thông thông qua kết nối, chia sẻ đữ liệu với Hệ thống quản lý cơ sở dữ liệu thanh toán điện tử giao thông đường bộ để thực hiện thanh toán điện tử giao thông đường bộ đối với các dịch vụ do Nhà cung cấp dịch vụ thanh toán\ngiao thông đường bộ cung cấp. Nhà cung cấp dịch vụ thanh toán giao thông đường bộ cung cấp tài khoản truy cập ứng dụng thanh toán điện tử giao thông đường bộ cho chủ phương tiện."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "6. Khi có yêu cầu hoặc được sự đồng ý của chủ tài khoản giao thông, Nhà cung cấp dịch vụ thanh toán giao thông đường bộ sử dụng thông tin tài khoản giao thông thông qua kết nối, chia sẻ đữ liệu với Hệ thống quản lý cơ sở dữ liệu thanh toán điện tử giao thông đường bộ để thực hiện thanh toán điện tử giao thông đường bộ đối với các dịch vụ do Nhà cung cấp dịch vụ thanh toán\ngiao thông đường bộ cung cấp. Nhà cung cấp dịch vụ thanh toán giao thông đường bộ cung cấp tài khoản truy cập ứng dụng thanh toán điện tử giao thông đường bộ cho chủ phương tiện."
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "7. Trong trường hợp Nhà cung cấp dịch vụ thanh toán điện tử giao thông không duy trì được dịch vụ thanh toán điện tử giao thông đường bộ, Bộ "
+        ],
+        [
+         "-",
+         "Giao"
+        ],
+        [
+         "=",
+         " "
+        ],
+        [
+         "-",
+         "thông vận tải"
+        ],
+        [
+         "=",
+         " quyết định việc sử dụng tài khoản giao thông để bảo đảm không giản đoạn hoạt động thanh toán điện tử giao thông đường bộ trên cơ sở đồng ý của chủ tài khoán giao thông."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "7. Trong trường hợp Nhà cung cấp dịch vụ thanh toán điện tử giao thông không duy trì được dịch vụ thanh toán điện tử giao thông đường bộ, Bộ "
+        ],
+        [
+         "+",
+         "Xây"
+        ],
+        [
+         "=",
+         " "
+        ],
+        [
+         "+",
+         "dựng"
+        ],
+        [
+         "=",
+         " quyết định việc sử dụng tài khoản giao thông để bảo đảm không giản đoạn hoạt động thanh toán điện tử giao thông đường bộ trên cơ sở đồng ý của chủ tài khoán giao thông."
+        ]
+       ],
+       "same": false
+      }
+     ]
+    },
+    {
+     "num": "29",
+     "heading": "Điều 29. Trách nhiệm của Bộ Xây dựng",
+     "status": "sửa",
+     "rows": [
+      {
+       "old": [
+        [
+         "=",
+         "Điều 29. Trách nhiệm của Bộ "
+        ],
+        [
+         "-",
+         "Giao"
+        ],
+        [
+         "=",
+         " "
+        ],
+        [
+         "-",
+         "thông vận tải"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "Điều 29. Trách nhiệm của Bộ "
+        ],
+        [
+         "+",
+         "Xây"
+        ],
+        [
+         "=",
+         " "
+        ],
+        [
+         "+",
+         "dựng"
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "=",
+         "1. Tế chức thực hiện, kiểm tra, giám sát hoạt động thanh toán điện tử giao thông đường bộ, bảo đảm chính xác, khách quan, minh bạch."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "1. Tế chức thực hiện, kiểm tra, giám sát hoạt động thanh toán điện tử giao thông đường bộ, bảo đảm chính xác, khách quan, minh bạch."
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "2. Quản lý, kiểm soát hoạt động của Hệ thống thanh toán điện tử giao thông theo quy định của pháp luật."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "2. Quản lý, kiểm soát hoạt động của Hệ thống thanh toán điện tử giao thông theo quy định của pháp luật."
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "3. Đầu tư, tổ chức quản lý, vận hành, khai thác Hệ thống quản lý cơ sở dữ liệu thanh toán điện tử giao thông đường bộ theo quy định.\n‹ 4. Thực hiện nhiệm vụ cơ quan có thẩm quyền đối với các dự án có thu tiên sử dụng đường bộ theo quy định; thanh toán điện tử các loại phí, giá, dịch vụ thuộc phạm vi quản ly liên quan đến hoạt động giao thông của phương tiện."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "3. Đầu tư, tổ chức quản lý, vận hành, khai thác Hệ thống quản lý cơ sở dữ liệu thanh toán điện tử giao thông đường bộ theo quy định.\n‹ 4. Thực hiện nhiệm vụ cơ quan có thẩm quyền đối với các dự án có thu tiên sử dụng đường bộ theo quy định; thanh toán điện tử các loại phí, giá, dịch vụ thuộc phạm vi quản ly liên quan đến hoạt động giao thông của phương tiện."
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "5. Xử lý hoặc kiến nghị xử lý các nội đung phát sinh theo thẩm quyền."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "5. Xử lý hoặc kiến nghị xử lý các nội đung phát sinh theo thẩm quyền."
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "6. Phối hợp với Bộ Công an kết nối, chia sẻ giữa Cơ sở dữ liệu về trật tự, an toàn giao thông đường bộ và các câu thành Hệ thống thanh toán điện tử giao thông."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "6. Phối hợp với Bộ Công an kết nối, chia sẻ giữa Cơ sở dữ liệu về trật tự, an toàn giao thông đường bộ và các câu thành Hệ thống thanh toán điện tử giao thông."
+        ]
+       ],
+       "same": true
+      }
+     ]
+    },
+    {
+     "num": "30",
+     "heading": "Điều 30. Trách nhiệm của các bộ, ngành, địa phương có liên quan",
+     "status": "sửa",
+     "rows": [
+      {
+       "old": [
+        [
+         "=",
+         "Điều 30. Trách nhiệm của các bộ, ngành, địa phương có liên quan"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "Điều 30. Trách nhiệm của các bộ, ngành, địa phương có liên quan"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "1. Bộ Công an, Bộ Quốc phòng\nChỉ đạo các cơ quan chức năng thuộc Bộ Công an, Bộ Quốc phòng phối hợp với Bộ Giao thông vận tải và Nhà cung cập dịch vụ thanh toán tiên sử dụng đường bộ thực hiện việc găn thẻ đâu cuôi cho các phương tiện phục vụ mục đích quốc phòng, an ninh tham gia giao thông."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "1. Bộ Công an, Bộ Quốc phòng\nChỉ đạo các cơ quan chức năng thuộc Bộ Công an, Bộ Quốc phòng phối hợp với Bộ Giao thông vận tải và Nhà cung cập dịch vụ thanh toán tiên sử dụng đường bộ thực hiện việc găn thẻ đâu cuôi cho các phương tiện phục vụ mục đích quốc phòng, an ninh tham gia giao thông."
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "2. Bộ Tài chính\nChủ trì, phối hợp với Bộ "
+        ],
+        [
+         "-",
+         "Giao"
+        ],
+        [
+         "=",
+         " "
+        ],
+        [
+         "-",
+         "thông vận tải"
+        ],
+        [
+         "=",
+         " quản lý hướng dẫn Nhà cung cấp dịch vụ thanh toán điện tử giao thông, đơn vị quản lý thu sử dụng hoá đơn điện tử theo\nquy định của pháp luật về hoá đơn trong hoạt động thanh toán điện tử giao thông đường bộ."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "2. Bộ Tài chính Chủ trì, phối hợp với Bộ "
+        ],
+        [
+         "+",
+         "Xây"
+        ],
+        [
+         "=",
+         " "
+        ],
+        [
+         "+",
+         "dựng"
+        ],
+        [
+         "=",
+         " quản lý hướng dẫn Nhà cung cấp dịch vụ thanh toán điện tử giao thông, đơn vị quản lý thu sử dụng hoá đơn điện tử theo quy định của pháp luật về hoá đơn trong hoạt động thanh toán điện tử giao thông đường bộ."
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "=",
+         "3. Bộ Thông tin và Truyền thông"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "3. Bộ Thông tin và Truyền thông"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "a) Cấp giấy phép sử dụng tần số vô tuyến điện và xử lý nhiễu có hại (nếu có) cho thiết bị vô tuyến ‹ điện thuộc Hệ thống thanh toán điện tử giao thông theo quy định của pháp luật về tần số vô tuyến điện."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "a) Cấp giấy phép sử dụng tần số vô tuyến điện và xử lý nhiễu có hại (nếu có) cho thiết bị vô tuyến ‹ điện thuộc Hệ thống thanh toán điện tử giao thông theo quy định của pháp luật về tần số vô tuyến điện."
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "b) Hướng dẫn, hỗ trợ các đơn vị có liên quan trong việc bảo đảm an toàn thông tin, cho các câu thành Hệ thống thanh toán điện tử giao thông theo quy định của pháp luật."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "b) Hướng dẫn, hỗ trợ các đơn vị có liên quan trong việc bảo đảm an toàn thông tin, cho các câu thành Hệ thống thanh toán điện tử giao thông theo quy định của pháp luật."
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "c) Kiểm tra, giám sát các đơn vị có liên quan thực hiện các quy định của pháp luật trong lĩnh vực công nghệ thông tin có liên quan đến hoạt động thanh toán điện tử giao thông đường bộ. ."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "c) Kiểm tra, giám sát các đơn vị có liên quan thực hiện các quy định của pháp luật trong lĩnh vực công nghệ thông tin có liên quan đến hoạt động thanh toán điện tử giao thông đường bộ. ."
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "d) Chỉ đạo các cơ quan thông tấn, báo chí, hệ thống thông tin cơ sở đây mạnh công tác tuyên truyền, phố biến lợi ích cũng như các quy định của pháp luật về thanh toán điện tử giao thông đường bộ."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "d) Chỉ đạo các cơ quan thông tấn, báo chí, hệ thống thông tin cơ sở đây mạnh công tác tuyên truyền, phố biến lợi ích cũng như các quy định của pháp luật về thanh toán điện tử giao thông đường bộ."
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "4. Các bộ, ngành khác\nThực hiện nhiệm vụ theo chức năng, thẩm quyền trong việc thanh toán điện tử các loại phí, giá, dịch vụ liên quan đến hoạt động giao thông của phương tiện do bộ, ngành quản lý."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "4. Các bộ, ngành khác\nThực hiện nhiệm vụ theo chức năng, thẩm quyền trong việc thanh toán điện tử các loại phí, giá, dịch vụ liên quan đến hoạt động giao thông của phương tiện do bộ, ngành quản lý."
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "5. Ủy ban nhân dân cấp tỉnh\nThực hiện nhiệm vụ cơ quan có thẩm quyền đối với các dự án có thu tiền sử dụng đường bộ theo quy định; thanh toán điện tử các loại phí, giá, dịch vụ thuộc phạm vi quản lý liên quan đến hoạt động giao thông của phương tiện."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "5. Ủy ban nhân dân cấp tỉnh\nThực hiện nhiệm vụ cơ quan có thẩm quyền đối với các dự án có thu tiền sử dụng đường bộ theo quy định; thanh toán điện tử các loại phí, giá, dịch vụ thuộc phạm vi quản lý liên quan đến hoạt động giao thông của phương tiện."
+        ]
+       ],
+       "same": true
+      }
+     ]
+    }
+   ],
+   "instructions": [
+    {
+     "text": "Thay thế cụm từ “Bộ Giao thông vận tải” bằng cụm từ “Bộ Xây dựng” tại điểm a khoản 5, khoản 11 Điều 3; khoản 2 Điều 7; khoản 7 Điều 12; Điều 29; khoản 2 Điều 30.",
+     "result": "không thấy “Bộ Giao thông vận tải” ở Điều 3"
+    }
+   ]
+  },
+  {
+   "heading": "Điều 3. Sửa đổi, bổ sung Điều 13",
+   "target": null,
+   "articles": [],
+   "instructions": []
+  },
+  {
+   "heading": "Điều 4. Sửa đổi, bổ sung Điều 14",
+   "target": null,
+   "articles": [],
+   "instructions": []
+  },
+  {
+   "heading": "Điều 5. Sửa đổi, bổ sung Điều 15",
+   "target": null,
+   "articles": [],
+   "instructions": []
+  },
+  {
+   "heading": "Điều 6. Sửa đổi, bổ sung Điều 16",
+   "target": null,
+   "articles": [],
+   "instructions": []
+  },
+  {
+   "heading": "Điều 7. Sửa đổi tiêu đề khoản 2 và bổ sung khoản 3 vào Điều 17",
+   "target": null,
+   "articles": [],
+   "instructions": []
+  },
+  {
+   "heading": "Điều 8. Sửa đổi, bổ sung Điều 23 Nghị định số 161/2024/NĐ-CP được sửa đổi, bổ sung bởi điểm c, điểm d, điểm đ khoản 4 Điều 44 Nghị định số 105/2025/NĐ-CP",
+   "target": {
+    "number": "161/2024/NĐ-CP",
+    "title": "Quy định Danh mục hàng hóa nguy hiểm, vận chuyển hàng hóa nguy hiểm và trình tự, thủ tục cấp giấy phép, cấp giấy chứng nhận hoàn thành chương trình tập huấn cho người lái xe hoặc người áp tải vận chuyển hàng hóa nguy hiểm trên đường bộ",
+    "pdf": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2024/12/161_2024_nd-cp_18122024-signed.pdf",
+    "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=212127"
+   },
+   "articles": [],
+   "instructions": []
+  },
+  {
+   "heading": "Điều 9. Sửa đổi, bổ sung Điều 27",
+   "target": null,
+   "articles": [],
+   "instructions": []
+  },
+  {
+   "heading": "Điều 10. Sửa đổi, bổ sung khoản 4, khoản 5 Điều 29",
+   "target": null,
+   "articles": [],
+   "instructions": []
+  },
+  {
+   "heading": "Điều 11. Thay thế một số cụm từ tại các điểm, khoản, điều và một số phụ lục của Nghị định số 161/2024/NĐ-CP",
+   "target": {
+    "number": "161/2024/NĐ-CP",
+    "title": "Quy định Danh mục hàng hóa nguy hiểm, vận chuyển hàng hóa nguy hiểm và trình tự, thủ tục cấp giấy phép, cấp giấy chứng nhận hoàn thành chương trình tập huấn cho người lái xe hoặc người áp tải vận chuyển hàng hóa nguy hiểm trên đường bộ",
+    "pdf": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2024/12/161_2024_nd-cp_18122024-signed.pdf",
+    "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=212127"
+   },
+   "articles": [],
+   "instructions": [
+    {
+     "text": "Thay thế cụm từ “Bộ Giao thông vận tải” bằng cụm từ “Bộ Xây dựng” tại: tên Điều 18, khoản 1 Điều 21, khoản 2 Điều 22, khoản 2 Điều 24, điểm b khoản 10 Điều 31.",
+     "result": "chưa có văn bản cũ"
+    },
+    {
+     "text": "Thay thế cụm từ “Bộ Nông nghiệp và Phát triển nông thôn” bằng cụm từ “Bộ Nông nghiệp và Môi trường” tại tên Điều 24.",
+     "result": "chưa có văn bản cũ"
+    },
+    {
+     "text": "Thay thế các Phụ lục Nghị định số 161/2024/NĐ-CP",
+     "result": "chưa có văn bản cũ"
+    },
+    {
+     "text": "Thay thế Phụ lục số IV Nghị định số 161/2024/NĐ-CP bằng Phụ lục I ban hành kèm theo Nghị định này;",
+     "result": "chưa có văn bản cũ"
+    },
+    {
+     "text": "Thay thế Phụ lục số IVa Nghị định số 161/2024/NĐ-CP bằng Phụ lục II ban hành kèm theo Nghị định này;",
+     "result": "chưa có văn bản cũ"
+    },
+    {
+     "text": "Thay thế Phụ lục số IVb Nghị định số 161/2024/NĐ-CP bằng Phụ lục III ban hành kèm theo Nghị định này;",
+     "result": "chưa có văn bản cũ"
+    },
+    {
+     "text": "Thay thế Phụ lục số [?] Nghị định số 161/2024/NĐ-CP bằng Phụ lục IV ban hành kèm theo Nghị định này;",
+     "result": "chưa có văn bản cũ"
+    },
+    {
+     "text": "Thay thế Phụ lục số VII Nghị định số 161/2024/NĐ-CP bằng Phụ lục V ban hành kèm theo Nghị định này.",
+     "result": "chưa có văn bản cũ"
+    }
+   ]
+  },
+  {
+   "heading": "Điều 12. Bãi bỏ một số điều, khoản và phụ lục của Nghị định số 161/2024/NĐ-CP và Nghị định số 105/2025/NĐ-CP",
+   "target": {
+    "number": "161/2024/NĐ-CP",
+    "title": "Quy định Danh mục hàng hóa nguy hiểm, vận chuyển hàng hóa nguy hiểm và trình tự, thủ tục cấp giấy phép, cấp giấy chứng nhận hoàn thành chương trình tập huấn cho người lái xe hoặc người áp tải vận chuyển hàng hóa nguy hiểm trên đường bộ",
+    "pdf": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2024/12/161_2024_nd-cp_18122024-signed.pdf",
+    "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=212127"
+   },
+   "articles": [],
+   "instructions": [
+    {
+     "text": "Bãi bỏ một số điều, khoản và phụ lục của Nghị định số 161/2024/NĐ-CP:",
+     "result": "chưa có văn bản cũ"
+    },
+    {
+     "text": "Bãi bỏ một số điều, khoản của Nghị định số 105/2025/NĐ-CP: Bãi bỏ cụm từ “khoản 1 Điều 14” tại điểm a khoản 4; điểm b, điểm c, điểm d, điểm đ khoản 4 Điều 44.",
+     "result": "chưa có văn bản cũ"
+    }
+   ]
+  },
+  {
+   "heading": "Điều 13. Sửa đổi, bổ sung khoản 2 Điều 18",
+   "target": null,
+   "articles": [],
+   "instructions": []
+  },
+  {
+   "heading": "Điều 14. Sửa đổi, bổ sung khoản 8 Điều 20",
+   "target": null,
+   "articles": [],
+   "instructions": []
+  },
+  {
+   "heading": "Điều 15. Sửa đổi, bổ sung khoản 5 Điều 21",
+   "target": null,
+   "articles": [],
+   "instructions": []
+  },
+  {
+   "heading": "Điều 16. Sửa đổi, bổ sung điểm b khoản 4 Điều 23",
+   "target": null,
+   "articles": [],
+   "instructions": []
+  },
+  {
+   "heading": "Điều 17. Sửa đổi, bổ sung một số điểm, khoản của Điều 26",
+   "target": null,
+   "articles": [],
+   "instructions": []
+  },
+  {
+   "heading": "Điều 18. Sửa đổi, bổ sung điểm b và điểm e khoản 5 Điều 27",
+   "target": null,
+   "articles": [],
+   "instructions": []
+  },
+  {
+   "heading": "Điều 19. Sửa đổi, bổ sung khoản 1 Điều 31",
+   "target": {
+    "number": "35/2024/QH15",
+    "title": "Luật Đường bộ",
+    "pdf": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2024/9/35-2024-qh15.pdf",
+    "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=211193"
+   },
+   "articles": [],
+   "instructions": []
+  },
+  {
+   "heading": "Điều 20. Sửa đổi, bổ sung Điều 35",
+   "target": {
+    "number": "35/2024/QH15",
+    "title": "Luật Đường bộ",
+    "pdf": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2024/9/35-2024-qh15.pdf",
+    "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=211193"
+   },
+   "articles": [],
+   "instructions": []
+  },
+  {
+   "heading": "Điều 21. Sửa đổi, bổ sung Điều 36",
+   "target": null,
+   "articles": [],
+   "instructions": []
+  },
+  {
+   "heading": "Điều 22. Bổ sung khoản 4 vào Điều 50",
+   "target": null,
+   "articles": [],
+   "instructions": []
+  },
+  {
+   "heading": "Điều 23. Thay thế, bãi bỏ một số điều, khoản, phụ lục của Nghị định số 165/2024/NĐ-CP, Nghị định số 140/2025/NĐ-CP, Nghị định số",
+   "target": {
+    "number": "165/2024/NĐ-CP",
+    "title": "Quy định chi tiết, hướng dẫn thi hành một số điều của Luật Đường bộ và Điều 77 Luật Trật tự, an toàn giao thông đường bộ",
+    "pdf": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/01/165_2024_nd-cp_26122024-signed.pdf",
+    "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=212168"
+   },
+   "articles": [
+    {
+     "num": "30",
+     "heading": "Điều 30. Trách nhiệm tổ chức thực hiện xây dựng nút giao đấu nối, đóng điểm đấu nối",
+     "status": "bãi bỏ",
+     "rows": [
+      {
+       "old": [
+        [
+         "-",
+         "Điều 30. Trách nhiệm tổ chức thực hiện xây dựng nút giao đấu nối, đóng điểm đấu nối"
+        ]
+       ],
+       "new": null,
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "-",
+         "1. Việc thực hiện xây dựng nút giao đầu nối trong dự án đầu tư xây dựng mới, nâng cấp, cải tạo quốc lộ và đường cao tốc với đường khác được thực hiện theo dự án đầu tư xây dựng đường bộ được cấp có thẩm quyền phê duyệt và phải thực hiện các quy định tại khoản 2 và khoản 4 Điều 27 của Nghị định này, quy định của pháp luật về đường bộ và pháp luật về xây dựng."
+        ]
+       ],
+       "new": null,
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "-",
+         "2. Ủy ban nhân dân các cấp có trách nhiệm:"
+        ]
+       ],
+       "new": null,
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "-",
+         "a) Giao chủ đầu tư xây dựng nút giao đấu nối mới đường nhánh thuộc phạm vi quản lý vào đường chính đang khai thác theo quy định của pháp luật vê xây dựng, pháp luật về đầu tư công và pháp luật đầu tư theo phương thức đối tác công tư (trừ các trường hợp quy định tại khoản 1 Điều 27, khoản 2 và khoản 6 Điều 28 của Nghị định này và trường hợp dự án đầu tư do Thủ tướng Chính phủ, Bộ trưởng và Thủ trưởng cơ quan ngang bộ, Ủy ban nhân dân cấp trên quyết định đầu tư);"
+        ]
+       ],
+       "new": null,
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "-",
+         "b) Kiểm tra việc thực hiện của chủ đầu tư nút giao đấu nói bảo đảm các quy định tại Điều 27 của Nghị định này;"
+        ]
+       ],
+       "new": null,
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "-",
+         "c) Tổ chức kết nối giao thông trên địa bàn, khu vực hai bên đường chính vào đường gom, đường bên, đường nhánh trước khi kết nối vào đường chính;"
+        ]
+       ],
+       "new": null,
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "-",
+         "d) Đóng các điểm đầu nói đối với các trường hợp đã xây dựng điểm đầu nối mới thay thế; điểm đấu nói hay xảy ra tai nạn giao thông hoặc điểm đấu nối tiềm ấn tai nạn giao thông nhưng chưa khắc phục; đóng điểm đấu nối trực tiếp trụ sở cơ quan, tổ chức, nhà ở, khu dân cư, khu vực sản xuất, kinh doanh, dịch vụ thương mại vào đường chính sau khi đã có đường gom, đường bên, đường nhánh để kết nối giao thông các khu vực này vào đường chính thông qua đường gom, đường bên, đường nhánh;"
+        ]
+       ],
+       "new": null,
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "-",
+         "đ) Xử lý vi phạm đấu nối theo quy định của Luật Đường bộ và quy định của pháp luật khác có liên quan."
+        ]
+       ],
+       "new": null,
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "-",
+         "3. Chủ đầu tư xây dựng nút giao đầu nối ngoài việc thực hiện theo quy định của pháp luật về xây dựng, pháp luật đâu tư, có trách nhiệm tuân thủ các quy định của Luật Đường bộ, quy định tại Điều 27 của Nghị định này và các quy định sau:"
+        ]
+       ],
+       "new": null,
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "-",
+         "a) Chấp hành giấy phép thi công nút giao đấu nói với đường bộ đang khai thác theo quy định của pháp luật vê đường bộ;"
+        ]
+       ],
+       "new": null,
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "-",
+         "b) Bảo đảm an toàn giao thông, thực hiện đầy đủ các biện pháp bảo đảm an toàn giao thông trong thời gian thi công xây dựng nút giao đấu ni; có trách nhiệm bồi hoàn kết câu hạ tầng đường bộ bị ảnh hưởng do thi công nút giao đấu nồi;\n©) Bàn giao đoạn đường chính thuộc nút giao đấu nối và 01 bộ bản vẽ hoàn công nút giao đầu nối cho người quản lý, sử dụng đường chính để phục vụ quản lý, vận hành, khai thác và bảo trì nút giao đầu nối; bàn giao nút giao đấu nối cho người quản lý, sử dụng đường nhánh đấu nối vào đường chính và 01 bộ bản vẽ hoàn công công trình nút giao đấu nối để phục vụ quản lý, vận hành, khai thác và bảo trì nút giao đấu nối.\nTrường hợp đường nhánh đấu nối vào đường chính nhưng không xây dựng, cải tạo kết cầu hạ tầng đường chính thì chỉ bàn giao đường nhánh và bản vẽ hoàn công cho người quản lý, sử dụng đường nhánh;"
+        ]
+       ],
+       "new": null,
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "-",
+         "d) Đóng các vị trí đấu nối khi hoàn thành dự án xây dựng nút giao đấu nối mới thay thê vị trí đầu nôi có trước khi thực hiện dự án."
+        ]
+       ],
+       "new": null,
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "-",
+         "4. Người quản lý, sử dụng đường nhánh tại nút giao đấu nối có trách nhiệm:"
+        ]
+       ],
+       "new": null,
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "-",
+         "a) Quản lý, vận hành, khai thác, sử dụng, bảo trì, bảo vệ kết cấu hạ tầng đường nhánh tại nút giao đâu nôi theo quy định của Luật Đường bộ, quy định của Nghị định này, quy định của pháp luật vê xây dựng và quy định của pháp luật liên quan khác;"
+        ]
+       ],
+       "new": null,
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "-",
+         "b) Bảo đảm trật tự, an toàn giao thông nút giao đấu nối thuộc phạm vi quản lý;"
+        ]
+       ],
+       "new": null,
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "-",
+         "c) Đóng các điểm đấu nối hiện hữu khi đã có điểm đấu nói mới thay thế;"
+        ]
+       ],
+       "new": null,
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "-",
+         "d) Phối hợp với người quản lý, sử dụng đường chính tại nút giao đấu nói trong việc kết nối giao thông đường bộ, điều chỉnh tổ chức giao thông, điều chỉnh, bổ sung báo hiệu đường bộ, công trình an toàn giao thông để bảo đảm trật tự, an toàn giao thông trong thời gian khai thác nút giao đầu nôi."
+        ]
+       ],
+       "new": null,
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "-",
+         "5. Người quản lý, sử dụng đường chính tại nút giao đấu nối có trách nhiệm:"
+        ]
+       ],
+       "new": null,
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "-",
+         "a) Quản lý, vận hành, khai thác, sử dụng, bảo trì, bảo vệ kết cấu hạ tầng đường chính tại nút giao đấu nối theo quy định của Luật Đường bộ, quy định của Nghị định này, quy định của pháp luật về xây dựng và quy định của pháp luật liên quan khác;"
+        ]
+       ],
+       "new": null,
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "-",
+         "b) Bảo đảm trật tự, an toàn giao thông trên đường chính tại khu vực nút giao đâu nôi;"
+        ]
+       ],
+       "new": null,
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "-",
+         "c) Phối hợp với người quản lý, sử dụng đường nhánh tại nút giao đấu nói trong việc kết nối giao thông đường bộ, điều chỉnh tổ chức giao thông, điều\nchỉnh, bổ sung báo hiệu đường bộ, công trình an toàn giao thông để bảo đảm trật tự, an toàn giao thông;"
+        ]
+       ],
+       "new": null,
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "-",
+         "d) Yêu cầu người quản lý, sử dụng đường nhánh xử lý các tồn tại, bất cập mắt an toàn giao thông trong thời gian khai thác sử dụng nút giao đấu nói;"
+        ]
+       ],
+       "new": null,
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "-",
+         "đ) Kiến nghị Ủy ban nhân dân các cấp xây dựng đường bên, đường gom, đường nhánh đề kết nối giao thông khu vực hai bên vào đường chính thông qua nút giao đấu nói được xây dựng theo quy định tại Điều 27 của Nghị định này và kiến nghị đóng các điểm đấu nối theo quy định tại điểm d khoản 2 Điều này."
+        ]
+       ],
+       "new": null,
+       "same": false
+      }
+     ]
+    },
+    {
+     "num": "32",
+     "heading": "Điều 32. Thẩm tra, thẩm định an toàn giao thông đường bộ",
+     "status": "sửa",
+     "rows": [
+      {
+       "old": [
+        [
+         "=",
+         "Điều 32. Thẩm tra, thẩm định an toàn giao thông đường bộ"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "Điều 32. Thẩm tra, thẩm định an toàn giao thông đường bộ"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "Việc thẩm tra, thâm định an toàn giao thông đường bộ thực hiện theo quy định tại Điều 29 Luật Đường bộ, Điều 33, Điều 34 của Nghị định này và các quy định sau:"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "Việc thẩm tra, thâm định an toàn giao thông đường bộ thực hiện theo quy định tại Điều 29 Luật Đường bộ, Điều 33, Điều 34 của Nghị định này và các quy định sau:"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "1. Trong giai đoạn lập dự án đầu tư, thiết kế triển khai sau "
+        ],
+        [
+         "-",
+         "thiết"
+        ],
+        [
+         "=",
+         " "
+        ],
+        [
+         "-",
+         "kế"
+        ],
+        [
+         "=",
+         " "
+        ],
+        [
+         "-",
+         "cơ"
+        ],
+        [
+         "=",
+         " "
+        ],
+        [
+         "-",
+         "sở"
+        ],
+        [
+         "=",
+         ", việc thâm tra, thẩm định an toàn giao thông đường bộ được thực hiện cùng công tác thâm tra, thẩm định báo cáo nghiên cứu khả thi, thiết kế xây dựng và các quy định sau:"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "1. Trong giai đoạn lập dự án đầu tư, thiết kế "
+        ],
+        [
+         "+",
+         "xây dựng "
+        ],
+        [
+         "=",
+         "triển khai sau "
+        ],
+        [
+         "+",
+         "khi"
+        ],
+        [
+         "=",
+         " "
+        ],
+        [
+         "+",
+         "dự"
+        ],
+        [
+         "=",
+         " "
+        ],
+        [
+         "+",
+         "án"
+        ],
+        [
+         "=",
+         " "
+        ],
+        [
+         "+",
+         "được phê duyệt"
+        ],
+        [
+         "=",
+         ", việc thâm tra, thẩm định an toàn giao thông đường bộ được thực hiện cùng công tác thâm tra, thẩm định báo cáo nghiên cứu khả thi, thiết kế xây dựng và các quy định sau:"
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "=",
+         "a) Chủ đầu tư dự án có trách nhiệm lựa chọn tổ chức kinh doanh dịch vụ thâm tra an toàn giao thông đủ điều kiện đề thực hiện thâm tra an toàn giao thông trong giai đoạn lập dự án đầu tư, thiết kế triển khai sau "
+        ],
+        [
+         "-",
+         "thiết"
+        ],
+        [
+         "=",
+         " "
+        ],
+        [
+         "-",
+         "kế"
+        ],
+        [
+         "=",
+         " "
+        ],
+        [
+         "-",
+         "cơ"
+        ],
+        [
+         "=",
+         " "
+        ],
+        [
+         "-",
+         "sở"
+        ],
+        [
+         "=",
+         ". Trường hợp thuê tư vấn thâm tra dự án, thiết kế triển khai sau "
+        ],
+        [
+         "-",
+         "thiết"
+        ],
+        [
+         "=",
+         " "
+        ],
+        [
+         "-",
+         "kế"
+        ],
+        [
+         "=",
+         " "
+        ],
+        [
+         "-",
+         "cơ"
+        ],
+        [
+         "=",
+         " "
+        ],
+        [
+         "-",
+         "sở"
+        ],
+        [
+         "=",
+         " mà tư vấn thầm tra dự án, thiết kế có đủ điều kiện năng lực về thâm tra an toàn giao thông đường bộ thì có thể được lựa chọn để thực hiện thẩm tra an toàn giao thông dự án, thiết kế triển khai sau "
+        ],
+        [
+         "-",
+         "thiết"
+        ],
+        [
+         "=",
+         " "
+        ],
+        [
+         "-",
+         "kế"
+        ],
+        [
+         "=",
+         " "
+        ],
+        [
+         "-",
+         "cơ"
+        ],
+        [
+         "=",
+         " "
+        ],
+        [
+         "-",
+         "sở"
+        ],
+        [
+         "=",
+         "."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "a) Chủ đầu tư dự án có trách nhiệm lựa chọn tổ chức kinh doanh dịch vụ thâm tra an toàn giao thông đủ điều kiện đề thực hiện thâm tra an toàn giao thông trong giai đoạn lập dự án đầu tư, thiết kế "
+        ],
+        [
+         "+",
+         "xây dựng "
+        ],
+        [
+         "=",
+         "triển khai sau "
+        ],
+        [
+         "+",
+         "khi"
+        ],
+        [
+         "=",
+         " "
+        ],
+        [
+         "+",
+         "dự"
+        ],
+        [
+         "=",
+         " "
+        ],
+        [
+         "+",
+         "án"
+        ],
+        [
+         "=",
+         " "
+        ],
+        [
+         "+",
+         "được phê duyệt"
+        ],
+        [
+         "=",
+         ". Trường hợp thuê tư vấn thâm tra dự án, thiết kế "
+        ],
+        [
+         "+",
+         "xây dựng "
+        ],
+        [
+         "=",
+         "triển khai sau "
+        ],
+        [
+         "+",
+         "khi"
+        ],
+        [
+         "=",
+         " "
+        ],
+        [
+         "+",
+         "dự"
+        ],
+        [
+         "=",
+         " "
+        ],
+        [
+         "+",
+         "án"
+        ],
+        [
+         "=",
+         " "
+        ],
+        [
+         "+",
+         "được phê duyệt"
+        ],
+        [
+         "=",
+         " mà tư vấn thầm tra dự án, thiết kế có đủ điều kiện năng lực về thâm tra an toàn giao thông đường bộ thì có thể được lựa chọn để thực hiện thẩm tra an toàn giao thông dự án, thiết kế "
+        ],
+        [
+         "+",
+         "xây dựng "
+        ],
+        [
+         "=",
+         "triển khai sau "
+        ],
+        [
+         "+",
+         "khi"
+        ],
+        [
+         "=",
+         " "
+        ],
+        [
+         "+",
+         "dự"
+        ],
+        [
+         "=",
+         " "
+        ],
+        [
+         "+",
+         "án"
+        ],
+        [
+         "=",
+         " "
+        ],
+        [
+         "+",
+         "được phê duyệt"
+        ],
+        [
+         "=",
+         "."
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "=",
+         "b) Người có thẩm quyền quyết định phê duyệt dự án đầu tư, duyệt thiết kế thực hiện thâm định an toàn giao thông trên cơ sở báo cáo thâm tra an toàn giao thông của tổ chức tư vấn thẩm tra an toàn giao thông cùng với công tác thâm định dự án đầu tư xây dựng công trình đường bộ, thấm định thiết kế công trình đường bộ triển khai sau "
+        ],
+        [
+         "-",
+         "thiết"
+        ],
+        [
+         "=",
+         " "
+        ],
+        [
+         "-",
+         "kế"
+        ],
+        [
+         "=",
+         " "
+        ],
+        [
+         "-",
+         "cơ"
+        ],
+        [
+         "=",
+         " "
+        ],
+        [
+         "-",
+         "sở"
+        ],
+        [
+         "=",
+         " đề điều chỉnh, bổ sung các hạng mục liên quan đến an toàn giao thông vào dự án, thiết kế triển khai sau "
+        ],
+        [
+         "-",
+         "thiết"
+        ],
+        [
+         "=",
+         " "
+        ],
+        [
+         "-",
+         "kế"
+        ],
+        [
+         "=",
+         " "
+        ],
+        [
+         "-",
+         "cơ"
+        ],
+        [
+         "=",
+         " "
+        ],
+        [
+         "-",
+         "sở"
+        ],
+        [
+         "=",
+         ".\nĐối với trường hợp dự án đầu tư xây dựng công trình đường bộ do Thủ tướng Chính phủ quyết định phê duyệt dự án đầu tư, Bộ Giao thông vận tải thực hiện thâm định an toàn giao thông trong giai đoạn lập dự án đầu tư trên cơ sở báo cáo thâm tra an toàn giao thông của tổ chức tư vấn thâm tra an toàn giao thông."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "b) Người có thẩm quyền quyết định phê duyệt dự án đầu tư, duyệt thiết kế thực hiện thâm định an toàn giao thông trên cơ sở báo cáo thâm tra an toàn giao thông của tổ chức tư vấn thẩm tra an toàn giao thông cùng với công tác thâm định dự án đầu tư xây dựng công trình đường bộ, thấm định thiết kế "
+        ],
+        [
+         "+",
+         "xây dựng "
+        ],
+        [
+         "=",
+         "công trình đường bộ triển khai sau "
+        ],
+        [
+         "+",
+         "khi"
+        ],
+        [
+         "=",
+         " "
+        ],
+        [
+         "+",
+         "dự"
+        ],
+        [
+         "=",
+         " "
+        ],
+        [
+         "+",
+         "án"
+        ],
+        [
+         "=",
+         " "
+        ],
+        [
+         "+",
+         "được phê duyệt"
+        ],
+        [
+         "=",
+         " đề điều chỉnh, bổ sung các hạng mục liên quan đến an toàn giao thông vào dự án, thiết kế "
+        ],
+        [
+         "+",
+         "xây dựng "
+        ],
+        [
+         "=",
+         "triển khai sau "
+        ],
+        [
+         "+",
+         "khi"
+        ],
+        [
+         "=",
+         " "
+        ],
+        [
+         "+",
+         "dự"
+        ],
+        [
+         "=",
+         " "
+        ],
+        [
+         "+",
+         "án"
+        ],
+        [
+         "=",
+         " "
+        ],
+        [
+         "+",
+         "được phê duyệt"
+        ],
+        [
+         "=",
+         ". Đối với trường hợp dự án đầu tư xây dựng công trình đường bộ do Thủ tướng Chính phủ quyết định phê duyệt dự án đầu tư, Bộ Giao thông vận tải thực hiện thâm định an toàn giao thông trong giai đoạn lập dự án đầu tư trên cơ sở báo cáo thâm tra an toàn giao thông của tổ chức tư vấn thâm tra an toàn giao thông."
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "=",
+         "2. Trước khi đưa công trình đường bộ vào khai thác, chủ đầu tư có trách nhiệm:"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "2. Trước khi đưa công trình đường bộ vào khai thác, chủ đầu tư có trách nhiệm:"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "a) Lựa chọn tổ chức kinh doanh dịch vụ thâm tra an toàn giao thông đủ điều kiện đề thực hiện thâm tra an toàn giao thông;"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "a) Lựa chọn tổ chức kinh doanh dịch vụ thâm tra an toàn giao thông đủ điều kiện đề thực hiện thâm tra an toàn giao thông;"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "b) Thực hiện thâm định an toàn giao thông trên cơ sở báo cáo thâm tra an toàn giao thông của tổ chức tư vân thâm tra an toàn giao thông."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "b) Thực hiện thâm định an toàn giao thông trên cơ sở báo cáo thâm tra an toàn giao thông của tổ chức tư vân thâm tra an toàn giao thông."
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "3. Cục Đường bộ Việt Nam, Sở Giao thông vận tải, Ủy ban nhân dân cấp huyện, Ủy ban nhân dân cấp xã, người quản lý, sử dụng đường bộ có trách nhiệm: lựa chọn tổ chức tư vấn đủ điều kiện năng lực để thâm tra an toàn giao thông đường bộ; thâm định an toàn giao thông đường bộ trên cơ sở báo cáo thâm tra an toàn giao thông đối với đường bộ đang khai thác được giao quản lý đề thực hiện các giải pháp nhằm tăng cường điều kiện bảo đảm giao thông thông suốt, an toàn theo quy định tại điểm d khoản 3 Điều 29 Luật Đường bộ khi cả ba chỉ tiêu về tai nạn giao thông (số vụ, số người chết, số người bị thương) năm sau tăng từ 20% trở lên so với năm trước, hoặc có ít nhất 02 chỉ tiêu tăng trên 30% so với năm trước, hoặc 01 chỉ tiêu tăng trên 50% so với năm trước và các trường hợp cần thiết do người quản lý, sử dụng đường bộ quyết định."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "3. Cục Đường bộ Việt Nam, Sở Giao thông vận tải, Ủy ban nhân dân cấp huyện, Ủy ban nhân dân cấp xã, người quản lý, sử dụng đường bộ có trách nhiệm: lựa chọn tổ chức tư vấn đủ điều kiện năng lực để thâm tra an toàn giao thông đường bộ; thâm định an toàn giao thông đường bộ trên cơ sở báo cáo thâm tra an toàn giao thông đối với đường bộ đang khai thác được giao quản lý đề thực hiện các giải pháp nhằm tăng cường điều kiện bảo đảm giao thông thông suốt, an toàn theo quy định tại điểm d khoản 3 Điều 29 Luật Đường bộ khi cả ba chỉ tiêu về tai nạn giao thông (số vụ, số người chết, số người bị thương) năm sau tăng từ 20% trở lên so với năm trước, hoặc có ít nhất 02 chỉ tiêu tăng trên 30% so với năm trước, hoặc 01 chỉ tiêu tăng trên 50% so với năm trước và các trường hợp cần thiết do người quản lý, sử dụng đường bộ quyết định."
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "4. Tổ chức tư vấn thâm tra an toàn giao thông có trách nhiệm thực hiện thẩm tra an toàn giao thông đường bộ theo quy định tại khoản 2 Điều 29 Luật Đường bộ, chịu trách nhiệm về kết quả thâm tra; phát hiện các khả năng xảy ra tai nạn giao thông, đánh giá các yêu tố là nguyên nhân tai nạn giao thông, đề xuất giải pháp khắc phục nhằm bảo đảm giao thông trên đường bộ thông suốt, an toàn; lập báo cáo thâm tra an toàn giao thông đường bộ gửi tổ chức, cá nhân có trách nhiệm thầm định an toàn giao thông."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "4. Tổ chức tư vấn thâm tra an toàn giao thông có trách nhiệm thực hiện thẩm tra an toàn giao thông đường bộ theo quy định tại khoản 2 Điều 29 Luật Đường bộ, chịu trách nhiệm về kết quả thâm tra; phát hiện các khả năng xảy ra tai nạn giao thông, đánh giá các yêu tố là nguyên nhân tai nạn giao thông, đề xuất giải pháp khắc phục nhằm bảo đảm giao thông trên đường bộ thông suốt, an toàn; lập báo cáo thâm tra an toàn giao thông đường bộ gửi tổ chức, cá nhân có trách nhiệm thầm định an toàn giao thông."
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "5. Tổ chức, cá nhân thẩm định an toàn giao thông có trách nhiệm:\n8) Tiếp nhận báo cáo thẩm tra an toàn giao thông và các kiến nghị của tư vấn thâm tra an toàn giao thông đường bộ đề phục vụ thâm định an toàn giao thông đường bộ;"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "5. Tổ chức, cá nhân thẩm định an toàn giao thông có trách nhiệm:\n8) Tiếp nhận báo cáo thẩm tra an toàn giao thông và các kiến nghị của tư vấn thâm tra an toàn giao thông đường bộ đề phục vụ thâm định an toàn giao thông đường bộ;"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "b) Điều chỉnh, bổ sung dự án và thiết kế công trình đường bộ để bảo đảm hiệu quả dự án, bảo đảm trật tự, an toàn giao thông trong quá trình khai thác sử dụng;"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "b) Điều chỉnh, bổ sung dự án và thiết kế công trình đường bộ để bảo đảm hiệu quả dự án, bảo đảm trật tự, an toàn giao thông trong quá trình khai thác sử dụng;"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "e) Việc thẩm định an toàn giao thông trước khi đưa công trình đường bộ vào khai thác và thâm định an toàn giao thông đường bộ trong quá trình khai thác thực hiện theo quy định tại Điều 34 của Nghị định này."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "e) Việc thẩm định an toàn giao thông trước khi đưa công trình đường bộ vào khai thác và thâm định an toàn giao thông đường bộ trong quá trình khai thác thực hiện theo quy định tại Điều 34 của Nghị định này."
+        ]
+       ],
+       "same": true
+      }
+     ]
+    },
+    {
+     "num": "34",
+     "heading": "Điều 34. Nội dung thẩm tra, thâm định an toàn giao thông trước khi đưa công trình đường bộ vào khai thác; thâm tra, thâm định an toàn giao thông đường bộ trong quá trình khai thác",
+     "status": "sửa",
+     "rows": [
+      {
+       "old": [
+        [
+         "=",
+         "Điều 34. Nội dung thẩm tra, thâm định an toàn giao thông trước khi đưa công trình đường bộ vào khai thác; thâm tra, thâm định an toàn giao thông đường bộ trong quá trình khai thác"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "Điều 34. Nội dung thẩm tra, thâm định an toàn giao thông trước khi đưa công trình đường bộ vào khai thác; thâm tra, thâm định an toàn giao thông đường bộ trong quá trình khai thác"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "1. Tư vấn thâm tra an toàn giao thông đường bộ thực hiện các nội dung sau:"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "1. Tư vấn thâm tra an toàn giao thông đường bộ thực hiện các nội dung sau:"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "a) Thu thập hồ sơ, tài liệu phục vụ thâm tra an toàn giao thông phù hợp với giai đoạn thâm tra an toàn giao thông;"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "a) Thu thập hồ sơ, tài liệu phục vụ thâm tra an toàn giao thông phù hợp với giai đoạn thâm tra an toàn giao thông;"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "b) Kiểm tra, nghiên cứu, so sánh với quy chuẩn kỹ thuật, tiêu chuẩn kỹ thuật và các quy định của pháp luật về trật tự, an toàn giao thông, quy định của pháp luật về xây dựng; phân tích đánh giá các thông tin, dữ liệu về kết cấu hạ tầng, cơ sở dữ liệu thu thập được về tình hình giao thông để xác định các yếu tổ tiềm ấn gây mất an toàn giao thông do kết cấu hạ tầng đường bộ, phương tiện tham gia giao thông và người điều khiển phương tiện, người tham gia giao thông:\n| c) Xác định các yếu tố có thể gây mất an toàn giao thông, thông qua kiểm tra, thu thập và phân tích các thông tin, dữ liệu thực tế tại hiện trường: quy mô, tình trạng, tính chất kết cấu hạ tầng đường bộ; các điểm đấu nối, các tuyến đường khác có liên quan; tình hình giao thông, dữ liệu đếm xe, thành phần xe đối với đường bộ đã đưa vào khai thác; địa hình, thời tiết, môi trường xung quanh ảnh hưởng đến trật tự, an toàn giao thông tuyến đường;"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "b) Kiểm tra, nghiên cứu, so sánh với quy chuẩn kỹ thuật, tiêu chuẩn kỹ thuật và các quy định của pháp luật về trật tự, an toàn giao thông, quy định của pháp luật về xây dựng; phân tích đánh giá các thông tin, dữ liệu về kết cấu hạ tầng, cơ sở dữ liệu thu thập được về tình hình giao thông để xác định các yếu tổ tiềm ấn gây mất an toàn giao thông do kết cấu hạ tầng đường bộ, phương tiện tham gia giao thông và người điều khiển phương tiện, người tham gia giao thông:\n| c) Xác định các yếu tố có thể gây mất an toàn giao thông, thông qua kiểm tra, thu thập và phân tích các thông tin, dữ liệu thực tế tại hiện trường: quy mô, tình trạng, tính chất kết cấu hạ tầng đường bộ; các điểm đấu nối, các tuyến đường khác có liên quan; tình hình giao thông, dữ liệu đếm xe, thành phần xe đối với đường bộ đã đưa vào khai thác; địa hình, thời tiết, môi trường xung quanh ảnh hưởng đến trật tự, an toàn giao thông tuyến đường;"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "d) Trường hợp cần thiết, lây ý kiến của cơ quan, tổ chức có liên quan và của người dân khu vực đoạn tuyến (nếu có) về tình hình trật tự, an toàn và tai nạn giao thông đường bộ, nghiên cứu các phản ánh, đề xuất về nhu cầu các phương tiện, thời gian cho phép các phương tiện tham gia giao thông, nhu cầu đâu nôi vào đường bộ và các thông tin khác;"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "d) Trường hợp cần thiết, lây ý kiến của cơ quan, tổ chức có liên quan và của người dân khu vực đoạn tuyến (nếu có) về tình hình trật tự, an toàn và tai nạn giao thông đường bộ, nghiên cứu các phản ánh, đề xuất về nhu cầu các phương tiện, thời gian cho phép các phương tiện tham gia giao thông, nhu cầu đâu nôi vào đường bộ và các thông tin khác;"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "đ) Nghiên cứu, đánh giá các nội dung quy định tại Phụ lục VII kèm theo Nghị định này trong quá trình thâm tra an toàn giao thông;"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "đ) Nghiên cứu, đánh giá các nội dung quy định tại Phụ lục VII kèm theo Nghị định này trong quá trình thâm tra an toàn giao thông;"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "e) Lập báo cáo thâm tra an toàn giao thông theo quy định tại khoản 4 Điều 32 của Nghị định này gửi cơ quan, tổ chức quy định tại khoản 3 Điều này."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "e) Lập báo cáo thâm tra an toàn giao thông theo quy định tại khoản 4 Điều 32 của Nghị định này gửi cơ quan, tổ chức quy định tại khoản 3 Điều này."
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "2. Báo cáo kết quả thẩm tra an toàn giao thông đường bộ, bao gồm:"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "2. Báo cáo kết quả thẩm tra an toàn giao thông đường bộ, bao gồm:"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "a) Tên dự án/đoạn tuyến và giai đoạn thực hiện công tác thẩm tra an toàn giao thông;"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "a) Tên dự án/đoạn tuyến và giai đoạn thực hiện công tác thẩm tra an toàn giao thông;"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "b) Tên của chủ nhiệm thâm tra và thẩm tra"
+        ],
+        [
+         "-",
+         " viên"
+        ],
+        [
+         "=",
+         ";"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "b) Tên của chủ nhiệm thâm tra và "
+        ],
+        [
+         "+",
+         "thành viên tham gia "
+        ],
+        [
+         "=",
+         "thẩm tra;"
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "=",
+         "c) Danh mục tài liệu đã thu thập;"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "c) Danh mục tài liệu đã thu thập;"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "d) Thời gian tổ chức thâm tra, thời gian, địa điểm thực hiện kiểm tra hiện trường, thành phân kiêm tra hiện trường;"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "d) Thời gian tổ chức thâm tra, thời gian, địa điểm thực hiện kiểm tra hiện trường, thành phân kiêm tra hiện trường;"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "đ) Các ý kiến tham gia của tổ chức, cá nhân nhận được trước, trong quá trình thâm tra;"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "đ) Các ý kiến tham gia của tổ chức, cá nhân nhận được trước, trong quá trình thâm tra;"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "e) Kết quả nghiên cứu hồ sơ, tài liệu, kiểm tra hiện trường; việc tiếp thu, giải trình ý kiến của cơ quan, tổ chức có liên quan;\nø) Đánh giá về việc bảo đảm an toàn giao thông của công trình đường bộ, nêu rõ các tôn tại, hạn chê ảnh hưởng đên an toàn giao thông đường bộ; xác định nguyên nhân tôn tại, hạn chê;"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "e) Kết quả nghiên cứu hồ sơ, tài liệu, kiểm tra hiện trường; việc tiếp thu, giải trình ý kiến của cơ quan, tổ chức có liên quan;\nø) Đánh giá về việc bảo đảm an toàn giao thông của công trình đường bộ, nêu rõ các tôn tại, hạn chê ảnh hưởng đên an toàn giao thông đường bộ; xác định nguyên nhân tôn tại, hạn chê;"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "h) Đề xuất, kiến nghị các giải pháp để xử lý, khắc phục các tồn tại, hạn chế ảnh hưởng đên an toàn giao thông đường bộ."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "h) Đề xuất, kiến nghị các giải pháp để xử lý, khắc phục các tồn tại, hạn chế ảnh hưởng đên an toàn giao thông đường bộ."
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "3. Tổ chức, cá nhân thâm định an toàn giao thông đường bộ có trách nhiệm tiếp nhận báo cáo thẩm tra an toàn giao thông và các kiến nghị của tư vấn thẩm tra an toàn giao thông đường bộ đề phục vụ thâm định an toàn giao thông đường bộ và thực hiện các công việc sau:"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "3. Tổ chức, cá nhân thâm định an toàn giao thông đường bộ có trách nhiệm tiếp nhận báo cáo thẩm tra an toàn giao thông và các kiến nghị của tư vấn thẩm tra an toàn giao thông đường bộ đề phục vụ thâm định an toàn giao thông đường bộ và thực hiện các công việc sau:"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "a) Đối với trường hợp trước khi đưa đường bộ xây dựng mới, nâng cấp, cải tạo vào khai thác: điều chỉnh, bổ sung các nội dung cân thiết nhằm bảo đảm an toàn giao thông trước khi đưa đường bộ vào khai thác; điều chỉnh bổ sung phương án tổ chức giao thông đường cao tốc trong quá trình lập, phê duyệt;"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "a) Đối với trường hợp trước khi đưa đường bộ xây dựng mới, nâng cấp, cải tạo vào khai thác: điều chỉnh, bổ sung các nội dung cân thiết nhằm bảo đảm an toàn giao thông trước khi đưa đường bộ vào khai thác; điều chỉnh bổ sung phương án tổ chức giao thông đường cao tốc trong quá trình lập, phê duyệt;"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "b) Đối với đường bộ đang khai thác: thực hiện các giải pháp tăng cường điều kiện bảo đảm an toàn giao thông thông suốt, an toàn; điều chỉnh, bổ sung tốc độ cho phép tham gia giao thông, phân làn, phân luồng giao thông; quy định chiều đi, thời gian ổi tại các nút giao thông điều khiển bằng đèn tín hiệu; điều chỉnh điểm mở dải phân cách giữa; khắc phục điểm hay xảy ra tai nạn giao thông, điểm tiềm ấn tai nạn giao thông, các bất cập về tổ chức giao thông ảnh hưởng đến trật tự, an toàn giao thông; điều chỉnh phương án tổ chức giao thông đường cao tốc trong quá trình khai thác."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "b) Đối với đường bộ đang khai thác: thực hiện các giải pháp tăng cường điều kiện bảo đảm an toàn giao thông thông suốt, an toàn; điều chỉnh, bổ sung tốc độ cho phép tham gia giao thông, phân làn, phân luồng giao thông; quy định chiều đi, thời gian ổi tại các nút giao thông điều khiển bằng đèn tín hiệu; điều chỉnh điểm mở dải phân cách giữa; khắc phục điểm hay xảy ra tai nạn giao thông, điểm tiềm ấn tai nạn giao thông, các bất cập về tổ chức giao thông ảnh hưởng đến trật tự, an toàn giao thông; điều chỉnh phương án tổ chức giao thông đường cao tốc trong quá trình khai thác."
+        ]
+       ],
+       "same": true
+      }
+     ]
+    },
+    {
+     "num": "37",
+     "heading": "Điều 37. Trình tự, thủ tục chấp thuận cơ sở kinh doanh đào tạo thâm tra viên an toàn giao thông đường bộ",
+     "status": "bãi bỏ",
+     "rows": [
+      {
+       "old": [
+        [
+         "-",
+         "Điều 37. Trình tự, thủ tục chấp thuận cơ sở kinh doanh đào tạo thâm tra viên an toàn giao thông đường bộ"
+        ]
+       ],
+       "new": null,
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "-",
+         "1; Hồ sơ đề nghị chấp thuận cơ sở kinh doanh đào tạo được lập thành 01 bộ, bao gôm:"
+        ]
+       ],
+       "new": null,
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "-",
+         "a) Văn bản đề nghị (bản chính) chấp thuận cơ sở kinh doanh đào tạo thâm tra viên an toàn giao thông đường bộ theo quy định tại Mẫu sô 01 Phụ lục VII kèm theo Nghị định này;"
+        ]
+       ],
+       "new": null,
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "-",
+         "b) Kê khai về cơ sở vật chất phục vụ đào tạo thâm tra an toàn giao thông;"
+        ]
+       ],
+       "new": null,
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "-",
+         "c) Kê khai danh sách giảng viên, kèm bản kê khai về trình độ chuyên môn, kinh nghiệm thực tê trong hoạt động nghê nghiệp;"
+        ]
+       ],
+       "new": null,
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "-",
+         "đ) Bản dự thảo chương trình, tài liệu giảng dạy;"
+        ]
+       ],
+       "new": null,
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "-",
+         "đ) Thành phần hồ sơ quy định tại điểm a và điểm d khoản này là bản chính, thành phân hô sơ quy định tại điềm b, điểm c là bản chính hoặc bản sao có chứng thực."
+        ]
+       ],
+       "new": null,
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "-",
+         "2. Tổ chức, cá nhân có nhu cầu chấp thuận cơ sở kinh doanh đào tạo thầm tra viên an toàn giao thông hoặc đề nghị cấp lại nộp hồ sơ theo một trong các hình thức trực tiệp, thông qua dịch vụ bưu chính hoặc trực tuyến tại công dịch vụ công đến cơ quan có thẩm quyền giải quyết quy định tại khoản 3 Điều này."
+        ]
+       ],
+       "new": null,
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "-",
+         "3. Cục Đường bộ Việt Nam có trách nhiệm:"
+        ]
+       ],
+       "new": null,
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "-",
+         "a) Chấp thuận cơ sở kinh doanh đào tạo thâm tra viên an toàn giao thông;"
+        ]
+       ],
+       "new": null,
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "-",
+         "b) Công khai danh sách cơ sở kinh doanh đào tạo thâm tra viên an toàn giao thông đường bộ trên Cổng thông tin điện tử của Bộ Giao thông vận tải, Cục Đường bộ Việt Nam."
+        ]
+       ],
+       "new": null,
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "-",
+         "4. Cơ quan có thẩm quyền giải quyết. thủ tục hành chính quy định tại khoản 3 Điều này thực hiện tiếp nhận, kiểm tra hồ sơ và xử lý như sau:"
+        ]
+       ],
+       "new": null,
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "-",
+         "a) Đối với trường hợp nộp trực tiếp, sau khi kiểm tra thành phần hồ SƠ, nếu đúng quy định thì tiếp nhận hồ sơ và viết phiếu hẹn trả kết quả; hướng dẫn tổ chức, cá nhân hoàn thiện hô sơ đối với trường hợp không đủ thành phần hồ sơ;"
+        ]
+       ],
+       "new": null,
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "-",
+         "b) Đối với trường hợp nộp gián tiếp, trong phạm vi 02 ngày làm việc kể từ ngày nhận được hồ sơ, kiêm tra thành phần hồ sơ, nếu không đủ thành phần hồ sơ có văn bản thông báo đến tổ chức, cá nhân đề bổ sung, hoàn thiện;"
+        ]
+       ],
+       "new": null,
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "-",
+         "c) Trong thời hạn 07 ngày làm việc kê từ khi nhận đủ hồ sơ theo quy định, Cơ quan có thẩm quyền giải quyết thủ tục hành chính tiến hành kiểm tra hồ sơ, nếu đủ, đáp ứng yêu cầu thì có văn bản chấp thuận cơ sở kinh doanh đào tạo thâm tra viên an toàn giao thông đường bộ theo quy định tại Mẫu số 02 Phụ lục VIII kèm theo Nghị định này. Trường hợp không chấp thuận phải có văn bản trả lời và nêu rõ lý do."
+        ]
+       ],
+       "new": null,
+       "same": false
+      }
+     ]
+    },
+    {
+     "num": "38",
+     "heading": "Điều 38. Tiêu chuẩn giảng viên và học viên tham gia đào tạo thẩm tra viên an toàn giao thông đường bộ",
+     "status": "bãi bỏ",
+     "rows": [
+      {
+       "old": [
+        [
+         "-",
+         "Điều 38. Tiêu chuẩn giảng viên và học viên tham gia đào tạo thẩm tra viên an toàn giao thông đường bộ"
+        ]
+       ],
+       "new": null,
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "-",
+         "1. Giảng viên tham gia giảng dạy đào tạo thâm tra viên an toàn giao thông đường bộ phải đáp ứng một trong các tiêu chuân dưới đây:"
+        ]
+       ],
+       "new": null,
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "-",
+         "a) Đủ điều kiện đảm nhận chức danh Chủ nhiệm thẩm tra an toàn giao thông đường bộ;"
+        ]
+       ],
+       "new": null,
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "-",
+         "b) Có trình độ từ đại học trở lên về chuyên ngành giao thông đường bộ đồng thời có ít nhất 10 năm tham gia hoạt động một trong các lĩnh vực: giảng dạy vê an toàn giao thông đường bộ, quản lý nhà nước liên quan đến tổ chức giao thông và an toàn giao thông đường bộ."
+        ]
+       ],
+       "new": null,
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "-",
+         "2. Học viên phải bảo đảm các điều kiện sau đây:"
+        ]
+       ],
+       "new": null,
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "-",
+         "a) Là công dân Việt Nam, người nước ngoài được phép cư trú hoặc được phép làm việc, học tập tại Việt Nam;"
+        ]
+       ],
+       "new": null,
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "-",
+         "b) Có năng lực hành vi dân sự; có đủ sức khỏe;"
+        ]
+       ],
+       "new": null,
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "-",
+         "c) Có trình độ từ đại học trở lên về chuyên ngành công trình đường bộ và có thời gian làm việc về thiết kế công trình đường bộ ít nhất 03 năm; hoặc có trình độ từ đại học trở lên và có thời gian ít nhất 05 năm tham gia hoạt động trong các lĩnh vực: quản lý giao thông, vận tải đường bộ, xây dựng đường bộ, bảo trì đường bộ."
+        ]
+       ],
+       "new": null,
+       "same": false
+      }
+     ]
+    },
+    {
+     "num": "39",
+     "heading": "Điều 39. Cấp chứng chỉ thẳm tra viên an toàn giao thông đường bộ",
+     "status": "bãi bỏ",
+     "rows": [
+      {
+       "old": [
+        [
+         "-",
+         "Điều 39. Cấp chứng chỉ thẳm tra viên an toàn giao thông đường bộ"
+        ]
+       ],
+       "new": null,
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "-",
+         "1. Chứng chỉ thâm tra viên an toàn giao thông đường bộ (sau đây gọi là chứng chỉ) được Cục Đường bộ Việt Nam cập và quản lý thống nhất trong phạm vi cả nước; mẫu chứng chỉ theo quy định tại Mẫu sô 03 Phụ lục VII kèm theo Nghị định này và có thời hạn 05 năm kể từ ngày cấp."
+        ]
+       ],
+       "new": null,
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "-",
+         "2. Hồ sơ đề nghị cấp chứng chỉ thẩm tra viên an toàn giao thông đường bộ do cơ sở kinh doanh đào tạo lập thành 01 bộ trong thời hạn 30 ngày, kể từ ngày thi, bao gôm:"
+        ]
+       ],
+       "new": null,
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "-",
+         "a) Tờ trình cấp chứng chỉ (bản chính) theo quy định tại Mẫu số 04 Phụ lục VIII kèm theo Nghị định này;"
+        ]
+       ],
+       "new": null,
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "-",
+         "b) Quyết định công nhận kết quả thi của học viên tham gia khóa đào tạo;\n: c) 02 ảnh màu hoặc file ảnh điện tử định dạng JPG của mỗi học viên đề nghị cấp chứng chỉ (ảnh cỡ 4 cm x 6 cm), kiêu thẻ căn cước, chụp trong thời gian không quá 06 tháng)."
+        ]
+       ],
+       "new": null,
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "-",
+         "3. Tổ chức có nhu cầu nộp hồ sơ theo một trong các hình thức trực tiếp, thông qua dịch vụ bưu chính hoặc trực tuyến tại cổng dịch vụ công đến Cục Đường bộ Việt Nam. Cục Đường bộ Việt Nam thực hiện tiếp nhận, kiểm tra hồ sơ và xử lý như sau:"
+        ]
+       ],
+       "new": null,
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "-",
+         "a) Đối với trường hợp nộp trực tiếp, sau khi kiểm tra thành phần hồ sơ, nếu đúng quy định thì tiếp nhận hồ sơ và viết phiếu hẹn trả kết quả; hướng dẫn tổ chức, cá nhân hoàn thiện hồ sơ đối với trường hợp không đủ thành phần hồ sơ;"
+        ]
+       ],
+       "new": null,
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "-",
+         "b) Đối với trường hợp nộp gián tiếp, trong phạm vi 02 ngày làm việc kể từ | ngày nhận được hô sơ, kiêm tra thành phân hô sơ, nêu không đủ thành phân hô sơ có văn bản thông báo đên tổ chức, cá nhân đê bổ sung, hoàn thiện;"
+        ]
+       ],
+       "new": null,
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "-",
+         "c) Trong thời hạn 15 ngày làm việc kế từ khi nhận đủ hồ sơ theo quy định, cơ quan có thẩm quyền giải quyết thủ tục hành chính tiến hành thâm định hồ sơ, nếu đủ điều kiện, cấp chứng chỉ cho từng học viên theo mẫu quy định tại khoản 1 Điều này. Trường hợp không cấp chứng chỉ, phải có văn bản trả lời và nêu rõ lý do."
+        ]
+       ],
+       "new": null,
+       "same": false
+      }
+     ]
+    },
+    {
+     "num": "40",
+     "heading": "Điều 40. Cấp đổi chứng chỉ thâm tra viên an toàn giao thông đường bộ",
+     "status": "bãi bỏ",
+     "rows": [
+      {
+       "old": [
+        [
+         "-",
+         "Điều 40. Cấp đổi chứng chỉ thâm tra viên an toàn giao thông đường bộ"
+        ]
+       ],
+       "new": null,
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "-",
+         "1. Điều kiện để được cấp đổi chứng chỉ thâm tra viên an toàn giao thông đường bộ:"
+        ]
+       ],
+       "new": null,
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "-",
+         "a) Trong thời hạn sử dụng của chứng chỉ, người được cấp chứng chỉ thấm tra viên phải tham gia thẩm tra, thâm định an toàn giao thông đường bộ hoặc tham gia thiết kế, thâm định phê duyệt xử lý điểm hay xảy ra tai nạn giao thông, điểm tiềm ẩn tai nạn giao thông ít nhất 03 công trình;"
+        ]
+       ],
+       "new": null,
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "-",
+         "b) Việc cấp đổi chứng chỉ phải hoàn thành trước khi chứng chỉ đã cấp hết hiệu lực."
+        ]
+       ],
+       "new": null,
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "-",
+         "2. Hồ sơ đề nghị cấp đổi chứng chỉ do cá nhân lập thành 01 bộ, bao gồm:"
+        ]
+       ],
+       "new": null,
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "-",
+         "a) Đơn đề nghị (bản chính) cấp đôi chứng chỉ theo quy định tại Mẫu số 5 Phụ lục VIH kèm theo Nghị định này, kèm theo ảnh theo quy định tại điểm c khoản 2 Điều 39 của Nghị định này;"
+        ]
+       ],
+       "new": null,
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "-",
+         "b) Bản khai kinh nghiệm (bản chính) thâm tra, thâm định an toàn giao thông đường bộ, thiết kế, thẩm định phê duyệt xử lý điểm hay xảy ra tai nạn giao thông, điểm tiềm ẩn tai nạn giao thông đường bộ (trong khoảng thời gian có hiệu lực của chứng chỉ xin cấp đổi); bản khai theo quy định tại Mẫu số 06 Phụ lục VII kèm theo Nghị định này."
+        ]
+       ],
+       "new": null,
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "-",
+         "3. Cá nhân có nhu cầu cấp đổi chứng chỉ nộp hồ sơ theo một trong các hình thức trực tiếp, thông qua dịch vụ bưu chính hoặc trực tuyến tại công dịch vụ công đến Cục Đường bộ Việt Nam. Cục Đường bộ Việt Nam thực hiện tiếp nhận, kiểm tra hồ sơ và xử lý như sau:"
+        ]
+       ],
+       "new": null,
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "-",
+         "a) Đối với trường hợp nộp trực tiếp, sau khi kiểm tra thành phần hồ sơ, nếu đúng quy định thì tiếp nhận hồ sơ và viết phiếu hẹn trả kết quả; hướng dẫn cá nhân hoàn thiện hồ sơ đối với trường hợp không đủ thành phần hồ sơ;"
+        ]
+       ],
+       "new": null,
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "-",
+         "b) Đối với trường hợp nộp gián tiếp, trong phạm vi 02 ngày làm việc kể từ ngày nhận được hồ sơ, kiểm tra thành phần hỗ sơ, nếu không đủ thành phần hồ sơ có văn bản thông báo đến cá nhân đề bổ sung, hoàn thiện;"
+        ]
+       ],
+       "new": null,
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "-",
+         "c) Trong thời hạn 07 ngày làm việc kê từ khi nhận đủ hồ sơ theo quy định, cơ quan có thẩm quyền giải quyết thủ tục hành chính tiến hành thẩm định hồ SƠ, nếu đủ điều kiện, cấp đôi chứng chỉ thâm tra viên an toàn giao thông theo mẫu quy định tại khoản 1 Điều 39 của Nghị định này. Trường hợp không cấp chứng chỉ, phải có văn bản trả lời và nêu rõ lý do."
+        ]
+       ],
+       "new": null,
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "-",
+         "4. Chứng chỉ cấp đồi có thời hạn 05 năm kể từ ngày cấp đổi."
+        ]
+       ],
+       "new": null,
+       "same": false
+      }
+     ]
+    },
+    {
+     "num": "41",
+     "heading": "Điều 41. Cấp lại chứng chỉ thẩm tra viên an toàn giao thông đường bộ",
+     "status": "bãi bỏ",
+     "rows": [
+      {
+       "old": [
+        [
+         "-",
+         "Điều 41. Cấp lại chứng chỉ thẩm tra viên an toàn giao thông đường bộ"
+        ]
+       ],
+       "new": null,
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "-",
+         "1. Trong thời hạn sử dụng của chứng chỉ thẩm tra viên an toàn giao thông đường bộ, trừ các trường hợp bị thu hồi, thâm tra viên an toàn giao thông đường bộ được cấp lại chứng chỉ khi chứng chỉ bị mắt, bị hư hỏng."
+        ]
+       ],
+       "new": null,
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "-",
+         "2. Hồ sơ đề nghị cấp lại chứng chỉ do cá nhân lập thành 01 bộ, bao gồm:"
+        ]
+       ],
+       "new": null,
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "-",
+         "a) Đơn đề nghị (bản chính) cấp lại chứng chỉ theo quy định tại Mẫu số 05 Phụ lục VIH kèm theo Nghị định này, kèm theo ảnh theo quy định tại điểm c khoản 2 Điều 39 của Nghị định này;"
+        ]
+       ],
+       "new": null,
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "-",
+         "b) Chứng chỉ cũ (trường hợp bị hư hỏng)."
+        ]
+       ],
+       "new": null,
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "-",
+         "3. Cá nhân có nhu cầu cấp lại chứng chỉ nộp hồ sơ theo một trong các hình thức trực tiếp, thông qua dịch vụ bưu chính hoặc trực tuyến tại công dịch vụ công đến Cục Đường bộ Việt Nam. Cục Đường bộ Việt Nam thực hiện tiếp nhận, kiểm tra hồ sơ và xử lý như sau:"
+        ]
+       ],
+       "new": null,
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "-",
+         "a) Đối với trường hợp nộp trực tiếp, sau khi kiểm tra thành phần hồ sơ, nếu đúng quy định thì tiếp nhận hồ sơ và viết phiếu hẹn trả kết quả; hướng dẫn cá nhân hoàn thiện hồ sơ đối với trường hợp không đủ thành phần hồ sơ;"
+        ]
+       ],
+       "new": null,
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "-",
+         "b) Đối với trường hợp nộp gián tiếp, trong phạm vi 02 ngày làm việc kể từ ngày nhận được hô sơ, kiêm tra thành phân hô sơ, nêu không đủ thành phân hô sơ có văn bản thông báo đên cá nhân đề bổ sung, hoàn thiện;"
+        ]
+       ],
+       "new": null,
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "-",
+         "c) Trong thời hạn 05 ngày làm việc kế từ khi nhận đủ hỗ sơ theo quy định, Cơ quan có thẩm quyền giải quyết thủ tục hành chính tiến hành thâm định hồ SƠ, nếu đủ điều kiện, cập lại chứng chỉ thâm tra viên an toàn giao thông theo mẫu quy định tại khoản 1 Điều 39 của Nghị định này. Trường hợp không cấp lại chứng chỉ, phải có văn bản trả lời và nêu rõ lý do."
+        ]
+       ],
+       "new": null,
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "-",
+         "4. Chứng chỉ cấp lại có thời hạn theo thời hạn của chứng chỉ đã cấp."
+        ]
+       ],
+       "new": null,
+       "same": false
+      }
+     ]
+    },
+    {
+     "num": "42",
+     "heading": "Điều 42. Thu hồi giấy chấp thuận cơ sở kinh doanh đào tạo, thu hồi chứng chỉ thâm tra viên an toàn giao thông đường bộ",
+     "status": "bãi bỏ",
+     "rows": [
+      {
+       "old": [
+        [
+         "-",
+         "Điều 42. Thu hồi giấy chấp thuận cơ sở kinh doanh đào tạo, thu hồi chứng chỉ thâm tra viên an toàn giao thông đường bộ"
+        ]
+       ],
+       "new": null,
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "-",
+         "1. Thu hồi giấy chấp thuận đối với một trong các trường hợp sau đây:"
+        ]
+       ],
+       "new": null,
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "-",
+         "a) Cơ sở kinh doanh đào tạo thực hiện đào tạo thâm tra viên an toàn giao thông đường bộ không theo chương trình khung ban hành theo quy định tại Mẫu sô 07 Phụ lục VIHII kèm theo Nghị định này;"
+        ]
+       ],
+       "new": null,
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "-",
+         "b) Cơ sở kinh doanh đào tạo công nhận kết quả thi cho người không tham dự khóa đào tạo thâm tra viên an toàn giao thông đường bộ;"
+        ]
+       ],
+       "new": null,
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "-",
+         "c) Trong thời gian 03 năm liên tục, cơ sở kinh doanh đào tạo không thực hiện đào tạo thâm tra viên an toàn giao thông đường bộ."
+        ]
+       ],
+       "new": null,
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "-",
+         "2. Thu hồi chứng chỉ thâm tra viên an toàn giao thông đường bộ đối với một trong các trường hợp sau đây:"
+        ]
+       ],
+       "new": null,
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "-",
+         "a) Bị tây, xóa, sửa chữa nội dung chứng chỉ;"
+        ]
+       ],
+       "new": null,
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "-",
+         "b) Cho thuê, mượn để sử dụng trái quy định;"
+        ]
+       ],
+       "new": null,
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "-",
+         "c) Phát hiện có sự không trung thực (về điều kiện của học viên) trong hồ sơ đăng ký học của học viên;\n_ d) Được cấp trong trường hợp cơ sở đào tạo vi phạm quy định tại điểm a, điêm b khoản 1 Điều này."
+        ]
+       ],
+       "new": null,
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "-",
+         "3. Cơ quan có thẩm quyền chấp thuận, cấp chứng chỉ thực hiện:"
+        ]
+       ],
+       "new": null,
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "-",
+         "a) Quyết định thu hồi giấy chấp thuận cơ sở kinh doanh đào tạo thâm tra viên an toàn giao thông đường bộ và gửi đến: cơ sở kinh doanh đào tạo, cơ quan cấp trên trực tiếp quản lý cơ sở kinh doanh đảo tạo (nếu có) và được công khai trên Cổng thông tin điện tử của cơ quan cấp giấy chấp thuận;"
+        ]
+       ],
+       "new": null,
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "-",
+         "b) Quyết định thu hồi chứng chỉ thâm tra viên an toàn giao thông đường bộ và được gửi đến người bị thu hồi chứng chỉ, cơ sở kinh doanh đào tạo, cơ quan quản lý cá nhân bị thu hồi chứng chỉ (nếu có) và được công khai trên Công thông tin điện tử của cơ quan cấp chứng chỉ."
+        ]
+       ],
+       "new": null,
+       "same": false
+      }
+     ]
+    },
+    {
+     "num": "43",
+     "heading": "Điều 43. Chương trình và tài liệu đào tạo thẩm tra viên an toàn giao thông đường bộ",
+     "status": "bãi bỏ",
+     "rows": [
+      {
+       "old": [
+        [
+         "-",
+         "Điều 43. Chương trình và tài liệu đào tạo thẩm tra viên an toàn giao thông đường bộ"
+        ]
+       ],
+       "new": null,
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "-",
+         "1. Chương trình đào tạo thâm tra viên an toàn giao thông đường bộ, bao gồm:"
+        ]
+       ],
+       "new": null,
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "-",
+         "a) Chương trình và tài liệu giảng dạy bảo đảm cho học viên hiểu rõ được các quy định sau: quy định của Luật Đường bộ, Luật Trật tự, an toàn giao thông đường bộ, các quy định của Nghị định này, các quy chuẩn, tiêu chuẩn kỹ thuật về thiết kế công trình đường bộ, báo hiệu đường bộ, các văn bản quy phạm pháp luật về tổ chức giao thông; trách nhiệm, nghĩa vụ, quyền hạn của thẩm tra viên an toàn giao thông đường bộ và chủ nhiệm thẩm tra an toàn giao thông đường bộ; trang bị kỹ năng nghiên cứu, phân tích tài liệu, tiền hành kiêm tra hiện trường và kỹ năng lập báo cáo thâm tra an toàn giao thông:"
+        ]
+       ],
+       "new": null,
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "-",
+         "b) Chương trình khung đào tạo thâm tra viên an toàn giao thông đường bộ theo quy định tại Mâu sô 07 Phụ lục VIII kèm theo Nghị định này.\n2, Tài liệu đào tạo giảng dạy thâm tra viên an toàn giao thông đường bộ bao gôm:"
+        ]
+       ],
+       "new": null,
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "-",
+         "a) Tài liệu giảng dạy do cơ sở kinh doanh đào tạo thâm tra viên an toàn giao thông đường bộ biên soạn;"
+        ]
+       ],
+       "new": null,
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "-",
+         "b) Tài liệu giảng dạy phải bảo đảm các yêu cầu và nội dung quy định tại khoản 1 Điều này."
+        ]
+       ],
+       "new": null,
+       "same": false
+      }
+     ]
+    },
+    {
+     "num": "44",
+     "heading": "Điều 44. Tổ chức đào tạo thâm tra viên an toàn giao thông đường bộ",
+     "status": "bãi bỏ",
+     "rows": [
+      {
+       "old": [
+        [
+         "-",
+         "Điều 44. Tổ chức đào tạo thâm tra viên an toàn giao thông đường bộ"
+        ]
+       ],
+       "new": null,
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "-",
+         "1. Cơ sở kinh doanh đào tạo thâm tra viên an toàn giao thông đường bộ thông báo tuyển sinh, yêu cầu đối với học viên, dự kiến kế hoạch, thời gian, địa điểm đào tạo của khóa học, kinh phí và các thông tin cần thiết khác; tiếp nhận và rà soát hồ sơ; bảo đảm học viên đủ điều kiện quy định tại khoản 2 Điều 38 của Nghị định này."
+        ]
+       ],
+       "new": null,
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "-",
+         "2. Hồ sơ đăng ký học của học viên bao gồm:"
+        ]
+       ],
+       "new": null,
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "-",
+         "a) Đơn đăng ký học thẩm tra viên an toàn giao thông (bản chính) theo quy định tại Mẫu sô 08 Phụ lục VIII kèm theo Nghị định này;"
+        ]
+       ],
+       "new": null,
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "-",
+         "b) 02 ảnh màu (đối với trường hợp nộp hồ sơ trực tiếp, hoặc hệ thống bưu điện), ảnh kiêu thẻ căn cước cỡ 4 em x 6 cm được chụp trong thời gian không quá 06 tháng tính đên thời điêm nộp hồ sơ;"
+        ]
+       ],
+       "new": null,
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "-",
+         "c) Bản sao (có chứng thực) bằng tốt nghiệp đại học, hoặc sau đại học;"
+        ]
+       ],
+       "new": null,
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "-",
+         "d) Bản khai kinh nghiệm công tác trong lĩnh vực đường bộ (bản chính), có xác nhận của cơ quan, đơn vị quản lý trực tiếp học viên theo quy định tại Mẫu số 09 Phụ lục VIII kèm theo Nghị định này."
+        ]
+       ],
+       "new": null,
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "-",
+         "3. Tổ chức đảo tạo"
+        ]
+       ],
+       "new": null,
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "-",
+         "a) Cơ sở kinh doanh đào tạo lập kế hoạch đào tạo và danh sách học viên, thông báo cho Cục Đường bộ Việt Nam và học viên biệt trước khi mở lớp tôi thiêu 07 ngày làm việc;"
+        ]
+       ],
+       "new": null,
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "-",
+         "b) Cơ sở kinh doanh đảo tạo tiếp nhận học viên, bố trí lớp học (mỗi lớp không quá 45 học viên);"
+        ]
+       ],
+       "new": null,
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "-",
+         "c) Cơ sở kinh doanh đào tạo tổ chức đào tạo theo chương trình khung và kế hoạch đào tạo đã thông báo."
+        ]
+       ],
+       "new": null,
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "-",
+         "4. Cơ sở kinh doanh đào tạo thâm tra viên an toàn giao thông đường bộ thành lập Hội đông thi có tôi thiêu 05 người, bao gôm:"
+        ]
+       ],
+       "new": null,
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "-",
+         "a) Chủ tịch, Phó Chủ tịch Hội đồng thi là lãnh đạo cơ sở kinh doanh đào tạo thâm tra viên an toàn giao thông đường bộ;"
+        ]
+       ],
+       "new": null,
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "-",
+         "b) Ủy viên Hội đồng thi là cán bộ, giảng viên của cơ sở kinh doanh đào tạo thâm tra viên an toàn giao thông đường bộ; sô lượng ủy viên phụ thuộc vào sô phòng thi (mỗi phòng thi có tôi thiêu 02 cán bộ coi thì)."
+        ]
+       ],
+       "new": null,
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "-",
+         "5. Nhiệm vụ của Hội đồng thi"
+        ]
+       ],
+       "new": null,
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "-",
+         "a) Chịu toàn bộ trách nhiệm có liên quan đến quá trình tổ chức thi;"
+        ]
+       ],
+       "new": null,
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "-",
+         "b) Tổ chức ra đề, bảo mật đề thi;"
+        ]
+       ],
+       "new": null,
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "-",
+         "c) Kiểm tra, xác định danh sách học viên đủ điều kiện dự thị;"
+        ]
+       ],
+       "new": null,
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "-",
+         "d) Tổ chức thi, bảo mật bài thi, số phách; chấm thi và báo cáo kết quả thi."
+        ]
+       ],
+       "new": null,
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "-",
+         "6. Điều kiện dự thi và công nhận kết quả thi"
+        ]
+       ],
+       "new": null,
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "-",
+         "a) Học viên được dự thi khi tham dự trên 80% thời lượng của khóa học;"
+        ]
+       ],
+       "new": null,
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "-",
+         "b) Học viên được công nhận kết quả thi đạt yêu cầu, khi có kết quả thị đạt từ 60/100 điềm trở lên.\n„7. Cơ sở kinh doanh đào tạo thẩm tra viên an toàn giao thông đường bộ ra quyết định công nhận kết quả thi."
+        ]
+       ],
+       "new": null,
+       "same": false
+      }
+     ]
+    },
+    {
+     "num": "45",
+     "heading": "Điều 45. Trách nhiệm của Cục Đường bộ Việt Nam, cơ sở kinh doanh đào tạo và người được cấp chứng chỉ thẩm tra viên an toàn giao thông đường bộ",
+     "status": "bãi bỏ",
+     "rows": [
+      {
+       "old": [
+        [
+         "-",
+         "Điều 45. Trách nhiệm của Cục Đường bộ Việt Nam, cơ sở kinh doanh đào tạo và người được cấp chứng chỉ thẩm tra viên an toàn giao thông đường bộ"
+        ]
+       ],
+       "new": null,
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "-",
+         "1. Trách nhiệm của Cục Đường bộ Việt Nam"
+        ]
+       ],
+       "new": null,
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "-",
+         "a) Thanh tra, kiểm tra công tác đào tạo thâm tra viên an toàn giao thông đường bộ đôi với cơ sở kinh doanh đào tạo thâm tra viên an toàn giao thông đường bộ;\n- b) Lưu trữ việc chấp thuận, cấp lại, thu hồi giấy chấp thuận cơ sở đào tạo thâm tra viên an toàn giao thông đường bộ;"
+        ]
+       ],
+       "new": null,
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "-",
+         "c) Công khai danh sách cơ sở kinh doanh đào tạo thâm tra viên an toàn giao thông đường bộ trên Công thông tin điện tử của Cục Đường bộ Việt Nam;"
+        ]
+       ],
+       "new": null,
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "-",
+         "d) Lưu trữ việc cấp, cấp đổi, cấp lại, thu hồi chứng chỉ thâm tra viên an toàn giao thông đường bộ;\n,_ đ) Công khai danh sách thẩm tra viên an toàn giao thông đường bộ được cấp chứng chỉ trên Công thông tin điện tử của Cục Đường bộ Việt Nam."
+        ]
+       ],
+       "new": null,
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "-",
+         "2. Trách nhiệm và quyền hạn của cơ sở kinh doanh đào tạo thẩm tra viên an toàn giao thông đường bộ"
+        ]
+       ],
+       "new": null,
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "-",
+         "a) Tổ chức thực hiện đảo tạo thẩm tra viên an toàn giao thông đường bộ theo quy định tại Nghị định này;"
+        ]
+       ],
+       "new": null,
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "-",
+         "b) Bố trí người phụ trách khóa học có kinh nghiệm trong việc tổ chức các khóa đào tạo chuyên môn, nghiệp vụ về các lĩnh vực giao thông vận tải; bố trí giảng viên có trình độ chuyên môn, kinh nghiệm công tác phù hợp với chuyên đề giảng dạy và bảo đảm đủ điều kiện;"
+        ]
+       ],
+       "new": null,
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "-",
+         "e) Tổ chức thi và lập hồ sơ đề nghị cấp chứng chỉ thâm tra viên an toàn giao thông đường bộ;\n¬⁄)"
+        ]
+       ],
+       "new": null,
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "-",
+         "đ) Duy trì, tăng cường cơ sở vật chất phục vụ công tác giảng dạy, học tập để nâng cao chất lượng đào tạo thẩm tra viên;"
+        ]
+       ],
+       "new": null,
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "-",
+         "đ) Thu và sử dụng học phí đào tạo theo quy định hiện hành;"
+        ]
+       ],
+       "new": null,
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "-",
+         "e) Lưu trữ, bảo quản hồ sơ học viên, lập, lưu giữ, bảo quản hồ sơ tài liệu liên quan đến công tác đào tạo thâm tra viên an toàn giao thông đường bộ theo quy định của pháp luật về lưu trữ;\nø) Chịu sự kiểm tra, thanh tra của cơ quan có thẩm quyền;"
+        ]
+       ],
+       "new": null,
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "-",
+         "h) Báo cáo Cục Đường bộ Việt Nam trước ngày 31 tháng 01 hàng năm, về công tác đào tạo thẩm tra viên an toàn giao thông đường bộ của năm trước."
+        ]
+       ],
+       "new": null,
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "-",
+         "3. Trách nhiệm của người được cấp chứng chỉ thâm tra viên an toàn giao thông đường bộ"
+        ]
+       ],
+       "new": null,
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "-",
+         "a) Bảo quản và sử dụng chứng chỉ đúng mục đích;"
+        ]
+       ],
+       "new": null,
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "-",
+         "b) Thực hiện việc cấp đổi, cấp lại chứng chỉ đúng quy định;"
+        ]
+       ],
+       "new": null,
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "-",
+         "e) Xuất trình chứng chỉ và chấp hành các yêu cầu về thanh tra, kiểm tra khi cơ quan có thẩm quyền yêu câu.\nChương VỊ ĐƯỜNG CAO TÓC"
+        ]
+       ],
+       "new": null,
+       "same": false
+      }
+     ]
+    },
+    {
+     "num": "69",
+     "heading": "Điều 69. Quy định chuyến tiếp",
+     "status": "sửa",
+     "rows": [
+      {
+       "old": [
+        [
+         "=",
+         "Điều 69. Quy định chuyến tiếp"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "Điều 69. Quy định chuyến tiếp"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "1. Đối với các tuyến đường đang khai thác đã cắm mốc lộ giới hành lang an toàn đường bộ, việc điều chỉnh và cắm lại mốc hành lang an toàn đường bộ được thực hiện trong trường hợp hành lang tuyến, đoạn tuyến ảnh hưởng đến công tác bảo đảm trật tự, an toàn giao thông hoặc trong trường hợp thay đôi cấp kỹ thuật của đường bộ theo quy hoạch được duyệt."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "1. Đối với các tuyến đường đang khai thác đã cắm mốc lộ giới hành lang an toàn đường bộ, việc điều chỉnh và cắm lại mốc hành lang an toàn đường bộ được thực hiện trong trường hợp hành lang tuyến, đoạn tuyến ảnh hưởng đến công tác bảo đảm trật tự, an toàn giao thông hoặc trong trường hợp thay đôi cấp kỹ thuật của đường bộ theo quy hoạch được duyệt."
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "2. Đối với các trường hợp đã được chấp thuận việc xây dựng biển quảng cáo, biển hông tin cô động, tuyên truyền chính trị, chấp thuận xây dựng công trình hạ tầng trong phạm vi đường bộ đang khai thác trước ngày Nghị định này có hiệu lực thi hành thì được tiếp tục thực hiện theo văn bản chấp thuận."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "2. Đối với các trường hợp đã được chấp thuận việc xây dựng biển quảng cáo, biển hông tin cô động, tuyên truyền chính trị, chấp thuận xây dựng công trình hạ tầng trong phạm vi đường bộ đang khai thác trước ngày Nghị định này có hiệu lực thi hành thì được tiếp tục thực hiện theo văn bản chấp thuận."
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "-",
+         "3. Các cơ sở kinh doanh đào tạo thẩm tra viên an toàn giao thông đường bộ đã được chấp thuận trước ngày Nghị định này có hiệu lực thì được phép hoạt động theo văn bản chấp thuận; cá nhân được cấp chứng chỉ thâm tra viên an toàn đường bộ trước ngày Nghị định này có hiệu lực thi hành thì được hoạt động theo chứng chỉ đã cấp và thời hạn quy định ghi trong chứng chỉ đã cấp."
+        ]
+       ],
+       "new": null,
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "=",
+         "4. Việc đổi tên, số hiệu đường bộ không phù hợp với quy định của Nghị định này hoàn thành trước ngày 01 tháng 01 năm 2026, trừ trường hợp quy định tại khoản 3 Điêu 11 Luật Đường bộ."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "4. Việc đổi tên, số hiệu đường bộ không phù hợp với quy định của Nghị định này hoàn thành trước ngày 01 tháng 01 năm 2026, trừ trường hợp quy định tại khoản 3 Điêu 11 Luật Đường bộ."
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "5. Các dự án đầu tư xây dựng và các công việc bảo trì trên quốc lộ quy định tại Điều 4, Điều 5 và Điều 6 của Nghị định này được thực hiện như sau:"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "5. Các dự án đầu tư xây dựng và các công việc bảo trì trên quốc lộ quy định tại Điều 4, Điều 5 và Điều 6 của Nghị định này được thực hiện như sau:"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "a) Đối với hợp đồng quản lý, vận hành, khai thác, bảo dưỡng kết cấu hạ tầng quốc lộ sử dụng ngân sách trung ương mà cơ quan quản lý đường bộ được giao đã ký hợp đồng trước thời điểm Nghị định này có hiệu lực thi hành, các bên thương thảo, ký kết phụ lục điều chỉnh hợp đồng để chuyền giao quyền, „nghĩa vụ cho Ủy ban nhân dân cấp tỉnh (hoặc cơ quan được Ủy ban nhân dân cấp tỉnh\nủy quyền, giao nhiệm vụ) tiếp tục thực hiện hợp đồng kê từ khi hoàn thành bàn giao tài sản kết cấu hạ tầng giao thông đường bộ từ trung ương về địa phương Và cập có thẩm quyền điều dự toán ngân sách nhà nước từ Bộ Giao thông vận tải về các địa phương để thực hiện công việc này;"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "a) Đối với hợp đồng quản lý, vận hành, khai thác, bảo dưỡng kết cấu hạ tầng quốc lộ sử dụng ngân sách trung ương mà cơ quan quản lý đường bộ được giao đã ký hợp đồng trước thời điểm Nghị định này có hiệu lực thi hành, các bên thương thảo, ký kết phụ lục điều chỉnh hợp đồng để chuyền giao quyền, „nghĩa vụ cho Ủy ban nhân dân cấp tỉnh (hoặc cơ quan được Ủy ban nhân dân cấp tỉnh\nủy quyền, giao nhiệm vụ) tiếp tục thực hiện hợp đồng kê từ khi hoàn thành bàn giao tài sản kết cấu hạ tầng giao thông đường bộ từ trung ương về địa phương Và cập có thẩm quyền điều dự toán ngân sách nhà nước từ Bộ Giao thông vận tải về các địa phương để thực hiện công việc này;"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "b) Đối với dự án đầu tư xây dựng công trình đường bộ, sửa chữa công trình đường bộ và các công việc bảo trì khác (sau đây gọi chung là dự án) đã phê duyệt dự án trước ngày Nghị định này có hiệu lực thi hành, chủ đầu tư tiếp tục thực hiện đến khi hoàn thành dự án đưa vào khai thác, sử dụng;"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "b) Đối với dự án đầu tư xây dựng công trình đường bộ, sửa chữa công trình đường bộ và các công việc bảo trì khác (sau đây gọi chung là dự án) đã phê duyệt dự án trước ngày Nghị định này có hiệu lực thi hành, chủ đầu tư tiếp tục thực hiện đến khi hoàn thành dự án đưa vào khai thác, sử dụng;"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "c) Đối với dự án đầu tư xây dựng công trình đường bộ, dự án sửa chữa công trình đường bộ, công tác khác đã lựa chọn tư vấn lập dự án đầu tư và nhà thầu có liên quan khác nhưng đến ngày Nghị định này có hiệu lực thi hành mà chưa hoàn thành việc phê duyệt dự án, thì được tiếp tục thực hiện cho đến khi hoàn thành việc phê duyệt dự án. Việc bàn giao dự án cho Ủy ban nhân dân cấp tỉnh (hoặc cơ quan được Ủy ban nhân dân cập tỉnh ủy quyên, giao nhiệm vụ) tiếp nhận dự án được thực hiện sau khi cấp có thẩm quyền điều chỉnh dự toán ngân sách nhà nước từ Bộ Giao thông vận tải về địa phương để thực hiện dự án;"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "c) Đối với dự án đầu tư xây dựng công trình đường bộ, dự án sửa chữa công trình đường bộ, công tác khác đã lựa chọn tư vấn lập dự án đầu tư và nhà thầu có liên quan khác nhưng đến ngày Nghị định này có hiệu lực thi hành mà chưa hoàn thành việc phê duyệt dự án, thì được tiếp tục thực hiện cho đến khi hoàn thành việc phê duyệt dự án. Việc bàn giao dự án cho Ủy ban nhân dân cấp tỉnh (hoặc cơ quan được Ủy ban nhân dân cập tỉnh ủy quyên, giao nhiệm vụ) tiếp nhận dự án được thực hiện sau khi cấp có thẩm quyền điều chỉnh dự toán ngân sách nhà nước từ Bộ Giao thông vận tải về địa phương để thực hiện dự án;"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "d) Đối với hậu quả thiên tai xảy ra trên quốc lộ trước khi bàn giao cho địa phương, các cơ quan được giao có trách nhiệm thực hiện theo quy định của pháp luật vê phòng, chống, khắc phục hậu quả thiên tai và tìm kiếm cứu nạn trong lĩnh vực đường bộ đến khi hoàn thành công tác khắc phục hậu quả thiên tai để bảo đảm giao thông đường bộ an toàn, thông suốt và bảo đảm an toàn công trình đường bộ;"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "d) Đối với hậu quả thiên tai xảy ra trên quốc lộ trước khi bàn giao cho địa phương, các cơ quan được giao có trách nhiệm thực hiện theo quy định của pháp luật vê phòng, chống, khắc phục hậu quả thiên tai và tìm kiếm cứu nạn trong lĩnh vực đường bộ đến khi hoàn thành công tác khắc phục hậu quả thiên tai để bảo đảm giao thông đường bộ an toàn, thông suốt và bảo đảm an toàn công trình đường bộ;"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "đ) Đối với tuyến, đoạn tuyến quốc lộ đầu tư theo phương thức đối tác công tư do Bộ Giao thông vận tải là cơ quan có thẩm quyền đang trong giai đoạn thực hiện hợp đồng dự án việc bàn giao tuyến, đoạn tuyến quốc lộ cho Ủy ban nhân dân cấp tỉnh quản lý được thực hiện sau khi chấm dứt hợp đồng dự án; hoặc các bên ký kết hợp đồng có thỏa thuận chuyển giao công trình, tài sản Kết cầu hạ tầng đường bộ trước thời hạn hợp đồng theo quy định của pháp luật về đầu tư theo phương thức đối tác công tư.\nĐối với tuyến, đoạn tuyến quốc lộ đầu tư theo phương thức đối tác công tư được Thủ tướng Chính phủ giao Ủy ban nhân dân cấp tỉnh là cơ quan có thẩm quyền thì các quy định tại Điều 4, Điều 5 và Điều 6 của Nghị định này được thực hiện sau khi chấm dứt hợp đồng dự án; hoặc các bên ký kết hợp đồng có thỏa thuận chuyền giao công trình, tài sản kết cấu hạ tầng đường bộ trước thời hạn hợp đồng theo quy định của pháp luật về đầu tư theo phương thức đối tác công tư."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "đ) Đối với tuyến, đoạn tuyến quốc lộ đầu tư theo phương thức đối tác công tư do Bộ Giao thông vận tải là cơ quan có thẩm quyền đang trong giai đoạn thực hiện hợp đồng dự án việc bàn giao tuyến, đoạn tuyến quốc lộ cho Ủy ban nhân dân cấp tỉnh quản lý được thực hiện sau khi chấm dứt hợp đồng dự án; hoặc các bên ký kết hợp đồng có thỏa thuận chuyển giao công trình, tài sản Kết cầu hạ tầng đường bộ trước thời hạn hợp đồng theo quy định của pháp luật về đầu tư theo phương thức đối tác công tư.\nĐối với tuyến, đoạn tuyến quốc lộ đầu tư theo phương thức đối tác công tư được Thủ tướng Chính phủ giao Ủy ban nhân dân cấp tỉnh là cơ quan có thẩm quyền thì các quy định tại Điều 4, Điều 5 và Điều 6 của Nghị định này được thực hiện sau khi chấm dứt hợp đồng dự án; hoặc các bên ký kết hợp đồng có thỏa thuận chuyền giao công trình, tài sản kết cấu hạ tầng đường bộ trước thời hạn hợp đồng theo quy định của pháp luật về đầu tư theo phương thức đối tác công tư."
+        ]
+       ],
+       "same": true
+      }
+     ]
+    }
+   ],
+   "instructions": [
+    {
+     "text": "Thay thế, bỏ một số cụm từ tại tên chương, tên mục, điều, khoản và phụ lục của Nghị định số 165/2024/NĐ-CP như sau:",
+     "result": "không rõ điều nào"
+    },
+    {
+     "text": "Bỏ cụm từ “; đào tạo thẩm tra an toàn giao thông đường bộ” tại khoản 5 Điều 1 Nghị định số 165/2024/NĐ-CP;",
+     "result": "không thấy “; đào tạo thẩm tra an toàn giao thông đường bộ” ở Điều 1"
+    },
+    {
+     "text": "Thay thế cụm từ “thiết kế triển khai sau thiết kế cơ sở” tại khoản 1 Điều 32 và Phụ lục VI Nghị định số 165/2024/NĐ-CP bằng cụm từ “thiết kế xây dựng triển khai sau khi dự án được phê duyệt”;",
+     "result": "ok"
+    },
+    {
+     "text": "Thay thế cụm từ “thiết kế công trình đường bộ triển khai sau thiết kế cơ sở” tại điểm b khoản 1 Điều 32 Nghị định số 165/2024/NĐ-CP đã được sửa đổi, bổ sung tại khoản 1 Điều 18 Nghị định số 241/2026/NĐ-CP bằng cụm từ “thiết kế xây dựng công trình đường bộ triển khai sau khi dự án được phê duyệt”;",
+     "result": "không thấy “thiết kế công trình đường bộ triển khai sau thiết kế cơ sở” ở Điều 18"
+    },
+    {
+     "text": "Thay thế cụm từ “thẩm tra viên” tại điểm b khoản 2 Điều 34 Nghị định số 165/2024/NĐ-CP bằng cụm từ “thành viên tham gia thẩm tra”;",
+     "result": "ok"
+    },
+    {
+     "text": "Thay thế cụm từ “ĐIỀU KIỆN KINH DOANH DỊCH VỤ THÂM TRA AN TOÀN GIAO THÔNG ĐƯỜNG BỘ; ĐÀO TẠO THÂM TRA, CÁP CHỨNG CHỈ THẲM TRA VIÊN AN TOÀN GIAO THÔNG ĐƯỜNG BỘ” tại tên Mục 2 Chương V Nghị định số 165/2024/NĐ-CP bằng cụm từ “ĐIÊU KIỆN CỦA TỔ CHỨC TƯ VÁN, TIÊU CHUÂN CỦA CHỦ NHIỆM VÀ THÀNH VIÊN THAM GIA THÂM TRA AN TOÀN GIAO THÔNG ĐƯỜNG BỘ”.",
+     "result": "không rõ điều nào"
+    },
+    {
+     "text": "Bãi bỏ Điều 37, Điều 38, Điều 39, Điều 40, Điều 41, Điều 42, Điều 43, Điều 44, Điều 45, khoản 3 Điều 69 và Phụ lục VIII Nghị định số 165/2024/NĐ-CP.",
+     "result": "ok"
+    },
+    {
+     "text": "Bãi bỏ khoản 8 Điều 23 Nghị định số 140/2025/NĐ-CP.",
+     "result": "không thấy khoản 8 Điều 23"
+    },
+    {
+     "text": "Bãi bỏ Điều 30 và Mẫu số 15 của Phụ lục IV Nghị định số 144/2025/NĐ-CP.",
+     "result": "ok"
+    }
+   ]
+  },
+  {
+   "heading": "Điều 24. Sửa đổi, bổ sung điểm b khoản 1 Điều 12",
+   "target": null,
+   "articles": [],
+   "instructions": []
+  },
+  {
+   "heading": "Điều 25. Sửa đổi, bổ sung điểm a, điểm b khoản 2 Điều 13",
+   "target": null,
+   "articles": [],
+   "instructions": []
+  },
+  {
+   "heading": "Điều 26. Sửa đổi, bổ sung điểm b, điểm e khoản 2 Điều 17",
+   "target": null,
+   "articles": [],
+   "instructions": []
+  },
+  {
+   "heading": "Điều 27. Sửa đổi, bổ sung điểm a, điểm b khoản 2 Điều 19",
+   "target": null,
+   "articles": [],
+   "instructions": []
+  },
+  {
+   "heading": "Điều 28. Sửa đổi, bổ sung điểm b khoản 1 Điều 20",
+   "target": null,
+   "articles": [],
+   "instructions": []
+  },
+  {
+   "heading": "Điều 29. Thay thế phụ lục tại Nghị định số 94/2026/NĐ-CP",
+   "target": {
+    "number": "94/2026/NĐ-CP",
+    "title": "Quy định về hoạt động đào tạo và sát hạch lái xe",
+    "pdf": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/4/94-ndcp.signed.pdf",
+    "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=217390"
+   },
+   "articles": [],
+   "instructions": [
+    {
+     "text": "Thay thế Phụ lục X bằng Phụ lục VII kèm theo Nghị định này.",
+     "result": "không rõ điều nào"
+    },
+    {
+     "text": "Thay thế Phụ lục XI bằng Phụ lục VII kèm theo Nghị định này.",
+     "result": "không rõ điều nào"
+    }
+   ]
+  },
+  {
+   "heading": "Điều 30. Sửa đổi, bổ sung khoản 5 Điều 16 Nghị định số 236/2026/NĐ-CP",
+   "target": {
+    "number": "236/2026/NĐ-CP",
+    "title": null,
+    "pdf": null,
+    "url": null
+   },
+   "articles": [],
+   "instructions": []
+  }
+ ]
+}

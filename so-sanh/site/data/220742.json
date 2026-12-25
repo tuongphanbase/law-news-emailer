@@ -1,0 +1,70 @@
+{
+ "id": "220742",
+ "number": "180/2026/TT-BTC",
+ "title": "Sửa đổi, bổ sung một số điều của Thông tư số 42/2020/TT-BTC ngày 22 tháng 5 năm 2020 của Bộ trưởng Bộ Tài chính quy định các chỉ tiêu thông tin, mẫu chứng từ để thực hiện thủ tục quá cảnh hàng hóa theo quy định tại Nghị định số 46/2020/NĐ-CP ngày 09 tháng 4 năm 2020 của Chính phủ quy định thủ tục hải quan, kiểm tra, giám sát hải quan đối với hàng hóa quá cảnh thông qua Hệ thống quá cảnh hải quan ASEAN để thực hiện Nghị định thư 7 về Hệ thống quá cảnh hải quan",
+ "issued": "2026-12-18",
+ "pdf": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/180-btc.signed.pdf",
+ "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=220742",
+ "sections": [
+  {
+   "heading": "Điều 1. Sửa đổi, bổ sung, thay thế một số Phụ lục ban hành kèm Thông tư số 42/2020/TT-BTC",
+   "target": {
+    "number": "42/2020/TT-BTC",
+    "title": "Quy định các chỉ tiêu thông tin, mẫu chứng từ để thực hiện thủ tục quá cảnh hàng hóa theo quy định tại Nghị định số 46/2020/NĐ-CP ngày 09/04/2020 của Chính phủ quy định thủ tục hải quan, kiểm tra, giám sát hải quan đối với hàng hóa quá cảnh thông qua Hệ thống quá cảnh Hải quan ASEAN để thực hiện Nghị định thư 7 về Hệ thống quá cảnh Hải quan",
+    "pdf": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2020/06/42-btc.signed.pdf",
+    "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=200150"
+   },
+   "articles": [],
+   "instructions": [
+    {
+     "text": "Thay thế Phụ lục I ban hành kèm Thông tư số 42/2020/TT-BTC bằng Phụ lục I ban hành kèm Thông tư này.",
+     "result": "không rõ điều nào"
+    },
+    {
+     "text": "Thay thế Phụ lục IV ban hành kèm Thông tư số 42/2020/TT-BTC bằng Phụ lục II ban hành kèm Thông tư này.",
+     "result": "không rõ điều nào"
+    }
+   ]
+  },
+  {
+   "heading": "Điều 2. Thay thế một số cụm từ",
+   "target": {
+    "number": "42/2020/TT-BTC",
+    "title": "Quy định các chỉ tiêu thông tin, mẫu chứng từ để thực hiện thủ tục quá cảnh hàng hóa theo quy định tại Nghị định số 46/2020/NĐ-CP ngày 09/04/2020 của Chính phủ quy định thủ tục hải quan, kiểm tra, giám sát hải quan đối với hàng hóa quá cảnh thông qua Hệ thống quá cảnh Hải quan ASEAN để thực hiện Nghị định thư 7 về Hệ thống quá cảnh Hải quan",
+    "pdf": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2020/06/42-btc.signed.pdf",
+    "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=200150"
+   },
+   "articles": [],
+   "instructions": [
+    {
+     "text": "Thay thế cụm từ “Cục Hải quan” tại Phụ lục V bằng cụm từ “Hải quan khu vực”; Thay thế cụm từ “Cục Hải quan các tỉnh, thành phó” tại Phụ lục VI băng cụm từ “Hải quan các khu vực”;",
+     "result": "không rõ điều nào"
+    },
+    {
+     "text": "Thay thế cụm từ “Chỉ cục Hải quan” tại Phụ lục V, Phụ lục VI bằng cụm từ “Hải quan cửa khâu/ngoài cửa khâu”;",
+     "result": "không rõ điều nào"
+    },
+    {
+     "text": "Thay thế cụm từ “Tổng cục trưởng Tổng cục Hải quan” tại Phụ lục VI bằng cụm từ “Cục trưởng Cục Hải quan”;",
+     "result": "không rõ điều nào"
+    },
+    {
+     "text": "Thay thế cụm từ “Chỉ cục trưởng” tại Phụ lục V bằng cụm từ “Trưởng Hải quan cửa khẩu/ngoài cửa khẩu”;",
+     "result": "không rõ điều nào"
+    },
+    {
+     "text": "Thay thế cụm từ “Dept of.... Customs” tại Phụ lục V bằng cụm từ",
+     "result": "không rõ điều nào"
+    },
+    {
+     "text": "Thay thế các cụm từ “Sub-Dept of Customs...”, “The... Customs Branch” tại Phụ lục V, cụm từ “the Customs Branch of...” tại Phụ lục VI băng cụm từ “...",
+     "result": "không rõ điều nào"
+    },
+    {
+     "text": "Thay thế cụm từ “Head of Customs Branch” tại Phụ lục V bằng cụm từ",
+     "result": "không rõ điều nào"
+    }
+   ]
+  }
+ ]
+}

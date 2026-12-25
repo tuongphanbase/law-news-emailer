@@ -1,0 +1,550 @@
+{
+ "id": "220839",
+ "number": "77/2026/TT-BKHCN",
+ "title": "Sửa đổi, bổ sung một số điều của Thông tư số 47/2025/TT-BKHCN ngày 24 tháng 12 năm 2025 của Bộ trưởng Bộ Khoa học và Công nghệ quy định chế độ báo cáo định kỳ thuộc phạm vi quản lý nhà nước của Bộ Khoa học và Công nghệ",
+ "issued": "2026-12-23",
+ "pdf": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/77-bkhcn.signed.pdf",
+ "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=220839",
+ "sections": [
+  {
+   "heading": "Điều 1. Sửa đổi, bổ sung, bãi bỏ một số điều của Thông tư số 47/2025/TT-BKHCN",
+   "target": {
+    "number": "47/2025/TT-BKHCN",
+    "title": "Quy định chế độ báo cáo định kỳ thuộc phạm vi quản lý nhà nước của Bộ Khoa học và Công nghệ",
+    "pdf": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/12/47-bkhcn.pdf",
+    "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=216336"
+   },
+   "articles": [
+    {
+     "num": "2",
+     "heading": "Điều 2. Đối tượng áp dụng",
+     "status": "sửa",
+     "rows": [
+      {
+       "old": [
+        [
+         "=",
+         "Điều 2. Đối tượng áp dụng"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "Điều 2. Đối tượng áp dụng"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "Thông tư này được áp dụng đối với những đối tượng sau:"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "Thông tư này được áp dụng đối với những đối tượng sau:"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "1. Bộ, cơ quan ngang Bộ, cơ quan thuộc Chính phủ."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "1. Bộ, cơ quan ngang Bộ, cơ quan thuộc Chính phủ."
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "2. Ủy ban nhân dân cấp tỉnh."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "2. Ủy ban nhân dân cấp tỉnh."
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "3. Đơn vị thuộc Bộ Khoa học và Công nghệ."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "3. Đơn vị thuộc Bộ Khoa học và Công nghệ."
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "4. Sở Khoa học và Công nghệ, các cơ quan chuyên môn khác thuộc Ủy ban nhân dân cập tỉnh."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "4. Sở Khoa học và Công nghệ, các cơ quan chuyên môn khác thuộc Ủy ban nhân dân cập tỉnh."
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "5. Tổ chức chính trị - xã hội; Tổ chức chính trị - xã hội nghề nghiệp."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "5. Tổ chức chính trị - xã hội; Tổ chức chính trị - xã hội nghề nghiệp."
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "6. Đại học quốc gia Hà Nội, Đại học Quốc gia thành phố Hồ Chí Minh."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "6. Đại học quốc gia Hà Nội, Đại học Quốc gia thành phố Hồ Chí Minh."
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "7. Doanh nghiệp cung cấp dịch vụ viễn thông (tổ chức, doanh nghiệp được phân bố mã, số viễn thông, doanh nghiệp thuê số thuê bao viễn thông; cung cấp dịch vụ trung tâm dữ liệu; cung cấp dịch vụ điện toán đám mây).\n§. Tổ chức, doanh nghiệp được cấp Giấy phép sử dụng băng tần. 9, Các tổ chức cung cấp dịch vụ chứng thực chữ ký số công cộng."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "7. Doanh nghiệp cung cấp dịch vụ viễn thông (tổ chức, doanh nghiệp được phân bố mã, số viễn thông, doanh nghiệp thuê số thuê bao viễn thông; cung cấp dịch vụ trung tâm dữ liệu; cung cấp dịch vụ điện toán đám mây).\n§. Tổ chức, doanh nghiệp được cấp Giấy phép sử dụng băng tần. 9, Các tổ chức cung cấp dịch vụ chứng thực chữ ký số công cộng."
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "-",
+         "10"
+        ],
+        [
+         "=",
+         "."
+        ],
+        [
+         "-",
+         " Tổng công ty Bưu điện Việt Nam, Bưu điện"
+        ],
+        [
+         "=",
+         " các "
+        ],
+        [
+         "-",
+         "tỉnh,"
+        ],
+        [
+         "=",
+         " "
+        ],
+        [
+         "-",
+         "thành"
+        ],
+        [
+         "=",
+         " "
+        ],
+        [
+         "-",
+         "phố"
+        ],
+        [
+         "=",
+         " "
+        ],
+        [
+         "-",
+         "trực"
+        ],
+        [
+         "=",
+         " "
+        ],
+        [
+         "-",
+         "thuộc"
+        ],
+        [
+         "=",
+         " "
+        ],
+        [
+         "-",
+         "trung"
+        ],
+        [
+         "=",
+         " "
+        ],
+        [
+         "-",
+         "ương."
+        ]
+       ],
+       "new": [
+        [
+         "+",
+         "9"
+        ],
+        [
+         "=",
+         ". Các "
+        ],
+        [
+         "+",
+         "tổ"
+        ],
+        [
+         "=",
+         " "
+        ],
+        [
+         "+",
+         "chức"
+        ],
+        [
+         "=",
+         " "
+        ],
+        [
+         "+",
+         "cung"
+        ],
+        [
+         "=",
+         " "
+        ],
+        [
+         "+",
+         "cấp"
+        ],
+        [
+         "=",
+         " "
+        ],
+        [
+         "+",
+         "dịch"
+        ],
+        [
+         "=",
+         " "
+        ],
+        [
+         "+",
+         "vụ"
+        ],
+        [
+         "=",
+         " "
+        ],
+        [
+         "+",
+         "tin cậy"
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "=",
+         "11. Doanh nghiệp cung ứng dịch vụ bưu chính công ích; Chi nhánh doanh , nghiệp cung ứng dịch vụ bưu chính công ích tại tỉnh, thành phô trực thuộc Trung ương."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "11. Doanh nghiệp cung ứng dịch vụ bưu chính công ích; Chi nhánh doanh , nghiệp cung ứng dịch vụ bưu chính công ích tại tỉnh, thành phô trực thuộc Trung ương."
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "12. Cơ quan, tổ chức khác có liên quan theo quy định của pháp luật."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "12. Cơ quan, tổ chức khác có liên quan theo quy định của pháp luật."
+        ]
+       ],
+       "same": true
+      }
+     ]
+    },
+    {
+     "num": "3",
+     "heading": "Điều 3. Giải thích từ ngữ",
+     "status": "sửa",
+     "rows": [
+      {
+       "old": [
+        [
+         "=",
+         "Điều 3. Giải thích từ ngữ"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "Điều 3. Giải thích từ ngữ"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "Trong Thông tư này, các từ ngữ dưới đây được hiểu như sau:"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "Trong Thông tư này, các từ ngữ dưới đây được hiểu như sau:"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "1. Chế độ báo cáo định kỳ là chế độ báo cáo quy định tại văn bản quy phạm pháp luật thuộc phạm vi quản lý nhà nước của Bộ Khoa học và Công nghệ, gồm những yêu cầu cụ thểvềviệc thực hiện báo cáo, được ban hành để đáp ứng yêu cầu thông tin tổng hợp của cơ quan, người có thẩm quyền và được thực hiện theo một chu kỳ xác định, lặp lại nhiều lần."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "1. Chế độ báo cáo định kỳ là chế độ báo cáo quy định tại văn bản quy phạm pháp luật thuộc phạm vi quản lý nhà nước của Bộ Khoa học và Công nghệ, gồm những yêu cầu cụ thểvềviệc thực hiện báo cáo, được ban hành để đáp ứng yêu cầu thông tin tổng hợp của cơ quan, người có thẩm quyền và được thực hiện theo một chu kỳ xác định, lặp lại nhiều lần."
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "2. Hệ thống thông tin báo cáo của Bộ Khoa học và Công nghệ (sau đây viết tắt là Hệ thống thông tin báo cáo) là Hệ thống thông tin thu thập, tổng hợp, phân tích số liệu báo cáo và cung cấp số liệu để phục vụ công tác chỉ đạo, điều hành của Bộ Khoa học và Công nghệ và cung cấp số liệu theo yêu cầu của cơ quan, người có thẩm quyền."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "2. Hệ thống thông tin báo cáo của Bộ Khoa học và Công nghệ (sau đây viết tắt là Hệ thống thông tin báo cáo) là Hệ thống thông tin thu thập, tổng hợp, phân tích số liệu báo cáo và cung cấp số liệu để phục vụ công tác chỉ đạo, điều hành của Bộ Khoa học và Công nghệ và cung cấp số liệu theo yêu cầu của cơ quan, người có thẩm quyền."
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "3. Tài khoản người dùng là tài khoản của Lãnh đạo, công chức, viên chức được quản trị Hệ thống tạo ra để sử dụng, khai thác Hệ thống thông tin báo cáo."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "3. Tài khoản người dùng là tài khoản của Lãnh đạo, công chức, viên chức được quản trị Hệ thống tạo ra để sử dụng, khai thác Hệ thống thông tin báo cáo."
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "4. Mở kỳ báo cáo là thao tác trên Hệ thống thông tin báo cáo do cơ quan quản trị hệ thống thực hiện để kích hoạt kỳ báo cáo theo chu kỳ, cho phép các cơ quan, đơn vị thực hiện nhập liệu, phê duyệt và gửi báo cáo."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "4. Mở kỳ báo cáo là thao tác trên Hệ thống thông tin báo cáo do cơ quan quản trị hệ thống thực hiện để kích hoạt kỳ báo cáo theo chu kỳ, cho phép các cơ quan, đơn vị thực hiện nhập liệu, phê duyệt và gửi báo cáo."
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "5. Cơ quan quản lý Hệ thống là cơ quan được giao tổ chức quản lý, vận hành Hệ thống thông tin báo cáo theo quy định tại Thông tư này"
+        ]
+       ],
+       "same": false
+      }
+     ]
+    },
+    {
+     "num": "7",
+     "heading": "Điều 7. Yêu cầu đôi với cơ quan thực hiện báo cáo",
+     "status": "sửa",
+     "rows": [
+      {
+       "old": [
+        [
+         "=",
+         "Điều 7. Yêu cầu đôi với cơ quan thực hiện báo cáo"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "Điều 7. Yêu cầu đôi với cơ quan thực hiện báo cáo"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "Cơ quan thực hiện báo cáo có trách nhiệm:"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "Cơ quan thực hiện báo cáo có trách nhiệm:"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "1. Thu thập, tổng hợp, cập nhật thông tin, số liệu báo cáo bảo đảm tính đầy đủ, chính xác, đúng thời hạn theo yêu cầu."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "1. Thu thập, tổng hợp, cập nhật thông tin, số liệu báo cáo bảo đảm tính đầy đủ, chính xác, đúng thời hạn theo yêu cầu."
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "2. Kịp thời điều chỉnh, bổ sung thông tin, số liệu theo yêu cầu trong trường hợp cơ quan nhận báo cáo trả lại trên Hệ thống."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "2. Kịp thời điều chỉnh, bổ sung thông tin, số liệu theo yêu cầu trong trường hợp cơ quan nhận báo cáo trả lại trên Hệ thống."
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "3. Cơ quan thực hiện báo cáo chịu trách nhiệm về tính chính xác, đầy đủ, thống nhất và kịp thời của thông tin, dữ liệu báo cáo; bảo đảm sự phù hợp giữa thông tin, dữ liệu báo cáo với thông tin, dữ liệu có liên quan thuộc phạm vi quản lý của cơ quan mình. Trường hợp phát hiện thông tin, số liệu báo cáo đã được phê duyệt, gửi trên Hệ thống có sai sót, cơ quan thực hiện báo cáo có trách nhiệm kịp thời đề nghị cơ quan quản lý Hệ thống mở lại kỳ báo cáo để điều chỉnh, bổ sung, đính chính, gửi lại báo cáo theo quy định.\nCơ quan quản lý Hệ thống có trách nhiệm tiếp nhận, xử lý đề nghị mở lại kỳ báo cáo theo quy trình quản lý, vận hành Hệ thống; bảo đảm lưu giữ đầy đủ thông tin và lịch sử thay đổi dữ liệu trên Hệ thống."
+        ]
+       ],
+       "same": false
+      }
+     ]
+    }
+   ],
+   "instructions": [
+    {
+     "text": "Sửa đổi khoản 9 Điều 2 như sau:",
+     "result": "ok (khoản mới)"
+    },
+    {
+     "text": "Bãi bỏ khoản 10 Điều 2.",
+     "result": "ok"
+    },
+    {
+     "text": "Bổ sung khoản 5 Điều 3 như sau:",
+     "result": "ok"
+    },
+    {
+     "text": "Bổ sung khoản 3 Điều 7 như sau:",
+     "result": "ok"
+    }
+   ]
+  },
+  {
+   "heading": "Điều 2. Thay thế Phụ lục I và Phụ lục II ban hành kèm theo Thông tư",
+   "target": {
+    "number": "47/2025/TT-BKHCN",
+    "title": "Quy định chế độ báo cáo định kỳ thuộc phạm vi quản lý nhà nước của Bộ Khoa học và Công nghệ",
+    "pdf": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/12/47-bkhcn.pdf",
+    "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=216336"
+   },
+   "articles": [],
+   "instructions": [
+    {
+     "text": "Thay thế Phụ lục I ban hành kèm theo Thông tư số 47/2025/TT-BKHCN bằng Phụ lục I ban hành kèm theo Thông tư này.",
+     "result": "không rõ điều nào"
+    },
+    {
+     "text": "Thay thế Phụ lục II ban hành kèm theo Thông tư số 47/2025/TT-BKHCN bằng Phụ lục II ban hành kèm theo Thông tư này.",
+     "result": "không rõ điều nào"
+    }
+   ]
+  }
+ ]
+}
