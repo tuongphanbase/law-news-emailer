@@ -322,7 +322,6 @@ def cmd_probe():
     target = next((d for d in docs if d["number"].startswith("436/")), docs[0] if docs else None)
     pages = {"danh-sach": listing}
     for name, url in [("chi-tiet", ln.detail_url(target["id"]) if target else None)] + \
-            [(f"tim-{n}", u) for n, u in enumerate(search_urls("52/2024/NĐ-CP"))] + \
             [(f"thu-{n}", u) for n, u in enumerate(os.environ.get("PROBE_URLS", "").split())]:
         if url:
             try:
