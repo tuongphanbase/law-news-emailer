@@ -201,7 +201,7 @@ def sections(text):
             paras[i] = "“" + p  # the opening quote was lost
             continue
         fp = fold(p)
-        if vanban.DIVISION.match(p):
+        if vanban.DIVISION.match(p) and (len(p) < 40 or vanban.is_division(p)):
             while len(p) < 40 and i + 1 < len(paras) and shouting(paras[i + 1]):
                 p = paras[i] = p + " " + paras.pop(i + 1)  # "Chương I" and its title on lines apart
             fp = fold(p)
@@ -238,9 +238,15 @@ def sections(text):
                     add(instr, p)
                 state["art"] = (t[0][0], t[0][1]) if t else None
             else:
-                add(instr, p)
-                if t and t[0][1] is None:
-                    state["art"] = (t[0][0], None)
+                nxt = paras[i + 1] if i + 1 < len(paras) else ""
+                hn = HEADER.match(nxt)
+                if instr["op"] in ("sua", "bosung") and hn and verb_of(hn[2]) and not is_open(nxt):
+                    # "Điều 1. Sửa đổi, bổ sung khoản 3, khoản 4 của Điều 5" with its own items below
+                    state["art"] = (t[0][0], None) if t else None
+                else:
+                    add(instr, p)
+                    if t and t[0][1] is None:
+                        state["art"] = (t[0][0], None)
             i += 1
             continue
         if state["current"] is None and not out:

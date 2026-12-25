@@ -15,7 +15,7 @@ nhất chính thức. Chỗ nào không ghép được thì trang ghi rõ.
 - `cap_nhat.py update`: đọc danh sách, đọc văn bản mới, dựng lại `site/data/`.
 - `cap_nhat.py build`: chỉ dựng lại trang từ chữ đã đọc (`van-ban/<docid>.txt`).
 - `cap_nhat.py probe`: lưu trang gốc của cổng vào `probe/` (tải về từ Artifacts).
-- Workflow `.github/workflows/so-sanh.yml`: thứ Hai và thứ Năm 09:47 giờ Việt Nam, và mỗi
+- Workflow `.github/workflows/so-sanh.yml`: thứ Hai và thứ Năm 09:47 giờ Việt Nam (mỗi lần đọc tối đa 900 trang quét, nghỉ 1,5 giây giữa các lượt tải), và mỗi
   lần đẩy mã vào `so-sanh/`. Không gửi email.
 
 Thư mục này không sửa tệp nào của bot luật. Nó gọi các hàm `fetch`, `parse_list`,

@@ -292,8 +292,15 @@ def compare(doc, state):
            "pdf": doc.get("pdf"), "url": source_url(doc), "sections": []}
     if text is None:
         return out
-    for sec in sua_doi.sections(text):
+    secs = []
+    for sec in sua_doi.sections(text):  # one part per amended document
         number = target_number(sec, doc)
+        same = next((x for x in secs if number and x[0] == number), None)
+        if same:
+            same[1]["instructions"] += sec["instructions"]
+        else:
+            secs.append((number, sec))
+    for number, sec in secs:
         entry = state["catalog"].get(number) if number else None
         part = {"heading": vanban.clean(sec["heading"]), "target": None, "articles": [], "instructions": []}
         if entry:

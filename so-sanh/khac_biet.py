@@ -27,7 +27,15 @@ def word_diff(old, new):
         else:
             parts.append([kind, text])
 
-    for tag, i1, i2, j1, j2 in sm.get_opcodes():
+    ops = [list(op) for op in sm.get_opcodes()]
+    # One short word left alike between two changes reads better as part of
+    # the change: "hoặc chuyên ngành khác" -> "và các ngành, nhóm ngành".
+    for n in range(1, len(ops) - 1):
+        tag, i1, i2, _, _ = ops[n]
+        if tag == "equal" and ops[n - 1][0] != "equal" and ops[n + 1][0] != "equal" \
+                and sum(1 for t in a[i1:i2] if t.strip()) <= 1:
+            ops[n][0] = "replace"
+    for tag, i1, i2, j1, j2 in ops:
         if tag == "equal":
             add(left, "=", "".join(a[i1:i2]))
             add(right, "=", "".join(b[j1:j2]))

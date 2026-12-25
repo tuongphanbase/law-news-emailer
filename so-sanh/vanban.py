@@ -43,7 +43,7 @@ ARTICLE = re.compile(r"^Đi[êề]u\s+(\d{1,3}[a-zđ]?)\s*[\.:]\s*(.*)$", re.I)
 CLAUSE = re.compile(r"^(\d{1,3}[a-zđ]?)\s*\.\s+(?=\S)")
 POINT = re.compile(r"^([a-zđ]{1,2}\d?)\s*\)\s*(?=\S)")
 DIVISION = re.compile(r"^(Chương|Mục|Phần|Tiểu mục)\s+([IVXLCHl1|]+|\d+)(?=[\s`.:]|$)")
-END = re.compile(r"^(Nơi nhận|TM\.\s*CHÍNH PHỦ|TM\.\s*ỦY BAN|CHỦ TỊCH QUỐC HỘI|KT\.\s*THỦ TƯỚNG|THỦ TƯỚNG)\b", re.I)
+END = re.compile(r"^(Nơi nhận\s*:|TM\.\s*CHÍNH PHỦ|TM\.\s*ỦY BAN|CHỦ TỊCH QUỐC HỘI\s*$|KT\.\s*THỦ TƯỚNG|THỦ TƯỚNG\s*$)")
 
 
 def starts_paragraph(line):
@@ -73,6 +73,16 @@ def paragraphs(text):
     if current:
         out.append(" ".join(current))
     return out
+
+
+def is_division(p):
+    """"Chương II" or "Chương II QUY ĐỊNH CHUNG", not a sentence that wraps
+    to start with "Chương V Nghị định này"."""
+    m = DIVISION.match(p)
+    if not m:
+        return False
+    letters = [c for c in p[m.end():] if c.isalpha()]
+    return not letters or sum(c.isupper() for c in letters) >= 0.8 * len(letters)
 
 
 def unit_key(paragraph, clause):
@@ -107,17 +117,32 @@ def num_value(num):
 
 def articles(text):
     """{"articles": [{"num", "units"}], "divisions": {num: heading}} for the
-    body of a document: articles in order, until the numbering starts again
-    (forms and annexes repeat "Điều 1") or the signature block."""
-    found, current, last, division = [], None, 0, None
-    divisions = {}
+    body of a document. A document can hold several runs of articles: the
+    body, then after the signature an attached regulation ("Quy chế ... ban
+    hành kèm theo"), forms that start again at "Điều 1". The body is the
+    first run, unless it is a short issuing text (four articles or fewer)
+    and a longer run follows: then that run is what others amend."""
+    runs, found, current, last, division, divisions = [], [], None, 0, None, {}
+
+    def close():
+        nonlocal found, current, last, divisions
+        if found:
+            for art in found:
+                art["units"] = to_units([art["units"][0][1]] + art.pop("paras", []))
+            runs.append({"articles": found, "divisions": divisions})
+        found, current, last, divisions = [], None, 0, {}
+
     for p in paragraphs(text):
         if END.match(p):
-            break
-        if m := ARTICLE.match(p):
+            close()
+            continue
+        m = ARTICLE.match(p)
+        if m and found and num_value(m[1])[0] <= last and num_value(m[1])[0] > 2:
+            m = None  # an OCR slip ("Điều 33" for 39) or a cross-reference: plain text
+        if m:
             value = num_value(m[1])[0]
-            if found and value < last:
-                break
+            if found and value <= 2 and last >= 2:
+                close()  # numbering starts again
             last = value
             current = {"num": m[1], "units": [["h", p]]}
             found.append(current)
@@ -125,15 +150,18 @@ def articles(text):
                 divisions[m[1]] = division
                 division = None
             continue
-        if DIVISION.match(p):
+        if is_division(p):
             division = p
             current = None
             continue
         if current is not None:
             current["paras"] = current.get("paras", []) + [p]
-    for art in found:
-        art["units"] = to_units([art["units"][0][1]] + art.pop("paras", []))
-    return {"articles": found, "divisions": divisions}
+    close()
+    if not runs:
+        return {"articles": [], "divisions": {}}
+    first = runs[0]
+    longest = max(runs, key=lambda r: len(r["articles"]))
+    return longest if len(first["articles"]) <= 4 and len(longest["articles"]) > len(first["articles"]) else first
 
 
 DOC_NUMBER = re.compile(r"\b(\d{1,4}[a-z]?/\d{4}/(?:QH\d{2}|UBTVQH\d{2}|NĐ-CP|QĐ-TTg|NQ-CP|TT-[A-ZĐ]+|TTLT-[A-ZĐ-]+))\b")
