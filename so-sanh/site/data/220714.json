@@ -1,0 +1,387 @@
+{
+ "id": "220714",
+ "number": "80/2026/TT-BNNMT",
+ "title": "Sửa đổi, bổ sung một số điều của các thông tư trong lĩnh vực nông nghiệp và môi trường",
+ "issued": "2026-12-08",
+ "pdf": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/80-bnnmt.signed.pdf",
+ "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=220714",
+ "sections": [
+  {
+   "heading": "Điều 1. Sửa đổi, bổ sung, bãi bỏ một số quy định của Thông tư số 21/2015/TT-BNNPTNT ngày 08 tháng 6 năm 2015 của Bộ trưởng Bộ Nông nghiệp và Phát triển nông thôn về quản lý thuốc bảo vệ thực vật, được sửa đổi, bổ sung bởi Thông tư số 12/2025/TT-BNNMT và Thông tư số 07/2026/TT-BNNMT",
+   "target": {
+    "number": "21/2015/TT-BNNPTNT",
+    "title": null,
+    "pdf": null,
+    "url": null
+   },
+   "articles": [
+    {
+     "num": "43",
+     "heading": "Sửa đổi, bổ sung khoản 2 Điều 43 như sau:",
+     "status": "chỉ có chữ mới",
+     "rows": [
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "2. Việc kiểm tra nhà nước chất lượng thuốc bảo vệ thực vật nhập khẩu do Chủ tịch Ủy ban nhân dân cấp tỉnh tổ chức thực hiện theo quy định của pháp luật về chất lượng sản phẩm, hàng hóa."
+        ]
+       ],
+       "same": false
+      }
+     ]
+    },
+    {
+     "num": "44",
+     "heading": "Sửa đổi, bổ sung Điều 44 như sau:",
+     "status": "chỉ có chữ mới",
+     "rows": [
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "Điều 44. Hồ sơ, trình tự kiểm tra nhà nước về chất lượng thuốc bảo vệ thực vật nhập khẩu"
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "Hồ sơ, trình tự kiểm tra nhà nước về chất lượng thuốc bảo vệ thực vật nhập khẩu thực hiện theo quy định tại khoản 3 Điều 34 Luật Chất lượng sản phẩm, hàng hóa số 05/2007/QH12, được sửa đổi, bổ sung bởi Luật số 78/2025/QH15; Điều 83 Nghị định số 37/2026/NĐ-CP ngày 23 tháng 01 năm 2026 của Chính phủ quy định chi tiết một số điều và biện pháp để tổ chức, hướng dẫn thi hành Luật Chất lượng sản phẩm, hàng hóa."
+        ]
+       ],
+       "same": false
+      }
+     ]
+    },
+    {
+     "num": "49",
+     "heading": "Sửa đổi, bổ sung Điều 49 như sau:",
+     "status": "chỉ có chữ mới",
+     "rows": [
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "Điều 49. Yêu cầu chứng nhận hợp quy và công bố hợp quy"
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "1. Thuốc bảo vệ thực vật là hàng hóa có mức độ rủi ro cao theo quy định tại Phụ lục II ban hành kèm theo Thông tư số 27/2026/TT-BNNMT ngày 30 tháng 6 năm 2026 của Bộ trưởng Bộ Nông nghiệp và Môi trường về ban hành Danh mục sản phẩm, hàng hóa có mức độ rủi ro trung bình, mức độ rủi ro cao thuộc trách nhiệm quản lý của Bộ Nông nghiệp và Môi trường, phải thực hiện chứng nhận hợp quy và công bố hợp quy theo quy định của pháp luật về tiêu chuẩn, quy chuẩn kỹ thuật."
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "2. Trình tự thực hiện việc chứng nhận hợp quy và công bố hợp quy thuốc bảo vệ thực vật thực hiện theo quy định tại Thông tư số 14/2026/TT-BKHCN ngày 09 tháng 4 năm 2026 của Bộ trưởng Bộ Khoa học và Công nghệ quy định về công bố hợp chuẩn, công bố hợp quy và phương thức đánh giá sự phù hợp với tiêu chuẩn, quy chuẩn kỹ thuật."
+        ]
+       ],
+       "same": false
+      }
+     ]
+    },
+    {
+     "num": "8",
+     "heading": "Sửa đổi, bổ sung khoản 2 Điều 8 của Thông tư số 35/2015/TT-",
+     "status": "chỉ có chữ mới",
+     "rows": [
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "2. Đăng ký kiểm dịch thực vật Chủ vật thể nộp 01 bộ hồ sơ đăng ký cho cơ quan kiểm dịch thực vật nơi gần nhất bằng hình thức trực tiếp hoặc qua môi trường mạng hoặc qua dịch vụ bưu chính."
+        ]
+       ],
+       "same": false
+      }
+     ]
+    }
+   ],
+   "instructions": [
+    {
+     "text": "Sửa đổi, bổ sung khoản 2 Điều 43 như sau:",
+     "result": "chưa có văn bản cũ"
+    },
+    {
+     "text": "Sửa đổi, bổ sung Điều 44 như sau:",
+     "result": "chưa có văn bản cũ"
+    },
+    {
+     "text": "Sửa đổi, bổ sung Điều 49 như sau:",
+     "result": "chưa có văn bản cũ"
+    },
+    {
+     "text": "Bãi bỏ Điều 42; khoản 3, khoản 4 và khoản 5 Điều 43; Điều 45; Điều 46;",
+     "result": "chưa có văn bản cũ"
+    },
+    {
+     "text": "Thay thế cụm từ “Cục Trồng trọt và Bảo vệ thực vật” bằng cụm từ “cơ quan có thẩm quyền” tại khoản 3 Điều 47.",
+     "result": "chưa có văn bản cũ"
+    },
+    {
+     "text": "Sửa đổi, bổ sung khoản 2 Điều 8 của Thông tư số 35/2015/TT-",
+     "result": "chưa có văn bản cũ"
+    }
+   ]
+  },
+  {
+   "heading": "Điều 3. Sửa đổi, bổ sung Điều 3 của Thông tư số 12/2018/TT-BNNPTNT ngày 05 tháng 10 năm 2018 của Bộ trưởng Bộ Nông nghiệp và Phát triển nông thôn ban hành Quy chuẩn kỹ thuật quốc gia về chất lượng thuốc bảo vệ thực",
+   "target": {
+    "number": "12/2018/TT-BNNPTNT",
+    "title": null,
+    "pdf": null,
+    "url": null
+   },
+   "articles": [
+    {
+     "num": "3",
+     "heading": "Sửa đổi, bổ sung Điều 3 của Thông tư số 12/2018/TT-BNNPTNT ngày 05 tháng 10 năm 2018 của Bộ trưởng Bộ Nông nghiệp và Phát triển nông thôn ban hành Quy chuẩn kỹ thuật quốc gia về chất lượng thuốc bảo vệ thực",
+     "status": "chỉ có chữ mới",
+     "rows": [
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "Điều 3. Cơ quan kiểm tra nhà nước về chất lượng thuốc bảo vệ thực vật nhập khẩu là cơ quan được Chủ tịch Ủy ban nhân dân cấp tỉnh giao thực hiện thủ tục hành chính theo quy định của pháp luật về chất lượng sản phẩm, hàng hóa."
+        ]
+       ],
+       "same": false
+      }
+     ]
+    }
+   ],
+   "instructions": [
+    {
+     "text": "Sửa đổi, bổ sung Điều 3 của Thông tư số 12/2018/TT-BNNPTNT ngày 05 tháng 10 năm 2018 của Bộ trưởng Bộ Nông nghiệp và Phát triển nông thôn ban hành Quy chuẩn kỹ thuật quốc gia về chất lượng thuốc bảo vệ thực",
+     "result": "chưa có văn bản cũ"
+    }
+   ]
+  },
+  {
+   "heading": "Điều 4. Sửa đổi, bổ sung một số điều của Thông tư số 26/2019/TT-",
+   "target": null,
+   "articles": [
+    {
+     "num": "3",
+     "heading": "Sửa đổi, bổ sung khoản 1 Điều 3 như sau:",
+     "status": "chỉ có chữ mới",
+     "rows": [
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "1. Trước khi khảo nghiệm để đăng ký công nhận lưu hành hoặc đăng ký công nhận lưu hành đặc cách giống cây trồng, tổ chức, cá nhân nộp mẫu lưu, Tờ khai kỹ thuật mẫu giống cây trồng theo quy định tại Phụ lục I và khối lượng mẫu lưu theo quy định tại Phụ lục II ban hành kèm theo Thông tư này cho tổ chức có chức năng khảo nghiệm giống cây trồng hoặc có đăng ký hoạt động trong lĩnh vực khảo nghiệm giống cây trồng để thực hiện khảo nghiệm tính khác biệt, tính đồng nhất, tính ổn định đối với giống đăng ký và tổ chức có chức năng khảo nghiệm giống cây trồng trực thuộc cơ quan quản lý nhà nước ở trung ương về trồng trọt và bảo vệ thực vật (sau đây gọi là tổ chức lưu mẫu)."
+        ]
+       ],
+       "same": false
+      }
+     ]
+    }
+   ],
+   "instructions": [
+    {
+     "text": "Sửa đổi, bổ sung khoản 1 Điều 3 như sau:",
+     "result": "chưa có văn bản cũ"
+    },
+    {
+     "text": "Bãi bỏ cụm từ “thanh tra,” tại khoản 4 Điều 10, khoản 1 Điều 11.",
+     "result": "chưa có văn bản cũ"
+    }
+   ]
+  },
+  {
+   "heading": "Điều 5. Sửa đổi, bổ sung một số điều của Thông tư số 07/2026/TT-",
+   "target": null,
+   "articles": [
+    {
+     "num": "1",
+     "heading": "Sửa đổi, bổ sung điểm b khoản 1 Điều 1 như sau:",
+     "status": "chỉ có chữ mới",
+     "rows": [
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "b) Khoản 2 Điều 12, khoản 8 Điều 15, khoản 3 Điều 16, khoản 2 Điều 17, khoản 7 Điều 24, khoản 3 Điều 27, khoản 3 Điều 28, khoản 4 Điều 29, khoản 5 Điều 36, khoản 4 Điều 37, khoản 3 Điều 38, khoản 3 Điều 44 và khoản 4 Điều 45 Luật Trồng trọt số 31/2018/QH14 đã được sửa đổi, bổ sung một số điều bởi Luật số 146/2025/QH15 và Luật số 21/2026/QH16 (sau đây gọi là Luật Trồng trọt)."
+        ]
+       ],
+       "same": false
+      }
+     ]
+    },
+    {
+     "num": "7",
+     "heading": "Sửa đổi, bổ sung Điều 7 như sau:",
+     "status": "chỉ có chữ mới",
+     "rows": [
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "Điều 7. Tự công bố lưu hành giống cây trồng"
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "1. Tổ chức, cá nhân thực hiện tự công bố lưu hành giống cây trồng theo nội dung thông tin tại Mẫu số 01 Phụ lục ban hành kèm theo Thông tư này và có trách nhiệm lưu giữ hồ sơ, tài liệu chứng minh nội dung tự công bố lưu hành giống cây trồng, cung cấp kịp thời hồ sơ, tài liệu khi có yêu cầu của cơ quan có thẩm quyền."
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "2. Giống cây trồng được phép sản xuất, buôn bán kể từ ngày tổ chức, cá\nnhân ký ban hành Bản tự công bố lưu hành giống cây trồng."
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "3. Tổ chức, cá nhân công khai thông tin tự công bố lưu hành giống cây trồng trên Cổng thông tin điện tử của Bộ Nông nghiệp và Môi trường ngay sau khi ký ban hành Bản tự công bố lưu hành giống cây trồng.\nTrường hợp không thể công khai thông tin do Cổng thông tin điện tử chưa được hoàn thiện hoặc phát sinh sự cố kỹ thuật, tổ chức, cá nhân thực hiện công khai thông tin trong thời hạn 15 ngày kể từ ngày Cổng thông tin điện tử được hoàn thiện hoặc sự cố kỹ thuật được khắc phục theo thông báo của cơ quan, đơn vị quản lý Cổng thông tin điện tử.\nTổ chức, đơn vị được Bộ trưởng Bộ Nông nghiệp và Môi trường giao quản lý Cổng thông tin điện tử của Bộ có trách nhiệm thông báo trên Cổng thông tin điện tử về thời điểm xảy ra sự cố kỹ thuật, thời điểm khắc phục sự cố hoặc thời điểm hoàn thiện hệ thống trong thời hạn 01 ngày làm việc kể từ ngày xảy ra sự cố kỹ thuật, sự cố kỹ thuật được khắc phục hoặc Cổng thông tin điện tử được hoàn thiện."
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "4. Tổ chức, cá nhân có trách nhiệm cập nhật kịp thời thông tin thay đổi và đăng tải tài liệu chứng minh nội dung thay đổi thông tin về giống cây trồng đã tự công bố trên Cổng thông tin điện tử của Bộ Nông nghiệp và Môi trường."
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "5. Hủy bỏ thông tin tự công bố lưu hành giống cây trồng trong các trường hợp sau:"
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "a) Tổ chức, cá nhân tự quyết định hủy bỏ thông tin tự công bố lưu hành của giống cây trồng trên Cổng thông tin điện tử của Bộ Nông nghiệp và Môi trường."
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "b) Cơ quan có thẩm quyền phát hiện giống cây trồng sản xuất, buôn bán không đúng với thông tin đã tự công bố lưu hành hoặc không đáp ứng theo quy định tại Điều 14 của Luật Trồng trọt, cơ quan có thẩm quyền gửi văn bản đề nghị hủy bỏ thông tin tự công bố lưu hành giống cây trồng và nêu rõ lý do tới cơ quan quản lý nhà nước ở trung ương về trồng trọt và bảo vệ thực vật để thực hiện hủy bỏ thông tin tự công bố lưu hành đối với giống cây trồng trên Cổng thông tin điện tử của Bộ Nông nghiệp và Môi trường. Cơ quan quản lý nhà nước ở trung ương về trồng trọt và bảo vệ thực vật thực hiện hủy bỏ thông tin tự công bố lưu hành theo đề nghị của cơ quan có thẩm quyền.\nDanh mục giống cây trồng bị hủy bỏ được công khai trên Cổng thông tin điện tử của Bộ Nông nghiệp và Môi trường. Giống cây trồng bị hủy bỏ thông tin tự công bố lưu hành trên Cổng thông tin điện tử của Bộ Nông nghiệp và Môi trường không được sản xuất, buôn bán."
+        ]
+       ],
+       "same": false
+      }
+     ]
+    }
+   ],
+   "instructions": [
+    {
+     "text": "Sửa đổi, bổ sung điểm b khoản 1 Điều 1 như sau:",
+     "result": "chưa có văn bản cũ"
+    },
+    {
+     "text": "Sửa đổi, bổ sung Điều 7 như sau:",
+     "result": "chưa có văn bản cũ"
+    },
+    {
+     "text": "Bãi bỏ cụm từ “Bản sao có chứng thực hợp đồng nhập khẩu;” tại điểm d khoản 1 Điều 3.",
+     "result": "chưa có văn bản cũ"
+    },
+    {
+     "text": "Thay thế cụm từ “05 năm” bằng cụm từ “10 năm” tại khoản 3 Điều 13.",
+     "result": "chưa có văn bản cũ"
+    },
+    {
+     "text": "Bãi bỏ Điều 5 và cụm từ “, mua bán, nhập khẩu” tại tên Chương",
+     "result": "chưa có văn bản cũ"
+    }
+   ]
+  },
+  {
+   "heading": "Điều 7. Sửa đổi, bổ sung một số điều của Thông tư số 04/2021/TT-",
+   "target": null,
+   "articles": [
+    {
+     "num": "1",
+     "heading": "Sửa đổi, bổ sung Điều 1 như sau:",
+     "status": "chỉ có chữ mới",
+     "rows": [
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "Điều 1. Phạm vi điều chỉnh"
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "Thông tư này hướng dẫn thực hiện việc lấy ý kiến của Bộ Nông nghiệp và Môi trường về việc chấp thuận các hoạt động liên quan đến đê điều quy định tại khoản 2 Điều 25, khoản 2 Điều 28 Luật Đê điều."
+        ]
+       ],
+       "same": false
+      }
+     ]
+    }
+   ],
+   "instructions": [
+    {
+     "text": "Sửa đổi, bổ sung Điều 1 như sau:",
+     "result": "chưa có văn bản cũ"
+    },
+    {
+     "text": "Bãi bỏ Điều 4.",
+     "result": "chưa có văn bản cũ"
+    }
+   ]
+  }
+ ]
+}

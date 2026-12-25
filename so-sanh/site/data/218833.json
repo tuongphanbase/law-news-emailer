@@ -1,0 +1,106 @@
+{
+ "id": "218833",
+ "number": "34/2026/QĐ-TTg",
+ "title": "Sửa đổi, bổ sung một số điều của Quyết định số 24/2023/QĐ-TTg ngày 22 tháng 9 năm 2023 của Thủ tướng Chính phủ quy định điều kiện xác định người bị phơi nhiễm với HIV, người bị nhiễm HIV do tai nạn rủi ro nghề nghiệp",
+ "issued": "2026-07-08",
+ "pdf": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/7/34-2026-ttg.signed.pdf",
+ "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=218833",
+ "sections": [
+  {
+   "heading": "Điều 1. Sửa đổi, bổ sung một số điều của Quyết định số 24/2023/QĐ-TTg ngày 22 tháng 9 năm 2023 của Thủ tướng Chính „phủ quy định điều kiện xác định người bị phơi nhiễm với HIV, người bị nhiễm HIV do tai nạn rủi ro nghề nghiệp",
+   "target": {
+    "number": "24/2023/QĐ-TTg",
+    "title": null,
+    "pdf": null,
+    "url": null
+   },
+   "articles": [
+    {
+     "num": "4",
+     "heading": "Sửa đổi Điều 4 như sau:",
+     "status": "chỉ có chữ mới",
+     "rows": [
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "Điều 4. Thẩm quyền cấp giầy chứng nhận bị phơi nhiễm với HIV, bị nhiễm HIV do tai nạn rủi ro nghề nghiệp."
+        ]
+       ],
+       "same": false
+      }
+     ]
+    },
+    {
+     "num": "5",
+     "heading": "Sửa đổi điểm c, điểm d khoản 1 và điểm b khoản 2 Điều 5 như sau:",
+     "status": "chỉ có chữ mới",
+     "rows": [
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "c) Bản sao kết quả xét nghiệm HIV âm tính;” ® Bản sao kết quả xét nghiệm HIV dương tính của nguồn gây phơi nhiễm HIV (nếu có).”a"
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "b) Bản sao một trong các giấy tờ sau: kết: quả xét nghiệm HIV đương tính, tóm tắt hồ sơ bệnh án của người nhiễm HIV do tai nạn rủi ro nghề nghiệp."
+        ]
+       ],
+       "same": false
+      }
+     ]
+    },
+    {
+     "num": "6",
+     "heading": "Sửa đổi, bổ sung điểm c khoản 2 và điểm a khoản 3 Điều 6 như sau:",
+     "status": "chỉ có chữ mới",
+     "rows": [
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "c) Trên môi trường điện tử. Việc nộp hồ sơ điện tử tuân thủ theo quy định của pháp luật về thực hiện thủ tục hành chính trên môi trường điện tử và không yêu cầu nộp các thành phần hồ sơ đã được kết nối, chia sẻ trên cơ sở dữ liệu của cơ quan, tổ chức có thẩm quyền."
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "a) Trường hợp hồ sơ hợp lệ, trong thời hạn 03 ngày làm việc kể từ ngày tiếp nhận đủ hỗ sơ, cơ quan có thẩm quyền cấp giấy chứng nhận bị phơi nhiễm với HIV, bị nhiễm HIV do tai nạn rủi ro nghề nghiệp. Giấy chứng nhận bị phơi nhiễm với HIV, bị nhiễm HIV do tai nạn rủi ro nghề nghiệp theo quy định tại Mẫu số 04 và Mẫu số 05 Phụ lục ban hành kèm theo Quyết định này;"
+        ]
+       ],
+       "same": false
+      }
+     ]
+    }
+   ],
+   "instructions": [
+    {
+     "text": "Sửa đổi Điều 4 như sau:",
+     "result": "chưa có văn bản cũ"
+    },
+    {
+     "text": "Sửa đổi điểm c, điểm d khoản 1 và điểm b khoản 2 Điều 5 như sau:",
+     "result": "chưa có văn bản cũ"
+    },
+    {
+     "text": "Sửa đổi, bổ sung điểm c khoản 2 và điểm a khoản 3 Điều 6 như sau:",
+     "result": "chưa có văn bản cũ"
+    }
+   ]
+  }
+ ]
+}

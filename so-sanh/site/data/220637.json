@@ -1,0 +1,1770 @@
+{
+ "id": "220637",
+ "number": "25/2026/QH16",
+ "title": "Luật sửa đổi, bổ sung một số điều của Luật Đo lường",
+ "issued": "2026-11-13",
+ "pdf": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/luat25-sdluatdoluong.signed.pdf",
+ "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=220637",
+ "sections": [
+  {
+   "heading": "Điều 1. Sửa đổi, bổ sung một số điều của Luật Đo lường",
+   "target": null,
+   "articles": [
+    {
+     "num": "3",
+     "heading": "Sửa đổi, bỗổ sung Điều 3 như sau:",
+     "status": "chỉ có chữ mới",
+     "rows": [
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "Điều 3. Giải thích từ ngữ"
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "Trong Luật này, các từ ngữ dưới đây được hiểu như sau:"
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "1. Đo lường là việc xác định, duy trì giá trị đo của đại lượng cần đo."
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "2. Hoạt động ẩo lường là việc thiết lập, sử dụng đơn vị đo, chuẩn đo lường; sản xuất, kinh doanh, sử dụng phương tiện đo, chuẩn đo lường; kiểm định, hiệu chuẩn, thử nghiệm phương tiện đo, chuẩn đo lường; thực hiện phép đo; định lượng đối với hàng đóng gói sẵn; quản 1ý về đo lường; thông tin, đào tạo, tư vấn, nghiên cứu khoa học, ứng dụng và phát triển công nghệ về đo lường."
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "3. Hệ đơn vị đo quốc tế (SU) là hệ thống đơn vị đo do Hội nghị toàn thể về cân đo (CGPM) ấn định."
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "4. Chuẩn ảo lường là phương tiện kỹ thuật để thể hiện, duy trì đơn vị đo\ncủa đại lượng đo, có giá trị và độ không đảm bảo đo kèm theo, dùng làm chuẩn để so sánh với phương tiện đo hoặc chuẩn đo lường khác."
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "5. Chất chuẩn (vật chất chuẩn) là một loại chuẩn đo lường đặc biệt có độ đồng nhất và ổn định nhất định đối với một hoặc một số thuộc tính. Chất chuẩn được sử dụng để hiệu chuẩn, kiểm định thiết bị, phương tiện đo, đánh giá phương pháp đo hoặc để xác định giá trị về thành phần, tính chất của vật liệu hoặc chất khác."
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "6. Độ không đảm bảo đo là thông số đặc trưng cho mức độ phân tán của các giá trị có thể được quy cho đại lượng đo trên cơ sở thông tin đã sử dụng nhằm phản ánh mức độ tin cậy của kết quả đo."
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "7. Phương tiện đo là phương tiện kỹ thuật độc lập hoặc kết hợp với một hoặc một số phương tiện kỹ thuật phụ để thực hiện phép đo. Phương tiện đo có thể được tích hợp phần mềm để thực hiện hoặc hỗ trợ thực hiện phép đo.\n§. Phép đo là tập hợp các thao tác để xác định giá trị đo của đại lượng cần đo.\n9, Hàng đóng gói sẵn là hàng hóa được định lượng, đóng gói trong bao bì và ghỉ lượng trên nhãn hàng hóa mà không có sự chứng kiến của bên mua."
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "10. Kiểm định là hoạt động đánh giá, xác nhận đặc tính kỹ thuật đo lường của phương tiện đo theo yêu cầu kỹ thuật đo lường."
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "11. Hiệu chuẩn là hoạt động trong điều kiện xác định đề thiết lập mối quan hệ giữa chuẩn đo lường và các số chỉ tương ứng của đối tượng được hiệu chuẩn nhằm nhận được kết quả bao gồm giả trị đại lượng và độ không đảm bảo đo."
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "12. Thử nghiệm là việc xác định một hoặc một số đặc tính kỹ thuật đo lường của phương tiện đo, chuẩn đo lường."
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "13. Yêu câu kỹ thuật đo lường là tập hợp các quy định về đặc tính kỹ thuật đo lường của chuẩn đo lường, phương tiện đo, phép đo hoặc lượng của hàng đóng gói sẵn do tổ chức, cá nhân công bố hoặc do cơ quan nhà nước có thẩm quyền quy định."
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "14. Nền tảng số hoạt động đo lường là hệ thống thông tin thành phần trong nền tảng số để quản lý hạ tầng chất lượng quốc gia do Nhà nước thiết lập và quản lý, tạo môi trường số trong hoạt động đo lường, hình thành cơ sở dữ liệu về đo lường thông qua việc thu thập, lưu trữ, xác thực, kết nối, chia sẻ dữ liệu phục vụ cơ quan quản lý nhà nước, tổ chức, cá nhân có liên quan."
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "15. Kết quả đo là kết quả được tạo ra thông qua hoạt động kiểm định, hiệu chuẩn, thử nghiệm, thực hiện phép đo."
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "16. Hạ tầng kỹ thuật đo lường là bộ phận cấu thành hạ tầng chất lượng quốc gia, được thiết lập, duy trì và liên kết với nhau ở cấp quốc gia, bộ, ngành, địa phương, tổ chức và doanh nghiệp, bao gồm hệ thống chuẩn đo lường, phương tiện đo, cơ sở vật chất, trang thiết bị kỹ thuật, mạng lưới các tổ chức, nhân lực hoạt động trong lĩnh vực đo lường và nền tảng số hoạt động đo lường."
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "17. Khả năng đo và hiệu chuẩn (CMC) là khả năng thực hiện phép đo, hiệu chuẩn trong điều kiện thông thường, được xác định theo đại lượng đo, phạm vi đo, độ không đảm bảo đo và các điều kiện kỹ thuật liên quan."
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "18. Khả năng äo và hiệu chuẩn được quốc tế thừa nhận là khả năng đo và hiệu chuẩn được thừa nhận theo Thỏa thuận thừa nhận lẫn nhau của Ửy ban Cân đo quốc tế (CIPM MRA) và công bố trong Cơ sở dữ liệu so sánh chủ chốt của Viện Cân đo quốc tế (BIPM KCDB)."
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "19. Vật mang đữ liệu về kết quả, tình trạng kiểm định, hiệu chuẩn, thứ nghiệm là phương tiện mã hóa thông tỉn hoặc mã hóa đường dẫn."
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "20. Liên kết chuẩn ẩo lường là tính chất của kết quả đo, theo đó kết quả có thể\nliên hệ tới mốc quy chiều thông qua một chuỗi không đứt đoạn các phép hiệu chuẩn được lập thành tài liệu, mỗi phép hiệu chuẩn đóng góp vào độ không đám bảo đo."
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "21. Chương trình bảo đảm đo lường là tập hợp các mục tiêu, nhiệm vụ, giải pháp và nguồn lực do tổ chức, doanh nghiệp tự nguyện xây dựng, áp dụng nhằm kiểm soát, duy trì tính chính xác, độ tin cậy của hoạt động đo lường."
+        ]
+       ],
+       "same": false
+      }
+     ]
+    },
+    {
+     "num": "5",
+     "heading": "Sửa đổi, bổ sung Điều 5 như sau:",
+     "status": "chỉ có chữ mới",
+     "rows": [
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "Điều 5. Chính sách của Nhà nước về đo lường"
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "1. Ưu tiên phát triển khoa học, công nghệ về đo lường trong các lĩnh vực công nghệ cao, công nghệ chiến lược, công nghệ mới, năng lượng mới, y tế và chăm sóc sức khỏe, kinh tế số, kinh tế xanh, kinh tế tuần hoàn, quan trắc môi trường, khí tượng thủy văn và các lĩnh vực có tác động lan tỏa lớn trong từng thời kỳ, phù hợp với chiến lược, kế hoạch phát triển khoa học, công nghệ, đổi mới sáng tạo, chuyên đổi số và công nghiệp quốc gia, tăng cường tiềm lực quốc phòng, an ninh; nghiên cứu phát triển chuẩn đo lường; phát triển khả năng đo và hiệu chuẩn được quốc tế thừa nhận; so sánh liên phòng về đo lường."
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "2. Khuyến khích phát triển hạ tầng kỹ thuật đo lường theo hướng hiện đại, đồng bộ, đáp ứng yêu cầu hội nhập quốc tế, phù hợp với yêu cầu phát triển kinh tế - xã hội, gắn với các ngành, lĩnh vực trọng điểm, kết hợp giữa đầu tư công và\nxã hội hóa."
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "3. Thúc đẩy hình thành hệ thống cơ sở vật chất, kỹ thuật trong các hoạt động sau đây:"
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "a) Thiết lập và duy trì chuẩn đo lường;"
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "b) Kiểm định, hiệu chuẩn, thử nghiệm phương tiện đo, chuẩn đo lường;"
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "c) Sản xuất phương tiện đo, chuẩn đo lường;"
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "đ) Đào tạo, tư vấn, nghiên cứu khoa học, ứng dụng và phát triển công nghệ về đo lường."
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "4. Tập trung đầu tư xây dựng và duy trì hệ thống chuẩn đo lường quốc gia theo hướng hiện đại, đồng bộ, đáp ứng yêu cầu hội nhập quốc tế; bảo đảm kinh phí cho việc thực hiện các yêu cầu về đo lường đối với chuẩn đo lường quốc gia do Nhà nước đầu tư, quản lý. Nhà nước đầu tư hoặc hỗ trợ hình thành cơ sở vật chất, kỹ thuật trong\ncác hoạt động quy định tại khoản 3 Điều này trong trường hợp hạ tầng, thiết bị là thiết yếu và khu vực tư nhân không có động lực hoặc khá năng đầu tư."
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "5. Khuyến khích tổ chức, đoanh nghiệp đầu tư, xây dựng cơ sở vật chất, kỹ thuật, phát triển nguồn nhân lực về đo lường; đây mạnh xã hội hóa đối với các hoạt động quy định tại khoản 3 Điều này. Khoản chỉ của doanh nghiệp để đầu tư hệ thống chuẩn chính, chuẩn công tác, thực hiện chương trình bảo đảm đo lường là khoản chỉ cho nghiên cứu khoa học, phát triển công nghệ và đổi mới sáng tạo khi đáp ứng điều kiện theo quy định của pháp luật về khoa học, công nghệ và đổi mới sáng tạo, pháp luật về thuế, được hưởng ưu đãi theo quy định của pháp luật về khoa học, công nghệ và đổi mới sáng tạo, pháp luật về thuế."
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "6. Bảo đảm nguồn lực phù hợp để phát triển hạ tầng kỹ thuật đo lường, chuyển đổi số và nguồn nhân lực trong hoạt động đo lường phục vụ quản lý nhà nước, sản xuất, kinh doanh và đời sống tại vùng đồng bào dân tộc thiểu số và miền núi, vùng biên giới, hải đảo, địa bàn có điều kiện kinh tế - xã hội đặc biệt khó khăn theo quy định của pháp luật."
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "7. Ưu tiên đào tạo, phát triển nguồn nhân lực trong hoạt động đo lường; khuyến khích đưa nội dung đào tạo về đo lường vào chương trình đào tạo thuộc các ngành kỹ thuật, công nghệ của cơ sở giáo dục đại học, cơ sở giáo dục nghề nghiệp; đầu tư, nâng cấp cơ sở đào tạo, bồi dưỡng nghiệp vụ đo lường; phát triển nguồn nhân lực chất lượng cao, đội ngũ chuyên gia đo lường đạt trình độ khu vực và quốc tế, đầy mạnh hợp tác quốc tế về đào tạo, bồi dưỡng và trao đổi chuyên gia đo lường: đây mạnh nghiên cứu khoa học, ứng dụng và phát triển công nghệ về đo lường; tăng cường tuyên truyền, phổ biến kiến thức, pháp luật về đo lường."
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "8. Khuyến khích tổ chức, cá nhân sử dụng đơn vị đo pháp định để thay thế đơn vị đo khác; áp dụng hệ thống quản lý chất lượng trong hoạt động đo lường phù hợp với tiêu chuẩn quốc gia, tiêu chuân quốc tế. Ưu tiên sử dụng tổ chức kiểm định, hiệu chuẩn, thử nghiệm được công nhận, chứng nhận hệ thống quản lý chất lượng phục vụ quản lý nhà nước về đo lường."
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "9. Khuyến khích việc ký kết điều ước quốc tế về đo lường; ký kết thỏa thuận, thừa nhận kết quả phép đo, kết quả kiểm định, hiệu chuẩn, thử nghiệm, phê duyệt mẫu phương tiện đo trên cơ sở năng lực của tổ chức thực hiện và mức độ tương đương của yêu cầu kỹ thuật. Chính phủ quy định chi tiết việc thừa nhận kết quả phép đo, kết quả kiểm định, hiệu chuẩn, thử nghiệm, phê duyệt mẫu phương tiện đo."
+        ]
+       ],
+       "same": false
+      }
+     ]
+    },
+    {
+     "num": "5a",
+     "heading": "Bổ sung Điều 5a vào sau Điều 5 như sau:",
+     "status": "chỉ có chữ mới",
+     "rows": [
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "Điều 5a. Hạ tầng kỹ thuật đo lường và chương trình bảo đảm đo lường"
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "1. Việc phát triển hạ tầng kỹ thuật đo lường phải bảo đảm tính hiện đại, đồng bộ, có trọng tâm, trọng điểm và khả năng liên kết chuẩn đo lường tới Hệ đơn\nvị đo quốc tế hoặc mốc quy chiếu đo lường phù hợp được quốc tế thừa nhận, đáp ứng các yêu cầu sau đây:"
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "a) Mở rộng, nâng cao khả năng đo và hiệu chuẩn được quốc tế thừa nhận;"
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "b) Đáp ứng yêu cầu quản lý nhà nước, phát triển kinh tế - xã hội, khoa học, công nghệ, đôi mới sáng tạo, chuyển đổi số, công nghiệp quốc gia và hội nhập quốc tế;\n©) Chủ động hình thành năng lực đo lường phục vụ nghiên cứu, làm chủ, phát triển, sản xuất và thương mại hóa công nghệ cao, công nghệ chiến lược, công nghệ mới và sản phẩm công nghệ chiến lược trong từng thời kỳ."
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "2. Hạ tầng kỹ thuật đo lường được phát triển trên cơ sở đánh giá nhu cầu, năng lực đo lường, nguồn nhân lực, kinh phí, tính hiệu quả, khả năng sử dụng chung, tập trung vào các nội đung sau đây:"
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "a) Xây dựng và phát triển hệ thống chuẩn đo lường quốc gia; duy trì, bảo quản và sử dụng chuẩn đo lường quốc gia; thiết lập và duy trì chuỗi liên kết chuẩn đo lường thông qua các phép hiệu chuẩn có tài liệu chứng minh, bảo đảm tính liên kết chuẩn đo lường của kết quả đo và xác định độ không đâm bảo đo tương ứng;"
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "b) Nghiên cứu, ứng dụng, phát triển và làm chủ công nghệ đo lường, phương pháp đo, chất chuẩn và giải pháp đo lường mới;"
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "c) Phát triển, duy trì và mở rộng khả năng. đo và hiệu chuẩn được quốc tế thừa nhận; chủ trì, tham gia hoạt động so sánh chuẩn đo lường quốc tế, khu vực, so sánh liên phòng, đánh giá đồng cấp và các hoạt động kỹ thuật khác phục vụ thừa nhận lẫn nhau về đo lường;"
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "d) Đầu tư, nâng cấp, duy trì, kết nối và khai thác hiệu quả cơ sở vật chất, trang thiết bị và năng lực kỹ thuật của tổ chức kiểm định, hiệu chuẩn, thử nghiệm; phát triển mạng lưới tổ chức cung cấp dịch vụ đo lường, liên kết giữa các địa\nphương và hạ tầng kỹ thuật đo lường dùng chung, bao gồm cả dịch vụ kiểm định lưu động tại địa bàn có điều kiện kinh tế - xã hội đặc biệt khó khăn;"
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "đ) Phát triển nền tảng số hoạt động đo lường và dữ liệu về đo lường;"
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "e) Đào tạo, bồi dưỡng, thu hút và phát triển nguồn nhân lực, đội ngũ chuyên gia đo lường."
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "3. Chương trình bảo đảm đo lường không _phải là điều kiện đầu tư kinh doanh, không thay thế các nghĩa vụ phê duyệt mẫu, kiểm định, hiệu chuẩn, thử nghiệm bắt buộc theo quy định của Luật này. Tổ chức, doanh nghiệp không xây dựng chương trình bảo đảm đo lường không bị hạn chế quyền hoạt động, không bị áp dụng thêm điều kiện, thủ tục."
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "4. Nhà nước khuyến khích và hỗ trợ tổ chức, doanh nghiệp xây dựng, công\nbố và triển khai thực hiện chương trình bảo đảm đo lường nhằm tăng cường kiểm soát phương tiện đo, chuẩn đo lường, phép đo và nâng cao độ tin cậy của kết quả đo trong hoạt động sản xuất, kinh đoanh."
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "5. Chính phủ quy định chi tiết về chương trình bảo đảm đo lường."
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "Điều 7. Các hành vi bị nghiêm cấm"
+        ]
+       ],
+       "same": false
+      }
+     ]
+    },
+    {
+     "num": "va",
+     "heading": "Sửa đổi, bổ sung khoản 4 như sau:",
+     "status": "chỉ có chữ mới",
+     "rows": [
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "4, Giả mạo vật mang dữ liệu về kết quả, tình trạng kiểm định, hiệu chuẩn, thử nghiệm của phương tiện đo, chuẩn đo lường. Tẩy xóa, sửa chữa trái phép nội dung của vật mang dữ liệu về kết quả, tình trạng kiểm định, hiệu chuẩn, thử nghiệm của phương tiện đo, chuẩn đo lường được cung cấp."
+        ]
+       ],
+       "same": false
+      }
+     ]
+    },
+    {
+     "num": "va",
+     "heading": "Bổ sung khoản 5 vào sau khoản 4 như sau:",
+     "status": "chỉ có chữ mới",
+     "rows": [
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "5, Cố ý can thiệp trái phép vào mạng truyền dữ liệu đo, đữ liệu về đo lường hoặc hệ thống quản trị đữ liệu về đo lường làm gián đoạn, mắt hoặc làm sai lệch dữ liệu."
+        ]
+       ],
+       "same": false
+      }
+     ]
+    },
+    {
+     "num": "14",
+     "heading": "Sửa đổi, bổ sung các khoản 5, 6 và 7 Điều 14 như sau:",
+     "status": "chỉ có chữ mới",
+     "rows": [
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "5, Việc hiệu chuẩn hoặc so sánh chuẩn chính, chuẩn công tác phải được thực hiện bởi tổ chức hiệu chuẩn hoạt động theo quy định của pháp luật, bảo đảm kết quả được liên kết chuẩn đo lường tới chuẩn quốc gia hoặc chuẩn đo lường có độ chính xác cao hơn đã được hiệu chuẩn."
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "6. Chuẩn công tác dùng trực tiếp để kiểm định phương tiện đo nhóm 2 quy định tại khoản 2 Điều 16 của Luật này, trừ chất chuẩn quy định tại khoản 3 Điều 15 của Luật này, phải được hiệu chuẩn bởi tổ chức hiệu chuẩn được chỉ định và phải được công bố phù hợp với yêu cầu kỹ thuật đo lường."
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "7. Chính phủ quy định chi tiết khoản 6 Điều này."
+        ]
+       ],
+       "same": false
+      }
+     ]
+    },
+    {
+     "num": "15",
+     "heading": "Sửa đổi, bổ sung Điều 15 như sau:",
+     "status": "chỉ có chữ mới",
+     "rows": [
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "Điều 15. Yêu cầu đối với chất chuẩn:"
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "1. Chất chuẩn phải đáp ứng yêu cầu đối với chuẩn đo lường quy định tại Điều 11 của Luật này và các yêu cầu sau đây:"
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "a) Bảo đảm độ đồng nhất, độ ôn định và giá trị thuộc tính của chất chuẩn phù hợp với yêu cầu kỹ thuật đo lường đã được công bố hoặc quy định;"
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "b) Phải được xác nhận giá trị thuộc tính của chất chuẩn cùng với độ không\nđâm bảo đo của giá trị thuộc tính này;"
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "c) Việc xác nhận giá trị thuộc tính của chất chuẩn được thực hiện thông qua thử nghiệm hoặc so sánh."
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "2. Chất chuẩn được phê duyệt là chuẩn quốc gia phải đáp ứng các yêu cầu đối với chuẩn quốc gia quy định tại Điều 12 của Luật này. Chất chuẩn được sử\ndụng làm chuẩn chính, chuẩn công tắc phải đáp ứng các yêu cầu tương ứng quy định tại các khoản 2, 3 và 4 Điều 14 của Luật này."
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "3. Chất chuẩn dùng trực tiếp để kiểm định phương tiện đo nhóm 2 quy định tại khoản 2 Điều 16 của Luật này phải được sản xuất bởi tổ chức sản xuất chất chuẩn được công nhận có phạm vi công nhận phù hợp hoặc được thử nghiệm, so sánh bởi tổ chức thử nghiệm được công nhận có phạm vi công nhận phủ hợp theo quy định của pháp. luật về tiêu chuẩn và quy chuẩn kỹ thuật và phải được công bố phù hợp với yêu cầu kỹ thuật đo lường."
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "4. Chính phủ quy định chi tiết khoản 3 Điều này."
+        ]
+       ],
+       "same": false
+      }
+     ]
+    },
+    {
+     "num": "17",
+     "heading": "Bổ sung khoản 4 và khoản 5 vào sau khoản 3 Điều 17 như sau:",
+     "status": "chỉ có chữ mới",
+     "rows": [
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "4. Phương tiện đo được tích hợp phần mềm để thực hiện hoặc hỗ trợ thực hiện phép đo phải đáp ứng các yêu câu sau đây;"
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "a) Bảo đảm nhận dạng được phần mềm có liên quan đến đo lường;"
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "b) Bảo vệ tính toàn vẹn của phần mềm, tham số và dữ liệu đo; bảo đảm ghỉ nhận, lưu giữ, truy xuất dấu vết của việc thay đổi phần mềm, tham số đo lường và can thiệp vào dữ liệu đo để phục vụ kiểm tra, xác nhận lại;"
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "c) Có cơ chế ngăn ngừa hoặc phát hiện việc can thiệp, thay đi trái phép;"
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "d) Việc cập nhật, thay đôi phần mềm không được làm sai lệch kết quả đo hoặc làm ảnh hưởng đến sự phù hợp của phương tiện đo với yêu cầu kỹ thuật đo lường."
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "5. Chính phủ quy định chi tiết khoản 4 Điều này."
+        ]
+       ],
+       "same": false
+      }
+     ]
+    },
+    {
+     "num": "18",
+     "heading": "Sửa đổi, bổ sung khoản 3 Điều 18 như sau:",
+     "status": "chỉ có chữ mới",
+     "rows": [
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "3, Việc kiểm định, hiệu chuẩn, thử nghiệm phương tiện đo nhóm 1 do tổ chức, cá nhân sản xuất, xuất khẩu, nhập khẩu, sử dụng phương tiện đo lựa chọn, quyết định thực hiện bởi tổ chức kiểm định, hiệu chuẩn, thử nghiệm hoạt động theo quy định của pháp luật, bảo đảm kết quả được liên kết chuẩn đo lường tới chuẩn quốc gia hoặc chuẩn đo lường có độ chính xác cao hơn đã được hiệu chuẩn."
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "Điều 22. Hiệu chuẩn phương tiện đo, chuẩn đo lường"
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "1. Việc hiệu chuẩn phương tiện đo, chuẩn đo lường do tổ chức hiệu chuẩn\nthực hiện. Việc hiệu chuẩn được thực hiện bắt buộc hoặc tự nguyện theo quy định tại khoản 2 và khoản 3 Điều này."
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "2. Chuẩn công tác dùng trực tiếp để kiểm định phương tiện đo nhóm 2, trừ chất chuẩn quy định tại khoản 3 Điều 15 của Luật này, phải được hiệu chuẩn bắt buộc."
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "3. Chuẩn chính, chuẩn công tác không thuộc trường hợp quy định tại khoản 2 Điều này, phương tiện đo nhóm 1, phương tiện đo nhóm 2 được hiệu chuẩn tự nguyện theo yêu cầu của tổ chức, cá nhân có liền quan. Việc hiệu chuẩn tự nguyện đối với chuẩn chính, chuẩn công tác không thay thế việc hiệu chuẩn hoặc so sánh định kỳ theo quy định tại khoản 4 Điều 14 của Luật này. Việc hiệu chuẩn tự nguyện đối với phương tiện đo nhóm 2 không thay thế việc kiểm định theo quy định tại Điều 21 của Luật này."
+        ]
+       ],
+       "same": false
+      }
+     ]
+    },
+    {
+     "num": "25",
+     "heading": "Sửa đổi, bổ sung Điều 25 như sau:",
+     "status": "chỉ có chữ mới",
+     "rows": [
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "Điều 25. Tổ chức kiểm định, hiệu chuẩn, thử nghiệm phương tiện đo, chuẩn đo lường"
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "1. Tổ chức kiểm định, hiệu chuẩn, thử nghiệm phương tiện đo, chuẩn đo lường bao gồm tổ chức kiểm định, hiệu chuẩn, thử nghiệm phương tiện đo, chuẩn đo lường đã công bố năng lực theo quy định tại khoản 2 Điều này và tổ chức kiếm định, hiệu chuẩn, thử nghiệm phương tiện đo, chuẩn đo lường được chỉ định theo quy định tại khoản 3 Điều này."
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "2. Tổ chức cung cấp dịch vụ kiểm định, hiệu chuẩn, thử nghiệm phương tiện đo nhóm 1, hiệu chuẩn tự nguyện phương tiện đo nhóm 2, hiệu chuẩn chuẩn đo lường không dùng trực tiếp để kiểm định phương tiện đo nhóm 2, thử nghiệm chất chuẩn thực hiện công bế. năng lực và chịu trách nhiệm trước pháp luật về kết quả kiểm định, hiệu chuẩn, thử nghiệm.\nTổ chức thử nghiệm chất chuẩn dùng trực tiếp để kiểm định phương tiện đo nhóm 2 phải là tổ chức được công nhận theo quy định của pháp luật về tiêu chuẩn và quy chuẩn kỹ thuật."
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "3. Tổ chức thực hiện kiểm định bắt buộc, thử nghiệm bắt buộc đối với phương tiện đo nhóm 2, hiệu chuẩn bắt buộc đối với chuẩn công tác dùng trực tiếp để kiểm định phương tiện đo nhóm 2 nhằm phục vụ quản lý nhà nước là tổ chức được cơ quan nhà nước về đo lường có thẩm quyền chỉ định khi đáp ứng quy định về cơ sở vật chất, kỹ thuật, nhân lực và hệ thống quản lý đối với lĩnh vực hoạt động tương ứng. Tổ chức này là pháp nhân hoặc đơn vị trực thuộc pháp nhân được pháp nhân ủy quyền. Tổ chức được chỉ định phải có biện pháp kiểm soát xung đột lợi ích để bảo đảm tính độc lập, khách quan trong hoạt động và chịu trách nhiệm trước pháp luật về kết quả kiêm định, hiệu chuẩn, thử nghiệm. Trong\nquá trình xem xét chỉ định, kết quả công nhận hệ thống quản lý phù hợp với tiêu chuẩn quốc gia hoặc tiêu chuẩn quốc tế tương ứng được sử dụng làm bằng chứng về năng lực để cơ quan có thẩm quyền không phải xem xét lại việc áp dụng và duy trì hệ thống quản lý tương ứng với lĩnh vực kiểm định, hiệu chuẩn, thử nghiệm\nđã được công nhận."
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "4. Chính phủ quy định chi tiết việc công bố, điều chỉnh, đình chỉ, hủy bỏ kết quả công bố năng lực quy định tại khoản 2 Điều này và việc chỉ định tổ chức quy định tại khoản 3 Điều này."
+        ]
+       ],
+       "same": false
+      }
+     ]
+    },
+    {
+     "num": "30",
+     "heading": "Sửa đổi, bổ sung khoản H3 Điều 30 như sau:",
+     "status": "chỉ có chữ mới",
+     "rows": [
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "3, Việc thực hiện phép đo nhóm 2 phải tuân thủ yêu cầu kỹ thuật đo lường tương ứng của ngành, lĩnh vực theo quy định của pháp luật."
+        ]
+       ],
+       "same": false
+      }
+     ]
+    },
+    {
+     "num": "32",
+     "heading": "Sửa đổi, bổ sung Điều 32 như sau:",
+     "status": "chỉ có chữ mới",
+     "rows": [
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "Điều 32. Yêu cầu cơ bản đối với lượng của hàng đóng gói sẵn"
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "1. Lượng của hàng đóng gói sẵn phải phù hợp với thông tin ghi trên nhãn hàng hóa hoặc tài liệu đi kèm và phải phù hợp với yêu cầu kỹ thuật đo lường."
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "2. Việc ghi lượng của hàng đóng gói sẵn trên nhãn hàng hóa phải tuân thủ quy định của pháp luật vê nhãn hàng hóa."
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "3. Tổ chức, cá nhân sản xuất, nhập khẩu hàng đóng gói sẵn phải bảo đảm các yêu cầu quy định tại khoản 1 và khoản 2 Điều này."
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "4. Chính phủ quy định chi tiết Điều này."
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "Chương Va CHUYỂN -ĐỎI SỐ TRONG HOẠT ĐỘNG ĐO LƯỜNG\nĐiều 34a. Nguyên tắc chuyển đỗi số trong hoạt động đo lường"
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "1. Chuyển đổi số trong hoạt động đo lường phải bảo đảm tính thống nhất,\nchính xác, minh bạch và tin cậy của hoạt động đo lường; hỗ trợ hoạt động sản xuất, kinh doanh của đoanh nghiệp và bảo vệ quyền lợi người tiêu dùng."
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "2. Việc thực hiện hoạt động đo lường trên môi trường số phải bảo đảm các yêu cầu sau đây:"
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "a) Tính chính xác, toàn vẹn, xác thực và khả năng truy xuất của dữ liệu về đo lường;"
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "b) Chuẩn hóa cấu trúc dữ liệu, bảo đảm khả năng liên thông, chia sẻ và khai thác giữa các cơ sở dữ liệu có liên quan;\n€) An ninh dữ liệu, an ninh mạng theo quy định của pháp luật;"
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "d) Phù hợp với mức độ rủi ro của phương tiện đo được phân nhóm theo quy định tại Điều 16 của Luật này."
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "3. Việc thu thập, xây dựng, quản lý, kết nối, chia sẻ, khai thác và sử dụng dữ liệu về đo lường, nền tảng số hoạt động đo lường được thực hiện theo quy định của Luật này và quy định khác của pháp luật có liên quan.\nĐiều 34b. Nền tảng số hoạt động đo lường"
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "1. Nhà nước xây dựng và tổ chức vận hành nền tảng số hoạt động đo lường để triển khai, quản lý và giám sát các hoạt động đo lường trên môi trường số."
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "2. Nền tảng số hoạt động đo lường hình thành đữ liệu về đo lường trong Cơ sở dữ liệu quốc gia về tiêu chuẩn, đo lường, chất lượng, trừ dữ liệu trong hoạt động đo lường đặc thù thuộc lĩnh vực quốc phòng, an ninh và dữ liệu là đối tượng theo quy định của pháp luật về bảo vệ bí mật nhà nước. Dữ liệu về đo lường bao gồm các thông tin sau đây:"
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "a) Thông tin dữ liệu về đo lường theo quy định của Luật Tiêu chuẩn và quy chuẩn kỹ thuật;"
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "b) Đơn vị đo, chuẩn quốc gia, chuẩn đo lường dùng trực tiếp để kiểm định phương tiện đo nhóm 2, khả năng đo và hiệu chuẩn được quốc tế thừa nhận;"
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "c) Tổ chức cung cấp dịch vụ kiểm định, hiệu chuẩn, thử nghiệm phương tiện đo, chuẩn đo lường đã công bế năng lực;"
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "d) Nhân viên hiệu chuẩn chuẩn công tác dùng trực tiếp để kiểm định phương tiện đo nhóm 2; nhân viên thử nghiệm phương tiện đo nhóm 2;"
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "đ) Kết quả kiểm định bắt buộc, thử nghiệm bắt buộc đối với phương tiện đo nhóm 2; kết quả hiệu chuẩn bắt buộc đối với chuẩn công tác dùng trực tiếp để kiểm định phương tiện đo nhóm 2; kết quả so sánh chuẩn đo lường, so sánh liên phòng, thử nghiệm thành thạo và thông tin kỹ thuật có liên quan;"
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "e) Văn bản kỹ thuật đo lường Việt Nam; ."
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "g) Kết quả thanh tra, kiểm tra chuyên ngành về đo lường và xử lý vi phạm pháp luật về đo lường;"
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "h) Thông tin khác phục vụ hoạt động đo lường và quản lý nhà nước về đo lường theo quy định của pháp luật;\n) Thông tin khác về đo lường do tổ chức, cá nhân tự nguyện cập nhật."
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "3. Nền tảng số hoạt động đo lường có kênh tiếp nhận phản ánh, kiến nghị của người dân và chuyên đến cơ quan có thẩm quyền giải quyết; có kết nối, chia\nsẻ đữ liệu với hệ thống tiếp nhận phản ánh của địa phương."
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "4. Nền tảng số hoạt động đo lường quản lý mã quản lý duy nhất đôi với phương tiện đo nhóm 2, chuẩn quốc gia, chuẩn đo lường dùng trực tiếp để kiểm định phương tiện đo nhóm 2, bảo đảm khả năng truy xuất, cập nhật thông tin có liên quan đến đo lường trong suốt vòng đời để phục vụ công tác quản lý nhà nước, thanh tra, kiểm tra và khai thác thông tin."
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "5. Tổ chức, cá nhân tham gia hoạt động đo lường có trách nhiệm cung cấp, cập nhật thông tin, dữ liệu qua nền tảng số hoạt động đo lường theo quy định của pháp luật, đúng phạm vi, mục đích theo danh mục, phương thức và lộ trình do Chính phủ quy định; ; Không phải cung cấp lại dữ liệu đã có trong cơ sở dữ liệu được kết nối; có quyền | khai thác, sử dụng dữ liệu về đo lường. Tổ chức, cá nhân không bị col là vi phạm nghĩa vụ cung cấp, cập nhật trong thời gian bị ảnh hưởng bởi sự cố của nền tảng số hoặc nguyên nhân khách quan được ghi nhận trên nền tảng số hoặc có căn cứ chứng minh."
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "6. Chủ quản nền tảng thương mại điện tử trung gian có trách nhiệm yêu cầu tổ chức, cá nhân kinh doanh phương tiện đo, chuẩn đo lường, hàng đóng gói sẵn cung cấp đầy đủ, chính xác thông tin trước khi hiển thị, giao dịch trên nền tảng và thực hiện các trách nhiệm khác theo quy định của pháp luật về thương mại điện tử."
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "7. Chính phủ quy định chi tiết Điều này.\nĐiều 34c. Quần lý và khai thác dữ liệu về đo lường trên môi trường số"
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "1. Tổ chức kiểm định, hiệu chuẩn, thử nghiệm phương tiện đo, chuẩn đo lường được phát hành kết quả đo đưới dạng chứng thư điện tử hoặc dưới dạng thông điệp đữ liệu khác. Điều kiện, giá trị pháp lý của chứng thư điện tử, thông điệp dữ liệu về kết quả đo thực hiện theo quy định của pháp luật về giao dịch điện tử và pháp luật về dân sự."
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "2. Cơ quan quản lý nhà nước có thẩm quyền được sử dụng đữ liệu về đo lường, thông điệp dữ liệu, chứng thư điện tử để thực hiện đánh giá mức độ rủi ro trong phân tích, cảnh báo, thanh tra, kiểm tra và xử lý vi phạm theo quy định của pháp luật. Dữ liệu chỉ được dùng làm căn cứ xác định vi phạm khi đáp ứng yêu cầu về giá trị dùng làm chứng cứ của thông điệp dữ liệu theo quy định của pháp luật về giao dịch điện tử; kết quả phân tích, cảnh báo tự động không phải là căn cứ duy nhất để kết luận vi phạm. Tổ chức, cá nhân có quyền được giải trình, yêu cầu kiểm tra lại, đính chính dữ liệu không chính xác liên quan trực tiếp đến quyền, lợi ích hợp pháp của mình."
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "3. Tổ chức, cá nhân được tra cứu, tiếp cận thông tin công khai trên nền tảng số hoạt động đo lường. Người tiêu dùng có quyền yêu cầu tổ chức, cá nhân cung\ncấp hàng hóa, dịch vụ thiết yếu cung cấp, trích xuất đữ liệu về đo lường liên quan trực tiếp đến giao dịch của mình để làm chứng cứ khi khiếu nại, giải quyết tranh chấp, bồi thường theo quy định của pháp luật."
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "4. Kết quả khai thác, phân tích đữ liệu về kiểm định, kiểm tra chuyên ngành về đo lường trên nền tảng số hoạt động đo lường được sử dụng làm một trong những căn cứ để xem xét, điều chỉnh chu kỳ kiểm định, biện pháp kiểm soát đối với từng loại phương tiện đo nhóm 2 phù hợp với đặc tính kỹ thuật đo lường, độ ổn định của phương tiện đo trong quá trình sử dụng, tiến bộ khoa học, công nghệ và yêu cầu quản lý. Việc điều chỉnh chu kỳ kiêm định, biện pháp kiểm soát đối với phương tiện đo tác động trực tiếp đến sức khỏe, an toàn tính mạng của con người phải được thực hiện thận trọng, trên cơ sở thí điểm, đánh giá tác động và gắn với biện pháp hậu kiểm."
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "5. Chính phủ quy định chi tiết Điều này."
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "Điều 36. Quyền và nghĩa vụ của tổ chức kiểm định, hiệu chuẩn, thử nghiệm phương tiện đo, chuẩn đo lường đã công bố năng lực"
+        ]
+       ],
+       "same": false
+      }
+     ]
+    },
+    {
+     "num": "va",
+     "heading": "Sửa đổi, bổ sung đoạn mở đầu của khoản 1 như sau:",
+     "status": "chỉ có chữ mới",
+     "rows": [
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "1. Tổ chức cung cấp dịch vụ kiểm định, hiệu chuẩn, thử nghiệm phương tiện đo nhóm 1, hiệu chuẩn tự nguyện phương tiện đo nhóm 2, hiệu chuẩn chuẩn đo lường không dùng trực tiếp để kiểm định phương tiện đo nhóm 2, thử nghiệm chất chuẩn đã công bố năng lực có các quyền sau đây:"
+        ]
+       ],
+       "same": false
+      }
+     ]
+    },
+    {
+     "num": "va",
+     "heading": "Sửa đổi, bỗổ sung điểm a khoản 1 như sau:",
+     "status": "chỉ có chữ mới",
+     "rows": [
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "a) Thực hiện kiểm định, hiệu chuẩn, thử nghiệm theo quy định của pháp luật trong phạm vi lĩnh vực đã công bố;"
+        ]
+       ],
+       "same": false
+      }
+     ]
+    },
+    {
+     "num": "va",
+     "heading": "Sửa đổi, bổ sung đoạn mở đầu của khoản 2 như sau:",
+     "status": "chỉ có chữ mới",
+     "rows": [
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "2. Tổ chức cung cấp dịch vụ kiểm định, hiệu chuẩn, thử nghiệm phương tiện đo nhóm 1, hiệu chuẩn tự nguyện phương tiện đo nhóm 2, hiệu chuẩn chuẩn đo lường không dùng trực tiếp để kiểm định phương tiện đo nhóm 2, thử nghiệm chất chuẩn đã công bố năng lực có các nghĩa vụ sau đây:"
+        ]
+       ],
+       "same": false
+      }
+     ]
+    },
+    {
+     "num": "39",
+     "heading": "Bổ sung điểm e vào sau điểm đ khoản 2 như sau:",
+     "status": "chỉ có chữ mới",
+     "rows": [
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "e) Thiết lập biện pháp kiểm soát lượng phù hợp với đặc điểm sản phẩm, quy mô sản xuất và lưu giữ hồ sơ, đữ liệu phục vụ kiểm tra chuyên ngành về đo lường."
+        ]
+       ],
+       "same": false
+      }
+     ]
+    },
+    {
+     "num": "43",
+     "heading": "Bổ sung điểm d1 vào sau điểm d khoản 2 như sau:",
+     "status": "chỉ có chữ mới",
+     "rows": [
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "đ1) Kiểm tra sự phù hợp của phương tiện đo với yêu cầu quy định tại khoản 4 Điều 17 của Luật này;"
+        ]
+       ],
+       "same": false
+      }
+     ]
+    },
+    {
+     "num": "43",
+     "heading": "Sửa đổi, bổ sung điểm b khoản 5 như sau:",
+     "status": "chỉ có chữ mới",
+     "rows": [
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "b) Kiểm tra việc tuân thủ quy định đối với hoạt động kiểm định, hiệu chuẩn, thử nghiệm của tổ chức kiểm định, hiệu chuẩn, thử nghiệm phương tiện đo, chuẩn đo lường quy định tại Điều 25 của Luật này;"
+        ]
+       ],
+       "same": false
+      }
+     ]
+    },
+    {
+     "num": "43",
+     "heading": "Bổ sung khoản 6 vào sau khoản 5 như sau:",
+     "status": "chỉ có chữ mới",
+     "rows": [
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "6, Việc kiểm tra chuyên ngành về đo lường được thực hiện trên cơ sở xem xét về phân loại phương tiện đo, đánh giá mức độ rủi ro kỹ thuật của phương tiện đo và việc tuân thủ các quy định về đo lường, tập trung vào đối tượng, lĩnh vực, hoạt động có nguy cơ vi phạm cao. Trường hợp tổ chức, doanh nghiệp thực hiện chương trình bảo đảm đo lường thì kết quả thực hiện chương trình được sử dụng để xem xét giảm tần suất, phạm vi hoặc nội dung kiểm tra chuyên ngành về đo lường. Việc giảm kiểm tra không áp dụng đối với kiểm tra đột xuất, không thay\nthế các biện pháp kiểm soát bắt buộc theo quy định của Luật này. Tổ chức, doanh nghiệp không xây dựng chương trình bảo đảm đo lường không mặc nhiên bị xếp\nvào nhóm có nguy cơ vỉ phạm cao.\nChính phủ quy định tiêu chí đánh giá mức độ rủi ro, việc công khai tiêu chí và việc sử dụng Ì kết quả thực hiện chương trình bảo đảm đo lường trong kiểm tra chuyên ngành về đo lường."
+        ]
+       ],
+       "same": false
+      }
+     ]
+    },
+    {
+     "num": "46",
+     "heading": "Sửa đổi, bổ sung Điều 46 như sau:",
+     "status": "chỉ có chữ mới",
+     "rows": [
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "Điều 46. Cơ quan thực hiện kiểm tra chuyên ngành về đo lường"
+        ]
+       ],
+       "same": false
+      }
+     ]
+    },
+    {
+     "num": "48",
+     "heading": "Sửa đổi, bổ sung điểm b khoản 2 như sau:.",
+     "status": "chỉ có chữ mới",
+     "rows": [
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "b) Tạm giữ, niêm phong chuẩn đo lường, phương tiện đo, hàng đóng gói sẵn không phù hợp theo quy định của pháp luật về xử lý vi phạm hành chính;"
+        ]
+       ],
+       "same": false
+      }
+     ]
+    },
+    {
+     "num": "48",
+     "heading": "Sửa đổi, bổ sung khoản 4 như sau:",
+     "status": "chỉ có chữ mới",
+     "rows": [
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "4. Người có thẩm quyền xử phạt vỉ phạm hành chính trong đoàn kiểm tra thực hiện việc xử phạt, áp dụng biện pháp ngăn chặn và bảo đảm xử lý vi phạm hành chính theo quy định của pháp luật về xử lý vi phạm hành chính."
+        ]
+       ],
+       "same": false
+      }
+     ]
+    },
+    {
+     "num": "52",
+     "heading": "Sửa đổi, bổ sung Điều 52 như sau:",
+     "status": "chỉ có chữ mới",
+     "rows": [
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "Điều 52. Xử lý vi phạm pháp luật về đo lường"
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "1. Tổ chức, cá nhân có hành vi vi phạm pháp luật về đo lường thì tùy theo tính chất, mức độ vi phạm mà bị xử lý vi phạm hành chính hoặc bị truy cứu trách nhiệm hình sự, nếu gây thiệt hại thì phải bồi thường theo quy định của pháp luật."
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "2. Người lợi dụng chức vụ, quyền hạn vi phạm quy định của pháp luật về đo lường thì tùy theo tính chất, mức độ vi phạm mà bị xử lý kỷ luật hoặc bị truy cứu trách nhiệm hình sự.."
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "3. Trường hợp có khoản tiền thu không đúng do kết quả đo sai lệch thì tổ chức, cá nhân đã thu phải hoàn trả theo quy định của pháp luật.\nTrường hợp xác định phương tiện đo có lỗi dẫn đến có khoản tiền thu không đúng do kết quả đo sai lệch, tổ chức, cá nhân sử dụng kết quả đo để thu tiền có trách nhiệm rà soát các giao dịch bị ảnh hưởng để thực hiện nghĩa vụ hoàn trả theo quy định của pháp luật."
+        ]
+       ],
+       "same": false
+      }
+     ]
+    },
+    {
+     "num": "54",
+     "heading": "Sửa đổi, bổ sung đoạn mở đầu của Điều 54 như sau:",
+     "status": "chỉ có chữ mới",
+     "rows": [
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "Bộ Khoa học và Công nghệ là cơ quan đầu mối giúp Chính phủ thống nhất quản lý nhà nước về đo lường trong phạm vi cả nước và có trách nhiệm sau đây:"
+        ]
+       ],
+       "same": false
+      }
+     ]
+    },
+    {
+     "num": "55",
+     "heading": "Sửa đổi, bổ sung Điều 55 như sau:",
+     "status": "chỉ có chữ mới",
+     "rows": [
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "Điều 55. Trách nhiệm của bộ, cơ quan ngang bộ"
+        ]
+       ],
+       "same": false
+      }
+     ]
+    },
+    {
+     "num": "56",
+     "heading": "Sửa đổi, bổ sung Điều 56 như sau:",
+     "status": "chỉ có chữ mới",
+     "rows": [
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "Điều 56. Trách nhiệm của Ủy ban nhân dân các cấp, Chủ tịch Ủy ban nhân dân cấp xã ˆ"
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "1. Ủy ban nhân dân các cấp thực hiện việc quản lý nhà nước về đo lường trong phạm vi địa phương theo quy định của Luật này."
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "2. Ủy ban nhân dân cấp tỉnh, trong phạm vi nhiệm vụ, quyền hạn của mình, thực hiện các nhiệm vụ sau đây:"
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "a) Ban hành theo thẩm quyền, đề xuất, xây dựng và trình cơ quan nhà nước có thẩm quyền ban hành văn bản quy phạm pháp luật về đo lường; xây dựng kế hoạch về đo lường;"
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "b) Tổ chức thực hiện văn bản quy phạm pháp luật, kế hoạch về đo lường;"
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "c) Chủ trì, thực hiện hoạt động đo lường phục vụ phát triển kinh tế - xã hội, nâng cao năng suất, chất lượng, bảo vệ quyền lợi người tiêu dùng;"
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "d) Xây dựng, đầu tư, nâng cấp cơ sở vật chất, hạ tầng kỹ thuật đo lường, trang thiết bị và hạ tầng số phục vụ quản lý nhà nước về đo lường trên địa bàn; ưu tiên bế trí nguồn lực cho vùng đồng bào dân tộc thiểu số và miền núi, vùng biên giới, hải đảo, địa bàn có điều kiện kinh tế - xã hội đặc biệt khó khăn;"
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "đ) Tuyên truyền, phổ biến pháp luật về đo lường; hướng dẫn, hỗ trợ chuyên môn, phương tiện kỹ thuật cho Chủ tịch Ủy ban nhân dân cấp xã trong việc kiểm tra chuyên ngành về đo lường; tiếp nhận, xử lý vụ việc do cấp xã chuyên đến;"
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "e) Giải quyết khiếu nại, tố cáo, xử lý vi phạm pháp luật về đo lường theo quy định của pháp luật;\n8) Kết nối, chia sẻ đữ liệu liên quan đến hoạt động đo lường thuộc địa bàn quản lý với nền tảng số hoạt động đo lường;"
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "h) Lập dự toán, phân bổ, quản lý, sử đụng, quyết toán ngân sách nhà nước cho hoạt động quản lý đo lường trên địa bàn quản lý theo quy định của pháp luật về ngân sách nhà nước và pháp luật về khoa học, công nghệ và đổi mới sáng tạo."
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "3. Chủ tịch Ủy ban nhân dân cấp xã, trong phạm vi nhiệm vụ, quyền hạn của mình, có trách nhiệm sau đây:"
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "a) Thực hiện kiểm tra chuyên ngành về đo lường tại các chợ, trung tâm thương mại và địa điểm kinh doanh hàng hóa phục vụ nhu cầu dân sinh trên địa bàn đối với phương tiện đo quy định tại điểm a khoản 2 Điều 43 của Luật này, tình trạng phê duyệt mẫu, kiểm định phương tiện đo nhóm 2 và việc ghi lượng của hàng đóng gói sẵn quy định tại điểm a khoản 4 Điều 43 của Luật này;"
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "b) Phối hợp với cơ quan nhà nước có thẩm quyền trong việc kiểm tra chuyên ngành về đo lường trên địa bàn theo quy định của Luật này; đối với vụ việc vượt quá thẩm quyền, khả năng chuyên môn thì lập hồ sơ ban đầu và chuyển cơ quan có thẩm quyền;"
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "e) Giải quyết khiếu nại, tố cáo, xử lý vi phạm pháp luật về đo lường theo quy định của pháp luật;"
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "d) Kết nối, chia sẻ dữ liệu liên quan đến hoạt động đo lường thuộc địa bàn quản lý với nền tảng số hoạt động đo lường;"
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "đ) Tuyên truyền, phố biến pháp luật về đo lường."
+        ]
+       ],
+       "same": false
+      }
+     ]
+    }
+   ],
+   "instructions": [
+    {
+     "text": "Sửa đổi, bỗổ sung Điều 3 như sau:",
+     "result": "chưa có văn bản cũ"
+    },
+    {
+     "text": "Sửa đổi, bổ sung Điều 5 như sau:",
+     "result": "chưa có văn bản cũ"
+    },
+    {
+     "text": "Bổ sung Điều 5a vào sau Điều 5 như sau:",
+     "result": "chưa có văn bản cũ"
+    },
+    {
+     "text": "Sửa đổi, bổ sung khoản 4 như sau:",
+     "result": "chưa có văn bản cũ"
+    },
+    {
+     "text": "Bổ sung khoản 5 vào sau khoản 4 như sau:",
+     "result": "chưa có văn bản cũ"
+    },
+    {
+     "text": "Sửa đổi, bổ sung các khoản 5, 6 và 7 Điều 14 như sau:",
+     "result": "chưa có văn bản cũ"
+    },
+    {
+     "text": "Sửa đổi, bổ sung Điều 15 như sau:",
+     "result": "chưa có văn bản cũ"
+    },
+    {
+     "text": "Bổ sung khoản 4 và khoản 5 vào sau khoản 3 Điều 17 như sau:",
+     "result": "chưa có văn bản cũ"
+    },
+    {
+     "text": "Sửa đổi, bổ sung khoản 3 Điều 18 như sau:",
+     "result": "chưa có văn bản cũ"
+    },
+    {
+     "text": "Sửa đổi, bổ sung Điều 25 như sau:",
+     "result": "chưa có văn bản cũ"
+    },
+    {
+     "text": "Sửa đổi, bổ sung khoản H3 Điều 30 như sau:",
+     "result": "chưa có văn bản cũ"
+    },
+    {
+     "text": "Sửa đổi, bổ sung Điều 32 như sau:",
+     "result": "chưa có văn bản cũ"
+    },
+    {
+     "text": "Sửa đổi, bổ sung đoạn mở đầu của khoản 1 như sau:",
+     "result": "chưa có văn bản cũ"
+    },
+    {
+     "text": "Sửa đổi, bỗổ sung điểm a khoản 1 như sau:",
+     "result": "chưa có văn bản cũ"
+    },
+    {
+     "text": "Sửa đổi, bổ sung đoạn mở đầu của khoản 2 như sau:",
+     "result": "chưa có văn bản cũ"
+    },
+    {
+     "text": "Bổ sung điểm e vào sau điểm đ khoản 2 như sau:",
+     "result": "chưa có văn bản cũ"
+    },
+    {
+     "text": "Bãi bỏ điểm a khoản 1 và điểm d khoản 2.",
+     "result": "chưa có văn bản cũ"
+    },
+    {
+     "text": "Bổ sung điểm d1 vào sau điểm d khoản 2 như sau:",
+     "result": "chưa có văn bản cũ"
+    },
+    {
+     "text": "Sửa đổi, bổ sung điểm b khoản 5 như sau:",
+     "result": "chưa có văn bản cũ"
+    },
+    {
+     "text": "Bổ sung khoản 6 vào sau khoản 5 như sau:",
+     "result": "chưa có văn bản cũ"
+    },
+    {
+     "text": "Sửa đổi, bổ sung Điều 46 như sau:",
+     "result": "chưa có văn bản cũ"
+    },
+    {
+     "text": "Sửa đổi, bổ sung điểm b khoản 2 như sau:.",
+     "result": "chưa có văn bản cũ"
+    },
+    {
+     "text": "Sửa đổi, bổ sung khoản 4 như sau:",
+     "result": "chưa có văn bản cũ"
+    },
+    {
+     "text": "Bãi bỏ điểm d khoản 2 và khoản 3.",
+     "result": "chưa có văn bản cũ"
+    },
+    {
+     "text": "Sửa đổi, bổ sung Điều 52 như sau:",
+     "result": "chưa có văn bản cũ"
+    },
+    {
+     "text": "Sửa đổi, bổ sung đoạn mở đầu của Điều 54 như sau:",
+     "result": "chưa có văn bản cũ"
+    },
+    {
+     "text": "Sửa đổi, bổ sung Điều 55 như sau:",
+     "result": "chưa có văn bản cũ"
+    },
+    {
+     "text": "Sửa đổi, bổ sung Điều 56 như sau:",
+     "result": "chưa có văn bản cũ"
+    },
+    {
+     "text": "Thay thế cụm từ “kiểm tra nhà nước” bằng cụm từ “kiểm tra chuyên ngành” tại điểm đ khoản 2 Điều 39; tên Mục 1 Chương VI]; tên Điều và nội dung Điều 42; tên Điều và đoạn mở đầu của các khoản 1, 2, 3, 4 và 5 Điều 43; tên Điều và khoản 5 Điều 44; tên Điều 45; tên Điều, đoạn mở đầu của khoản 1, đoạn mở đầu của khoản 2 và điểm c khoản 2 Điều 47; tên Điều và điểm c khoản 2 Điều 48;",
+     "result": "chưa có văn bản cũ"
+    },
+    {
+     "text": "Bãi bỏ Điều 31, Điều 33, Điều 34, điểm c khoản 4 Điều 43 và Điều 5.",
+     "result": "chưa có văn bản cũ"
+    }
+   ]
+  }
+ ]
+}

@@ -21,52 +21,384 @@
    "heading": "Chương II SỬA ĐỔI, BỔ SUNG MỘT SỐ ĐIỀU CỦA THÔNG TƯ SÓ 41/2016/TT- NHNN QUY ĐỊNH TỶ LỆ AN TOÀN VỐN ĐÓI VỚI NGÂN HÀNG, CHI NHÁNH NGÂN HÀNG NƯỚC NGOÀI, ĐƯỢC SỬA ĐỔI, BỔ SUNG BỞI",
    "target": {
     "number": "41/2016/TT-NHNN",
-    "title": null,
-    "pdf": null,
-    "url": null
+    "title": "Quy định tỷ lệ an toàn vốn đối với ngân hàng, chi nhánh ngân hàng nước ngoài",
+    "pdf": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2017/02/41-nhnn.signed.pdf",
+    "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=188256"
    },
    "articles": [
     {
      "num": "21",
-     "heading": "Sửa đổi, bổ sung Điều 21",
-     "status": "chỉ có chữ mới",
+     "heading": "Điều 21. Trách nhiệm của Cục Quản lý, giám sát tổ chức tín dụng",
+     "status": "sửa",
      "rows": [
       {
-       "old": null,
+       "old": [
+        [
+         "=",
+         "Điều 21. Trách nhiệm của "
+        ],
+        [
+         "-",
+         "Cơ"
+        ],
+        [
+         "=",
+         " "
+        ],
+        [
+         "-",
+         "quan"
+        ],
+        [
+         "=",
+         " "
+        ],
+        [
+         "-",
+         "Thanh tra"
+        ],
+        [
+         "=",
+         ", giám sát "
+        ],
+        [
+         "-",
+         "ngân"
+        ],
+        [
+         "=",
+         " "
+        ],
+        [
+         "-",
+         "hàng"
+        ]
+       ],
        "new": [
         [
+         "=",
+         "Điều 21. Trách nhiệm của "
+        ],
+        [
          "+",
-         "Điều 21. Trách nhiệm của Cục Quản lý, giám sát tổ chức tín dụng"
+         "Cục"
+        ],
+        [
+         "=",
+         " "
+        ],
+        [
+         "+",
+         "Quản"
+        ],
+        [
+         "=",
+         " "
+        ],
+        [
+         "+",
+         "lý"
+        ],
+        [
+         "=",
+         ", giám sát "
+        ],
+        [
+         "+",
+         "tổ"
+        ],
+        [
+         "=",
+         " "
+        ],
+        [
+         "+",
+         "chức tín dụng"
         ]
        ],
        "same": false
       },
       {
-       "old": null,
+       "old": [
+        [
+         "=",
+         "1. Giám sát"
+        ],
+        [
+         "-",
+         ", kiểm tra, thanh tra đối với ngân hàng, chỉ nhánh ngân hàng nước ngoài; hướng dẫn, phối hợp với Ngân hàng Nhà nước chỉ nhánh tỉnh, thành phố trực thuộc Trung ương nơi không có Cục Thanh tra, giám sát ngân hàng thực hiện kiểm tra, thanh tra, giám sát đối với các ngân hàng, chỉ nhánh ngân hàng nước ngoài trên địa bàn trong"
+        ],
+        [
+         "=",
+         " việc chấp hành quy định tại Thông tư này."
+        ]
+       ],
        "new": [
         [
+         "=",
+         "1. Giám sát việc chấp hành quy định tại Thông tư này"
+        ],
+        [
          "+",
-         "1. Giám sát việc chấp hành quy định tại Thông tư này của ngân hàng, một\nsố chỉ nhánh ngân hàng nước ngoài theo quy định của pháp luật và phân công của Thống đốc Ngân hàng Nhà nước."
+         " của ngân hàng, một\nsố chỉ nhánh ngân hàng nước ngoài theo quy định của pháp luật và phân công của Thống đốc Ngân hàng Nhà nước"
+        ],
+        [
+         "=",
+         "."
         ]
        ],
        "same": false
       },
       {
-       "old": null,
+       "old": [
+        [
+         "=",
+         "2."
+        ],
+        [
+         "-",
+         " Chủ trì, phối hợp với các Vụ, Cục liên quan"
+        ],
+        [
+         "=",
+         " trình Thống đốc Ngân hàng Nhà nước áp dụng tỷ lệ an toàn vốn "
+        ],
+        [
+         "-",
+         "tối thiểu cao hơn 8% "
+        ],
+        [
+         "=",
+         "theo quy định tại Điều"
+        ],
+        [
+         "-",
+         " 1"
+        ],
+        [
+         "=",
+         " 6 Thông tư này."
+        ]
+       ],
        "new": [
         [
+         "=",
+         "2. Trình Thống đốc Ngân hàng Nhà nước "
+        ],
+        [
          "+",
-         "2. Trình Thống đốc Ngân hàng Nhà nước quyết. định áp dụng tỷ lệ an toàn vốn theo quy định tại khoản 5 Điều 6 Thông tư này đối với ngân hàng."
+         "quyết. định "
+        ],
+        [
+         "=",
+         "áp dụng tỷ lệ an toàn vốn theo quy định tại "
+        ],
+        [
+         "+",
+         "khoản 5 "
+        ],
+        [
+         "=",
+         "Điều 6 Thông tư này"
+        ],
+        [
+         "+",
+         " đối với ngân hàng"
+        ],
+        [
+         "=",
+         "."
         ]
        ],
        "same": false
       },
       {
-       "old": null,
+       "old": [
+        [
+         "=",
+         "3. "
+        ],
+        [
+         "-",
+         "Phối"
+        ],
+        [
+         "=",
+         " "
+        ],
+        [
+         "-",
+         "hợp"
+        ],
+        [
+         "=",
+         " "
+        ],
+        [
+         "-",
+         "với"
+        ],
+        [
+         "=",
+         " "
+        ],
+        [
+         "-",
+         "Vụ"
+        ],
+        [
+         "=",
+         " "
+        ],
+        [
+         "-",
+         "Dự báo, thống kê xây dựng các biểu mẫu báo cáo tý"
+        ],
+        [
+         "=",
+         " lệ an toàn vốn "
+        ],
+        [
+         "-",
+         "ban hành "
+        ],
+        [
+         "=",
+         "theo quy định "
+        ],
+        [
+         "-",
+         "của"
+        ],
+        [
+         "=",
+         " Ngân hàng "
+        ],
+        [
+         "-",
+         "Nhà "
+        ],
+        [
+         "=",
+         "nước "
+        ],
+        [
+         "-",
+         "về"
+        ],
+        [
+         "=",
+         " "
+        ],
+        [
+         "-",
+         "chế"
+        ],
+        [
+         "=",
+         " "
+        ],
+        [
+         "-",
+         "độ"
+        ],
+        [
+         "=",
+         " "
+        ],
+        [
+         "-",
+         "báo cáo thống kê"
+        ],
+        [
+         "=",
+         "."
+        ]
+       ],
        "new": [
         [
+         "=",
+         "3. "
+        ],
+        [
          "+",
-         "3. Quyết định áp dụng tỷ lệ an toàn vốn theo quy định tại khoản 5 Điều 6 Thông tư này đôi với một sô chi nhánh ngân hàng nước ngoài theo phân công."
+         "Quyết"
+        ],
+        [
+         "=",
+         " "
+        ],
+        [
+         "+",
+         "định"
+        ],
+        [
+         "=",
+         " "
+        ],
+        [
+         "+",
+         "áp"
+        ],
+        [
+         "=",
+         " "
+        ],
+        [
+         "+",
+         "dụng"
+        ],
+        [
+         "=",
+         " "
+        ],
+        [
+         "+",
+         "tỷ"
+        ],
+        [
+         "=",
+         " lệ an toàn vốn theo quy định "
+        ],
+        [
+         "+",
+         "tại khoản 5 Điều 6 Thông tư này đôi với một sô chi nhánh"
+        ],
+        [
+         "=",
+         " ngân hàng nước "
+        ],
+        [
+         "+",
+         "ngoài"
+        ],
+        [
+         "=",
+         " "
+        ],
+        [
+         "+",
+         "theo"
+        ],
+        [
+         "=",
+         " "
+        ],
+        [
+         "+",
+         "phân"
+        ],
+        [
+         "=",
+         " "
+        ],
+        [
+         "+",
+         "công"
+        ],
+        [
+         "=",
+         "."
         ]
        ],
        "same": false
@@ -85,8 +417,8 @@
     },
     {
      "num": "21a",
-     "heading": "Bổ sung Điều 21a vào sau Điều 21",
-     "status": "chỉ có chữ mới",
+     "heading": "Điều 21a. Trách nhiệm của Thanh tra Ngân hàng Nhà nước",
+     "status": "mới",
      "rows": [
       {
        "old": null,
@@ -122,25 +454,79 @@
     },
     {
      "num": "24",
-     "heading": "Sửa đổi, bổ sung Điều 24",
-     "status": "chỉ có chữ mới",
+     "heading": "Điều 24. Tổ chức thực hiện",
+     "status": "sửa",
      "rows": [
       {
-       "old": null,
-       "new": [
+       "old": [
         [
-         "+",
+         "=",
          "Điều 24. Tổ chức thực hiện"
         ]
        ],
-       "same": false
-      },
-      {
-       "old": null,
        "new": [
         [
+         "=",
+         "Điều 24. Tổ chức thực hiện"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "-",
+         "Chánh Văn phòng, Chánh Thanh tra, giám sát ngân hàng, "
+        ],
+        [
+         "=",
+         "Thủ trưởng các đơn vị thuộc Ngân hàng Nhà nước, "
+        ],
+        [
+         "-",
+         "Giám đốc Ngân hàng Nhà nước chi nhánh tỉnh, thành phô trực thuộc Trung ương, Chủ tịch Hội đồng quản trị, Chủ tịch Hội đồng thành viên và Tông Giám đốc (Giám đốc) "
+        ],
+        [
+         "=",
+         "ngân hàng, "
+        ],
+        [
+         "-",
+         "chỉ"
+        ],
+        [
+         "=",
+         " nhánh ngân hàng nước ngoài chịu trách nhiệm tổ chức thực hiện Thông tư này./"
+        ],
+        [
+         "-",
+         " —h Z"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "Thủ trưởng các đơn vị thuộc Ngân hàng Nhà nước, ngân hàng, "
+        ],
+        [
          "+",
-         "Thủ trưởng các đơn vị thuộc Ngân hàng Nhà nước, ngân hàng, chi nhánh ngân hàng nước ngoài, tổ chức và cá nhân có liên quan chịu trách nhiệm tổ chức thực hiện Thông tư này./."
+         "chi"
+        ],
+        [
+         "=",
+         " nhánh ngân hàng nước ngoài"
+        ],
+        [
+         "+",
+         ", tổ chức và cá nhân có liên quan"
+        ],
+        [
+         "=",
+         " chịu trách nhiệm tổ chức thực hiện Thông tư này./"
+        ],
+        [
+         "+",
+         "."
         ]
        ],
        "same": false
@@ -151,19 +537,19 @@
    "instructions": [
     {
      "text": "Sửa đổi, bổ sung Điều 21",
-     "result": "chưa có văn bản cũ"
+     "result": "ok"
     },
     {
      "text": "Bổ sung Điều 21a vào sau Điều 21",
-     "result": "chưa có văn bản cũ"
+     "result": "ok"
     },
     {
      "text": "Sửa đổi, bổ sung khoản 2 Điều 22",
-     "result": "chưa có văn bản cũ"
+     "result": "không đọc được nội dung mới"
     },
     {
      "text": "Sửa đổi, bổ sung Điều 24",
-     "result": "chưa có văn bản cũ"
+     "result": "ok"
     }
    ]
   },
@@ -171,31 +557,57 @@
    "heading": "Chương HH SỬA ĐỔI, BỔ SUNG MỘT SÓ ĐIỀU CỦA THÔNG TƯ SỐ 27/2018/TT- NHNN QUY ĐỊNH CÁC TRƯỜNG HỢP PHONG TỎA, CHÁM DỨT PHONG TỎA VỐN VÀ TÀI SÁN CỦA CHI NHÁNH NGÂN HÀNG NƯỚC NGOÀI",
    "target": {
     "number": "27/2018/TT-NHNN",
-    "title": null,
-    "pdf": null,
-    "url": null
+    "title": "Quy định các trường hợp phong tỏa, chấm dứt phong tỏa vốn và tài sản của chi nhánh ngân hàng nước ngoài",
+    "pdf": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2018/12/27-nhnn.signed.pdf",
+    "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=195603"
    },
    "articles": [
     {
      "num": "11",
-     "heading": "Sửa đổi, bổ sung Điều 11",
-     "status": "chỉ có chữ mới",
+     "heading": "Điều 11. Tổ chức thực hiện",
+     "status": "sửa",
      "rows": [
       {
-       "old": null,
-       "new": [
+       "old": [
         [
-         "+",
+         "=",
          "Điều 11. Tổ chức thực hiện"
         ]
        ],
-       "same": false
-      },
-      {
-       "old": null,
        "new": [
         [
-         "+",
+         "=",
+         "Điều 11. Tổ chức thực hiện"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "-",
+         "Chánh Văn phòng, Chánh Thanh tra, giám sát ngân hàng, "
+        ],
+        [
+         "=",
+         "Thủ trưởng các đơn vị có liên quan thuộc Ngân hàng Nhà nước,"
+        ],
+        [
+         "-",
+         " Giám đốc Ngân hàng Nhà nước chỉ nhánh các tỉnh, thành phố trực thuộc Trung ương, Tổng Giám đốc (Giám\nđốc)"
+        ],
+        [
+         "=",
+         " chỉ nhánh ngân hàng nước ngoài chịu trách nhiệm tổ chức thực hiện Thông\ntư này./."
+        ],
+        [
+         "-",
+         " 4~"
+        ]
+       ],
+       "new": [
+        [
+         "=",
          "Thủ trưởng các đơn vị có liên quan thuộc Ngân hàng Nhà nước, chỉ nhánh ngân hàng nước ngoài chịu trách nhiệm tổ chức thực hiện Thông tư này./."
         ]
        ],
@@ -207,7 +619,7 @@
    "instructions": [
     {
      "text": "Sửa đổi, bổ sung Điều 11",
-     "result": "chưa có văn bản cũ"
+     "result": "ok"
     }
    ]
   },
@@ -303,15 +715,15 @@
    "heading": "Chương VI SỬA ĐỔI, BỔ SUNG MỘT SÓ ĐIỀU CỦA THÔNG TƯ SÓ 31/2024/TT- NHNN QUY ĐỊNH VÈ PHÂN LOẠI TÀI SÁN CÓ TRONG HOẠT ĐỘNG CỦA NGÂN HÀNG THƯƠNG MẠI, TỔ CHỨC TÍN DỤNG PHI NGÂN HÀNG, CHI NHÁNH NGÂN HÀNG NƯỚC NGOÀI, ĐƯỢC SỬA ĐỔI, BỔ SUNG BỞI THÔNG TƯ SÓ 37/2025/TT-NHNN",
    "target": {
     "number": "31/2024/TT-NHNN",
-    "title": null,
-    "pdf": null,
-    "url": null
+    "title": "Quy định về phân loại tài sản có trong hoạt động của ngân hàng thương mại, tổ chức tín dụng phi ngân hàng, chi nhánh ngân hàng nước ngoài",
+    "pdf": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2024/7/31-nhnn.pdf",
+    "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=210625"
    },
    "articles": [],
    "instructions": [
     {
      "text": "Sửa đổi, bổ sung khoản 2 Điều 14",
-     "result": "chưa có văn bản cũ"
+     "result": "không đọc được nội dung mới"
     }
    ]
   },

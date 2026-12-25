@@ -9829,16 +9829,61 @@
    "heading": "Chương V SỬA ĐỔI, BỔ SUNG NGHỊ ĐỊNH SỐ 151/2024/NĐ-CP NGÀY 15 THÁNG 11 NĂM 2024 CỦA CHÍNH PHỦ QUY ĐỊNH CHI TIẾT MỘT SÓ ĐIÊU VÀ BIỆN PHÁP THỊ HÀNH LUẬT TRẬT TỰ, AN TOÀN GIAO THÔNG ĐƯỜNG BỘ ĐƯỢC SỬA ĐỔI, BỔ SUNG BỞI NGHỊ ĐỊNH SÓ 184/2025/NĐ-CP VÀ NGHỊ ĐỊNH SÓ 236/2026/NĐ-CP",
    "target": {
     "number": "151/2024/NĐ-CP",
-    "title": null,
-    "pdf": null,
-    "url": null
+    "title": "Quy định chi tiết một số điều và biện pháp thi hành Luật Trật tự, an toàn giao thông đường bộ",
+    "pdf": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2024/12/151-cp.signed.pdf",
+    "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=211956"
    },
    "articles": [
     {
      "num": "16",
-     "heading": "Sửa đổi, bổ sung khoản 5 Điều 16 Nghị định số 236/2026/NĐ-CP",
-     "status": "chỉ có chữ mới",
+     "heading": "Điều 16. Kinh phí bảo đảm xây dựng, khai thác, vận hành, sử dụng, bảo trì, bảo dưỡng, nâng cấp Cơ sở dữ liệu về trật tự, an toàn giao thông đường bộ",
+     "status": "sửa",
      "rows": [
+      {
+       "old": [
+        [
+         "=",
+         "Điều 16. Kinh phí bảo đảm xây dựng, khai thác, vận hành, sử dụng, bảo trì, bảo dưỡng, nâng cấp Cơ sở dữ liệu về trật tự, an toàn giao thông đường bộ"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "Điều 16. Kinh phí bảo đảm xây dựng, khai thác, vận hành, sử dụng, bảo trì, bảo dưỡng, nâng cấp Cơ sở dữ liệu về trật tự, an toàn giao thông đường bộ"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "1. Đối với các bộ, cơ quan ngang bộ, cơ quan thuộc Chính phủ và địa phương, kinh phí bảo đảm xây dựng, khai thác, vận hành, sử dụng, bảo trì, bảo dưỡng, nâng cấp Cơ sở dữ liệu về trật tự, an toàn giao thông đường bộ thực biện theo quy định của Chính phủ về quản lý đầu tư ứng dụng công nghệ thông tin sử dụng nguồn vốn ngân sách nhà nước và các quy định pháp luật khác có liên quan. `"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "1. Đối với các bộ, cơ quan ngang bộ, cơ quan thuộc Chính phủ và địa phương, kinh phí bảo đảm xây dựng, khai thác, vận hành, sử dụng, bảo trì, bảo dưỡng, nâng cấp Cơ sở dữ liệu về trật tự, an toàn giao thông đường bộ thực biện theo quy định của Chính phủ về quản lý đầu tư ứng dụng công nghệ thông tin sử dụng nguồn vốn ngân sách nhà nước và các quy định pháp luật khác có liên quan. `"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "2. Kinh phí bảo đảm xây dựng, khai thác, vận hành, sử dụng, bảo trì, bảo dưỡng, nâng cấp Cơ sở dữ liệu về trật tự, an toàn giao thông đường bộ cấp cho Bộ Công an từ ngân sách nhà nước theo quy định và nguồn kinh phí từ các khoản thu tiền xử phạt vi phạm hành chính về trật tự, an toàn giao thông đường bộ, tiền đấu giá biển số xe sau khi nộp vào ngân sách nhà nước và nguồn kinh phí khác theo quy định của pháp luật.\nlồ"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "2. Kinh phí bảo đảm xây dựng, khai thác, vận hành, sử dụng, bảo trì, bảo dưỡng, nâng cấp Cơ sở dữ liệu về trật tự, an toàn giao thông đường bộ cấp cho Bộ Công an từ ngân sách nhà nước theo quy định và nguồn kinh phí từ các khoản thu tiền xử phạt vi phạm hành chính về trật tự, an toàn giao thông đường bộ, tiền đấu giá biển số xe sau khi nộp vào ngân sách nhà nước và nguồn kinh phí khác theo quy định của pháp luật.\nlồ"
+        ]
+       ],
+       "same": true
+      },
       {
        "old": null,
        "new": [
@@ -9855,7 +9900,7 @@
    "instructions": [
     {
      "text": "Sửa đổi, bổ sung khoản 5 Điều 16 Nghị định số 236/2026/NĐ-CP",
-     "result": "chưa có văn bản cũ"
+     "result": "ok (khoản mới)"
     }
    ]
   }

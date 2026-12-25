@@ -1,0 +1,2223 @@
+{
+ "id": "220657",
+ "number": "44/2026/QH16",
+ "title": "Luật sửa đổi, bổ sung một số điều của Luật Điện lực",
+ "issued": "2026-11-21",
+ "pdf": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/luatso44_sdbsmsdcualuatdienluc.signed.pdf",
+ "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=220657",
+ "sections": [
+  {
+   "heading": "Điều 1. Sửa đổi, bổ sung một số điều của Luật Điện lực",
+   "target": null,
+   "articles": [
+    {
+     "num": "3",
+     "heading": "Bổ sung khoản 3 vào sau khoản 2 Điều 3 như sau:",
+     "status": "chỉ có chữ mới",
+     "rows": [
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "4. Trường hợp luật khác được ban hành trước ngày 01 tháng 6 năm 2027 có quy định khác với quy định tại Điều 13 của Luật này thì thực hiện theo quy định của Luật này."
+        ]
+       ],
+       "same": false
+      }
+     ]
+    },
+    {
+     "num": "4",
+     "heading": "Bổ sung khoản 2a vào sau khoản 2 như sau:",
+     "status": "chỉ có chữ mới",
+     "rows": [
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "2a. Amoniae xanh là amoniac được tông hợp hoàn toàn từ hydrogen xanh, sử dụng năng lượng tái tạo trong quá trình sản xuất."
+        ]
+       ],
+       "same": false
+      }
+     ]
+    },
+    {
+     "num": "4",
+     "heading": "Sửa đổi, bổ sung khoản 13 như sau:",
+     "status": "chỉ có chữ mới",
+     "rows": [
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "13. Điện năng lượng mới là điện được sản xuất từ một hoặc nhiều nguồn sau đây:"
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "a) Hydrogen xanh;"
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "c) Năng lượng mới khác theo quy định của pháp luật."
+        ]
+       ],
+       "same": false
+      }
+     ]
+    },
+    {
+     "num": "4",
+     "heading": "Bổ sung khoản 36a vào sau khoản 36 như sau:",
+     "status": "chỉ có chữ mới",
+     "rows": [
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "36a. Hydrogen xanh là hydrogen được sản xuất thông qua quá trình điện phân nước đề tách thành hydrogen và oxy, sử dụng 100% điện năng từ nguồn năng lượng tái tạo."
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "52. Chứng chỉ năng lượng tái tạo (REC) là chứng nhận điện tử xác nhận\nthuộc tính năng lượng tái tạo của 01 MWh điện năng được sản xuất từ điện năng lượng tái tạo."
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "33. Chương trình, dự án để thục hiện quy hoạch là tập hợp các dự án điện lực được xác định trong quy hoạch phát triển điện lực hoặc được cơ quan nhà nước có thẩm quyền phê duyệt để triển khai thực hiện quy hoạch phát triển điện lực, phương hướng phát triển mạng lưới cấp điện trong quy hoạch tỉnh trong từng thời kỳ."
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "54. Giá công suất là giá thanh toán cho khả năng sẵn sàng phát điện, khả năng sẵn sảng cung cấp dịch vụ truyền tải điện hoặc khả năng sẵn sảng cung cấp công suất của hệ thống lưu trữ điện nhằm bảo đảm an ninh cung cấp điện, ôn định hệ thống điện, thu hồi chỉ phí đầu tư cố định của dự án.\n5S. Mức lợi nhuận hợp lý là mức lợi nhuận phù hợp với từng loại hình dịch vụ về điện hoặc mức lợi nhuận phù hợp với mức độ rủi ro của dự án, có xét đến cơ cấu nguồn vốn, thời hạn đầu tư, chi phí sử dụng vốn, điều kiện thị trường và đặc điểm của từng loại hình nguồn điện, lưới điện và hệ thống lưu trữ điện."
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "56. Nguồn điện hỗn hợp là tô hợp các nguồn điện được sản xuất từ nhiều nguồn năng lượng sơ cấp khác nhau hoặc kết hợp với hệ thống lưu trữ điện."
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "57. Thị trường chứng chỉ năng lượng tái tạo là thị trường thực hiện các hoạt động đăng ký, chứng nhận, phát hành, giao dịch, chuyển nhượng, sử dụng và hủy chứng chỉ năng lượng tái tạo, được quản lý theo quy định của Chính phủ."
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "58. Can thiệp thị trường điện là hành động thay đổi chế độ vận hành bình thường của thị trường điện theo quy định của Bộ trưởng Bộ Công Thương."
+        ]
+       ],
+       "same": false
+      }
+     ]
+    },
+    {
+     "num": "5",
+     "heading": "Sửa đổi, bổ sung điểm b khoản 2 như sau:",
+     "status": "chỉ có chữ mới",
+     "rows": [
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "b) Đầu tư xây dựng và vận hành nhà máy điện hạt nhân (trừ nhà máy điện hạt nhân sử dụng công nghệ lò phản ứng hạt nhân mô đun nhỏ), nhà máy thủy điện chiến lược đa mục tiêu, lưới điện truyền tải quan trọng theo danh mục do Thủ tướng Chính phủ quyết định;"
+        ]
+       ],
+       "same": false
+      }
+     ]
+    },
+    {
+     "num": "5",
+     "heading": "Bổ sung khoản 4a vào sau khoản 4 như sau:",
+     "status": "chỉ có chữ mới",
+     "rows": [
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "4a. Nhà nước ưu đãi, hỗ trợ về đầu tư, tài chính, tín dụng, đất đai, thủ tục hành chính, quyền sở hữu trí tuệ và các ưu đãi, hỗ trợ khác để thực hiện hoạt động về khoa học, công nghệ và đổi mới sáng tạo, chuyên đổi số, chuyền đổi xanh, phát triển công nghệ cao, công nghệ chiến lược, năng lượng sạch, năng lượng tái tạo, năng lượng mới trong lĩnh vực điện lực; thu hút, đào tạo, phát triển nhân lực chất lượng cao; phát triển hạ tầng SỐ, hệ thống thông tin, cơ sở dữ liệu về điện lực và năng lượng phục vụ quản trị và quản lý nhà nước."
+        ]
+       ],
+       "same": false
+      }
+     ]
+    },
+    {
+     "num": "5",
+     "heading": "Sửa đổi, bổ sung khoản 5 như sau:",
+     "status": "chỉ có chữ mới",
+     "rows": [
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "5. Dự án điện lực sử dụng vốn hỗ trợ phát triển chính thức, vốn vay ưu đãi của nhà tài trợ nước ngoài do doanh nghiệp do Nhà nước nắm giữ 100% vốn điều lệ hoặc\ndoanh nghiệp do doanh nghiệp này năm giữ 100% vốn điều lệ làm chủ đầu tư thuộc danh mục ưu tiên đầu tư của Nhà nước được vay lại vốn và thực hiện phương thức\ncho vay lại theo quy định của Luật Quản lý nợ công."
+        ]
+       ],
+       "same": false
+      }
+     ]
+    },
+    {
+     "num": "5",
+     "heading": "Sửa đổi, bổ sung khoản 6 như sau:",
+     "status": "chỉ có chữ mới",
+     "rows": [
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "6. Có cơ chế phát triển các dự án điện lực phù hợp với cấp độ thị trường điện cạnh tranh trên cơ sở bảo đảm an ninh năng lượng quốc gia, an ninh tải chính quốc gia, bảo đảm lợi ích của Nhà nước và Nhân dân, ôn định kinh tế vĩ mô trong từng thời kỳ."
+        ]
+       ],
+       "same": false
+      }
+     ]
+    },
+    {
+     "num": "5",
+     "heading": "Sửa đổi, bổ sung điểm b khoản 8 như sau:",
+     "status": "chỉ có chữ mới",
+     "rows": [
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "b) Có cơ chế huy động các dự án nhiệt điện sử dụng nguồn khí thiên nhiên trong nước tối đa theo khả năng cấp khí, đáp ứng các yêu cầu ràng buộc về nhiên liệu, công suất và sản lượng phát điện khả dụng của dự án nhiệt điện khí, nhu cầu và ràng buộc kỹ thuật của hệ thống điện quốc gia, bảo đảm hài hòa lợi ích tổng thể của quốc g1a;"
+        ]
+       ],
+       "same": false
+      }
+     ]
+    },
+    {
+     "num": "5",
+     "heading": "Bổ sung điểm d vào sau điểm c khoản 8 như sau:",
+     "status": "chỉ có chữ mới",
+     "rows": [
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "đ) Có cơ chế huy động các nhà máy nhiệt điện khí hiện hữu sử dụng kết hợp nguồn khí thiên nhiên trong nước và khí thiên nhiên hóa lỏng nhập khẩu phù hợp với khả năng cấp khí thiên nhiên trong nước, các — buộc kỹ thuật của hệ thống cung cấp nhiên liệu trong hợp đồng cung cấp khí."
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "b) Có cơ chế, chính sách ưu tiên phát triển, ưu đãi, hỗ trợ đối với từng loại hình nguôn điện năng lượng tái tạo, điện năng lượng mới phù hợp với tình hình phát triên kinh tê - xã hội trong từng thời kỳ; có cơ chê, chính sách đột phá phát triên điện gió ngoài khơi; có cơ chê đặc thù cho phát triên điện rác;"
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "e) Có cơ chế quản lý và chính sách phát triển thị trường chứng chỉ năng lượng tái tạo phù hợp với từng thời kỳ phát triên."
+        ]
+       ],
+       "same": false
+      }
+     ]
+    },
+    {
+     "num": "5",
+     "heading": "Sửa đổi, bổ sung điểm a và điểm b khoản 12 như sau:",
+     "status": "chỉ có chữ mới",
+     "rows": [
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "a) Bảo đảm phản ánh đầy đủ chỉ phí hoạt động sản xuất, kinh doanh điện hợp lý, hợp lệ của đơn vị điện lực; tạo điều kiện cho các thành phần kinh tế đầu tư phát triển điện lực thu hồi đầy đủ chi phí đầu tư, chỉ phí tài chính, chi phí vận hành hợp lý và có mức lợi nhuận hợp lý của từng loại hình dự án điện lực; bảo đảm khả năng huy động vốn cho phát triển điện lực, an ninh năng lượng quốc gia và phát triển bền vững hệ thống điện, góp phần thúc đây phát triển kinh tế - xã hội, đặc biệt là vùng nông thôn, vùng đồng bào dân tộc thiêu số, miền núi, biên giới, hải đảo và vùng có điều kiện kinh tế - xã hội đặc biệt khó khăn;"
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "b) Giá điện được hình thành theo cơ chế thị trường có sự điều tiết của Nhà nước, phù hợp với cấp độ phát triển thị trường điện cạnh tranh và yêu cầu bảo đảm an ninh năng lượng quốc gia. Trường hợp giá bán điện chưa kịp điều chỉnh để bảo đảm ổn định kinh tế vĩ mô, an sinh xã hội thì Nhà nước có cơ chế bù đắp chi phí hợp lý;"
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "đ) Thực hiện cơ cấu biểu giá bán lẻ điện hợp lý; từng bước xóa bỏ bù chéo giá\nđiện giữa các nhóm khách hàng chưa tham gia thị trường bán lẻ điện cạnh tranh;"
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "e) Ngân sách nhà nước hoặc các nguồn tài chính, quỹ hợp lệ, hợp pháp thực hiện hồ trợ tiên điện cho các đôi tượng khách hàng sử dụng điện theo quy định của Chính phủ phù hợp với tình hình phát triên kinh tê - xã hội trong từng thời kỳ."
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "14. Về chính sách phát triển lưới điện thông minh và quản lý nhu cầu điện:"
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "a) Phát triển lưới điện thông minh theo lộ trình được Thủ tướng Chính phủ phê duyệt;"
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "b) Có cơ chế tài chính và cơ chế giá điện để khuyến khích các khách hàng sử dụng điện tham gia các chương trình quản lý nhu cầu điện, tiết kiệm điện phù hợp với từng thời kỳ và cấp độ phát triển của thị trường điện cạnh tranh. Chi phí thực hiện các chương trình quản lý nhu cầu điện, tiết kiệm điện được hạch toán vào giá điện theo quy định của Chính phủ."
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "1a. Hoạt động nghiên cứu, ứng dụng khoa học, công nghệ, chuyền giao công nghệ, chuyển đổi số và đào tạo nguôn nhân lực để phát triển điện lực thực hiện theo quy định của pháp luật về khoa học, công nghệ và đổi mới sáng tạo, công nghệ cao và quy định khác của pháp luật có liên quan."
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "1b. Đầu tư, thiết lập, nâng cấp, vận hành hệ thống thông tin và cơ sở dữ liệu về điện lực và năng lượng từ ngân sách nhà nước để nâng cao hiệu lực, hiệu quả quản trị, quản lý nhà nước về phát triển điện lực và bảo đảm kết nối liên thông, chia sẻ dữ liệu với cơ sở dữ liệu quốc gia, các cơ quan quản lý nhà nước, đơn vị điện lực và tổ chức, cá nhân có liên quan theo quy định của pháp luật. Đơn vị điện lực và cơ quan, tổ chức, cá nhân có liên quan có trách nhiệm cập nhật, kết nối, chia sẻ đầy đủ, chính xác, kịp thời dữ liệu thuộc phạm vi quản lý cho hệ thống thông tin, cơ sở dữ liệu về điện lực và năng lượng. Việc cung cấp, khai thác dữ liệu phải bảo đảm an toàn thông tin, an ninh mạng, an toàn hệ thống điện, bảo vệ bí mật nhà nước, dữ liệu cá nhân, bí mật kinh doanh."
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "2, Phát triển công nghiệp chế tạo và dịch vụ kỹ thuật phục vụ ngành điện lực được quy định như sau:"
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "a) Việc phát triển công nghiệp chế tạo trong lĩnh vực điện lực phải gắn kết đồng\nbộ giữa nghiên cứu, thiết kế, chế tạo, tích hợp, lắp đặt với vận hành, bảo dưỡng, sửa chữa thiết bị, phần mềm điều khiển và hệ thống điện;"
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "b) Các hạng mục, thiết bị, phần mềm, dịch vụ, sản phẩm quan trọng để duy trì cung cấp điện liên tục, bảo đảm an ninh năng lượng quốc gia, an ninh và an toàn hệ thống điện phải do doanh nghiệp trong nước sản xuất, chế tạo, tích hợp, cung cấp\ntheo quy định của Chính phủ;\nc©) Cơ quan có thẩm quyền, chủ đầu tư dự án điện lực sử dụng vốn nhà nước thực hiện cơ chế đặt hàng, chỉ định thầu hoặc đấu thầu rộng rãi để lựa chọn doanh nghiệp trong nước sản xuất, cung ứng các hạng mục, thiết bị, phần mềm, dịch vụ, sản phẩm quan trọng quy định tại điểm b khoản này.\nTrường hợp dự án điện lực phải đấu thầu quốc tế, hồ sơ mời thầu và hợp đồng phải quy định điều kiện bắt buộc nhà thầu nước ngoài liên danh với nhà thầu trong nước và sử dụng nhà thầu phụ trong nước, kèm theo cam kết đào tạo nhân lực và thực hiện đăng ký chuyển giao công nghệ theo quy định của Luật Chuyền giao công nghệ, Luật Công nghệ cao ở các công đoạn tích hợp, vận hành, bảo dưỡng, sửa chữa làm điều kiện bắt buộc để nghiệm thu, thanh toán hợp đồng và thực hiện theo quy định khác của Chính phủ;"
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "đ) Đối với sản phâm, thiết bị, phần. mềm điện lực sản xuất, chế tạo trong nước lần đầu đã được cơ quan, tổ chức có thẩm quyền kiểm định, thử nghiệm và chứng nhận hợp chuẩn, hợp quy, hồ sơ mời thầu không được quy định tiêu chí yêu câu vê thời gian hoặc hợp đồng vận hành thương mại trước đó để hạn chế việc cung cấp."
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "3. Nhà nước bố trí vốn đầu tư công và hỗ trợ kinh phí đầu tư xây dựng, nâng cấp hệ thống trung tâm nghiên cứu và phát triển công nghệ, trung tâm đổi mới sáng tạo, trung tâm dữ liệu, phòng thí nghiệm trọng điểm, trung tâm thử nghiệm, kiểm định và chứng nhận hợp chuẩn, hợp quy đối với công nghệ, thiết bị, phần mềm, sản phẩm khác. Chi phí thử nghiệm, kiểm định, chứng nhận hợp chuẩn, hợp quy lần đầu đối với thiết bị, phần mềm, sản phẩm quan trọng sản xuất trong nước được tính vào tổng mức đầu tư dự án hoặc chỉ phí sản xuất, kinh doanh hợp lệ của doanh nghiệp."
+        ]
+       ],
+       "same": false
+      }
+     ]
+    },
+    {
+     "num": "10",
+     "heading": "Sửa đổi, bổ sung Điều 10 như sau:",
+     "status": "chỉ có chữ mới",
+     "rows": [
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "Điều 10. Quy hoạch phát triển điện lực, phương hướng phát triển mạng lưới cấp điện trong quy hoạch tỉnh, chương trình, dự án để thực hiện quy hoạch"
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "1. Việc lập, thâm định, phê duyệt, công bố, cung cấp thông tin, điều chỉnh, tổ chức thực hiện quy hoạch phát triên điện lực, phương hướng phát triên mạng lưới cấp điện trong quy hoạch tỉnh phải tuân thủ quy định của pháp luật về quy hoạch, quy định của Luật này và bảo đảm các yêu câu sau đây:"
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "a) Bảo đảm cung cấp đủ điện cho nhu cầu phát triển kinh tế - xã hội và đời sống của Nhân dân;"
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "b) Khai thác và sử dụng có hiệu quả nguồn tài nguyên năng lượng trong nước, bảo đảm phát triên bên vững;"
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "c) Tối ưu tổng thể các yếu tố về nguồn điện, truyền tải điện, phân phối điện, sử dụng điện tiệt kiệm và hiệu quả, có lộ trình phù hợp đi đôi với khai thác, sử dụng bên vững tài nguyên, bảo vệ môi trường và chuyên đôi mô hình kinh tê, bảo đảm an ninh năng lượng quốc 81a;"
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "đ) Thực hiện chuyển dịch năng lượng theo các mục tiêu, cam kết quốc gia trên cơ sở tiên bộ khoa học, công nghệ, chính sách phát triên vê năng lượng tái tạo, năng\nlượng mới;"
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "đ) Bảo đảm hệ thống lưới điện đồng bộ với các nguồn điện, đáp ứng nhu cầu phát triên phụ tải của các vùng, địa phương."
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "2. Nội dung quy hoạch phát triển điện lực và phương hướng phát triển mạng lưới cấp điện trong quy hoạch tỉnh không bao gồm:"
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "a) Nguồn điện không tác động hoặc tác động nhỏ đến hệ thống điện quốc g1;"
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "b) Nguồn điện không đấu nối, không bán điện vào hệ thống điện quốc gia, trừ trường hợp xuất khẩu, nhập khẩu điện;"
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "c) Lưới điện hạ áp;"
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "đ) Cải tạo, nâng cấp dự án điện lực không làm tăng quy mô công suất hoặc cấp điện áp, không phát sinh nhu câu sử dụng đất."
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "3. Tổ chức thực hiện chương trình, dự án để thực hiện quy hoạch:"
+        ]
+       ],
+       "same": false
+      }
+     ]
+    },
+    {
+     "num": "12",
+     "heading": "Sửa đổi, bổ sung khoản 1 như sau:",
+     "status": "chỉ có chữ mới",
+     "rows": [
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "1, Các mốc tiến độ thực hiện đầu tư xây dựng dự án điện lực phải được quy định tại một trong các văn bản sau đây: Giấy chứng nhận đăng ký đầu tư, văn bản chấp thuận chủ trương đầu tư, văn bản chấp thuận nhà đầu tư, hợp đồng dự án đầu tư kinh doanh, văn bản điều chỉnh có liên quan (nếu có)."
+        ]
+       ],
+       "same": false
+      }
+     ]
+    },
+    {
+     "num": "12",
+     "heading": "Sửa đổi, bổ sung khoản 2 như sau:",
+     "status": "chỉ có chữ mới",
+     "rows": [
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "2. Trong từng thời kỳ và đối với từng loại hình dự án đầu tư nguồn điện, Chính phủ quy định vê cơ chế bảo đảm tiêu thụ nguồn khí thiên nhiên khai thác trong nước;\nnguyên tắc chuyển ngang giá nhiên liệu sang, giá điện; sản lượng điện hợp đồng tối thiểu dài hạn và thời gian áp dụng; nguyên tắc bù đắp giá cố định khi tham gia thị\ntrường điện cạnh tranh; nguyên tắc chia sẻ chỉ phí hạ tầng lưới điện dùng chung và các cơ chê bù đắp chi phí hợp lý."
+        ]
+       ],
+       "same": false
+      }
+     ]
+    },
+    {
+     "num": "12",
+     "heading": "Bổ sung khoản 5 vào sau khoản 4 như sau:",
+     "status": "chỉ có chữ mới",
+     "rows": [
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "5, Đơn vị truyền tải điện thu hồi chỉ phí đầu tư xây dựng dự án lưới điện truyền tải thông qua giá dịch vụ truyền tải điện theo quy định tại khoản 6 Điều 51 của Luật này và ký kết hợp đồng dịch vụ truyền tải điện với khách hàng sử dụng lưới điện truyền tải, trừ các trường hợp đầu tư lưới điện đấu nối đồng bộ trong phạm vi dự án đầu tư nguồn điện được xác định trong giá dịch vụ phát điện theo quy định tại khoản 1 Điều 51 của Luật này hoặc lưới điện kết nối riêng để mua bán điện trực tiếp theo quy định tại Điều 47 của Luật này."
+        ]
+       ],
+       "same": false
+      }
+     ]
+    },
+    {
+     "num": "13",
+     "heading": "Sửa đổi, bổ sung Điều 13 như sau:",
+     "status": "chỉ có chữ mới",
+     "rows": [
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "Điều 13. Chủ trương đầu tư dự án điện lực"
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "1. Dự án điện lực thuộc chương trình, dự án để thực hiện quy hoạch đã được phê duyệt mà nhà đầu tư có đề nghị Nhà nước giao, cho thuê, xác nhận đăng ký sử dụng khu vực biển (nếu có), giao đất, cho thuê đất hoặc cho phép chuyển mục đích sử dụng đất theo quy định của pháp luật về đất đai không phải thực hiện thủ tục chấp thuận chủ trương đầu tư, trừ các trường hợp sau đây:"
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "a) Dự án điện hạt nhân;"
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "b) Dự án thuộc thẩm quyền chấp thuận chủ trương đầu tư của Quốc hội theo quy định của Luật Đâu tư;"
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "c) Dự án thuộc diện quyết định chủ trương đầu tư theo quy định của Luật Ngân sách nhà nước, Luật Đâu tư theo phương thức đôi tác công tư;"
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "đ) Dự án điện lực thực hiện tại khu vực có ảnh hưởng đến quốc phòng, an ninh mà có đê nghị Nhà nước g1ao, cho thuê, xác nhận đăng ký sử dụng khu vực biên, đê nghị Nhà nước giao đất, cho thuê đất, cho phép chuyền mục đích sử dụng đất."
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "2. Dự án điện lực không phải thực hiện thủ tục chấp thuận chủ trương đầu tư theo quy định tại khoản 1 Điều này đồng thời thuộc trường hợp quy định tại khoản 1 Điều 18 của Luật này thì văn bản chấp thuận nhà đầu tư thay thế cho văn bản chấp thuận chủ trương đầu tư và là cơ sở để thực hiện đăng ký quy hoạch, kế hoạch sử dụng đất; giao đất, cho thuê đất, đất có mặt nước; giao, cho thuê, xác nhận đăng ký sử dụng khu vực biển; chuyển mục đích sử dụng đất, đất có mặt nước; gia hạn, ưu đãi, chấm đứt và bảo đảm dự án đầu tư (nếu có); chủ trương chuyển mục đích sử dụng rừng, chuyển mục đích sử dụng rừng và thực hiện các thủ tục khác theo quy định của pháp luật có liên quan. Văn bản chấp thuận nhà đầu tư không thay thế việc thực hiện các thủ tục khác theo quy định của pháp luật."
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "3. Chính phủ quy định việc chấp thuận nhà đầu tư dự án điện lực không phải thực hiện thủ tục chấp thuận chủ trương đầu tư quy định tại khoản 2 Điều này; việc điêu chỉnh chấp thuận nhà đâu tư và trường hợp phải điều chỉnh chấp thuận nhà đầu tư."
+        ]
+       ],
+       "same": false
+      }
+     ]
+    },
+    {
+     "num": "15",
+     "heading": "Sửa đổi, bổ sung Điều 15 như sau:",
+     "status": "chỉ có chữ mới",
+     "rows": [
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "Điều 15. Đầu tư xây dựng dự án, công trình điện lực cấp bách"
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "1. Thủ tướng Chính phủ quyết định phê duyệt danh mục dự án, công trình điện lực cấp bách trên cơ sở đánh giá, đề xuất của Bộ Công Thương hoặc Ủy ban nhân dân cấp tỉnh theo phân cấp quản lý quy hoạch, trừ dự án thuộc thẩm quyền chấp thuận chủ trương đầu tư của Quốc hội."
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "2. Việc đầu tư xây dựng dự án, công trình điện lực cấp bách thực hiện theo quy định của pháp luật về xây dựng và quy định khác của pháp luật có liên quan."
+        ]
+       ],
+       "same": false
+      }
+     ]
+    },
+    {
+     "num": "15",
+     "heading": "Sửa đổi, bổ sung khoản 1 như sau:",
+     "status": "chỉ có chữ mới",
+     "rows": [
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "1, Dự án đầu tư kinh doanh điện lực thuộc trường hợp sau đây được lựa chọn\nnhà đầu tư dự án không thông qua đấu giá quyền sử dụng đất, quyền sử dụng khu vực biển hoặc đấu thầu lựa chọn nhà đầu tư:"
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "a) Dự án đầu tư độc quyền của Nhà nước quy định tại điểm a và điểm b khoản 2 Điều 5 của Luật này, dự án điện lực cấp bách theo quy định tại khoản 1 Điều 14 của Luật này;"
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "b) Dự án thủy điện mở rộng do nhà đầu tư sở hữu dự án hiện hữu đề xuất;\n.©) Dự án lưới điện, trừ lưới điện đấu nối đồng bộ thuộc phạm vi đầu tư dự án nguôn điện thuộc trường hợp quy định tại Điều 19 của Luật này;"
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "d) Dự án điện gió ngoài khơi, dự án nhiệt điện không đấu thầu lựa chọn nhà đầu tư vì lý do quốc phòng, an ninh;\n: đ) Dự án điện lực thực hiện mục tiêu làm chủ công nghệ, phát triển năng lực thiệt kê, chê tạo thiệt bị trong nước, tích hợp hệ thống, hình thành nhà thâu EPC;"
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "e) Trường hợp khác theo quy định của pháp luật có liên quan."
+        ]
+       ],
+       "same": false
+      }
+     ]
+    },
+    {
+     "num": "15",
+     "heading": "Sửa đổi, bổ sung khoản 2 như sau:",
+     "status": "chỉ có chữ mới",
+     "rows": [
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "2. Trừ trường hợp quy định tại khoản 1 Điều này, các trường hợp lựa chọn nhà đầu tư dự án đầu tư kinh doanh điện lực thông qua đấu giá quyền sử dụng đất, quyền sử dụng khu vực biển thực hiện theo quy định của pháp luật về đất đai, pháp luật về tài nguyên, môi trường biển và hải đảo."
+        ]
+       ],
+       "same": false
+      }
+     ]
+    },
+    {
+     "num": "15",
+     "heading": "Bổ sung khoản 4 vào sau khoản 3 như sau:",
+     "status": "chỉ có chữ mới",
+     "rows": [
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "4. Chính phủ quy định chi tiết điểm d khoản 1 Điều này; quy định việc lựa chọn nhà đầu tư dự án quy định tại điểm đ khoản 1 Điều này gắn với các tiêu chí để được lựa chọn, việc hậu kiểm và biện pháp xử lý khi không thực hiện cam kết của nhà đầu tư phù hợp với tình hình phát triển kinh tế - xã hội trong từng thời kỳ."
+        ]
+       ],
+       "same": false
+      }
+     ]
+    },
+    {
+     "num": "19",
+     "heading": "Sửa đổi, bổ sung Điều 19 như sau:",
+     "status": "chỉ có chữ mới",
+     "rows": [
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "Điều 19. Đấu thầu lựa chọn nhà đầu tư dự án đầu tư kinh doanh điện lực"
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "1. Việc tổ chức đấu thầu lựa chọn nhà đầu tư dự án được thực hiện theo quy định của pháp luật về đâu thâu và quy định tại Điều này."
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "2. Trường hợp đấu thầu có tiêu chuẩn đánh giá về hiệu quả phát triển ngành điện là giá điện và thời hạn hợp đồng mua bán điện, bên mua điện có trách nhiệm giao kết hợp đồng mua bán điện với nhà đầu tư trúng thầu trên cơ sở giá điện, thời hạn hợp đồng mua bán điện trong hồ sơ dự thầu của nhà đầu tư trúng thầu, không được đàm phán lại làm thay đổi kết quả lựa chọn nhà đầu tư."
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "3. Đối với từng loại hình dự án đầu tư kinh doanh điện lực, Chính phủ quy định các nội dung sau đây:"
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "a) Trường hợp phải tổ chức đấu thầu lựa chọn nhà đầu tư dự án đầu tư kinh doanh điện lực phù hợp với tình hình phát triên kinh tê - xã hội trong từng thời kỳ;"
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "b) Yêu cầu đặc thù của dự án đầu tư kinh doanh điện lực tại hồ sơ mời thầu lựa chọn nhà đâu tư; thành phân, công thức tính toán giá điện trong hồ sơ dự thâu;"
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "c) Tiêu chuẩn đánh giá và phương pháp đánh giá hồ sơ dự thầu của nhà đầu tư thực hiện dự án đâu tư kinh doanh điện lực;"
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "đ) Ưu tiên hoặc ưu đãi đối với nhà đầu tư đã thực hiện khảo sát phục vụ lập dự án đâu tư đôi với từng loại hình dự án đâu tư kinh doanh điện lực;"
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "đ) Cơ quan được giao quyết định tổ chức đầu thầu lựa chọn nhà đầu tư dự án đầu tư kinh doanh điện lực, trừ dự án thuộc thẩm quyền chấp thuận chủ trương đầu tư của Quốc hội;"
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "e) Việc xác định bên mua điện phủ hợp với tình hình phát triển kinh tế - xã hội trong từng thời kỳ."
+        ]
+       ],
+       "same": false
+      }
+     ]
+    },
+    {
+     "num": "20",
+     "heading": "Bổ sung khoản 1a vào sau khoản 1 như sau:",
+     "status": "chỉ có chữ mới",
+     "rows": [
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "1a. Hoạt động điều tra, khảo sát, khai thác, sử dụng tài nguyên năng lượng tái tạo, năng lượng mới trên lãnh thô Việt Nam phải được thực hiện dưới sự quản lý của cơ quan nhà nước có thẩm quyền."
+        ]
+       ],
+       "same": false
+      }
+     ]
+    },
+    {
+     "num": "20",
+     "heading": "Sửa đổi, bổ sung khoản 3 như sau:",
+     "status": "chỉ có chữ mới",
+     "rows": [
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "3. Khuyến khích tổ chức, cá nhân đầu tư dự án điện gió, điện mặt trời kết hợp với đâu tư hệ thống lưu trữ điện hoặc sản xuất hydrogen xanh, amoniac xanh đê phục vụ hoạt động phát điện, sử dụng điện."
+        ]
+       ],
+       "same": false
+      }
+     ]
+    },
+    {
+     "num": "20",
+     "heading": "Bổ sung khoản 7a vào sau khoản 7 như sau:",
+     "status": "chỉ có chữ mới",
+     "rows": [
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "7a. Nguyên tắc hoạt động, quản lý và phát triển thị trường chứng chỉ năng lượng tái tạo bao gôm:"
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "a) Bảo đảm công khai, minh bạch, cạnh tranh, hiệu quả và phù hợp với cơ chế thị trường;"
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "b) Chứng chỉ năng lượng tái tạo có thê được giao dịch, chuyển nhượng và sử dụng độc lập với hoạt động mua bán điện. Việc chuyền giao chứng chỉ năng lượng tái tạo cùng với giao dịch mua bán điện thực hiện theo thỏa thuận của các bên và quy định của pháp luật. Một chứng chỉ năng lượng tái tạo chỉ được sử dụng một lân đê xác nhận thuộc tính năng lượng tái tạo;"
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "c) Chứng chỉ năng lượng tái tạo là tài sản của tổ chức, cá nhân được cấp chứng chỉ theo quy định của pháp luật;"
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "đ) Giá giao dịch chứng chỉ năng lượng tái tạo được xác định theo cơ chế thị trường:"
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "đ) Quản lý thị trường chứng chỉ năng lượng tái tạo được thực hiện thông qua hệ thống đăng ký và chứng nhận chứng chỉ năng lượng tái tạo;\n©) Chứng chỉ năng lượng tái tạo được công nhận và liên thông với thị trường quốc tế theo điều ước quốc tế mà nước Cộng hòa xã hội chủ nghĩa Việt Nam là thành viên hoặc theo quy định của Chính phủ."
+        ]
+       ],
+       "same": false
+      }
+     ]
+    },
+    {
+     "num": "20",
+     "heading": "Sửa đổi, bổ sung khoản 8 như sau:",
+     "status": "chỉ có chữ mới",
+     "rows": [
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "8. Chính phủ quy định các nội dung sau đây:"
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "a) Cơ chế ưu đãi, hỗ trợ đầu tư phát triển nguồn điện năng lượng tái tạo kết hợp với hệ thống lưu trữ điện;"
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "b) Lộ trình phát triển thị trường chứng chỉ năng lượng tái tạo; hình thức giao dịch chứng chỉ năng lượng tái tạo; trình tự, thủ tục đăng ký, chứng nhận, phát hành, giao dịch, chuyển nhượng, sử dụng và hủy chứng chỉ năng lượng tái tạo phù hợp với nguyên tắc quy định tại khoản 7a Điều này;"
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "ce) Quản lý, giám sát hoạt động của thị trường chứng chỉ năng lượng tái tạo;"
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "đ) Nội dung khác liên quan đến phát triển điện năng lượng tái tạo, điện năng lượng mới."
+        ]
+       ],
+       "same": false
+      }
+     ]
+    },
+    {
+     "num": "26",
+     "heading": "Sửa đổi, bổ sung điểm a khoản 3 Điều 26 như sau:",
+     "status": "chỉ có chữ mới",
+     "rows": [
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "a) Sản lượng điện hợp đồng tối thiểu dài hạn kuya sản lượng điện được huy động của dự án bán điện lên hệ thống điện quốc gia;"
+        ]
+       ],
+       "same": false
+      }
+     ]
+    },
+    {
+     "num": "27",
+     "heading": "Sửa đổi, bổ sung khoản 2 và khoản 3 Điều 27 như sau:",
+     "status": "chỉ có chữ mới",
+     "rows": [
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "2. Việc lựa chọn đơn vị khảo sát dự án điện gió ngoài khơi được thực hiện trước khi lựa chọn nhà đầu tư dự án. Văn bản chấp thuận đơn vị khảo sát của cơ quan quản lý nhà nước về điện lực là cơ sở để xem xét giao, cho thuê, xác nhận đăng ký khu vực biển và không thay thế văn bản giao, cho thuê, xác nhận đăng ký khu vực biển của cơ quan quản lý nhà nước về tài nguyên, môi trường biển và hải đảo.\nChính phủ quy định chi tiết khoản này."
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "3. Việc xử lý chi phí khảo sát do doanh nghiệp do Nhà nước nắm giữ 100% vốn điêu lệ thực hiện được quy định như sau:"
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "a) Chi phí khảo sát do doanh nghiệp thực hiện chịu trách nhiệm thu xếp; doanh nghiệp này được góp vôn đâu tư dự án tại khu vực biên đã được giao, cho thuê, xác nhận đăng ký;"
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "b) Trường hợp không thực hiện quyền góp vốn đầu tư dự án quy định tại điểm a khoản này, nhà đâu tư được lựa chọn thực hiện dự án có trách nhiệm hoàn trả chi phí khảo sát cho doanh nghiệp đã thực hiện khảo sát."
+        ]
+       ],
+       "same": false
+      }
+     ]
+    },
+    {
+     "num": "31",
+     "heading": "Sửa đổi, bổ sung Điều 31 như sau:",
+     "status": "chỉ có chữ mới",
+     "rows": [
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "lãi\n“Điều 31. Điều kiện cấp giấy phép hoạt động điện lực 1, Đối với lĩnh vực phát điện (bao gồm hệ thống lưu trữ điện), tổ chức được cấp giây phép hoạt động điện lực phải đáp ứng các điêu kiện sau đây:"
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "a) Có hạng mục công trình, công trình phát điện được xây dựng, lắp đặt theo thiệt kê được phê duyệt, đáp ứng điêu kiện đưa hạng mục công trình, công trình vào khai thác, sử dụng;"
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "b) Có hạng mục công trình, công trình phát điện được xây dựng, lắp đặt phù hợp với quy hoạch phát triển điện lực, phương hướng phát triển mạng lưới cấp điện trong quy hoạch tỉnh, chương trình, dự án để thực hiện quy hoạch và các quyết định điều chỉnh (nếu có), trừ trường hợp quy định tại khoản 2 Điều 10 của Luật này; tuân thủ quy định của pháp luật về biển, pháp luật về đất đai, pháp luật về bảo vệ môi trường và quy định khác của pháp luật có liên quan;"
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "e) Có tài liệu quản lý an toàn đập, hồ chứa nước đối với nhà máy thủy điện theo quy định của pháp luật;"
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "d) Có đội ngũ trực tiếp tham gia công tác vận hành đáp ứng yêu cầu về số lượng và điều kiện chuyên môn, nghiệp vụ."
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "2. Đối với lĩnh vực truyền tải điện, phân phối điện, tổ chức được cấp giấy phép hoạt động điện lực phải đáp ứng các điêu kiện sau đây:"
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "a) Có hạng mục công trình, công trình truyền tải điện, phân phối điện được xây dựng, lắp đặt theo thiệt kê được phê duyệt, đáp ứng điêu kiện đưa hạng mục công trình, công trình vào khai thác, sử dụng;"
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "b) Có đội ngũ trực tiếp tham gia công tác vận hành đáp ứng yêu cầu về số lượng và điêu kiện chuyên môn, nghiệp vụ."
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "3. Đối với lĩnh vực bán buôn điện, bán lẻ điện, tổ chức được cấp giấy phép hoạt động điện lực phải có đội ngũ kinh doanh đáp ứng yêu câu về sô lượng và điêu kiện chuyên môn, nghiệp vụ."
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "4. Chính phủ quy định chi tiết Điều này và điều kiện duy trì hoạt động điện lực đê bảo đảm an toàn, chất lượng dịch vụ theo từng lĩnh vực hoạt động điện lực."
+        ]
+       ],
+       "same": false
+      }
+     ]
+    },
+    {
+     "num": "32",
+     "heading": "Sửa đổi, bổ sung điểm a khoản 2 Điều 32 như sau:",
+     "status": "chỉ có chữ mới",
+     "rows": [
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "a) Theo đề nghị của tổ chức khi có sự thay đổi một trong các nội dung của giấy phép hoạt động điện lực quy định tại các khoản 1, 2, 3 và 4 Điều 34 của Luật này;"
+        ]
+       ],
+       "same": false
+      }
+     ]
+    },
+    {
+     "num": "33",
+     "heading": "Sửa đổi, bỗổ sung điểm b khoản 1 Điều 33 như sau:",
+     "status": "chỉ có chữ mới",
+     "rows": [
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "b) Tổ chức hoạt động phát điện có công suất lắp đặt đưới mức công suất theo quy định của Chính phủ được miễn trừ giây phép hoạt động điện lực trong lĩnh vực phát điện, phân phôi điện, bán buôn điện, bán lẻ điện từ cơ sở phát điện đó;"
+        ]
+       ],
+       "same": false
+      }
+     ]
+    },
+    {
+     "num": "41",
+     "heading": "Bổ sung khoản 2a vào sau khoản 2 Điều 41 như sau:",
+     "status": "chỉ có chữ mới",
+     "rows": [
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "28, Đối tượng mua bán điện trên thị trường điện cạnh tranh có nghĩa vụ chuyển đôi hợp đồng mua bán điện phù hợp với cấp độ phát triên và thiệt kê thị trường điện\ncạnh tranh, bảo đảm quyền và lợi ích hợp pháp của các bên liên quan trong hợp đồng mua bán điện theo quy định của Chính phủ."
+        ]
+       ],
+       "same": false
+      }
+     ]
+    },
+    {
+     "num": "42",
+     "heading": "Bổ sung điểm 1 vào sau điểm k khoản 1 như sau:",
+     "status": "chỉ có chữ mới",
+     "rows": [
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "J) Can thiệp thị trường điện."
+        ]
+       ],
+       "same": false
+      }
+     ]
+    },
+    {
+     "num": "42",
+     "heading": "Sửa đổi, bổ sung khoản 2 như sau:",
+     "status": "chỉ có chữ mới",
+     "rows": [
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "2. Bộ trưởng Bộ Công Thương quy định thiết kế thị trường điện cạnh tranh,\nnguyên tắc vận hành thị trường điện cạnh tranh và quy định chi tiết khoản 1 Điều này phù hợp với lộ trình phát triển của thị trường điện cạnh tranh."
+        ]
+       ],
+       "same": false
+      }
+     ]
+    },
+    {
+     "num": "44",
+     "heading": "Bổ sung khoản 4a vào sau khoản 4 Điều 44 như sau:",
+     "status": "chỉ có chữ mới",
+     "rows": [
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "4a. Bên mua điện trong hợp đồng bán buôn điện có trách nhiệm bảo đảm chất lượng điện năng theo quy định của Chính phủ."
+        ]
+       ],
+       "same": false
+      }
+     ]
+    },
+    {
+     "num": "46",
+     "heading": "Sửa đổi, bổ sung khoản 1 như sau:",
+     "status": "chỉ có chữ mới",
+     "rows": [
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "1, Mua bán điện với nước ngoài bao gồm hoạt động mua bán điện với nước ngoài thông qua hệ thống điện quốc gia hoặc đấu nối trực tiếp không thông qua hệ thống điện quốc gia. Việc mua bán điện với nước ngoài phải bảo đảm an ninh năng lượng quốc gia, lợi ích của Nhà nước và Nhân dân, lợi ích của khách hàng sử dụng điện và phải phù hợp với quy hoạch phát triển điện lực đã được phê duyệt."
+        ]
+       ],
+       "same": false
+      }
+     ]
+    },
+    {
+     "num": "46",
+     "heading": "Sửa đổi, bổ sung khoản 5 như sau:",
+     "status": "chỉ có chữ mới",
+     "rows": [
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "S, Giá nhập khẩu điện do bên mua điện và bên bán điện thỏa thuận phù hợp với khung giá nhập khẩu điện do Bộ trưởng Bộ Công Thương ban hành, trừ trường hợp không áp dụng khung giá nhập khẩu điện theo quy định của Chính phủ, bảo đảm nguyên tắc tiết kiệm chi phí mua điện."
+        ]
+       ],
+       "same": false
+      }
+     ]
+    },
+    {
+     "num": "46",
+     "heading": "Sửa đổi, bổ sung điểm e khoản 6 như sau:",
+     "status": "chỉ có chữ mới",
+     "rows": [
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "c) Trường hợp xuất khẩu điện với nước ngoài qua hệ thống điện quốc gia, giá xuất khẩu điện bảo đảm thu hồi chỉ phí sản xuất, kinh doanh điện và lợi nhuận hợp lý."
+        ]
+       ],
+       "same": false
+      }
+     ]
+    },
+    {
+     "num": "46",
+     "heading": "Sửa đổi, bổ sung khoản 8 như sau:",
+     "status": "chỉ có chữ mới",
+     "rows": [
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "§. Chính phủ quy định về mua bán điện với nước ngoài; hỗ sơ, trình tự, thủ tục phê duyệt chủ trương mua bán điện với nước ngoài; hô sơ, trình tự, thủ tục xây\ndựng, phê duyệt khung giá nhập khẩu điện, phương pháp lập khung giá nhập khẩu điện áp dụng cho quốc gia cụ thể."
+        ]
+       ],
+       "same": false
+      }
+     ]
+    },
+    {
+     "num": "47",
+     "heading": "Sửa đổi, bổ sung khoản 3 Điều 47 như sau:",
+     "status": "chỉ có chữ mới",
+     "rows": [
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "3. Chính phủ quy định cơ chế mua bán điện trực tiếp giữa khách hàng sử dụng điện lớn, đơn vị bán lẻ điện và đơn vị phát điện; quy mô, điêu kiện của đơn vị bán lẻ điện; hồ sơ, trình tự, thủ tục, trách nhiệm của các bên liên quan khi tham gia cơ chê mua bán điện trực tiếp; các khoản chi phí mà đôi tượng tham gia cơ chê mua\nl8\nbán điện trực tiếp phải trả, bao gồm chỉ phí điện năng, chỉ phí sử dụng dịch vụ hệ thống điện, chỉ phí thanh toán bù trừ chênh lệch và các chi phí khác phù hợp với hình thức mua bán điện trực tiếp, bảo đảm tính đúng, tính đủ, công khai và minh bạch."
+        ]
+       ],
+       "same": false
+      }
+     ]
+    },
+    {
+     "num": "48",
+     "heading": "Sửa đổi, bổ sung khoản 4 Điều 48 như sau:",
+     "status": "chỉ có chữ mới",
+     "rows": [
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "4. Bên mua điện không trả tiền điện theo thỏa thuận tại hợp đồng và đã được bên bán điện thông báo về việc thanh toán tiền điện 02 lần cách nhau không dưới 03 ngày thì bên bán điện có quyền ngừng cấp điện. Hai bên tự thỏa thuận và ghi rõ trong hợp đồng mua bán điện về thời điểm bên bán điện có quyền ngừng cấp điện. Thời điêm bên bán điện bắt đầu có quyền ngừng cấp điện không vượt quá 10 ngày kể từ ngày bên bán điện có thông báo đầu tiên. Kê từ thời điểm đã được thỏa thuận, bên bán điện có quyền thực hiện ngừng cấp điện nhưng phải thông báo thời điểm ngừng cấp điện cho bên mua điện trước 24 giờ và không chịu trách nhiệm về thiệt hại do việc ngừng cấp điện gây ra. Bên bán điện phải thực hiện cấp điện trở lại sau khi bên mua điện thanh toán tiền điện và thực hiện đầy đủ thủ tục đề nghị cấp điện trở lại theo quy định của pháp luật về điện lực."
+        ]
+       ],
+       "same": false
+      }
+     ]
+    },
+    {
+     "num": "49",
+     "heading": "Sửa đổi, bổ sung các điểm b, c và d khoản 2 như sau:",
+     "status": "chỉ có chữ mới",
+     "rows": [
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "b) Khi có nhu cầu sửa chữa, bảo dưỡng, đại tu, xây lắp các công trình điện và nhu câu khác theo kế hoạch của bên bán điện hoặc theo yêu cầu của bên mua điện hoặc theo yêu cầu của tổ chức, cá nhân trong trường hợp để bảo đảm an toàn thi công các công trình phục vụ lợi ích quốc gia, lợi ích công cộng, bên bán điện có trách nhiệm thông báo cho bên mua điện biết trước thời điểm ngừng hoặc giảm mức cung cấp điện ít nhất là 05 ngày bằng hình thức thông báo được thống nhất trong hợp đồng mua bán điện;"
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "c) Khi tổ chức, cá nhân liên quan có yêu cầu ngừng cấp điện để bảo đảm an toàn phục vụ thi công các công trình không thuộc trường hợp quy định tại điểm b khoản này, tổ chức, cá nhân liên quan có trách nhiệm thống nhất phạm vi ảnh hưởng của việc ngừng cấp điện với bên bán điện. Bên bán điện có trách nhiệm báo Cáo cơ quan quản lý nhà nước tại địa phương phạm vi ảnh hưởng của việc ngừng cấp điện trước khi thực hiện và thông báo cho bên mua điện biết trước thời điểm ngừng hoặc giảm mức cung cấp điện ít nhất là 05 ngày bằng hình thức thông báo được thống nhất trong hợp đồng mua bán điện;"
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "d) Theo yêu cầu bằng văn bản của cơ quan nhà nước có thẩm quyền trong trường hợp tổ chức, cá nhân có hành vi quy định tại các khoản 2, 4, 7, 8, 9 và 11 Điều 9 của Luật này;"
+        ]
+       ],
+       "same": false
+      }
+     ]
+    },
+    {
+     "num": "49",
+     "heading": "Bổ sung các điểm đ, e và gø vào sau điểm d khoản 2 như sau:",
+     "status": "chỉ có chữ mới",
+     "rows": [
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "đ) Không thực hiện biện pháp bảo đảm thực hiện hợp đồng theo quy định tại khoản 4 Điều 44 của Luật này;"
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "e) Không thanh toán tiền điện theo quy định tại khoản 4 Điều 48 của Luật này;\nø) Theo yêu cầu bằng văn bản của cơ quan nhà nước có thẩm quyền trong\ntrường hợp tổ chức, cá nhân có hành vi vi phạm pháp luật và phải áp dụng biện pháp ngừng cung cấp điện theo quy định của pháp luật."
+        ]
+       ],
+       "same": false
+      }
+     ]
+    },
+    {
+     "num": "49",
+     "heading": "Sửa đổi, bổ sung khoản 3 như sau:",
+     "status": "chỉ có chữ mới",
+     "rows": [
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "3. Bộ trưởng Bộ Công Thương quy định chi tiết về trình tự ngừng, giảm mức cung cấp điện quy định tại khoản 2 Điều này; phương pháp xác định và mức chi phí ngừng, cấp điện trở lại."
+        ]
+       ],
+       "same": false
+      }
+     ]
+    },
+    {
+     "num": "50",
+     "heading": "Sửa đổi, bổ sung điểm a như sau:",
+     "status": "chỉ có chữ mới",
+     "rows": [
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "a) Chính phủ quy định cơ chế, thời gian điều chỉnh giá bán lẻ điện bình quân;\ncơ chế tài chính phù hợp với lộ trình xóa bỏ bù chéo giá điện quy định tại điểm c khoản này;"
+        ]
+       ],
+       "same": false
+      }
+     ]
+    },
+    {
+     "num": "50",
+     "heading": "Sửa đổi, bổ sung điểm c và điểm d như sau:",
+     "status": "chỉ có chữ mới",
+     "rows": [
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "*c) Bộ Công Thương xây dựng, trình Chính phủ, Thủ tướng Chính phủ quy định nội dung tại điểm a và điểm b khoản này. Bộ Công Thương xây dựng, trình\nThủ tướng Chính phủ quyết định về giá bán điện ở khu vực nông thôn, miên núi, biên giới, hải đảo chưa nối lưới điện quốc gia phù hợp với cấp độ thị trường điện cạnh tranh; lộ trình xóa bỏ bù chéo giá điện quy định tại khoản 12 Điều 5 của Luật này; lộ trình cải tiến cơ cấu biểu giá bán lẻ điện, bao gồm giá bán lẻ điện có nhiều thành phần. mà trong đó có tôi thiểu là 02 thành phần như giá công suất, giá điện năng, giá cố định, giá biến đổi hoặc thành phần giá khác (nếu có) được áp dụng cho các nhóm khách hàng khi điều kiện kỹ thuật cho phép; lộ trình áp dụng giá bán lẻ điện giờ cao điểm, thấp điểm và bình thường cho nhóm khách hàng sinh hoạt khi điều kiện kỹ thuật cho phép;"
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "đ) Căn cứ cấp độ thị trường điện cạnh tranh, lộ trình xóa bỏ bù chéo giá điện, Bộ trưởng Bộ Công Thương quy định phương pháp xác định giá bán buôn điện, phương pháp lập và trình tự, thủ tục phê duyệt khung giá bán buôn điện; quy định việc thực hiện giá bán lẻ điện và giá bán buôn điện; ban hành khung giá bán buôn điện, giá bán buôn điện; ban hành biêu giá bán lẻ điện."
+        ]
+       ],
+       "same": false
+      }
+     ]
+    },
+    {
+     "num": "51",
+     "heading": "Sửa đổi, bổ sung điểm a và điểm b khoản 1 như sau:",
+     "status": "chỉ có chữ mới",
+     "rows": [
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "a) Giá hợp đồng mua bán điện và thời hạn hợp đồng mua bán điện do các bên thỏa thuận hoặc được xác định thông qua đấu thầu lựa chọn nhà đầu tư hoặc theo quy định khác của Chính phủ phù hợp với tình hình phát triển kinh tế - xã hội trong từng thời kỳ;"
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "b) Giá hợp đồng mua bán điện xác định bởi các thành phần gồm: giá cố định, giá vận hành và bảo dưỡng, giá biến đổi và các thành phần giá khác. Nhà máy điện đầu tư theo phương thức đối tác công tư quy định tại Điều 16 của Luật này thì giá hợp đồng mua bán điện xác định bởi các thành phần gồm: giá công suất, giá vận hành và bảo đưỡng, giá điện năng và các thành phần giá khác;"
+        ]
+       ],
+       "same": false
+      }
+     ]
+    },
+    {
+     "num": "51",
+     "heading": "Sửa đổi, bổ sung điểm e và điểm ø khoản 1 như sau:",
+     "status": "chỉ có chữ mới",
+     "rows": [
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "e) Chính phủ quy định cơ chế giá điện hỗ trợ hoặc cơ chế khuyến khích đầu tư đối với các dự á án nhà máy điện năng lượng tái tạo, điện năng lượng mới, hệ thống lưu trữ điện, nguồn điện hỗn hợp và các loại hình điện lực khác ngoài các cơ chế giá điện quy định tại Điều này phù hợp với tình hình phát triển kinh tế - xã hội trong từng thời kỳ;"
+        ]
+       ],
+       "same": false
+      }
+     ]
+    },
+    {
+     "num": "51",
+     "heading": "Sửa đổi, bổ sung điểm a khoản 2 như sau:",
+     "status": "chỉ có chữ mới",
+     "rows": [
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "a) Các nhà máy điện thuộc loại hình nguồn điện quy định tại điểm e khoản 1 Điều DẠY hết thời hạn áp dụng cơ chế giá điện hỗ trợ hoặc cơ chế khuyến khích đầu tư;"
+        ]
+       ],
+       "same": false
+      }
+     ]
+    },
+    {
+     "num": "51",
+     "heading": "Bổ sung khoản 2a vào sau khoản 2 như sau:",
+     "status": "chỉ có chữ mới",
+     "rows": [
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "2a. Trường hợp các nhà máy điện quy định tại điểm e khoản 1 Điều Tiày hết thời hạn áp dụng cơ chế giá điện hỗ trợ hoặc cơ chế khuyến khích, hỗ trợ đầu tư và không thực hiện được quy định tại khoản 2 Điều này hoặc nhà máy thủy điện nhỏ đã vận hành thương mại và hết thời hạn áp dụng giá hợp đồng mua bán điện thì áp dụng giá dịch vụ phát điện theo quy định của Bộ trưởng Bộ Công Thương."
+        ]
+       ],
+       "same": false
+      }
+     ]
+    },
+    {
+     "num": "51",
+     "heading": "Sửa đổi, bổ sung khoản 3 như sau:",
+     "status": "chỉ có chữ mới",
+     "rows": [
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "3. Bộ trưởng Bộ Công Thương quy định hồ sơ, trình tự, thủ tục và phương pháp xác định khung giá phát điện; phê duyệt khung giá phát điện đối với từng loại hình nguồn điện, nguồn điện hỗn hợp theo quy định của Luật này. Các loại hình không áp dụng khung giá phát điện thực hiện theo quy định của Chính phủ.\nChi phí lập, xây dựng, thẩm định và phê duyệt khung giá phát điện được sử dụng từ nguồn chỉ thường miyều theo quy định của pháp luật về ngân sách nhà nước và nguồn hợp pháp khác."
+        ]
+       ],
+       "same": false
+      }
+     ]
+    },
+    {
+     "num": "51",
+     "heading": "Sửa đổi, bổ sung khoản 6 như sau:",
+     "status": "chỉ có chữ mới",
+     "rows": [
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "6. Chính phủ quy định các nội dung sau đây:"
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "a) Phương pháp lập, hồ sơ, trình tự, thủ tục phê duyệt giá dịch vụ truyền tải điện, giá địch vụ phân phối điện, giá dịch vụ phụ trợ hệ thống điện, giá dịch vụ lưu trữ điện, giá dịch vụ điều độ vận hành hệ thống điện và giá dịch vụ điều hành giao dịch thị trường điện lực, mức lợi nhuận hợp lý, thời hạn áp dụng giá và cơ chế điều chỉnh giá đối với từng loại hình dịch vụ về điện;"
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "b) Phương pháp lập, hỗ sơ, trình tự, thủ tục phê duyệt giá dịch vụ truyền tải điện đầu tư theo phương thức đối tác công tư và theo hình thức đầu tư độc lập.\nViệc quy định cơ chế thanh toán, cơ chế điều chỉnh giá dịch vụ truyền tải điện theo phương thức đối tác công tư phải phù hợp với tình hình phát triển kinh tế - xã hội trong từng thời kỳ và cấp độ thị trường điện cạnh tranh, bảo đảm vận hành an toàn, ổn định, liên tục hệ thống điện quốc gia."
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "8. Căn cứ đặc thù của nhà máy điện trong từng thời kỳ, Chính phủ quy định nội dung sau đây:"
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "a) Áp dụng khung giá phát điện đối với nhà máy điện gió ngoài khơi và nhà máy điện quy định tại khoản 2 Điều này;"
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "b) Cơ chế giá điện nhiều thành phần, bao gồm các thành phần giá công suất, giá điện năng, giá cố định, giá biến đổi hoặc thành phần giá khác (nếu có)."
+        ]
+       ],
+       "same": false
+      }
+     ]
+    },
+    {
+     "num": "52",
+     "heading": "Sửa đổi, bổ sung điểm a khoản 2 như sau:",
+     "status": "chỉ có chữ mới",
+     "rows": [
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "a) Giá bán lẻ điện được phản ánh và điều chỉnh kịp thời theo biến động thực tế của thông số đầu vào, bủ đắp chỉ phí hợp lý, hợp lệ, bao gồm việc phân bỗ các chỉ phí chưa được tính toán, bù đắp đầy đủ trong giá bán lẻ điện bình quân với lợi nhuận hợp lý để bảo toàn, phát triển vốn kinh doanh của doanh nghiệp phù hợp với tình hình phát triển kinh tế - xã hội trong từng thời kỳ và cấp độ thị trường điện cạnh tranh.\nChỉ phí chưa được tính toán, bù đắp đầy đủ trong giá bán lẻ điện bình quân phải được kiểm toán, do kiểm toán độc lập thực hiện;"
+        ]
+       ],
+       "same": false
+      }
+     ]
+    },
+    {
+     "num": "52",
+     "heading": "Bổ sung điểm đ và điểm e vào sau điểm d khoản 4 như sau:",
+     "status": "chỉ có chữ mới",
+     "rows": [
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "đ) Thay đổi nhiên liệu; chuyển đổi từ hình thức hợp đồng mua bán điện sang hình thức hợp đồng cung cấp dịch vụ phụ trợ hệ thống điện hoặc ngược lại;"
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "e) Chính phủ quy định chi tiết khoản này."
+        ]
+       ],
+       "same": false
+      }
+     ]
+    },
+    {
+     "num": "53",
+     "heading": "Sửa đổi, bổ sung khoản 3 Điều 53 như sau:",
+     "status": "chỉ có chữ mới",
+     "rows": [
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "3, Chính phủ quy định các trường hợp cấp bách đe dọa nghiêm trọng đến khả năng bảo đảm cung cấp điện và việc vận hành, huy động các nhà máy điện trong các trường hợp này. Nhà máy điện có trách nhiệm tuân thủ việc huy động, bảo đảm vận hành các tổ máy, thiết bị an toàn và báo cáo chủ sở hữu về việc thực hiện lệnh huy động."
+        ]
+       ],
+       "same": false
+      }
+     ]
+    },
+    {
+     "num": "72",
+     "heading": "Sửa đổi, bổ sung khoản 2 Điều 72 như sau:",
+     "status": "chỉ có chữ mới",
+     "rows": [
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "5 ỞỎ các vị trí giao chéo giữa đường dây dẫn điện trên không với đường bộ, đường sắt, luồng hàng hải, luồng đường thủy nội địa và cáp điện đi ngầm trong đất hoặc đi chung với công trình khác phải bảo đảm khoảng cách an toàn theo quy chuẩn kỹ thuật tương ứng. Việc lắp đặt, cải tạo đường dây khác đi chung với đường dây dẫn điện trên không phải bảo đảm an toàn, mỹ quan đô thị và được chủ đầu tư đường dây dẫn điện trên không cho phép. Chủ đầu tư, đơn vị quản lý vận hành khai thác đường dây dẫn điện trên không, đường cáp điện ngầm có trách nhiệm thiết lập, quản lý, bảo trì, bảo dưỡng và duy trì báo hiệu chuyên ngành theo quy định của pháp luật."
+        ]
+       ],
+       "same": false
+      }
+     ]
+    },
+    {
+     "num": "75",
+     "heading": "Sửa đổi, bổ sung khoản 4 Điều 75 như sau:",
+     "status": "chỉ có chữ mới",
+     "rows": [
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "4. Trường hợp xảy ra sự cố trong quản lý vận hành đập, hồ chứa thủy điện, chủ sở hữu, đơn vị quản lý vận hành công trình thủy điện có trách nhiệm phôi hợp với cơ quan chức năng triên khai phương án ứng phó, biện pháp khắc phục, bảo đảm\nan toàn đập, hồ chứa thủy điện, vùng hạ du đập và chịu trách nhiệm khác theo quy định của pháp luật."
+        ]
+       ],
+       "same": false
+      }
+     ]
+    },
+    {
+     "num": "76",
+     "heading": "Bổ sung điểm c vào sau điểm b khoản 5 Điều 76 như sau:",
+     "status": "chỉ có chữ mới",
+     "rows": [
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "e) Công trình thủy điện thuộc phạm vi từ 02 đơn vị hành chính cấp tỉnh trở lên thì Ủy ban nhân dân cấp tỉnh nơi có hồ chứa thủy điện là cơ quan có thẩm quyền thấm định, phê duyệt phương án ứng phó tình huống khẩn cấp, phương án bảo vệ đập, hồ chứa thủy điện. Trường hợp hô chứa thủy điện thuộc phạm vi từ 02 đơn vị hành chính cấp tỉnh trở lên thì Ủy. ban nhân dân cấp tỉnh nơi có hạng mục nhà máy thủy điện là cơ quan có thẩm quyền thâm định, phê duyệt phương án ứng phó tình huỗng khẩn cấp, phương án bảo vệ đập, hồ chứa thủy điện sau khi lấy ý kiên Ủy ban nhân dân cấp tỉnh có liên quan."
+        ]
+       ],
+       "same": false
+      }
+     ]
+    },
+    {
+     "num": "78",
+     "heading": "Sửa đổi, bổ sung khoản 2 và khoản 3 như sau:",
+     "status": "chỉ có chữ mới",
+     "rows": [
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "2. Chủ sở hữu công trình thủy điện có trách nhiệm cắm mốc chỉ giới phạm vi bảo vệ đập, hồ chứa thủy điện và bảo đảm kinh phí cắm mốc, bảo trì mốc chỉ giới phạm vi bảo vệ đập, hồ chứa thủy điện."
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "3. Tổ chức, đơn vị quản lý vận hành công trình thủy điện có trách nhiệm thực hiện phương án bảo vệ đập, hồ chứa thủy điện đã được cấp có thẩm quyền phê duyệt; phối hợp với cơ quan quản lý nhà nước tại địa phương kiểm tra các hoạt động trong phạm vi bảo vệ công trình thủy điện; kịp thời báo cáo cơ quan có thẩm quyền khi phát hiện các hoạt động có nguy cơ gây mât an toàn đôi với công trình thủy điện."
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "§. Chính phủ quy định chi tiết các khoản 1, 2 và 5 Điều này."
+        ]
+       ],
+       "same": false
+      }
+     ]
+    },
+    {
+     "num": "53",
+     "heading": "Thay thế cụm từ “đo đếm điện năng” bằng cụm từ “đo đếm điện” tại khoản 4 Điều 53;",
+     "status": "chỉ có chữ mới",
+     "rows": [
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "ban hành” tại khoản 4 Điều 54;"
+        ]
+       ],
+       "same": false
+      }
+     ]
+    }
+   ],
+   "instructions": [
+    {
+     "text": "Bổ sung khoản 3 vào sau khoản 2 Điều 3 như sau:",
+     "result": "chưa có văn bản cũ"
+    },
+    {
+     "text": "Bổ sung khoản 2a vào sau khoản 2 như sau:",
+     "result": "chưa có văn bản cũ"
+    },
+    {
+     "text": "Sửa đổi, bổ sung khoản 13 như sau:",
+     "result": "chưa có văn bản cũ"
+    },
+    {
+     "text": "Bổ sung khoản 36a vào sau khoản 36 như sau:",
+     "result": "chưa có văn bản cũ"
+    },
+    {
+     "text": "Sửa đổi, bổ sung điểm b khoản 2 như sau:",
+     "result": "chưa có văn bản cũ"
+    },
+    {
+     "text": "Bổ sung khoản 4a vào sau khoản 4 như sau:",
+     "result": "chưa có văn bản cũ"
+    },
+    {
+     "text": "Sửa đổi, bổ sung khoản 5 như sau:",
+     "result": "chưa có văn bản cũ"
+    },
+    {
+     "text": "Sửa đổi, bổ sung khoản 6 như sau:",
+     "result": "chưa có văn bản cũ"
+    },
+    {
+     "text": "Sửa đổi, bổ sung điểm b khoản 8 như sau:",
+     "result": "chưa có văn bản cũ"
+    },
+    {
+     "text": "Bổ sung điểm d vào sau điểm c khoản 8 như sau:",
+     "result": "chưa có văn bản cũ"
+    },
+    {
+     "text": "Sửa đổi, bổ sung điểm a và điểm b khoản 12 như sau:",
+     "result": "chưa có văn bản cũ"
+    },
+    {
+     "text": "Sửa đổi, bổ sung Điều 10 như sau:",
+     "result": "chưa có văn bản cũ"
+    },
+    {
+     "text": "Sửa đổi, bổ sung khoản 1 như sau:",
+     "result": "chưa có văn bản cũ"
+    },
+    {
+     "text": "Sửa đổi, bổ sung khoản 2 như sau:",
+     "result": "chưa có văn bản cũ"
+    },
+    {
+     "text": "Bổ sung khoản 5 vào sau khoản 4 như sau:",
+     "result": "chưa có văn bản cũ"
+    },
+    {
+     "text": "Sửa đổi, bổ sung Điều 13 như sau:",
+     "result": "chưa có văn bản cũ"
+    },
+    {
+     "text": "Sửa đổi, bổ sung Điều 15 như sau:",
+     "result": "chưa có văn bản cũ"
+    },
+    {
+     "text": "Sửa đổi, bổ sung khoản 1 như sau:",
+     "result": "chưa có văn bản cũ"
+    },
+    {
+     "text": "Sửa đổi, bổ sung khoản 2 như sau:",
+     "result": "chưa có văn bản cũ"
+    },
+    {
+     "text": "Bổ sung khoản 4 vào sau khoản 3 như sau:",
+     "result": "chưa có văn bản cũ"
+    },
+    {
+     "text": "Sửa đổi, bổ sung Điều 19 như sau:",
+     "result": "chưa có văn bản cũ"
+    },
+    {
+     "text": "Bổ sung khoản 1a vào sau khoản 1 như sau:",
+     "result": "chưa có văn bản cũ"
+    },
+    {
+     "text": "Sửa đổi, bổ sung khoản 3 như sau:",
+     "result": "chưa có văn bản cũ"
+    },
+    {
+     "text": "Bổ sung khoản 7a vào sau khoản 7 như sau:",
+     "result": "chưa có văn bản cũ"
+    },
+    {
+     "text": "Sửa đổi, bổ sung khoản 8 như sau:",
+     "result": "chưa có văn bản cũ"
+    },
+    {
+     "text": "Sửa đổi, bổ sung điểm a khoản 3 Điều 26 như sau:",
+     "result": "chưa có văn bản cũ"
+    },
+    {
+     "text": "Sửa đổi, bổ sung khoản 2 và khoản 3 Điều 27 như sau:",
+     "result": "chưa có văn bản cũ"
+    },
+    {
+     "text": "Sửa đổi, bổ sung Điều 31 như sau:",
+     "result": "chưa có văn bản cũ"
+    },
+    {
+     "text": "Sửa đổi, bổ sung điểm a khoản 2 Điều 32 như sau:",
+     "result": "chưa có văn bản cũ"
+    },
+    {
+     "text": "Sửa đổi, bỗổ sung điểm b khoản 1 Điều 33 như sau:",
+     "result": "chưa có văn bản cũ"
+    },
+    {
+     "text": "Bổ sung khoản 2a vào sau khoản 2 Điều 41 như sau:",
+     "result": "chưa có văn bản cũ"
+    },
+    {
+     "text": "Bổ sung điểm 1 vào sau điểm k khoản 1 như sau:",
+     "result": "chưa có văn bản cũ"
+    },
+    {
+     "text": "Sửa đổi, bổ sung khoản 2 như sau:",
+     "result": "chưa có văn bản cũ"
+    },
+    {
+     "text": "Bổ sung khoản 4a vào sau khoản 4 Điều 44 như sau:",
+     "result": "chưa có văn bản cũ"
+    },
+    {
+     "text": "Sửa đổi, bổ sung khoản 1 như sau:",
+     "result": "chưa có văn bản cũ"
+    },
+    {
+     "text": "Sửa đổi, bổ sung khoản 5 như sau:",
+     "result": "chưa có văn bản cũ"
+    },
+    {
+     "text": "Sửa đổi, bổ sung điểm e khoản 6 như sau:",
+     "result": "chưa có văn bản cũ"
+    },
+    {
+     "text": "Sửa đổi, bổ sung khoản 8 như sau:",
+     "result": "chưa có văn bản cũ"
+    },
+    {
+     "text": "Sửa đổi, bổ sung khoản 3 Điều 47 như sau:",
+     "result": "chưa có văn bản cũ"
+    },
+    {
+     "text": "Sửa đổi, bổ sung khoản 4 Điều 48 như sau:",
+     "result": "chưa có văn bản cũ"
+    },
+    {
+     "text": "Sửa đổi, bổ sung các điểm b, c và d khoản 2 như sau:",
+     "result": "chưa có văn bản cũ"
+    },
+    {
+     "text": "Bổ sung các điểm đ, e và gø vào sau điểm d khoản 2 như sau:",
+     "result": "chưa có văn bản cũ"
+    },
+    {
+     "text": "Sửa đổi, bổ sung khoản 3 như sau:",
+     "result": "chưa có văn bản cũ"
+    },
+    {
+     "text": "Sửa đổi, bổ sung điểm a như sau:",
+     "result": "chưa có văn bản cũ"
+    },
+    {
+     "text": "Sửa đổi, bổ sung điểm c và điểm d như sau:",
+     "result": "chưa có văn bản cũ"
+    },
+    {
+     "text": "Sửa đổi, bổ sung điểm a và điểm b khoản 1 như sau:",
+     "result": "chưa có văn bản cũ"
+    },
+    {
+     "text": "Sửa đổi, bổ sung điểm e và điểm ø khoản 1 như sau:",
+     "result": "chưa có văn bản cũ"
+    },
+    {
+     "text": "Sửa đổi, bổ sung điểm a khoản 2 như sau:",
+     "result": "chưa có văn bản cũ"
+    },
+    {
+     "text": "Bổ sung khoản 2a vào sau khoản 2 như sau:",
+     "result": "chưa có văn bản cũ"
+    },
+    {
+     "text": "Sửa đổi, bổ sung khoản 3 như sau:",
+     "result": "chưa có văn bản cũ"
+    },
+    {
+     "text": "Sửa đổi, bổ sung khoản 6 như sau:",
+     "result": "chưa có văn bản cũ"
+    },
+    {
+     "text": "Sửa đổi, bổ sung điểm a khoản 2 như sau:",
+     "result": "chưa có văn bản cũ"
+    },
+    {
+     "text": "Bổ sung điểm đ và điểm e vào sau điểm d khoản 4 như sau:",
+     "result": "chưa có văn bản cũ"
+    },
+    {
+     "text": "Sửa đổi, bổ sung khoản 3 Điều 53 như sau:",
+     "result": "chưa có văn bản cũ"
+    },
+    {
+     "text": "Sửa đổi, bổ sung khoản 2 Điều 72 như sau:",
+     "result": "chưa có văn bản cũ"
+    },
+    {
+     "text": "Sửa đổi, bổ sung khoản 4 Điều 75 như sau:",
+     "result": "chưa có văn bản cũ"
+    },
+    {
+     "text": "Bổ sung điểm c vào sau điểm b khoản 5 Điều 76 như sau:",
+     "result": "chưa có văn bản cũ"
+    },
+    {
+     "text": "Sửa đổi, bổ sung một sẽ khoản của Điều 78 như sau:",
+     "result": "chưa có văn bản cũ"
+    },
+    {
+     "text": "Sửa đổi, bổ sung khoản 2 và khoản 3 như sau:",
+     "result": "chưa có văn bản cũ"
+    },
+    {
+     "text": "Thay thế từ “phương án” bằng từ “phương hướng” tại tên Chương II; cụm ừ “theo phương án” bằng cụm từ “theo phương hướng” tại điểm b khoản 2 Điều 61;",
+     "result": "chưa có văn bản cũ"
+    },
+    {
+     "text": "Thay thế cụm từ “cơ quan quản lý nhà nước về tài nguyễn, môi trường biển và hải đảo” bằng cụm từ “cơ quan quản lý nhà nước có thẩm quyền' ° tại điểm a khoản 4 Điều 27; thay thế cụm từ “khoản 4” bằng cụm từ “khoản 3 và khoản 4” tại khoản 5 Điều 27;",
+     "result": "chưa có văn bản cũ"
+    },
+    {
+     "text": "Thay thế cụm từ “giảm dân, tiến tới” bằng từ “từng bước” tại điểm d khoản 2 Điều 39;",
+     "result": "chưa có văn bản cũ"
+    },
+    {
+     "text": "Thay thế cụm từ “đo đếm điện năng” bằng cụm từ “đo đếm điện” tại khoản 4 Điều 53;",
+     "result": "chưa có văn bản cũ"
+    },
+    {
+     "text": "Thay thế từ “Điều hòa” bằng từ “Điều hành” tại điểm b khoản 2 Điều 65.",
+     "result": "chưa có văn bản cũ"
+    },
+    {
+     "text": "Bỏ cụm từ “theo quy hoạch phát triển điện lực, phương án phát triển mạng lưới cấp điện trong quy hoạch tỉnh, kế hoạch thực hiện quy hoạch phát triển điện lực” tại khoản 4 Điều 5;",
+     "result": "chưa có văn bản cũ"
+    },
+    {
+     "text": "Bỏ cụm từ “Trường hợp điện dư được phát vào lưới điện trung áp, hạ áp quốc gia, giá phát điện dư thực hiện theo quy định của Chính phủ.” tại khoản 3 Điều 17;",
+     "result": "chưa có văn bản cũ"
+    },
+    {
+     "text": "Bỏ cụm từ '“Thủ tướng Chính phủ,” tại khoản 2 Điều 22;",
+     "result": "chưa có văn bản cũ"
+    },
+    {
+     "text": "Bỏ cụm từ “, giữa vùng, miền” tại điểm đ khoản 2 Điều 39;",
+     "result": "chưa có văn bản cũ"
+    },
+    {
+     "text": "Bỏ cụm từ “giữa bên bán điện và bên mua điện” tại điểm b khoản 2 Điều 41;",
+     "result": "chưa có văn bản cũ"
+    },
+    {
+     "text": "Bỏ cụm từ “, cơ chế tài chính” tại khoản 4 Điều 54;",
+     "result": "chưa có văn bản cũ"
+    },
+    {
+     "text": "Bỏ cụm từ “kế hoạch thực hiện quy hoạch tỉnh trong đó có nội dung về phương án phát triên mạng lưới cấp điện;” tại điêm b khoản 2 Điều 61;",
+     "result": "chưa có văn bản cũ"
+    },
+    {
+     "text": "Bãi bỏ điểm a, điểm b và điểm c khoản 1 Điều 3; khoản 45 Điều 4; điểm đ và điểm h khoản 12 Điều 5; Điều 11; điêm a khoản 1 Điều 14; Điều 28; Điều 29: điêm c khoản 1 Điều 32; khoản 7 Điều 46; điêm đ khoản 1 và điểm b khoản 4 Điều 51; khoản 5 Điều 53; khoản 2 Điều 70 và khoản 3 Điều 79;",
+     "result": "chưa có văn bản cũ"
+    },
+    {
+     "text": "Bãi bỏ khoản 2 Điều 79.",
+     "result": "chưa có văn bản cũ"
+    }
+   ]
+  }
+ ]
+}

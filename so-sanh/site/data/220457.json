@@ -1,0 +1,134 @@
+{
+ "id": "220457",
+ "number": "432/2026/NĐ-CP",
+ "title": "Sửa đổi, bổ sung một số điều của Nghị định số 40/2012/NĐ-CP về nghiệp vụ phát hành tiền; bảo quản, vận chuyển tài sản quý và giấy tờ có giá trong hệ thống Ngân hàng Nhà nước, tổ chức tín dụng và chi nhánh ngân hàng nước ngoài",
+ "issued": "2026-12-01",
+ "pdf": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/432_2026_ndcp_01122026-signed.signed.pdf",
+ "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=220457",
+ "sections": [
+  {
+   "heading": "Điều 1. Sửa đổi, bổ sung khoản 1 Điều 9 như sau:",
+   "target": {
+    "number": "40/2012/NĐ-CP",
+    "title": null,
+    "pdf": null,
+    "url": null
+   },
+   "articles": [
+    {
+     "num": "9",
+     "heading": "Sửa đổi, bổ sung khoản 1 Điều 9 như sau:",
+     "status": "chỉ có chữ mới",
+     "rows": [
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "#1. Ngân hàng Nhà nước lập Quỹ dự trữ phát hành và Quỹ nghiệp vụ phát hành trong hệ thống Ngân hàng Nhà nước."
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "a) Quỹ dự trữ phát hành được quản lý ở các kho tiền Trung ương, kho tiền\nSở Giao dịch và các kho tiền Ngân hàng Nhà nước Khu vực;"
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "b) Quỹ nghiệp vụ phát hành được quản lý tại kho tiền Sở Giao dịch và các kho tiền Ngân hàng Nhà nước Khu vực."
+        ]
+       ],
+       "same": false
+      }
+     ]
+    },
+    {
+     "num": "15",
+     "heading": "Sửa đổi, bổ sung khoản 2 Điều 15 như sau:",
+     "status": "chỉ có chữ mới",
+     "rows": [
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "2. Ngân hàng Nhà nước xây dựng các kho tiền Trung ương, kho tiền Sở Giao dịch và các kho tiền Ngân hàng Nhà nước Khu vực đề bảo quản tiền, tài\nsản quý và giấy tờ có giá do mình quản lý."
+        ]
+       ],
+       "same": false
+      }
+     ]
+    },
+    {
+     "num": "16",
+     "heading": "Sửa đổi, bổ sung khoản 1 Điều 16 như sau:",
+     "status": "chỉ có chữ mới",
+     "rows": [
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "e) Giữa các kho tiền Trung ương với kho tiền Sở Giao dịch và các kho\ntiền Ngân hàng Nhà nước Khu Vực"
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "đ) Giữa kho tiền Sở Giao dịch với các kho tiền Ngân hàng Nhà nước Khu vực;"
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "e) Giữa các kho tiền trong cùng Ngân hàng Nhà nước Khu vực."
+        ]
+       ],
+       "same": false
+      }
+     ]
+    }
+   ],
+   "instructions": [
+    {
+     "text": "Sửa đổi, bổ sung khoản 1 Điều 9 như sau:",
+     "result": "chưa có văn bản cũ"
+    },
+    {
+     "text": "Sửa đổi, bổ sung khoản 2 Điều 15 như sau:",
+     "result": "chưa có văn bản cũ"
+    },
+    {
+     "text": "Sửa đổi, bổ sung khoản 1 Điều 16 như sau:",
+     "result": "chưa có văn bản cũ"
+    },
+    {
+     "text": "Thay thế cụm từ “Ngân hàng Nhà nước chỉ nhánh tỉnh, thành phố” bằng cụm từ “Ngân hàng Nhà nước Khu vực” tại điểm d khoản 1 Điều 16.",
+     "result": "chưa có văn bản cũ"
+    },
+    {
+     "text": "Bãi bỏ khoản 1 Điều 28.",
+     "result": "chưa có văn bản cũ"
+    }
+   ]
+  }
+ ]
+}

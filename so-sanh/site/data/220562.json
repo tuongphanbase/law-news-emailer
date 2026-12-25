@@ -1,0 +1,95 @@
+{
+ "id": "220562",
+ "number": "59/2026/TT-NHNN",
+ "title": "Sửa đổi bổ sung một số điều của Thông tư số 26/2013/TT-NHNN ban hành Biểu phí dịch vụ thanh toán qua Ngân hàng Nhà nước Việt Nam được sửa đổi, bổ sung bởi Thông tư số 33/2018/TT-NHNN, Thông tư số 15/2020/TT-NHNN và Thông tư số 12/2023/TT-NHNN",
+ "issued": "2026-12-09",
+ "pdf": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/59-nhnn.signed.pdf",
+ "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=220562",
+ "sections": [
+  {
+   "heading": "Điều 1. Sửa đổi, bổ sung Điều 2",
+   "target": {
+    "number": "26/2013/TT-NHNN",
+    "title": null,
+    "pdf": null,
+    "url": null
+   },
+   "articles": [
+    {
+     "num": "2",
+     "heading": "Sửa đổi, bổ sung Điều 2",
+     "status": "chỉ có chữ mới",
+     "rows": [
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "Điều 2. Định kỳ hằng tháng, Ngân hàng Nhà nước chỉ nhánh Khu vực, Sở"
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "Giao dịch sử dụng mẫu Bảng kê từ Phụ lục số 01 đến Phụ lục số 07 và Phụ lục số 09, 11 ban hành kèm theo Thông tư này để tính, thu phí dịch vụ thanh toán và tổng hợp số liệu thu phí dịch vụ thanh toán theo mẫu Phụ lục số 08, 12 ban hành kèm theo Thông tư này; Cục Quản lý Ngoại hối sử dụng mẫu Bảng kê Phụ lục số\n06, 10 để tính, thu phí dịch vụ thanh toán từng lần, phí dịch vụ thanh toán quốc tế ˆ và tổng hợp số liệu thu phí dịch vụ thanh toán theo mẫu Phụ lục số 08 ban hành kèm theo Thông tư này.\nTrường hợp số dư trên tài khoản thanh toán bằng ngoại tệ của đối tượng trả phí tại Ngân hàng Nhà nước không đủ đẻ thực hiện ghi Nợ tài khoản và thu phí, đơn vị thu phí tính quy đổi số tiền phí còn phải thu ra Đồng Việt Nam (VND) theo quy định của Ngân hàng Nhà nước về tỷ giá hạch toán tại ngày thu phí, sau đó ghi Nợ vào tài khoản thanh toán bằng VND của đối tượng trả phí đê thực hiện thu phí."
+        ]
+       ],
+       "same": false
+      }
+     ]
+    },
+    {
+     "num": "4",
+     "heading": "Sửa đổi, bổ sung Điều 4",
+     "status": "chỉ có chữ mới",
+     "rows": [
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "Điều 4. Thủ trưởng các đơn vị thuộc Ngân hàng Nhà nước, tổ chức tín dụng, chỉ nhánh ngân hàng nước ngoài, Kho bạc Nhà nước và các tổ chức khác sử dụng dịch vụ thanh toán qua Ngân hàng Nhà nước chịu trách nhiệm tổ chức thực hiện Thông tư này."
+        ]
+       ],
+       "same": false
+      }
+     ]
+    }
+   ],
+   "instructions": [
+    {
+     "text": "Sửa đổi, bổ sung Điều 2",
+     "result": "chưa có văn bản cũ"
+    },
+    {
+     "text": "Sửa đổi, bổ sung Điều 4",
+     "result": "chưa có văn bản cũ"
+    }
+   ]
+  },
+  {
+   "heading": "Điều 3. Bổ sung, thay thế một số cụm từ tại Điều 1b, Biểu phí dịch vụ thanh toán qua Ngân hàng Nhà nước Việt Nam và một số Phụ lục ban hành kèm theo Thông tư số 26/2013/TT-NHNN",
+   "target": {
+    "number": "26/2013/TT-NHNN",
+    "title": null,
+    "pdf": null,
+    "url": null
+   },
+   "articles": [],
+   "instructions": [
+    {
+     "text": "Bổ sung, thay thế một số cụm từ tại Điều 1b, Biểu phí dịch vụ thanh toán qua Ngân hàng Nhà nước Việt Nam và một số Phụ lục ban hành kèm theo Thông tư số 26/2013/TT-NHNN",
+     "result": "chưa có văn bản cũ"
+    },
+    {
+     "text": "Thay thế cụm từ “Sở Giao địch Ngân hàng Nhà nước” bằng cụm từ “Sở Giao dịch” tại Điều 1b, Biểu phí dịch vụ thanh toán qua Ngân hàng Nhà nước Việt Nam ban hành kèm theo Thông tư số 26/2013/TT-NHNN.",
+     "result": "chưa có văn bản cũ"
+    }
+   ]
+  }
+ ]
+}

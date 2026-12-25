@@ -58,7 +58,7 @@
     "151/2024/NĐ-CP"
    ],
    "articles": 37,
-   "applied": 21,
+   "applied": 22,
    "instructions": 38
   },
   {
@@ -73,8 +73,8 @@
     "332/2025/NĐ-CP",
     "101/2026/NĐ-CP"
    ],
-   "articles": 29,
-   "applied": 4,
+   "articles": 17,
+   "applied": 7,
    "instructions": 22
   },
   {
@@ -91,8 +91,8 @@
     "32/2021/TT-BGDĐT",
     "09/2021/TT-BGDĐT"
    ],
-   "articles": 20,
-   "applied": 6,
+   "articles": 12,
+   "applied": 12,
    "instructions": 26
   },
   {
@@ -115,7 +115,7 @@
     "01/2026/TT-NHNN"
    ],
    "articles": 9,
-   "applied": 1,
+   "applied": 5,
    "instructions": 15
   },
   {
@@ -199,151 +199,181 @@
    "number": "82/2026/TT-BNNMT",
    "title": "Sửa đổi, bổ sung một số điều của Thông tư số 26/2026/TT-BNNMT ngày 29 tháng 5 năm 2026 của Bộ trưởng Bộ Nông nghiệp và Môi trường hướng dẫn một số nội dung tại Nghị định số 289/2025/NĐ-CP ngày 06 tháng 11 năm 2025 của Chính phủ hướng dẫn thi hành Nghị quyết số 197/2025/QH15 ngày 17 tháng 5 năm 2025 của Quốc hội về một số cơ chế, chính sách đặc biệt tạo đột phá trong xây dựng và tổ chức thi hành pháp luật",
    "issued": "2026-12-17",
-   "status": "chờ đọc",
+   "status": "xong",
    "error": null,
-   "amends": [],
-   "articles": 0,
+   "amends": [
+    "26/2026/TT-BNNMT"
+   ],
+   "articles": 3,
    "applied": 0,
-   "instructions": 0
+   "instructions": 4
   },
   {
    "id": "220681",
    "number": "56/2026/QĐ-TTg",
    "title": "Sửa đổi, bổ sung một số điều của Quyết định số 40/2026/QĐ-TTg ngày 05 tháng 8 năm 2026 của Thủ tướng Chính phủ về Tiêu chí phân loại doanh nghiệp để thực hiện cơ cấu lại vốn nhà nước tại doanh nghiệp nhà nước, doanh nghiệp có vốn nhà nước",
    "issued": "2026-12-15",
-   "status": "chờ đọc",
+   "status": "xong",
    "error": null,
-   "amends": [],
-   "articles": 0,
+   "amends": [
+    "40/2026/QĐ-TTg"
+   ],
+   "articles": 4,
    "applied": 0,
-   "instructions": 0
+   "instructions": 5
   },
   {
    "id": "220719",
    "number": "443/2026/NĐ-CP",
    "title": "Sửa đổi, bổ sung một số điều của Nghị định số 105/2020/NĐ-CP ngày 08 tháng 9 năm 2020 của Chính phủ quy định chính sách phát triển giáo dục mầm non",
    "issued": "2026-12-15",
-   "status": "chờ đọc",
+   "status": "xong",
    "error": null,
-   "amends": [],
-   "articles": 0,
+   "amends": [
+    "105/2020/NĐ-CP",
+    "105/2020/NĐ-CP"
+   ],
+   "articles": 12,
    "applied": 0,
-   "instructions": 0
+   "instructions": 20
   },
   {
    "id": "220682",
    "number": "441/2026/NĐ-CP",
    "title": "Sửa đổi, bổ sung một số điều của Nghị định số 320/2025/NĐ-CP ngày 15 tháng 12 năm 2025 của Chính phủ quy định chi tiết một số điều và biện pháp để tổ chức, hướng dẫn thi hành Luật Thuế thu nhập doanh nghiệp được sửa đổi, bổ sung bởi Nghị định số 141/2026/NĐ-CP",
    "issued": "2026-12-14",
-   "status": "chờ đọc",
+   "status": "xong",
    "error": null,
-   "amends": [],
-   "articles": 0,
+   "amends": [
+    "320/2025/NĐ-CP"
+   ],
+   "articles": 13,
    "applied": 0,
-   "instructions": 0
+   "instructions": 20
   },
   {
    "id": "220603",
    "number": "55/2026/QĐ-TTg",
    "title": "Sửa đổi, bổ sung một số điều của Quyết định số 34/2025/QĐ-TTg ngày 15 tháng 9 năm 2025 của Thủ tướng Chính phủ về Quỹ Hỗ trợ việc làm ngoài nước",
    "issued": "2026-12-11",
-   "status": "chờ đọc",
+   "status": "xong",
    "error": null,
-   "amends": [],
-   "articles": 0,
+   "amends": [
+    "34/2025/QĐ-TTg"
+   ],
+   "articles": 8,
    "applied": 0,
-   "instructions": 0
+   "instructions": 8
   },
   {
    "id": "220616",
    "number": "177/2026/TT-BTC",
    "title": "Sửa đổi, bổ sung một số điều của một số Thông tư và bãi bỏ một số Thông tư của Bộ trưởng Bộ Tài chính quy định về phí, lệ phí",
    "issued": "2026-12-10",
-   "status": "chờ đọc",
+   "status": "xong",
    "error": null,
    "amends": [],
-   "articles": 0,
+   "articles": 10,
    "applied": 0,
-   "instructions": 0
+   "instructions": 11
   },
   {
    "id": "220562",
    "number": "59/2026/TT-NHNN",
    "title": "Sửa đổi bổ sung một số điều của Thông tư số 26/2013/TT-NHNN ban hành Biểu phí dịch vụ thanh toán qua Ngân hàng Nhà nước Việt Nam được sửa đổi, bổ sung bởi Thông tư số 33/2018/TT-NHNN, Thông tư số 15/2020/TT-NHNN và Thông tư số 12/2023/TT-NHNN",
    "issued": "2026-12-09",
-   "status": "chờ đọc",
+   "status": "xong",
    "error": null,
-   "amends": [],
-   "articles": 0,
+   "amends": [
+    "26/2013/TT-NHNN",
+    "26/2013/TT-NHNN"
+   ],
+   "articles": 2,
    "applied": 0,
-   "instructions": 0
+   "instructions": 4
   },
   {
    "id": "220714",
    "number": "80/2026/TT-BNNMT",
    "title": "Sửa đổi, bổ sung một số điều của các thông tư trong lĩnh vực nông nghiệp và môi trường",
    "issued": "2026-12-08",
-   "status": "chờ đọc",
+   "status": "xong",
    "error": null,
-   "amends": [],
-   "articles": 0,
+   "amends": [
+    "21/2015/TT-BNNPTNT",
+    "12/2018/TT-BNNPTNT"
+   ],
+   "articles": 9,
    "applied": 0,
-   "instructions": 0
+   "instructions": 16
   },
   {
    "id": "220551",
    "number": "437/2026/NĐ-CP",
    "title": "Sửa đổi, bổ sung một số điều của Nghị định số 46/2020/NĐ-CP ngày 09 tháng 4 năm 2020 của Chính phủ quy định thủ tục hải quan, kiểm tra, giám sát hải quan đối với hàng hóa quá cảnh thông qua Hệ thống quá cảnh hải quan ASEAN để thực hiện Nghị định thư 7 về Hệ thống quá cảnh hải quan",
    "issued": "2026-12-08",
-   "status": "chờ đọc",
+   "status": "xong",
    "error": null,
-   "amends": [],
-   "articles": 0,
+   "amends": [
+    "46/2020/NĐ-CP"
+   ],
+   "articles": 5,
    "applied": 0,
-   "instructions": 0
+   "instructions": 12
   },
   {
    "id": "220546",
    "number": "436/2026/NĐ-CP",
    "title": "Sửa đổi, bổ sung một số điều của Nghị định số 52/2024/NĐ-CP ngày 15 tháng 5 năm 2024 của Chính phủ quy định về thanh toán không dùng tiền mặt",
    "issued": "2026-12-05",
-   "status": "chờ đọc",
+   "status": "xong",
    "error": null,
-   "amends": [],
-   "articles": 0,
+   "amends": [
+    "52/2024/NĐ-CP",
+    "52/2024/NĐ-CP"
+   ],
+   "articles": 27,
    "applied": 0,
-   "instructions": 0
+   "instructions": 29
   },
   {
    "id": "220529",
    "number": "435/2026/NĐ-CP",
    "title": "Sửa đổi, bổ sung một số điều của Nghị định số 130/2024/NĐ-CP ngày 10 tháng 10 năm 2024 của Chính phủ quy định về thu phí sử dụng đường bộ cao tốc đối với phương tiện lưu thông trên tuyến đường bộ cao tốc thuộc sở hữu toàn dân do Nhà nước đại diện chủ sở hữu và trực tiếp quản lý, khai thác",
    "issued": "2026-12-05",
-   "status": "chờ đọc",
+   "status": "xong",
    "error": null,
-   "amends": [],
-   "articles": 0,
+   "amends": [
+    "130/2024/NĐ-CP"
+   ],
+   "articles": 2,
    "applied": 0,
-   "instructions": 0
+   "instructions": 4
   },
   {
    "id": "220541",
    "number": "434/2026/NĐ-CP",
    "title": "Sửa đổi, bổ sung một số điều của 06 Nghị định trong lĩnh vực quân sự, quốc phòng",
    "issued": "2026-12-04",
-   "status": "chờ đọc",
+   "status": "xong",
    "error": null,
-   "amends": [],
-   "articles": 0,
+   "amends": [
+    "13/2016/NĐ-CP",
+    "14/2016/NĐ-CP",
+    "168/2018/NĐ-CP",
+    "21/2019/NĐ-CP",
+    "72/2020/NĐ-CP"
+   ],
+   "articles": 41,
    "applied": 0,
-   "instructions": 0
+   "instructions": 45
   },
   {
    "id": "220566",
    "number": "87/2026/TT-BXD",
    "title": "Ban hành Sửa đổi 1:2026 QCVN 23:2025/BXD - Quy chuẩn kỹ thuật quốc gia về phương tiện giao thông đường sắt trong kiểm tra định kỳ, hoán cải, nhập khẩu đã qua sử dụng và Sửa đổi 1:2026 QCVN 25:2025/BXD - Quy chuẩn kỹ thuật quốc gia về toa xe, phương tiện chuyên dùng không tự hành trong kiểm tra sản xuất lắp ráp và nhập khẩu mới",
    "issued": "2026-12-03",
-   "status": "chờ đọc",
+   "status": "xong",
    "error": null,
    "amends": [],
    "articles": 0,
@@ -355,67 +385,77 @@
    "number": "432/2026/NĐ-CP",
    "title": "Sửa đổi, bổ sung một số điều của Nghị định số 40/2012/NĐ-CP về nghiệp vụ phát hành tiền; bảo quản, vận chuyển tài sản quý và giấy tờ có giá trong hệ thống Ngân hàng Nhà nước, tổ chức tín dụng và chi nhánh ngân hàng nước ngoài",
    "issued": "2026-12-01",
-   "status": "chờ đọc",
+   "status": "xong",
    "error": null,
-   "amends": [],
-   "articles": 0,
+   "amends": [
+    "40/2012/NĐ-CP"
+   ],
+   "articles": 3,
    "applied": 0,
-   "instructions": 0
+   "instructions": 5
   },
   {
    "id": "220456",
    "number": "431/2026/NĐ-CP",
    "title": "Sửa đổi, bổ sung một số điều của Nghị định số 49/2024/NĐ-CP ngày 10 tháng 5 năm 2024 của Chính phủ quy định về hoạt động thông tin cơ sở",
    "issued": "2026-11-30",
-   "status": "chờ đọc",
+   "status": "xong",
    "error": null,
-   "amends": [],
-   "articles": 0,
+   "amends": [
+    "49/2024/NĐ-CP"
+   ],
+   "articles": 15,
    "applied": 0,
-   "instructions": 0
+   "instructions": 23
   },
   {
    "id": "220442",
    "number": "429/2026/NĐ-CP",
    "title": "Sửa đổi, bổ sung một số điều của Nghị định số 33/2025/NĐ-CP ngày 25 tháng 02 năm 2025 của Chính phủ quy định chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức của Bộ Xây dựng, được sửa đổi, bổ sung bởi Nghị định số 109/2025/NĐ-CP, Nghị định số 193/2025/NĐ-CP, Nghị định số 35/2026/NĐ-CP và Nghị định số 354/2026/NĐ-CP",
    "issued": "2026-11-30",
-   "status": "chờ đọc",
+   "status": "xong",
    "error": null,
-   "amends": [],
-   "articles": 0,
+   "amends": [
+    "33/2025/NĐ-CP"
+   ],
+   "articles": 2,
    "applied": 0,
-   "instructions": 0
+   "instructions": 2
   },
   {
    "id": "220440",
    "number": "427/2026/NĐ-CP",
    "title": "Sửa đổi, bổ sung một số điều của Nghị định số 19/2023/NĐ-CP ngày 28 tháng 4 năm 2023 của Chính phủ quy định chi tiết một số điều của Luật Phòng, chống rửa tiền",
    "issued": "2026-11-30",
-   "status": "chờ đọc",
+   "status": "xong",
    "error": null,
-   "amends": [],
-   "articles": 0,
+   "amends": [
+    "19/2023/NĐ-CP"
+   ],
+   "articles": 3,
    "applied": 0,
-   "instructions": 0
+   "instructions": 3
   },
   {
    "id": "220419",
    "number": "426/2026/NĐ-CP",
    "title": "Sửa đổi, bổ sung một số điều của Nghị định số 49/2019/NĐ-CP ngày 06 tháng 6 năm 2019 của Chính phủ quy định chi tiết và biện pháp thi hành một số điều của Luật Công an nhân dân được sửa đổi, bổ sung bởi Nghị định số 57/2023/NĐ-CP ngày 11 tháng 8 năm 2023 và Nghị định số 184/2025/NĐ-CP ngày 01 tháng 7 năm 2025 của Chính phủ",
    "issued": "2026-11-27",
-   "status": "chờ đọc",
+   "status": "xong",
    "error": null,
-   "amends": [],
-   "articles": 0,
+   "amends": [
+    "49/2019/NĐ-CP"
+   ],
+   "articles": 4,
    "applied": 0,
-   "instructions": 0
+   "instructions": 4
   },
   {
    "id": "220382",
    "number": "421/2026/NĐ-CP",
    "title": "Thay thế Phụ lục II ban hành kèm theo Nghị định số 181/2025/NĐ-CP ngày 01 tháng 7 năm 2025 của Chính phủ quy định chi tiết thi hành một số điều của Luật Thuế giá trị gia tăng được sửa đổi, bổ sung bởi Nghị định số 359/2025/NĐ-CP và Nghị định số 144/2026/NĐ-CP",
    "issued": "2026-11-26",
-   "status": "chờ đọc",
+   "status": "xong",
    "error": null,
    "amends": [],
    "articles": 0,
@@ -427,200 +467,210 @@
    "number": "53/2026/QĐ-TTg",
    "title": "Sửa đổi, bổ sung một số điều của Quyết định số 28/QĐ-TTg ngày 24/8/2025 của Thủ tướng Chính phủ ban hành tiêu chí xác định tuyến, địa bàn trọng điểm phức tạp về ma túy, địa bàn không ma túy",
    "issued": "2026-11-23",
-   "status": "chờ đọc",
+   "status": "xong",
    "error": null,
-   "amends": [],
-   "articles": 0,
+   "amends": [
+    "28/2025/QĐ-TTg"
+   ],
+   "articles": 1,
    "applied": 0,
-   "instructions": 0
+   "instructions": 1
   },
   {
    "id": "220358",
    "number": "420/2026/NĐ-CP",
    "title": "Sửa đổi, bổ sung một số điều của Nghị định số 61/2023/NĐ-CP ngày 16 tháng 8 năm 2023 của Chính phủ về xây dựng và thực hiện hương ước, quy ước của cộng đồng dân cư",
    "issued": "2026-11-23",
-   "status": "chờ đọc",
+   "status": "xong",
    "error": null,
-   "amends": [],
-   "articles": 0,
+   "amends": [
+    "61/2023/NĐ-CP",
+    "61/2023/NĐ-CP"
+   ],
+   "articles": 15,
    "applied": 0,
-   "instructions": 0
+   "instructions": 24
   },
   {
    "id": "220676",
    "number": "62/2026/QH16",
    "title": "Luật sửa đổi, bổ sung một số điều của Luật Kế toán và Luật Kiểm toán độc lập",
    "issued": "2026-11-21",
-   "status": "chờ đọc",
+   "status": "xong",
    "error": null,
    "amends": [],
-   "articles": 0,
+   "articles": 16,
    "applied": 0,
-   "instructions": 0
+   "instructions": 18
   },
   {
    "id": "220675",
    "number": "61/2026/QH16",
    "title": "Luật sửa đổi, bổ sung một số điều của Luật Sở hữu trí tuệ",
    "issued": "2026-11-21",
-   "status": "chờ đọc",
+   "status": "xong",
    "error": null,
    "amends": [],
-   "articles": 0,
+   "articles": 24,
    "applied": 0,
-   "instructions": 0
+   "instructions": 25
   },
   {
    "id": "220671",
    "number": "57/2026/QH16",
    "title": "Luật sửa đổi, bổ sung một số điều của Luật An toàn, vệ sinh lao động",
    "issued": "2026-11-21",
-   "status": "chờ đọc",
+   "status": "xong",
    "error": null,
    "amends": [],
-   "articles": 0,
+   "articles": 35,
    "applied": 0,
-   "instructions": 0
+   "instructions": 36
   },
   {
    "id": "220669",
    "number": "55/2026/QH16",
    "title": "Luật sửa đổi, bổ sung một số điều của Luật Phòng, chống tác hại của thuốc lá",
    "issued": "2026-11-21",
-   "status": "chờ đọc",
+   "status": "xong",
    "error": null,
    "amends": [],
-   "articles": 0,
+   "articles": 14,
    "applied": 0,
-   "instructions": 0
+   "instructions": 19
   },
   {
    "id": "220667",
    "number": "54/2026/QH16",
    "title": "Luật sửa đổi, bổ sung một số điều của Luật Trẻ em, Luật Người khuyết tật, Luật Khám bệnh, chữa bệnh, Luật Dược, Luật Người cao tuổi và Luật Bảo hiểm y tế",
    "issued": "2026-11-21",
-   "status": "chờ đọc",
+   "status": "xong",
    "error": null,
    "amends": [],
-   "articles": 0,
+   "articles": 61,
    "applied": 0,
-   "instructions": 0
+   "instructions": 76
   },
   {
    "id": "220666",
    "number": "53/2026/QH16",
    "title": "Luật sửa đổi, bổ sung một số điều của Luật Bảo hiểm xã hội",
    "issued": "2026-11-21",
-   "status": "chờ đọc",
+   "status": "xong",
    "error": null,
    "amends": [],
-   "articles": 0,
+   "articles": 38,
    "applied": 0,
-   "instructions": 0
+   "instructions": 42
   },
   {
    "id": "220665",
    "number": "52/2026/QH16",
    "title": "Luật sửa đổi, bổ sung một số điều của Bộ luật Lao động, Luật Lưu trữ, Luật Bình đẳng giới, Luật Hoạt động chữ thập đỏ và Luật Việc làm",
    "issued": "2026-11-21",
-   "status": "chờ đọc",
+   "status": "xong",
    "error": null,
    "amends": [],
-   "articles": 0,
+   "articles": 31,
    "applied": 0,
-   "instructions": 0
+   "instructions": 41
   },
   {
    "id": "220664",
    "number": "51/2026/QH16",
    "title": "Luật sửa đổi, bổ sung một số điều của Luật Thể dục, thể thao, Luật Du lịch, Luật Thư viện, Luật Điện ảnh, Luật Di sản văn hóa, Luật Quảng cáo, Luật Báo chí",
    "issued": "2026-11-21",
-   "status": "chờ đọc",
+   "status": "xong",
    "error": null,
    "amends": [],
-   "articles": 0,
+   "articles": 65,
    "applied": 0,
-   "instructions": 0
+   "instructions": 84
   },
   {
    "id": "220659",
    "number": "46/2026/QH16",
    "title": "Luật sửa đổi, bổ sung một số điều của Luật Bảo vệ môi trường",
    "issued": "2026-11-21",
-   "status": "chờ đọc",
+   "status": "xong",
    "error": null,
    "amends": [],
-   "articles": 0,
+   "articles": 114,
    "applied": 0,
-   "instructions": 0
+   "instructions": 125
   },
   {
    "id": "220657",
    "number": "44/2026/QH16",
    "title": "Luật sửa đổi, bổ sung một số điều của Luật Điện lực",
    "issued": "2026-11-21",
-   "status": "chờ đọc",
+   "status": "xong",
    "error": null,
    "amends": [],
-   "articles": 0,
+   "articles": 59,
    "applied": 0,
-   "instructions": 0
+   "instructions": 73
   },
   {
    "id": "220655",
    "number": "42/2026/QH16",
    "title": "Luật sửa đổi, bổ sung một số điều của Luật Quản lý, sử dụng vũ khí, vật liệu nổ và công cụ hỗ trợ, Luật Phòng cháy, chữa cháy và cứu nạn, cứu hộ",
    "issued": "2026-11-20",
-   "status": "chờ đọc",
+   "status": "xong",
    "error": null,
    "amends": [],
-   "articles": 0,
+   "articles": 23,
    "applied": 0,
-   "instructions": 0
+   "instructions": 29
   },
   {
    "id": "220340",
    "number": "418/2026/NĐ-CP",
    "title": "Sửa đổi, bổ sung một số điều của Nghị định số 143/2024/NĐ-CP ngày 01 tháng 11 năm 2024 của Chính phủ quy định về bảo hiểm tai nạn lao động theo hình thức tự nguyện đối với người lao động làm việc không theo hợp đồng lao động",
    "issued": "2026-11-20",
-   "status": "chờ đọc",
+   "status": "xong",
    "error": null,
-   "amends": [],
-   "articles": 0,
+   "amends": [
+    "143/2024/NĐ-CP"
+   ],
+   "articles": 11,
    "applied": 0,
-   "instructions": 0
+   "instructions": 14
   },
   {
    "id": "220646",
    "number": "34/2026/QH16",
    "title": "Luật sửa đổi, bổ sung một số điều của Luật Đầu tư",
    "issued": "2026-11-20",
-   "status": "chờ đọc",
+   "status": "xong",
    "error": null,
    "amends": [],
-   "articles": 0,
+   "articles": 26,
    "applied": 0,
-   "instructions": 0
+   "instructions": 26
   },
   {
    "id": "220301",
    "number": "413/2026/NĐ-CP",
    "title": "Sửa đổi, bổ sung một số điều của Nghị định số 104/2025/NĐ-CP ngày 15 tháng 5 năm 2025 của Chính phủ quy định chi tiết một số điều và biện pháp thi hành Luật Công chứng",
    "issued": "2026-11-16",
-   "status": "chờ đọc",
+   "status": "xong",
    "error": null,
-   "amends": [],
-   "articles": 0,
+   "amends": [
+    "104/2025/NĐ-CP",
+    "104/2025/NĐ-CP"
+   ],
+   "articles": 45,
    "applied": 0,
-   "instructions": 0
+   "instructions": 47
   },
   {
    "id": "220639",
    "number": "27/2026/QH16",
    "title": "Luật sửa đổi, bổ sung một số điều của Luật Thương mại, Luật Cạnh tranh, Luật Quản lý ngoại thương và Luật Bảo vệ quyền lợi người tiêu dùng",
    "issued": "2026-11-13",
-   "status": "chờ đọc",
-   "error": null,
+   "status": "lỗi",
+   "error": "Không kết nối được datafiles.chinhphu.vn khi đọc tệp PDF của 27/2026/QH16 (ChunkedEncodingError). Có thể cổng chặn máy ở nước ngoài.",
    "amends": [],
    "articles": 0,
    "applied": 0,
@@ -631,91 +681,103 @@
    "number": "26/2026/QH16",
    "title": "Luật sửa đổi, bổ sung một số điều của Luật Chứng khoán",
    "issued": "2026-11-13",
-   "status": "chờ đọc",
+   "status": "xong",
    "error": null,
    "amends": [],
-   "articles": 0,
+   "articles": 32,
    "applied": 0,
-   "instructions": 0
+   "instructions": 40
   },
   {
    "id": "220637",
    "number": "25/2026/QH16",
    "title": "Luật sửa đổi, bổ sung một số điều của Luật Đo lường",
    "issued": "2026-11-13",
-   "status": "chờ đọc",
+   "status": "xong",
    "error": null,
    "amends": [],
-   "articles": 0,
+   "articles": 26,
    "applied": 0,
-   "instructions": 0
+   "instructions": 30
   },
   {
    "id": "220280",
    "number": "410/2026/NĐ-CP",
    "title": "Sửa đổi, bổ sung một số điều của Nghị định số 113/2013/NĐ-CP ngày 02 tháng 10 năm 2013 của Chính phủ về hoạt động mỹ thuật",
    "issued": "2026-11-12",
-   "status": "chờ đọc",
+   "status": "xong",
    "error": null,
-   "amends": [],
-   "articles": 0,
+   "amends": [
+    "113/2013/NĐ-CP",
+    "113/2013/NĐ-CP"
+   ],
+   "articles": 12,
    "applied": 0,
-   "instructions": 0
+   "instructions": 15
   },
   {
    "id": "220263",
    "number": "403/2026/NĐ-CP",
    "title": "Sửa đổi, bổ sung một số điều của Nghị định số 52/2026/NĐ-CP ngày 02 tháng 02 năm 2026 của Chính phủ quy định việc quản lý, sử dụng tài sản tại cơ quan Đảng Cộng sản Việt Nam",
    "issued": "2026-11-11",
-   "status": "chờ đọc",
+   "status": "xong",
    "error": null,
-   "amends": [],
-   "articles": 0,
+   "amends": [
+    "52/2026/NĐ-CP"
+   ],
+   "articles": 12,
    "applied": 0,
-   "instructions": 0
+   "instructions": 18
   },
   {
    "id": "220216",
    "number": "402/2026/NĐ-CP",
    "title": "Sửa đổi, bổ sung một số điều của Nghị định số 114/2018/NĐ-CP ngày 04 tháng 9 năm 2018 của Chính phủ về quản lý an toàn đập, hồ chứa nước",
    "issued": "2026-11-06",
-   "status": "chờ đọc",
+   "status": "xong",
    "error": null,
-   "amends": [],
-   "articles": 0,
+   "amends": [
+    "114/2018/NĐ-CP",
+    "114/2018/NĐ-CP"
+   ],
+   "articles": 36,
    "applied": 0,
-   "instructions": 0
+   "instructions": 57
   },
   {
    "id": "219914",
    "number": "48/2026/QĐ-TTg",
    "title": "Sửa đổi, bổ sung một số điều của Quyết định số 155/2007/QĐ-TTg ngày 25 tháng 9 năm 2007 của Thủ tướng Chính phủ và Quy chế phối hợp liên ngành phòng, chống tệ nạn mại dâm ban hành kèm theo Quyết định số 155/2007/QĐ-TTg",
    "issued": "2026-10-09",
-   "status": "chờ đọc",
+   "status": "xong",
    "error": null,
-   "amends": [],
-   "articles": 0,
+   "amends": [
+    "155/2007/QĐ-TTg"
+   ],
+   "articles": 8,
    "applied": 0,
-   "instructions": 0
+   "instructions": 8
   },
   {
    "id": "219557",
    "number": "44/2026/QĐ-TTg",
    "title": "Sửa đổi, bổ sung một số điều của Quyết định số 22/2023/QĐ-TTg ngày 17 tháng 8 năm 2023 của Thủ tướng Chính phủ về tín dụng đối với người chấp hành xong án phạt tù",
    "issued": "2026-09-16",
-   "status": "chờ đọc",
+   "status": "xong",
    "error": null,
-   "amends": [],
-   "articles": 0,
+   "amends": [
+    "22/2023/QĐ-TTg"
+   ],
+   "articles": 10,
    "applied": 0,
-   "instructions": 0
+   "instructions": 12
   },
   {
    "id": "219110",
    "number": "41/2026/QĐ-TTg",
    "title": "Bãi bỏ một số văn bản quy phạm pháp luật của Thủ tướng Chính phủ",
    "issued": "2026-08-05",
-   "status": "chờ đọc",
+   "status": "xong",
    "error": null,
    "amends": [],
    "articles": 0,
@@ -727,31 +789,35 @@
    "number": "34/2026/QĐ-TTg",
    "title": "Sửa đổi, bổ sung một số điều của Quyết định số 24/2023/QĐ-TTg ngày 22 tháng 9 năm 2023 của Thủ tướng Chính phủ quy định điều kiện xác định người bị phơi nhiễm với HIV, người bị nhiễm HIV do tai nạn rủi ro nghề nghiệp",
    "issued": "2026-07-08",
-   "status": "chờ đọc",
+   "status": "xong",
    "error": null,
-   "amends": [],
-   "articles": 0,
+   "amends": [
+    "24/2023/QĐ-TTg"
+   ],
+   "articles": 3,
    "applied": 0,
-   "instructions": 0
+   "instructions": 3
   },
   {
    "id": "218075",
    "number": "22/2026/QĐ-TTg",
    "title": "Sửa đổi, bổ sung một số điều của Quyết định số 08/2025/QĐ-TTg ngày 04 tháng 4 năm 2025 của Thủ tướng Chính phủ về chế độ bồi dưỡng giám định tư pháp",
    "issued": "2026-05-01",
-   "status": "chờ đọc",
+   "status": "xong",
    "error": null,
-   "amends": [],
-   "articles": 0,
+   "amends": [
+    "08/2025/QĐ-TTg"
+   ],
+   "articles": 3,
    "applied": 0,
-   "instructions": 0
+   "instructions": 4
   },
   {
    "id": "217864",
    "number": "18/2026/QĐ-TTg",
    "title": "Quy định chi tiết thi hành một số điều của Nghị quyết số 70/2025/UBTVQH15 ngày 07 tháng 02 năm 2025 được sửa đổi, bổ sung một số điều tại Nghị quyết số 120/2026/UBTVQH15 ngày 03 tháng 02 năm 2026 của Ủy ban Thường vụ Quốc hội quy định về nguyên tắc, tiêu chí và định mức phân bổ vốn đầu tư công nguồn ngân sách nhà nước giai đoạn 2026 - 2030",
    "issued": "2026-04-18",
-   "status": "chờ đọc",
+   "status": "xong",
    "error": null,
    "amends": [],
    "articles": 0,
@@ -763,7 +829,7 @@
    "number": "12/2026/QĐ-TTg",
    "title": "Sửa đổi, bổ sung một số điều của Quy chế bảo lãnh cho doanh nghiệp nhỏ và vừa vay vốn tại ngân hàng thương mại ban hành kèm theo Quyết định số 03/2011/QĐ-TTg ngày 10 tháng 01 năm 2011 của Thủ tướng Chính phủ",
    "issued": "2026-03-31",
-   "status": "chờ đọc",
+   "status": "xong",
    "error": null,
    "amends": [],
    "articles": 0,
@@ -775,12 +841,15 @@
    "number": "10/2026/QĐ-TTg",
    "title": "Sửa đổi, bổ sung một số điều của Quyết định số 15/2025/QĐ-TTg ngày 14 tháng 6 năm 2025 của Thủ tướng Chính phủ quy định tiêu chuẩn, định mức sử dụng máy móc, thiết bị",
    "issued": "2026-03-09",
-   "status": "chờ đọc",
+   "status": "xong",
    "error": null,
-   "amends": [],
-   "articles": 0,
+   "amends": [
+    "15/2025/QĐ-TTg",
+    "15/2025/QĐ-TTg"
+   ],
+   "articles": 6,
    "applied": 0,
-   "instructions": 0
+   "instructions": 12
   }
  ]
 }

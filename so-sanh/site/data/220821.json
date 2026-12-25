@@ -10,89 +10,15 @@
    "heading": "Chương I SỬA ĐỔI, BỔ SUNG MỘT SÓ ĐIỀU CỦA QUY CHẾ TỔ CHỨC VÀ HOẠT ĐỘNG CỦA TRƯỜNG PHÓ THÔNG DÂN TỘC BÁN TRÚ BAN HÀNH KÈM THEO THÔNG TƯ SÓ 03/2023/TT-BGDĐT NGÀY 06 THÁNG 02 NĂM2023 CỦA BỘ TRƯỞNG BỘ GIÁO DỤC VÀ ĐÀO TẠO",
    "target": {
     "number": "03/2023/TT-BGDĐT",
-    "title": null,
-    "pdf": null,
-    "url": null
+    "title": "Ban hành Quy chế tổ chức và hoạt động của trường phổ thông dân tộc bán trú",
+    "pdf": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2023/02/03-bgd.signed.pdf",
+    "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=207420"
    },
    "articles": [
     {
-     "num": "5",
-     "heading": "Sửa đổi, bổ sung khoản 3 Điều 5 như sau:",
-     "status": "chỉ có chữ mới",
-     "rows": [
-      {
-       "old": null,
-       "new": [
-        [
-         "+",
-         "4, Biển tên trường ghỉ những nội dung sau:"
-        ]
-       ],
-       "same": false
-      },
-      {
-       "old": null,
-       "new": [
-        [
-         "+",
-         "a) Góc phía trên bên trái: Ủy ban nhân dân xã/phường/đặc khu (sau đây gọi chung là Ủy ban nhân dân cấp xã) và tên đơn vị hành chính cấp xã;"
-        ]
-       ],
-       "same": false
-      },
-      {
-       "old": null,
-       "new": [
-        [
-         "+",
-         "b) Ở giữa ghi tên trường theo quy định tại khoản 1 của Điều này;"
-        ]
-       ],
-       "same": false
-      },
-      {
-       "old": null,
-       "new": [
-        [
-         "+",
-         "e) Dưới cùng ghi địa chỉ, số điện thoại, email, website (nếu có) của nhà trường."
-        ]
-       ],
-       "same": false
-      }
-     ]
-    },
-    {
-     "num": "5",
-     "heading": "Bổ sung khoản 4 Điều 5 như sau:",
-     "status": "chỉ có chữ mới",
-     "rows": [
-      {
-       "old": null,
-       "new": [
-        [
-         "+",
-         "4. Tên trường và biển tên trường của trường PTDTBT có phân hiệu, điểm trường được quy định như sau:"
-        ]
-       ],
-       "same": false
-      },
-      {
-       "old": null,
-       "new": [
-        [
-         "+",
-         "a) Tại trường chính: Thực hiện theo quy định tại khoản 1, khoản 2 và\nkhoản 3 Điều này; lu?"
-        ]
-       ],
-       "same": false
-      }
-     ]
-    },
-    {
      "num": "7",
-     "heading": "Sửa đổi, bổ sung Điều 7",
-     "status": "chỉ có chữ mới",
+     "heading": "Điều 7. Phân cấp quản lý trường phổ thông dân tộc bán trú",
+     "status": "mới",
      "rows": [
       {
        "old": null,
@@ -120,19 +46,19 @@
    "instructions": [
     {
      "text": "Sửa đổi, bổ sung khoản 3, khoản 4 của Điều 5",
-     "result": "chưa có văn bản cũ"
+     "result": "không đọc được nội dung mới"
     },
     {
      "text": "Sửa đổi, bổ sung khoản 3 Điều 5 như sau:",
-     "result": "chưa có văn bản cũ"
+     "result": "không thấy Điều 5"
     },
     {
      "text": "Bổ sung khoản 4 Điều 5 như sau:",
-     "result": "chưa có văn bản cũ"
+     "result": "không thấy Điều 5"
     },
     {
      "text": "Sửa đổi, bổ sung Điều 7",
-     "result": "chưa có văn bản cũ"
+     "result": "ok"
     }
    ]
   },
@@ -140,32 +66,15 @@
    "heading": "Chương II SỬA ĐỔI, BỔ SUNG MỘT SÓ ĐIÊU CỦA QUY CHẾ TỔ CHỨC VÀ HOẠT ĐỘNG CỦA TRƯỜNG PHÓ THÔNG DÂN TỘC NỘI TRÚ BAN HÀNH KÈM THEO THÔNG TƯ SÓ 04/2023/TT-BGDĐT NGÀY 23 THÁNG 02 NĂM2023 CỦA BỘ TRƯỞNG BỘ GIÁO DỤC VÀ ĐÀO TẠO",
    "target": {
     "number": "04/2023/TT-BGDĐT",
-    "title": null,
-    "pdf": null,
-    "url": null
+    "title": "Ban hành Quy chế tổ chức và hoạt động của trường phổ thông dân tộc nội trú",
+    "pdf": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2023/3/04-bgdt.signed.pdf",
+    "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=207528"
    },
    "articles": [
     {
-     "num": "2",
-     "heading": "Sửa đổi, bổ sung khoản 2 của Điều 2",
-     "status": "chỉ có chữ mới",
-     "rows": [
-      {
-       "old": null,
-       "new": [
-        [
-         "+",
-         "2. Học sinh dân tộc nội trú là học sinh thuộc đối tượng quy định tại Điều 9 Quy chế này được tuyển vào học tại trường PTDTNT hoặc tại cơ sở giáo dục phổ thông được cấp có thẩm quyền giao nhiệm vụ giáo dục học sinh dân tộc nội trú."
-        ]
-       ],
-       "same": false
-      }
-     ]
-    },
-    {
      "num": "5",
-     "heading": "Sửa đổi, bổ sung Điều 5",
-     "status": "chỉ có chữ mới",
+     "heading": "Điều 5. Tên trường, biển tên trường",
+     "status": "mới",
      "rows": [
       {
        "old": null,
@@ -260,43 +169,9 @@
      ]
     },
     {
-     "num": "6",
-     "heading": "Sửa đổi, bổ sung khoản 1 Điều 6 như sau:",
-     "status": "chỉ có chữ mới",
-     "rows": [
-      {
-       "old": null,
-       "new": [
-        [
-         "+",
-         "1, Trường PTDTNT trung học cơ sở do Ủy ban nhân dân cấp xã quản lý."
-        ]
-       ],
-       "same": false
-      }
-     ]
-    },
-    {
-     "num": "6",
-     "heading": "Sửa đổi, bổ sung khoản 2 Điều 6 như sau:",
-     "status": "chỉ có chữ mới",
-     "rows": [
-      {
-       "old": null,
-       "new": [
-        [
-         "+",
-         "2, Trường PTDTNT có cấp học cao nhất là cấp trung học phổ thông do Sở Giáo dục và Đào tạo quản lý."
-        ]
-       ],
-       "same": false
-      }
-     ]
-    },
-    {
      "num": "9",
-     "heading": "Sửa đổi, bổ sung Điều 9",
-     "status": "chỉ có chữ mới",
+     "heading": "Điều 9. Đối tượng tuyển sinh",
+     "status": "mới",
      "rows": [
       {
        "old": null,
@@ -369,135 +244,44 @@
        "same": false
       }
      ]
-    },
-    {
-     "num": "10",
-     "heading": "Sửa đổi, bổ sung khoản 2 của Điều 10",
-     "status": "chỉ có chữ mới",
-     "rows": [
-      {
-       "old": null,
-       "new": [
-        [
-         "+",
-         "2, Hồ sơ dự tuyển gồm:"
-        ]
-       ],
-       "same": false
-      },
-      {
-       "old": null,
-       "new": [
-        [
-         "+",
-         "a) Bản kê khai thông tin học sinh bao gồm: Họ và tên, ngày tháng năm sinh, số Căn cước công dân/sô Căn cước, địa chỉ thường trú của học sinh, cha hoặc mẹ hoặc người giám hộ:\n3“"
-        ]
-       ],
-       "same": false
-      },
-      {
-       "old": null,
-       "new": [
-        [
-         "+",
-         "b) Minh chứng hưởng chế độ ưu tiên (nếu có) do cơ quan có thẩm quyền cấp, trong trường hợp chưa khai thác được thông tin trên cơ sở dữ liệu."
-        ]
-       ],
-       "same": false
-      }
-     ]
-    },
-    {
-     "num": "11",
-     "heading": "Sửa đổi, bổ sung khoản 2 của Điều 11",
-     "status": "chỉ có chữ mới",
-     "rows": [
-      {
-       "old": null,
-       "new": [
-        [
-         "+",
-         "2, Tuyến thắng vào trường PTDTNT các đối tượng sau:"
-        ]
-       ],
-       "same": false
-      },
-      {
-       "old": null,
-       "new": [
-        [
-         "+",
-         "a) Học sinh dân tộc thiểu số rất ít người quy định tại Nghị định số 423/2026/NĐ-CP ngày 26 tháng 11 năm 2026 của Chính phủ;"
-        ]
-       ],
-       "same": false
-      },
-      {
-       "old": null,
-       "new": [
-        [
-         "+",
-         "b) Học sinh thuộc đối tượng tuyển sinh quy định tại Điều 9 của Quy chế này đáp ứng các điều kiện tuyển thắng theo quy định của Bộ Giáo dục và Đào tạo về tuyển sinh, tiếp nhận học sinh đầu cấp."
-        ]
-       ],
-       "same": false
-      }
-     ]
-    },
-    {
-     "num": "12",
-     "heading": "Sửa đổi điểm a khoản 2 của Điều 12",
-     "status": "chỉ có chữ mới",
-     "rows": [
-      {
-       "old": null,
-       "new": [
-        [
-         "+",
-         "a) Sở Giáo dục và Đào tạo hướng dẫn trường PTDINT có cấp học Cao nhất là trung học phổ thông tổ chức tuyển sinh; hướng dẫn Ủy ban nhân dân cấp xã có trường PTDTNT trung học cơ sở đặt trên địa bàn chủ trì, phối hợp với Ủy ban nhân dân cập xã có đối tượng học sinh tham gia tuyển sinh thực hiện tuyển sinh theo Kế hoạch tuyển sinh của tỉnh/thành phố."
-        ]
-       ],
-       "same": false
-      }
-     ]
     }
    ],
    "instructions": [
     {
      "text": "Sửa đổi, bổ sung khoản 2 của Điều 2",
-     "result": "chưa có văn bản cũ"
+     "result": "không thấy Điều 2"
     },
     {
      "text": "Sửa đổi, bổ sung Điều 5",
-     "result": "chưa có văn bản cũ"
+     "result": "ok"
     },
     {
      "text": "Sửa đổi, bổ sung khoản 1, khoản 2 của Điều 6",
-     "result": "chưa có văn bản cũ"
+     "result": "không đọc được nội dung mới"
     },
     {
      "text": "Sửa đổi, bổ sung khoản 1 Điều 6 như sau:",
-     "result": "chưa có văn bản cũ"
+     "result": "không thấy Điều 6"
     },
     {
      "text": "Sửa đổi, bổ sung khoản 2 Điều 6 như sau:",
-     "result": "chưa có văn bản cũ"
+     "result": "không thấy Điều 6"
     },
     {
      "text": "Sửa đổi, bổ sung Điều 9",
-     "result": "chưa có văn bản cũ"
+     "result": "ok"
     },
     {
      "text": "Sửa đổi, bổ sung khoản 2 của Điều 10",
-     "result": "chưa có văn bản cũ"
+     "result": "không thấy Điều 10"
     },
     {
      "text": "Sửa đổi, bổ sung khoản 2 của Điều 11",
-     "result": "chưa có văn bản cũ"
+     "result": "không thấy Điều 11"
     },
     {
      "text": "Sửa đổi điểm a khoản 2 của Điều 12",
-     "result": "chưa có văn bản cũ"
+     "result": "không thấy Điều 12"
     }
    ]
   },
@@ -505,22 +289,152 @@
    "heading": "Chương III SỬA ĐỔI, BỔ SUNG MỘT SÓ ĐIÊU CỦA THÔNG TƯ SÓ 23/2023/TT-BGDĐT NGÀY 08 THÁNG 12 NĂM 2023 CỦA BỘ TRƯỞNG BỘ GIÁO DỤC VÀ ĐÀO TẠO QUY ĐỊNH VÈ VIỆC DẠY VÀ HỌC TIẾNG VIỆT CHO TRẺ EM LÀ NGƯỜI DÂN TỘC THIẾU SÓ TRƯỚC KHI VÀO LỚP MỘT",
    "target": {
     "number": "23/2023/TT-BGDĐT",
-    "title": null,
-    "pdf": null,
-    "url": null
+    "title": "Quy định về việc dạy và học tiếng Việt cho trẻ em là người dân tộc thiểu số trước khi vào lớp Một",
+    "pdf": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2023/12/23-bgddt.pdf",
+    "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=209250"
    },
    "articles": [
     {
      "num": "20",
-     "heading": "Sửa đổi, bổ sung khoản 3 của Điều 20",
-     "status": "chỉ có chữ mới",
+     "heading": "Điều 20. Trách nhiệm của Ủy ban nhân dân cấp tỉnh",
+     "status": "sửa",
      "rows": [
       {
-       "old": null,
+       "old": [
+        [
+         "=",
+         "Điều 20. Trách nhiệm của Ủy ban nhân dân cấp tỉnh"
+        ]
+       ],
        "new": [
         [
+         "=",
+         "Điều 20. Trách nhiệm của Ủy ban nhân dân cấp tỉnh"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "1. Căn cứ tình hình thực tế và khả năng cân đối ngân sách địa phương, Ủy ban nhân dân tỉnh, thành phó trực thuộc Trung ương chủ động trình Hội đồng nhân dân cùng cấp quyết định về nhân sự, kinh phí để thực hiện việc đạy và học tiếng Việt cho trẻ là người dân tộc thiểu số trước khi vào lớp Một tại địa phương theo thẩm quyền quy định."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "1. Căn cứ tình hình thực tế và khả năng cân đối ngân sách địa phương, Ủy ban nhân dân tỉnh, thành phó trực thuộc Trung ương chủ động trình Hội đồng nhân dân cùng cấp quyết định về nhân sự, kinh phí để thực hiện việc đạy và học tiếng Việt cho trẻ là người dân tộc thiểu số trước khi vào lớp Một tại địa phương theo thẩm quyền quy định."
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "2. Chỉ đạo Sở Giáo dục và Đào tạo chủ trì, hướng dẫn, kiểm tra, đánh giá việc tổ chức dạy và học tiêng Việt cho trẻ là người dân tộc thiêu sô trước khi vào lớp Một trên địa bàn theo quy định của Bộ Giáo dục và Đảo tạo."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "2. Chỉ đạo Sở Giáo dục và Đào tạo chủ trì, hướng dẫn, kiểm tra, đánh giá việc tổ chức dạy và học tiêng Việt cho trẻ là người dân tộc thiêu sô trước khi vào lớp Một trên địa bàn theo quy định của Bộ Giáo dục và Đảo tạo."
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "3"
+        ],
+        [
+         "-",
+         "."
+        ],
+        [
+         "=",
+         " Chỉ đạo Ủy ban nhân dân cấp "
+        ],
+        [
+         "-",
+         "huyện"
+        ],
+        [
+         "=",
+         " xây dựng kế hoạch triển khai thực hiện việc tổ chức dạy học tiếng Việt cho trẻ là người dân tộc thiểu số trước khi vào lớp Một trên địa bàn; bố trí nhân sự, đảm"
+        ],
+        [
+         "-",
+         " bảo"
+        ],
+        [
+         "=",
+         " cơ sở vật chất, nguồn lực, kinh phí "
+        ],
+        [
+         "-",
+         "đề"
+        ],
+        [
+         "=",
+         " chuẩn bị các điều kiện triển khai thực hiện tổ chức dạy học tiếng Việt cho trẻ là người dân tộc "
+        ],
+        [
+         "-",
+         "thiêu"
+        ],
+        [
+         "=",
+         " số trước khi vào lớp Một theo thẩm quyền quy định."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "3"
+        ],
+        [
          "+",
-         "3, Chỉ đạo Ủy ban nhân dân cấp xã xây dựng kế hoạch triển khai thực hiện việc tổ chức dạy học tiếng Việt cho trẻ là người dân tộc thiểu số trước khi vào lớp Một trên địa bàn; bố trí nhân sự, bảo đảm cơ sở vật chất, nguồn lực, kinh phí để chuẩn bị các điều kiện triển khai thực hiện tổ chức dạy học tiếng Việt cho trẻ là người dân tộc thiểu số trước khi vào lớp Một theo thẩm quyền quy định."
+         ","
+        ],
+        [
+         "=",
+         " Chỉ đạo Ủy ban nhân dân cấp "
+        ],
+        [
+         "+",
+         "xã"
+        ],
+        [
+         "=",
+         " xây dựng kế hoạch triển khai thực hiện việc tổ chức dạy học tiếng Việt cho trẻ là người dân tộc thiểu số trước khi vào lớp Một trên địa bàn; bố trí nhân sự, "
+        ],
+        [
+         "+",
+         "bảo "
+        ],
+        [
+         "=",
+         "đảm cơ sở vật chất, nguồn lực, kinh phí "
+        ],
+        [
+         "+",
+         "để"
+        ],
+        [
+         "=",
+         " chuẩn bị các điều kiện triển khai thực hiện tổ chức dạy học tiếng Việt cho trẻ là người dân tộc "
+        ],
+        [
+         "+",
+         "thiểu"
+        ],
+        [
+         "=",
+         " số trước khi vào lớp Một theo thẩm quyền quy định."
         ]
        ],
        "same": false
@@ -529,45 +443,317 @@
     },
     {
      "num": "23",
-     "heading": "Sửa đổi, bổ sung Điều 23",
-     "status": "chỉ có chữ mới",
+     "heading": "Điều 23. Trách nhiệm của Hiệu trưởng các trường tiểu học",
+     "status": "sửa",
      "rows": [
       {
-       "old": null,
-       "new": [
+       "old": [
         [
-         "+",
+         "=",
          "Điều 23. Trách nhiệm của Hiệu trưởng các trường tiểu học"
         ]
        ],
-       "same": false
-      },
-      {
-       "old": null,
        "new": [
         [
+         "=",
+         "Điều 23. Trách nhiệm của Hiệu trưởng các trường tiểu học"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "1. Chịu trách nhiệm tuyên truyền, tổ chức thực hiện việc dạy học tiếng Việt cho trẻ là người dân tộc thiểu số trước khi vào lớp Một tại đơn vị; tôn trọng quyền tự chủ của giáo viên trong việc thực hiện dạy học tiếng Việt cho trẻ là người dân tộc thiểu số trước khi vào lớp Một"
+        ],
+        [
+         "-",
+         ";"
+        ],
+        [
+         "=",
+         " thực hiện chỉ trả "
+        ],
+        [
+         "-",
+         "chế"
+        ],
+        [
+         "=",
+         " "
+        ],
+        [
+         "-",
+         "độ"
+        ],
+        [
+         "=",
+         " kịp thời "
+        ],
+        [
+         "-",
+         "cho"
+        ],
+        [
+         "=",
+         " giáo viên và trẻ "
+        ],
+        [
+         "-",
+         "được"
+        ],
+        [
+         "=",
+         " "
+        ],
+        [
+         "-",
+         "phân"
+        ],
+        [
+         "=",
+         " "
+        ],
+        [
+         "-",
+         "công,"
+        ],
+        [
+         "=",
+         " tham gia "
+        ],
+        [
+         "-",
+         "hoạt động "
+        ],
+        [
+         "=",
+         "dạy học tiếng Việt cho trẻ là người dân tộc "
+        ],
+        [
+         "-",
+         "thiểu"
+        ],
+        [
+         "=",
+         " số trước khi vào lớp Một theo quy định."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "1. Chịu trách nhiệm tuyên truyền, tổ chức thực hiện việc dạy học tiếng"
+        ],
+        [
          "+",
-         "1. Chịu trách nhiệm tuyên truyền, tổ chức thực hiện việc dạy học tiếng. Việt cho trẻ là người dân tộc thiểu số trước khi vào lớp Một tại đơn vị; tôn trọng quyền tự chủ của giáo viên trong việc thực hiện dạy học tiếng Việt cho trẻ là người dân tộc thiểu số trước khi vào lớp Một: thực hiện chỉ trả đầy đủ, kịp thời chế độ, chính sách đối với giáo viên và trẻ em là người dân tộc thiêu số tham gia dạy, học tiếng Việt cho trẻ em là người dân tộc thiêu số trước khi vào lớp Một theo quy định."
+         "."
+        ],
+        [
+         "=",
+         " Việt cho trẻ là người dân tộc thiểu số trước khi vào lớp Một tại đơn vị; tôn trọng quyền tự chủ của giáo viên trong việc thực hiện dạy học tiếng Việt cho trẻ là người dân tộc thiểu số trước khi vào lớp Một"
+        ],
+        [
+         "+",
+         ":"
+        ],
+        [
+         "=",
+         " thực hiện chỉ trả "
+        ],
+        [
+         "+",
+         "đầy"
+        ],
+        [
+         "=",
+         " "
+        ],
+        [
+         "+",
+         "đủ,"
+        ],
+        [
+         "=",
+         " kịp thời "
+        ],
+        [
+         "+",
+         "chế độ, chính sách đối với"
+        ],
+        [
+         "=",
+         " giáo viên và trẻ "
+        ],
+        [
+         "+",
+         "em"
+        ],
+        [
+         "=",
+         " "
+        ],
+        [
+         "+",
+         "là"
+        ],
+        [
+         "=",
+         " "
+        ],
+        [
+         "+",
+         "người dân tộc thiêu số"
+        ],
+        [
+         "=",
+         " tham gia dạy"
+        ],
+        [
+         "+",
+         ","
+        ],
+        [
+         "=",
+         " học tiếng Việt cho trẻ "
+        ],
+        [
+         "+",
+         "em "
+        ],
+        [
+         "=",
+         "là người dân tộc "
+        ],
+        [
+         "+",
+         "thiêu"
+        ],
+        [
+         "=",
+         " số trước khi vào lớp Một theo quy định."
         ]
        ],
        "same": false
       },
       {
-       "old": null,
+       "old": [
+        [
+         "=",
+         "2. Chỉ đạo việc xây dựng và thực hiện kế hoạch dạy học; sắp xếp, bố trí nhân sự phù hợp "
+        ],
+        [
+         "-",
+         "đề"
+        ],
+        [
+         "=",
+         " thực hiện nội dung dạy học tiếng Việt cho trẻ là người dân tộc thiểu số trước khi vào lớp Một theo quy định."
+        ]
+       ],
        "new": [
         [
+         "=",
+         "2. Chỉ đạo việc xây dựng và thực hiện kế hoạch dạy học; sắp xếp, bố trí nhân sự phù hợp "
+        ],
+        [
          "+",
-         "2. Chỉ đạo việc xây dựng và thực hiện kế hoạch dạy học; sắp xếp, bố trí nhân sự phù hợp để thực hiện nội dung dạy học tiếng Việt cho trẻ là người dân tộc thiểu số trước khi vào lớp Một theo quy định; thực hiện theo thẩm quyền và tham mưu cấp có thẩm quyền việc bố trí, sắp xếp cơ sở vật chất, thiết bị dạy học và các điều kiện cần thiết khác bảo đảm điều kiện thực hiện dạy học."
+         "để"
+        ],
+        [
+         "=",
+         " thực hiện nội dung dạy học tiếng Việt cho trẻ là người dân tộc thiểu số trước khi vào lớp Một theo quy định"
+        ],
+        [
+         "+",
+         "; thực hiện theo thẩm quyền và tham mưu cấp có thẩm quyền việc bố trí, sắp xếp cơ sở vật chất, thiết bị dạy học và các điều kiện cần thiết khác bảo đảm điều kiện thực hiện dạy học"
+        ],
+        [
+         "=",
+         "."
         ]
        ],
        "same": false
       },
       {
-       "old": null,
+       "old": [
+        [
+         "=",
+         "3. Giải trình, giải quyết thắc mắc, kiến nghị, nhận xét và đánh giá kết quả dạy học trong phạm "
+        ],
+        [
+         "-",
+         "vỉ"
+        ],
+        [
+         "=",
+         " quyền hạn của hiệu trưởng các trường "
+        ],
+        [
+         "-",
+         "tiêu"
+        ],
+        [
+         "=",
+         " học; báo cáo kết quả thực hiện về "
+        ],
+        [
+         "-",
+         "Phòng"
+        ],
+        [
+         "=",
+         " Giáo dục và "
+        ],
+        [
+         "-",
+         "Đảo"
+        ],
+        [
+         "=",
+         " tạo trước khi năm học mới bắt đầu."
+        ],
+        [
+         "-",
+         "\nc7"
+        ]
+       ],
        "new": [
         [
+         "=",
+         "3. Giải trình, giải quyết thắc mắc, kiến nghị, nhận xét và đánh giá kết quả dạy học trong phạm "
+        ],
+        [
          "+",
-         "3. Giải trình, giải quyết thắc mắc, kiến nghị, nhận xét và đánh giá kết quả dạy học trong phạm vi quyền hạn của hiệu trưởng các trường tiểu học; báo cáo kết quả thực hiện về Sở Giáo dục và Đào tạo trước khi năm học mới bắt đầu."
+         "vi"
+        ],
+        [
+         "=",
+         " quyền hạn của hiệu trưởng các trường "
+        ],
+        [
+         "+",
+         "tiểu"
+        ],
+        [
+         "=",
+         " học; báo cáo kết quả thực hiện về "
+        ],
+        [
+         "+",
+         "Sở"
+        ],
+        [
+         "=",
+         " Giáo dục và "
+        ],
+        [
+         "+",
+         "Đào"
+        ],
+        [
+         "=",
+         " tạo trước khi năm học mới bắt đầu."
         ]
        ],
        "same": false
@@ -576,25 +762,203 @@
     },
     {
      "num": "26",
-     "heading": "Sửa đổi, bổ sung Điều 26",
-     "status": "chỉ có chữ mới",
+     "heading": "Điều 26. Trách nhiệm thi hành",
+     "status": "sửa",
      "rows": [
       {
-       "old": null,
-       "new": [
+       "old": [
         [
-         "+",
+         "=",
          "Điều 26. Trách nhiệm thi hành"
         ]
        ],
-       "same": false
-      },
-      {
-       "old": null,
        "new": [
         [
+         "=",
+         "Điều 26. Trách nhiệm thi hành"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "Chủ tịch Ủy ban nhân dân các tỉnh, thành "
+        ],
+        [
+         "-",
+         "phố trực thuộc Trung ương"
+        ],
+        [
+         "=",
+         ", Giám "
+        ],
+        [
+         "-",
+         "đôc"
+        ],
+        [
+         "=",
+         " các Sở Giáo dục và Đào tạo, "
+        ],
+        [
+         "-",
+         "Trưởng"
+        ],
+        [
+         "=",
+         " "
+        ],
+        [
+         "-",
+         "phòng"
+        ],
+        [
+         "=",
+         " "
+        ],
+        [
+         "-",
+         "Giáo"
+        ],
+        [
+         "=",
+         " "
+        ],
+        [
+         "-",
+         "dục"
+        ],
+        [
+         "=",
+         " "
+        ],
+        [
+         "-",
+         "và"
+        ],
+        [
+         "=",
+         " "
+        ],
+        [
+         "-",
+         "Đào"
+        ],
+        [
+         "=",
+         " "
+        ],
+        [
+         "-",
+         "tạo"
+        ],
+        [
+         "=",
+         ", hiệu trưởng các trường "
+        ],
+        [
+         "-",
+         "tiêu"
+        ],
+        [
+         "=",
+         " học và các tổ chức, cá nhân có liên quan chịu trách nhiệm thi\nhành Thông tư này."
+        ],
+        [
+         "-",
+         "“|ƒ_“"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "Chủ tịch Ủy ban nhân dân các tỉnh, thành "
+        ],
+        [
          "+",
-         "Chủ tịch Ủy ban nhân dân các tỉnh, thành phó, Giám đốc các Sở Giáo dục và Đào tạo, Chủ tịch Ủy ban nhân dân cấp xã, Hiệu trưởng các trường tiểu học và các tổ chức, cá nhân có liên quan chịu trách nhiệm thi hành Thông tư này./."
+         "phó"
+        ],
+        [
+         "=",
+         ", Giám "
+        ],
+        [
+         "+",
+         "đốc"
+        ],
+        [
+         "=",
+         " các Sở Giáo dục và Đào tạo, "
+        ],
+        [
+         "+",
+         "Chủ"
+        ],
+        [
+         "=",
+         " "
+        ],
+        [
+         "+",
+         "tịch"
+        ],
+        [
+         "=",
+         " "
+        ],
+        [
+         "+",
+         "Ủy"
+        ],
+        [
+         "=",
+         " "
+        ],
+        [
+         "+",
+         "ban"
+        ],
+        [
+         "=",
+         " "
+        ],
+        [
+         "+",
+         "nhân"
+        ],
+        [
+         "=",
+         " "
+        ],
+        [
+         "+",
+         "dân"
+        ],
+        [
+         "=",
+         " "
+        ],
+        [
+         "+",
+         "cấp xã"
+        ],
+        [
+         "=",
+         ", Hiệu trưởng các trường "
+        ],
+        [
+         "+",
+         "tiểu"
+        ],
+        [
+         "=",
+         " học và các tổ chức, cá nhân có liên quan chịu trách nhiệm thi hành Thông tư này."
+        ],
+        [
+         "+",
+         "/."
         ]
        ],
        "same": false
@@ -605,19 +969,19 @@
    "instructions": [
     {
      "text": "Sửa đổi, bổ sung khoản 3 của Điều 20",
-     "result": "chưa có văn bản cũ"
+     "result": "ok"
     },
     {
      "text": "Sửa đổi, bổ sung khoản 2 của Điều 21",
-     "result": "chưa có văn bản cũ"
+     "result": "không đọc được nội dung mới"
     },
     {
      "text": "Sửa đổi, bổ sung Điều 23",
-     "result": "chưa có văn bản cũ"
+     "result": "ok"
     },
     {
      "text": "Sửa đổi, bổ sung Điều 26",
-     "result": "chưa có văn bản cũ"
+     "result": "ok"
     }
    ]
   },
@@ -625,15 +989,15 @@
    "heading": "Chương IV SỬA ĐỔI, BỔ SUNG ĐIÈỀU 2 CỦA THÔNG TƯ SÓ 32/2021/TT-BGDĐT NGÀY 22 THÁNG 11 NĂM 2021 CỦA BỘ TRƯỞNG BỘ GIÁO DỤC VÀ ĐÀO TẠO HƯỚNG DẪN THỰC HIỆN MỘT SÓ ĐIỀU NGHỊ ĐỊNH SÓ 82/2010/NĐ- CP NGÀY 15 THÁNG 7 NĂM 2010 CỦA CHÍNH PHỦ QUY ĐỊNH VIỆC DẠY VÀ HỌC TIÊNG NÓI, CHỮ VIÉT CỦA DÂN TỘC THIẾU SÓ TRONG CÁC CƠ SỞ GIÁO DỤC PHỎ THÔNG VÀ TRUNG TÂM GIÁO DỤC THƯỜNG XUYÊN",
    "target": {
     "number": "32/2021/TT-BGDĐT",
-    "title": null,
-    "pdf": null,
-    "url": null
+    "title": "Hướng dẫn thực hiện một số điều Nghị định số 82/2010/NĐ-CP ngày 15 tháng 7 năm 2010 của Chính phủ quy định việc dạy và học tiếng nói, chữ viết của dân tộc thiểu số trong các cơ sở giáo dục phổ thông và trung tâm giáo dục thường xuyên",
+    "pdf": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2021/12/32.signed.pdf",
+    "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=204628"
    },
    "articles": [],
    "instructions": [
     {
      "text": "Sửa đổi, bổ sung khoản 4 của Điều 2",
-     "result": "chưa có văn bản cũ"
+     "result": "không đọc được nội dung mới"
     }
    ]
   },
