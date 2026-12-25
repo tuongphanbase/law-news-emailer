@@ -25,9 +25,9 @@
     }
   },
   "news": {
-    "soon": 3,
-    "just": 2,
-    "later": 19,
+    "soon": 0,
+    "just": 0,
+    "later": 0,
     "unknown": 0,
     "old": 0
   },
