@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "date": "2026-12-25",
+  "date": "2026-12-28",
   "documents": 36,
   "lists": {
     "văn bản của Quốc hội": {
@@ -21,7 +21,7 @@
     "quyết định của Thủ tướng": {
       "rows": 50,
       "followed": 50,
-      "on_topic": 6
+      "on_topic": 5
     }
   },
   "news": {
