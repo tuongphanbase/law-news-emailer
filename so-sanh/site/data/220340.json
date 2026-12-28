@@ -10,33 +10,167 @@
    "heading": "Điều 1. Sửa đổi, bổ sung tên Điều 14",
    "target": {
     "number": "143/2024/NĐ-CP",
-    "title": null,
-    "pdf": null,
-    "url": null
+    "title": "Quy định về bảo hiểm tai nạn lao động theo hình thức tự nguyện đối với người lao động làm việc không theo hợp đồng lao động",
+    "pdf": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2024/11/143-cp.signed.pdf",
+    "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=211619"
    },
    "articles": [
     {
      "num": "14",
-     "heading": "Sửa đổi, bổ sung tên Điều 14",
-     "status": "chỉ có chữ mới",
+     "heading": "Điều 14. Hồ sơ đăng ký tham gia bảo hiểm xã hội của người lao động tham gia bảo hiểm tai nạn lao động tự nguyện",
+     "status": "sửa",
      "rows": [
       {
-       "old": null,
-       "new": [
+       "old": [
         [
-         "+",
-         "Điều 14. Hồ sơ đăng ký tham gia bảo hiểm xã hội của người lao động tham gia bảo hiểm tai nạn lao động tự nguyện"
+         "=",
+         "Điều 14. Hồ sơ đăng ký tham gia"
+        ],
+        [
+         "-",
+         " và cấp lại số"
+        ],
+        [
+         "=",
+         " bảo hiểm xã hội của người lao động tham gia bảo "
+        ],
+        [
+         "-",
+         "hiềm"
+        ],
+        [
+         "=",
+         " tai nạn lao động tự nguyện"
         ]
        ],
+       "new": [
+        [
+         "=",
+         "Điều 14. Hồ sơ đăng ký tham gia bảo hiểm xã hội của người lao động tham gia bảo "
+        ],
+        [
+         "+",
+         "hiểm"
+        ],
+        [
+         "=",
+         " tai nạn lao động tự nguyện"
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "-",
+         "1. Hồ sơ đăng ký tham gia bảo hiểm tai nạn lao động tự nguyện lần đầu\nlà Tờ khai tham gia bảo hiểm xã hội của người lao động. Trong đó phải có các thông tin cụ thể về nghề, công việc, thời gian và nơi làm việc được đăng ký để\ntham gia bảo hiểm tai nạn lao động tự nguyện. Trường hợp có thay đổi về nghề, công việc, thời gian và nơi làm việc thì thực hiện khai báo điều chỉnh thông tin theo quy định tại Điều 15 của Nghị định này."
+        ]
+       ],
+       "new": null,
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "-",
+         "2. Hồ sơ cấp lại số bảo hiểm xã hội trong trường hợp hỏng hoặc mất bao gồm:"
+        ]
+       ],
+       "new": null,
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "-",
+         "a) Đơn đề nghị cấp lại số bảo hiểm xã hội của người lao động;"
+        ]
+       ],
+       "new": null,
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "-",
+         "b) Số bảo hiểm xã hội trong trường hợp bị hỏng."
+        ]
+       ],
+       "new": null,
        "same": false
       }
      ]
     },
     {
      "num": "15",
-     "heading": "Sửa đổi, bổ sung khoản 3 Điều 15",
-     "status": "chỉ có chữ mới",
+     "heading": "Điều 15. Điều chỉnh thông tin tham gia bảo biểm tai nạn lao động theo hình thức tự nguyện",
+     "status": "sửa",
      "rows": [
+      {
+       "old": [
+        [
+         "=",
+         "Điều 15. Điều chỉnh thông tin tham gia bảo biểm tai nạn lao động theo hình thức tự nguyện"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "Điều 15. Điều chỉnh thông tin tham gia bảo biểm tai nạn lao động theo hình thức tự nguyện"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "Hồ sơ điều chỉnh thông tin cá nhân của người lao động tham gia bảo hiểm tai nạn lao động theo hình thức tự nguyện bao gồm:"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "Hồ sơ điều chỉnh thông tin cá nhân của người lao động tham gia bảo hiểm tai nạn lao động theo hình thức tự nguyện bao gồm:"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "1. Tờ khai điều chỉnh thông tin cá nhân;"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "1. Tờ khai điều chỉnh thông tin cá nhân;"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "-",
+         "2. Số bảo hiểm xã hội; \"¬"
+        ]
+       ],
+       "new": null,
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "-",
+         "3. Bản sao giấy tờ của cơ quan nhà nước có thẩm quyền và các giấy tờ khác liên quan đến việc điều chỉnh thông tin cá nhân theo quy định của pháp luật."
+        ]
+       ],
+       "new": null,
+       "same": false
+      },
       {
        "old": null,
        "new": [
@@ -51,43 +185,425 @@
     },
     {
      "num": "16",
-     "heading": "Sửa đổi, bổ sung khoản 1 Điều 16",
-     "status": "chỉ có chữ mới",
+     "heading": "Điều 16. Giải quyết đăng ký tham gia và cấp số bảo hiểm xã hội",
+     "status": "sửa",
      "rows": [
       {
-       "old": null,
+       "old": [
+        [
+         "=",
+         "Điều 16. Giải quyết đăng ký tham gia và cấp số bảo hiểm xã hội"
+        ]
+       ],
        "new": [
         [
-         "+",
+         "=",
+         "Điều 16. Giải quyết đăng ký tham gia và cấp số bảo hiểm xã hội"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "1. Người lao động nộp hồ sơ đăng ký tham gia"
+        ],
+        [
+         "-",
+         ", cấp lại số"
+        ],
+        [
+         "=",
+         " bảo hiểm xã hội, hồ sơ điều chỉnh thông tin theo quy định tại Điều 14 và Điều 15 của Nghị định này cho cơ quan bảo hiểm xã hội."
+        ]
+       ],
+       "new": [
+        [
+         "=",
          "1. Người lao động nộp hồ sơ đăng ký tham gia bảo hiểm xã hội, hồ sơ điều chỉnh thông tin theo quy định tại Điều 14 và Điều 15 của Nghị định này cho cơ quan bảo hiểm xã hội."
         ]
        ],
        "same": false
+      },
+      {
+       "old": [
+        [
+         "=",
+         "2. Cơ quan bảo hiểm xã hội có trách nhiệm cấp số bảo hiểm xã hội trong thời hạn sau đây:"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "2. Cơ quan bảo hiểm xã hội có trách nhiệm cấp số bảo hiểm xã hội trong thời hạn sau đây:"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "a) 07 ngày kể từ ngày nhận đủ hồ sơ theo quy định đối với người tham gia bảo hiểm xã hội tự nguyện lần đầu;"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "a) 07 ngày kể từ ngày nhận đủ hồ sơ theo quy định đối với người tham gia bảo hiểm xã hội tự nguyện lần đầu;"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "-",
+         "b) 15 ngày kể từ ngày nhận đủ hỗ sơ theo quy định đối với trường hợp cấp lại số bảo hiểm xã hội; trường hợp quá trình xác minh thời gian đóng bảo hiểm xã hội phức tạp thì không quá 45 ngày. Trường hợp không cấp thì phải trả lời bằng văn bản và nêu rõ lý do;"
+        ]
+       ],
+       "new": null,
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "=",
+         "c) 10 ngày kể từ ngày nhận đủ hồ sơ theo quy định đối với trường hợp điều chỉnh thông tin tham gia bảo hiểm xã hội của người lao động thì cơ quan bảo hiểm xã hội phải cấp lại số bảo hiểm xã hội. Trường hợp không giải quyết thì phải trả lời bằng văn bản và nêu rõ lý do."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "c) 10 ngày kể từ ngày nhận đủ hồ sơ theo quy định đối với trường hợp điều chỉnh thông tin tham gia bảo hiểm xã hội của người lao động thì cơ quan bảo hiểm xã hội phải cấp lại số bảo hiểm xã hội. Trường hợp không giải quyết thì phải trả lời bằng văn bản và nêu rõ lý do."
+        ]
+       ],
+       "same": true
+      }
+     ]
+    },
+    {
+     "num": "17",
+     "heading": "Điều 17. Thủ tục đăng ký lại phương thức đóng",
+     "status": "sửa",
+     "rows": [
+      {
+       "old": [
+        [
+         "=",
+         "Điều 17. Thủ tục đăng ký lại phương thức đóng"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "Điều 17. Thủ tục đăng ký lại phương thức đóng"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "1. Hồ sơ đăng ký lại phương thức đóng làm căn cứ đóng bảo hiểm tai nạn lao động tự nguyện bao gồm:"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "1. Hồ sơ đăng ký lại phương thức đóng làm căn cứ đóng bảo hiểm tai nạn lao động tự nguyện bao gồm:"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "-",
+         "a) Số bảo hiểm xã hội;"
+        ]
+       ],
+       "new": null,
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "=",
+         "b) Tờ khai tham gia bảo hiểm xã hội."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "b) Tờ khai tham gia bảo hiểm xã hội."
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "2. Giải quyết đăng ký lại phương thức đóng bảo hiểm tai nạn lao động tự nguyện"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "2. Giải quyết đăng ký lại phương thức đóng bảo hiểm tai nạn lao động tự nguyện"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "a) Người tham gia bảo hiểm tai nạn lao động tự nguyện nộp hồ sơ quy định tại khoản 1 Điều này cho cơ quan bảo hiểm xã hội;"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "a) Người tham gia bảo hiểm tai nạn lao động tự nguyện nộp hồ sơ quy định tại khoản 1 Điều này cho cơ quan bảo hiểm xã hội;"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "b) Cơ quan bảo hiểm xã hội có trách nhiệm giải quyết trong ngày đối với trường hợp nhận đủ hô sơ theo quy định. Trường hợp không giải quyết thì phải trả lời băng văn bản và nêu rõ lý do."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "b) Cơ quan bảo hiểm xã hội có trách nhiệm giải quyết trong ngày đối với trường hợp nhận đủ hô sơ theo quy định. Trường hợp không giải quyết thì phải trả lời băng văn bản và nêu rõ lý do."
+        ]
+       ],
+       "same": true
       }
      ]
     },
     {
      "num": "18",
-     "heading": "Sửa đổi, bổ sung điểm b khoản 2 như sau:",
-     "status": "chỉ có chữ mới",
+     "heading": "Điều 18. Phân loại, khai báo, điều tra tai nạn lao động đối với người lao động tham gia bảo hiểm tai nạn lao động tự nguyện",
+     "status": "sửa",
      "rows": [
       {
-       "old": null,
+       "old": [
+        [
+         "=",
+         "Điều 18. Phân loại, khai báo, điều tra tai nạn lao động đối với người lao động tham gia bảo hiểm tai nạn lao động tự nguyện"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "Điều 18. Phân loại, khai báo, điều tra tai nạn lao động đối với người lao động tham gia bảo hiểm tai nạn lao động tự nguyện"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "1. Việc phân loại tai nạn lao động để thực hiện khai báo, điều tra, thống kê báo cáo đối với người lao động thực hiện theo quy định tại Điều 9 Nghị định số 39/2016/NĐ-CP ngày 15 tháng 5 năm 2016 của Chính phủ quy định chi tiết thi hành một số điều của Luật An toàn, vệ sinh lao động (sau đây viết tắt là Nghị định số 39/2016/NĐ-CP)."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "1. Việc phân loại tai nạn lao động để thực hiện khai báo, điều tra, thống kê báo cáo đối với người lao động thực hiện theo quy định tại Điều 9 Nghị định số 39/2016/NĐ-CP ngày 15 tháng 5 năm 2016 của Chính phủ quy định chi tiết thi hành một số điều của Luật An toàn, vệ sinh lao động (sau đây viết tắt là Nghị định số 39/2016/NĐ-CP)."
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "2. Việc khai báo tai nạn lao động xảy ra đối với người lao động tham gia bảo hiểm tai nạn lao động tự nguyện được quy định như sau:"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "2. Việc khai báo tai nạn lao động xảy ra đối với người lao động tham gia bảo hiểm tai nạn lao động tự nguyện được quy định như sau:"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "a) Khi xảy ra tai nạn đối với người lao động tham gia bảo hiểm tai nạn lao động tự nguyện thì người lao động bị nạn hoặc thân nhân người bị nạn phải báo ngay với Ủy ban nhân dân cấp xã nơi xảy ra tai nạn theo mẫu khai báo tai nạn lao động quy định tại Phụ lục I ban hành kèm theo Nghị định này;"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "a) Khi xảy ra tai nạn đối với người lao động tham gia bảo hiểm tai nạn lao động tự nguyện thì người lao động bị nạn hoặc thân nhân người bị nạn phải báo ngay với Ủy ban nhân dân cấp xã nơi xảy ra tai nạn theo mẫu khai báo tai nạn lao động quy định tại Phụ lục I ban hành kèm theo Nghị định này;"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "-",
+         "b"
+        ],
+        [
+         "=",
+         ") Khi nhận được tin báo tai nạn của người lao động hoặc "
+        ],
+        [
+         "-",
+         "gia đình"
+        ],
+        [
+         "=",
+         " người lao động bị tai nạn"
+        ],
+        [
+         "-",
+         ", Ủy ban nhân dân cấp xã nơi xảy ra tai nạn phải báo bằng cách nhanh nhất (trực tiếp hoặc điện thoại, fax, công điện, thư điện tử) với Thanh tra Sở Lao động - Thương binh và Xã hội, Ủy ban nhân dân cấp huyện theo mẫu báo cáo nhanh quy định tại Phụ lục H ban hành kèm theo Nghị định này;"
+        ],
+        [
+         "=",
+         " trường hợp xảy ra tai nạn lao động chết người, tai nạn lao động làm bị thương nặng từ "
+        ],
+        [
+         "-",
+         "hai"
+        ],
+        [
+         "=",
+         " người lao động trở lên"
+        ],
+        [
+         "-",
+         " thì đồng thời"
+        ],
+        [
+         "=",
+         " phải báo với cơ quan Công an "
+        ],
+        [
+         "-",
+         "huyện, quận, thị xã, thành phố thuộc tỉnh, thành phố thuộc thành phố trực thuộc trung ương"
+        ],
+        [
+         "=",
+         " nơi xảy ra tai nạn"
+        ],
+        [
+         "-",
+         ".\nlãi"
+        ]
+       ],
        "new": [
         [
          "+",
-         "®) Khi nhận được tin báo tai nạn của người lao động hoặc thân nhân người lao động bị tai nạn đối với trường hợp xảy ra tai nạn lao động chết người, tai nạn lao động làm bị thương nặng từ 02 người lao động trở lên, trong thời hạn 24 giờ, Ủy ban nhân dân cấp xã nơi xảy ra tai nạn phải báo với cơ quan chuyên môn tham mưu, giúp Ủy ban nhân dân cấp tỉnh thực hiện chức năng quản lý nhà nước về an toàn, vệ sinh lao động và cơ quan Công an cấp xã nơi xảy ra tai nạn theo Mẫu số 01 tại Phụ lục ban hành kèm theo Nghị định này."
+         "®"
+        ],
+        [
+         "=",
+         ") Khi nhận được tin báo tai nạn của người lao động hoặc "
+        ],
+        [
+         "+",
+         "thân nhân"
+        ],
+        [
+         "=",
+         " người lao động bị tai nạn"
+        ],
+        [
+         "+",
+         " đối với"
+        ],
+        [
+         "=",
+         " trường hợp xảy ra tai nạn lao động chết người, tai nạn lao động làm bị thương nặng từ "
+        ],
+        [
+         "+",
+         "02"
+        ],
+        [
+         "=",
+         " người lao động trở lên"
+        ],
+        [
+         "+",
+         ", trong thời hạn 24 giờ, Ủy ban nhân dân cấp xã nơi xảy ra tai nạn"
+        ],
+        [
+         "=",
+         " phải báo với cơ quan "
+        ],
+        [
+         "+",
+         "chuyên môn tham mưu, giúp Ủy ban nhân dân cấp tỉnh thực hiện chức năng quản lý nhà nước về an toàn, vệ sinh lao động và cơ quan "
+        ],
+        [
+         "=",
+         "Công an "
+        ],
+        [
+         "+",
+         "cấp xã"
+        ],
+        [
+         "=",
+         " nơi xảy ra tai nạn"
+        ],
+        [
+         "+",
+         " theo Mẫu số 01 tại Phụ lục ban hành kèm theo Nghị định này."
         ]
        ],
        "same": false
-      }
-     ]
-    },
-    {
-     "num": "18",
-     "heading": "Sửa đổi, bổ sung đoạn mở đầu và điểm a khoản 4 như sau:",
-     "status": "chỉ có chữ mới",
-     "rows": [
+      },
+      {
+       "old": [
+        [
+         "=",
+         "3. Sau khi nhận được thông tin khai báo xảy ra tai nạn lao động xảy ra đối với người lao động tham gia bảo hiểm tai nạn lao động tự nguyện trên địa bàn, Sở Lao động - Thương binh và Xã hội thành lập Đoàn điều tra tai nạn lao động cấp tỉnh để điều tra các vụ tai nạn lao động chết người, tai nạn làm bị thương nặng từ 02 người trở lên. Thời hạn điều tra, trình tự thủ tục điều tra thực hiện theo quy định tại Điều 35 Luật An toàn, vệ sinh lao động và\nChương III Nghị định số 39/2016/NĐ-CP."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "3. Sau khi nhận được thông tin khai báo xảy ra tai nạn lao động xảy ra đối với người lao động tham gia bảo hiểm tai nạn lao động tự nguyện trên địa bàn, Sở Lao động - Thương binh và Xã hội thành lập Đoàn điều tra tai nạn lao động cấp tỉnh để điều tra các vụ tai nạn lao động chết người, tai nạn làm bị thương nặng từ 02 người trở lên. Thời hạn điều tra, trình tự thủ tục điều tra thực hiện theo quy định tại Điều 35 Luật An toàn, vệ sinh lao động và\nChương III Nghị định số 39/2016/NĐ-CP."
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "4. Sau khi nhận được thông tin khai báo xảy ra tai nạn lao động đối với người lao động tham gia bảo hiểm tai nạn lao động tự nguyện trên địa bàn, Ủy ban nhân dân cấp huyện nơi xảy ra tai nạn thành lập Đoàn điều tra tai nạn lao động cấp cơ sở để điều tra các vụ tai nạn lao động làm bị thương nặng 01 người lao động, tai nạn lao động nhẹ theo quy định sau:"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "4. Sau khi nhận được thông tin khai báo xảy ra tai nạn lao động đối với người lao động tham gia bảo hiểm tai nạn lao động tự nguyện trên địa bàn, Ủy ban nhân dân cấp huyện nơi xảy ra tai nạn thành lập Đoàn điều tra tai nạn lao động cấp cơ sở để điều tra các vụ tai nạn lao động làm bị thương nặng 01 người lao động, tai nạn lao động nhẹ theo quy định sau:"
+        ]
+       ],
+       "same": true
+      },
       {
        "old": null,
        "new": [
@@ -99,90 +615,1180 @@
        "same": false
       },
       {
-       "old": null,
+       "old": [
+        [
+         "=",
+         "a) Ủy ban nhân dân cấp "
+        ],
+        [
+         "-",
+         "huyện"
+        ],
+        [
+         "=",
+         " phải thành lập"
+        ],
+        [
+         "-",
+         " ngay"
+        ],
+        [
+         "=",
+         " Đoàn điều tra tai nạn lao động cấp cơ sở theo mẫu "
+        ],
+        [
+         "-",
+         "Quyết định quy định"
+        ],
+        [
+         "=",
+         " tại Phụ lục"
+        ],
+        [
+         "-",
+         " II"
+        ],
+        [
+         "=",
+         " ban hành kèm theo Nghị định này. Thành phần Đoàn điều tra bao gồm đại diện "
+        ],
+        [
+         "-",
+         "Phòng"
+        ],
+        [
+         "=",
+         " Lao động"
+        ],
+        [
+         "-",
+         " - Thương binh và Xã hội cấp huyện làm Trưởng đoàn, các thành viên là đại diện Phòng"
+        ],
+        [
+         "=",
+         " Y tế"
+        ],
+        [
+         "-",
+         ", đại diện Liên đoàn Lao động cập huyện, đại diện Thanh tra cấp huyện, đại diện"
+        ],
+        [
+         "=",
+         " Ủy ban nhân dân cấp xã "
+        ],
+        [
+         "-",
+         "nơi xảy ra tai nạn "
+        ],
+        [
+         "=",
+         "và một số thành viên khác;"
+        ]
+       ],
        "new": [
         [
+         "=",
+         "a) Ủy ban nhân dân cấp "
+        ],
+        [
          "+",
-         "a) Ủy ban nhân dân cấp xã phải thành lập Đoàn điều tra tai nạn lao động cấp cơ sở theo Mẫu số 02 tại Phụ lục ban hành kèm theo Nghị định này. Thành phần Đoàn điều tra bao gồm đại diện bộ phận phụ trách chuyên môn vê nội vụ, lao động, y tế thuộc Ủy ban nhân dân cấp xã và một số thành viên khác;"
+         "xã"
+        ],
+        [
+         "=",
+         " phải thành lập Đoàn điều tra tai nạn lao động cấp cơ sở theo Mẫu "
+        ],
+        [
+         "+",
+         "số 02"
+        ],
+        [
+         "=",
+         " tại Phụ lục ban hành kèm theo Nghị định này. Thành phần Đoàn điều tra bao gồm đại diện "
+        ],
+        [
+         "+",
+         "bộ phận phụ trách chuyên môn vê nội vụ,"
+        ],
+        [
+         "=",
+         " lao động"
+        ],
+        [
+         "+",
+         ","
+        ],
+        [
+         "=",
+         " y tế"
+        ],
+        [
+         "+",
+         " thuộc"
+        ],
+        [
+         "=",
+         " Ủy ban nhân dân cấp xã và một số thành viên khác;"
         ]
        ],
        "same": false
-      }
-     ]
-    },
-    {
-     "num": "18",
-     "heading": "Sửa đổi, bổ sung điểm c.9 khoản 4 như sau:",
-     "status": "chỉ có chữ mới",
-     "rows": [
+      },
       {
-       "old": null,
+       "old": [
+        [
+         "=",
+         "b) Nhiệm vụ củá Đoàn điều tra tai nạn lao động thực hiện theo quy định tại Điều 12 Nghị định sô 39/2016/NĐ-CP;"
+        ]
+       ],
        "new": [
         [
+         "=",
+         "b) Nhiệm vụ củá Đoàn điều tra tai nạn lao động thực hiện theo quy định tại Điều 12 Nghị định sô 39/2016/NĐ-CP;"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "-",
+         "c) Đoàn Điều tra tai nạn lao động cấp cơ sở điều tra theo quy trình, thủ tục sau đây:\nc.1) Thu thập dấu vết, chứng cứ, tài liệu có liên quan đến vụ tai nạn lao động. Yêu cầu cơ quan bảo hiểm xã hội nơi người lao động đăng ký tham gia bảo hiểm tai nạn lao động tự nguyện theo quy định tại Điều 14 của Nghị định nảy cung cấp Hồ sơ đăng ký tham gia bảo hiểm tai nạn lao động tự nguyện;\nc.2) Lấy lời khai của nạn nhân, người biết sự việc hoặc người có liên quan đến vụ tai nạn lao động theo mẫu biên bản quy định tại Phụ lục IV ban hành kèm theo Nghị định này;\nc.3) Đề nghị giám định kỹ thuật, giám định pháp y (nếu xét thấy cần thiết);\nc.4) Phân tích kết luận về: diễn biến, nguyên nhân gây ra tai nạn lao động; kết luận về vụ tai nạn lao động; mức độ vi phạm và đề nghị hình thức xử lý đối với người có lỗi trong vụ tai nạn lao động; các biện pháp khắc phục và phòng ngừa tai nạn lao động tương tự hoặc tái diễn;\nc.5) Lập Biên bản điều tra tai nạn lao động theo mẫu biên bản quy định tại Phụ lục V ban hành kèm theo Nghị định này;\nc.6) Tổ chức cuộc họp và lập Biên bản cuộc họp công bế Biên bản điều tra tai nạn lao động theo mẫu biên bản quy định tại Phụ lục VI kèm theo Nghị định này;\nc.7) Thành phần cuộc họp công bố Biên bản điều tra tai nạn lao động bao gồm: Trưởng đoàn điều tra tai nạn lao động; thành viên Đoàn điều tra tai nạn lao động; người bị nạn hoặc đại diện thân nhân người bị nạn, người biết sự việc hoặc người có liên quan đến vụ tai nạn;\nc.8) Thành viên dự họp có ý kiến không nhất trí với nội dung Biên bản điều tra tai nạn lao động thì được ghi ý kiên và ký tên vào Biên bản cuộc họp công bô Biên bản điều tra tai nạn lao động;\n"
+        ],
+        [
+         "=",
+         "c.9) Trong thời hạn 03 ngày làm việc, kể từ ngày họp công "
+        ],
+        [
+         "-",
+         "bố"
+        ],
+        [
+         "=",
+         " Biên bản điều tra tai nạn lao động, Đoàn điều tra tai nạn lao động "
+        ],
+        [
+         "-",
+         "cấp"
+        ],
+        [
+         "=",
+         " cơ sở gửi Biên bản điều tra tai nạn lao động, Biên bản cuộc họp công bố Biên bản điêu tra tai nạn lao động tới người bị tai nạn lao động hoặc thân nhân người bị nạn;\n"
+        ],
+        [
+         "-",
+         "Thanh tra Sở"
+        ],
+        [
+         "=",
+         " Lao động"
+        ],
+        [
+         "-",
+         " - Thương binh và Xã hội,"
+        ],
+        [
+         "=",
+         " nơi xảy ra tai nạn lao động"
+        ],
+        [
+         "-",
+         ", Phòng Lao động - Thương binh và Xã hội cấp huyện,"
+        ],
+        [
+         "=",
+         " cơ quan bảo hiểm xã hội nơi người lao động đăng ký tham gia bảo hiểm "
+        ],
+        [
+         "-",
+         "xã hội "
+        ],
+        [
+         "=",
+         "tai nạn lao động "
+        ],
+        [
+         "-",
+         "theo hình thức "
+        ],
+        [
+         "=",
+         "tự nguyện."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "c.9) Trong thời hạn 03 ngày làm việc, kể từ ngày họp công "
+        ],
+        [
          "+",
-         "c.9) Trong thời hạn 03 ngày làm việc, kể từ ngày họp công bó Biên bản điều tra tai nạn lao động, Đoàn điều tra tai nạn lao động cập cơ sở gửi Biên bản điều tra tai nạn lao động, Biên bản cuộc họp công bố Biên bản điêu tra tai nạn lao động tới: người bị tai nạn lao động hoặc thân nhân người bị nạn; cơ quan chuyên môn tham mưu, giúp Ủy ban nhân dân cấp tỉnh thực hiện chức năng quản lý nhà nước về an toàn, vệ sinh lao động; Ủy ban nhân dân cấp xã nơi xảy ra tai nạn lao động và cơ quan bảo hiểm xã hội nơi người lao động đăng ký tham gia bảo hiểm tai nạn lao động tự nguyện."
+         "bó"
+        ],
+        [
+         "=",
+         " Biên bản điều tra tai nạn lao động, Đoàn điều tra tai nạn lao động "
+        ],
+        [
+         "+",
+         "cập"
+        ],
+        [
+         "=",
+         " cơ sở gửi Biên bản điều tra tai nạn lao động, Biên bản cuộc họp công bố Biên bản điêu tra tai nạn lao động tới"
+        ],
+        [
+         "+",
+         ":"
+        ],
+        [
+         "=",
+         " người bị tai nạn lao động hoặc thân nhân người bị nạn; "
+        ],
+        [
+         "+",
+         "cơ quan chuyên môn tham mưu, giúp Ủy ban nhân dân cấp tỉnh thực hiện chức năng quản lý nhà nước về an toàn, vệ sinh"
+        ],
+        [
+         "=",
+         " lao động"
+        ],
+        [
+         "+",
+         "; Ủy ban nhân dân cấp xã"
+        ],
+        [
+         "=",
+         " nơi xảy ra tai nạn lao động"
+        ],
+        [
+         "+",
+         " và"
+        ],
+        [
+         "=",
+         " cơ quan bảo hiểm xã hội nơi người lao động đăng ký tham gia bảo hiểm tai nạn lao động tự nguyện."
         ]
        ],
        "same": false
+      },
+      {
+       "old": [
+        [
+         "=",
+         "đ) Thời hạn điều tra thực biện theo quy định đối với Đoàn điều tra tai nạn lao động cấp cơ sở tại Điều 35 Luật An toàn, vệ sinh lao động."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "đ) Thời hạn điều tra thực biện theo quy định đối với Đoàn điều tra tai nạn lao động cấp cơ sở tại Điều 35 Luật An toàn, vệ sinh lao động."
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "5. Chị phí điều tra tai nạn lao động được thực hiện theo quy định tại khoản 2 Điều 27 Nghị định sô 39/2016/NĐ-CP và Điều 21 Nghị định này."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "5. Chị phí điều tra tai nạn lao động được thực hiện theo quy định tại khoản 2 Điều 27 Nghị định sô 39/2016/NĐ-CP và Điều 21 Nghị định này."
+        ]
+       ],
+       "same": true
       }
      ]
     },
     {
      "num": "20",
-     "heading": "Sửa đổi, bổ sung điểm c khoản 1 Điều 20",
-     "status": "chỉ có chữ mới",
+     "heading": "Điều 20. Điều tra hại tai nạn lao động khi có khiếu nại, tô cáo",
+     "status": "sửa",
      "rows": [
       {
-       "old": null,
+       "old": [
+        [
+         "=",
+         "Điều 20. Điều tra hại tai nạn lao động khi có khiếu nại, tô cáo"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "Điều 20. Điều tra hại tai nạn lao động khi có khiếu nại, tô cáo"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "1. Trong thời hạn 90 ngày, kể từ ngày công bố Biên bản điều tra tai nạn lao động, nếu có khiếu nại, tố cáo theo đúng quy định của pháp luật thì việc điều tra lại tai nạn lao động thực hiện như sau:"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "1. Trong thời hạn 90 ngày, kể từ ngày công bố Biên bản điều tra tai nạn lao động, nếu có khiếu nại, tố cáo theo đúng quy định của pháp luật thì việc điều tra lại tai nạn lao động thực hiện như sau:"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "a) Trong thời hạn 10 ngày làm việc kể từ ngày nhận được đơn khiếu nại, tố cáo, cơ quan thành lập Đoàn điều tra tai nạn lao động có trách nhiệm xem xét, giải quyết khiếu nại, tổ cáo theo đúng trình tự, thủ tục, thẩm quyền được quy định tại Luật Khiếu nại, Luật Tổ cáo;"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "a) Trong thời hạn 10 ngày làm việc kể từ ngày nhận được đơn khiếu nại, tố cáo, cơ quan thành lập Đoàn điều tra tai nạn lao động có trách nhiệm xem xét, giải quyết khiếu nại, tổ cáo theo đúng trình tự, thủ tục, thẩm quyền được quy định tại Luật Khiếu nại, Luật Tổ cáo;"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "b) Trường hợp người khiếu nại, tố cáo không nhất trí với ý kiến trả lời Của cơ quan, tổ chức có trách nhiệm giải quyết nêu tại điểm a khoản này mà vẫn tiếp tục khiếu nại, tố cáo thì cơ quan có thẩm quyền điều tra lại tai nạn lao động theo quy định tại khoản 2, khoản 3 Điều 35 Luật An toàn, vệ sinh lao động thành lập Đoàn điều tra tai nạn lao động để tiến hành điều tra lại tai nạn lao động; đồng thời thông báo bằng văn bản kết quả điều tra lại cho người khiếu nại hoặc tố cáo biết; trường hợp không tiến hành điều tra lại thì phải nêu rõ ly do;"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "b) Trường hợp người khiếu nại, tố cáo không nhất trí với ý kiến trả lời Của cơ quan, tổ chức có trách nhiệm giải quyết nêu tại điểm a khoản này mà vẫn tiếp tục khiếu nại, tố cáo thì cơ quan có thẩm quyền điều tra lại tai nạn lao động theo quy định tại khoản 2, khoản 3 Điều 35 Luật An toàn, vệ sinh lao động thành lập Đoàn điều tra tai nạn lao động để tiến hành điều tra lại tai nạn lao động; đồng thời thông báo bằng văn bản kết quả điều tra lại cho người khiếu nại hoặc tố cáo biết; trường hợp không tiến hành điều tra lại thì phải nêu rõ ly do;"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "-",
+         "c"
+        ],
+        [
+         "=",
+         ") Ủy"
+        ],
+        [
+         "-",
+         "."
+        ],
+        [
+         "=",
+         " ban nhân dân cấp "
+        ],
+        [
+         "-",
+         "huyện"
+        ],
+        [
+         "=",
+         " nơi xảy ra tai nạn và Đoàn điều tra tai nạn lao động cấp"
+        ],
+        [
+         "-",
+         "."
+        ],
+        [
+         "=",
+         " tỉnh đã điều tra vụ tai nạn lao động có trách nhiệm cung cấp đầy đủ tài liệu, đồ vật, phương tiện có liên quan đến vụ tai nạn lao động cho Đoàn điều tra lại tai nạn lao động cấp trung ương đối với tai nạn xảy ra cho người lao động;"
+        ]
+       ],
        "new": [
         [
          "+",
-         "e) Ủy ban nhân dân cấp xã nơi xảy ra tai nạn và Đoàn điều tra tai nạn lao động cấp tỉnh đã điều tra vụ tai nạn lao động có trách nhiệm cung cấp đầy đủ\ntài liệu, đồ vật, phương tiện có liên quan đến vụ tai nạn lao động cho Đoàn điều tra lại tai nạn lao động cấp trung ương, đối với tai nạn xảy ra cho người lao động;"
+         "e"
+        ],
+        [
+         "=",
+         ") Ủy ban nhân dân cấp "
+        ],
+        [
+         "+",
+         "xã"
+        ],
+        [
+         "=",
+         " nơi xảy ra tai nạn và Đoàn điều tra tai nạn lao động cấp tỉnh đã điều tra vụ tai nạn lao động có trách nhiệm cung cấp đầy đủ\ntài liệu, đồ vật, phương tiện có liên quan đến vụ tai nạn lao động cho Đoàn điều tra lại tai nạn lao động cấp trung ương"
+        ],
+        [
+         "+",
+         ","
+        ],
+        [
+         "=",
+         " đối với tai nạn xảy ra cho người lao động;"
         ]
        ],
        "same": false
+      },
+      {
+       "old": [
+        [
+         "=",
+         "d) Kết luận của Đoàn điều tra lại tai nạn lao động cấp trung ương là kết luận cuôi cùng."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "d) Kết luận của Đoàn điều tra lại tai nạn lao động cấp trung ương là kết luận cuôi cùng."
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "2. Biên bản điều tra tai nạn lao động trước sẽ hết hiệu lực pháp lý khi biên bản điều tra lại được công bô."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "2. Biên bản điều tra tai nạn lao động trước sẽ hết hiệu lực pháp lý khi biên bản điều tra lại được công bô."
+        ]
+       ],
+       "same": true
       }
      ]
     },
     {
      "num": "21",
-     "heading": "Sửa đổi, bổ sung khoản 2 Điều 21",
-     "status": "chỉ có chữ mới",
+     "heading": "Điều 21. Chỉ phí điều tra, điều tra lại tai nạn lao động đối với người lao động tham gia bảo hiểm tai nạn lao động tự nguyện",
+     "status": "sửa",
      "rows": [
       {
-       "old": null,
+       "old": [
+        [
+         "=",
+         "Điều 21. Chỉ phí điều tra, điều tra lại tai nạn lao động đối với người lao động tham gia bảo hiểm tai nạn lao động tự nguyện"
+        ]
+       ],
        "new": [
         [
+         "=",
+         "Điều 21. Chỉ phí điều tra, điều tra lại tai nạn lao động đối với người lao động tham gia bảo hiểm tai nạn lao động tự nguyện"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "1. Cơ quan có thẩm quyền điều tra, điều tra lại tai nạn lao động, cơ quan cử người tham gia đoàn điều tra, điều tra lại tai nạn lao động chỉ trả các khoản công tác phí cho người tham gia đoàn điều tra theo quy định của pháp luật."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "1. Cơ quan có thẩm quyền điều tra, điều tra lại tai nạn lao động, cơ quan cử người tham gia đoàn điều tra, điều tra lại tai nạn lao động chỉ trả các khoản công tác phí cho người tham gia đoàn điều tra theo quy định của pháp luật."
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "2"
+        ],
+        [
+         "-",
+         "."
+        ],
+        [
+         "=",
+         " Ủy ban nhân dân cấp "
+        ],
+        [
+         "-",
+         "huyện"
+        ],
+        [
+         "=",
+         " và cơ quan nhà nước có thẩm quyền điều tra, điều tra lại tai nạn lao động chịu trách nhiệm chỉ trả các chi phí bao "
+        ],
+        [
+         "-",
+         "gồm"
+        ],
+        [
+         "=",
+         ": dựng lại hiện trường; chụp, in, phóng ảnh hiện trường và nạn nhân; trưng "
+        ],
+        [
+         "-",
+         "cầu"
+        ],
+        [
+         "=",
+         " giám định kỹ thuật, giám định pháp y (khi cần thiết); khám nghiệm tử thi; in ấn các tài liệu liên quan đến vụ tai nạn lao động; phương tiện đi lại tại nơi xảy ra tai nạn lao động phục vụ quá trình điều tra tai nạn lao động; tổ chức cuộc họp công "
+        ],
+        [
+         "-",
+         "bồ"
+        ],
+        [
+         "=",
+         " biên bản "
+        ],
+        [
+         "-",
+         "biểu"
+        ],
+        [
+         "=",
+         " tra tai nạn lao động và các "
+        ],
+        [
+         "-",
+         "chỉ"
+        ],
+        [
+         "=",
+         " phí hợp lý liên quan đến điều tra tai nạn lao động của người lao động."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "2"
+        ],
+        [
          "+",
-         "2, Ủy ban nhân dân cấp xã và cơ quan nhà nước có thẩm quyền điều tra, điều tra lại tai nạn lao động chịu trách nhiệm chỉ trả các chi phí bao gôm: dựng lại hiện trường; chụp, in, phóng ảnh hiện trường và nạn nhân; trưng câu giám định kỹ thuật, giám định pháp y (khi cần thiết); khám nghiệm tử thi; in ấn các tài liệu liên quan đến vụ tai nạn lao động; phương tiện đi lại tại nơi xảy ra tai nạn lao động phục vụ quá trình điều tra tai nạn lao động; tổ chức cuộc họp công bố\nbiên bản điều tra tai nạn lao động và các chi phí hợp lý liên quan đến điều tra tai nạn lao động của người lao động."
+         ","
+        ],
+        [
+         "=",
+         " Ủy ban nhân dân cấp "
+        ],
+        [
+         "+",
+         "xã"
+        ],
+        [
+         "=",
+         " và cơ quan nhà nước có thẩm quyền điều tra, điều tra lại tai nạn lao động chịu trách nhiệm chỉ trả các chi phí bao "
+        ],
+        [
+         "+",
+         "gôm"
+        ],
+        [
+         "=",
+         ": dựng lại hiện trường; chụp, in, phóng ảnh hiện trường và nạn nhân; trưng "
+        ],
+        [
+         "+",
+         "câu"
+        ],
+        [
+         "=",
+         " giám định kỹ thuật, giám định pháp y (khi cần thiết); khám nghiệm tử thi; in ấn các tài liệu liên quan đến vụ tai nạn lao động; phương tiện đi lại tại nơi xảy ra tai nạn lao động phục vụ quá trình điều tra tai nạn lao động; tổ chức cuộc họp công "
+        ],
+        [
+         "+",
+         "bố"
+        ],
+        [
+         "=",
+         "\nbiên bản "
+        ],
+        [
+         "+",
+         "điều"
+        ],
+        [
+         "=",
+         " tra tai nạn lao động và các "
+        ],
+        [
+         "+",
+         "chi"
+        ],
+        [
+         "=",
+         " phí hợp lý liên quan đến điều tra tai nạn lao động của người lao động."
         ]
        ],
        "same": false
+      },
+      {
+       "old": [
+        [
+         "=",
+         "3. Các khoản chi phí quy định tại khoản 1 và khoản 2 Điều này được hạch toán trong chỉ hoạt động thường xuyên của cơ quan, đơn vị; được thanh, quyết toán theo quy định của Bộ Tài chính."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "3. Các khoản chi phí quy định tại khoản 1 và khoản 2 Điều này được hạch toán trong chỉ hoạt động thường xuyên của cơ quan, đơn vị; được thanh, quyết toán theo quy định của Bộ Tài chính."
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "4. Chi phí điều tra lại các vụ tai nạn lao động theo yêu cầu của cơ quan bảo hiểm xã hội thực hiện theo quy định tại điểm c khoản 2 Điều 56 Luật An toàn, vệ sinh lao động và văn bản quy định chi tiết, hướng dẫn thi hành."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "4. Chi phí điều tra lại các vụ tai nạn lao động theo yêu cầu của cơ quan bảo hiểm xã hội thực hiện theo quy định tại điểm c khoản 2 Điều 56 Luật An toàn, vệ sinh lao động và văn bản quy định chi tiết, hướng dẫn thi hành."
+        ]
+       ],
+       "same": true
+      }
+     ]
+    },
+    {
+     "num": "22",
+     "heading": "Điều 22. Hồ sơ hướng chế độ bảo hiểm tai nạn lao động tự nguyện",
+     "status": "sửa",
+     "rows": [
+      {
+       "old": [
+        [
+         "=",
+         "Điều 22. Hồ sơ hướng chế độ bảo hiểm tai nạn lao động tự nguyện"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "Điều 22. Hồ sơ hướng chế độ bảo hiểm tai nạn lao động tự nguyện"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "1. Hồ sơ hưởng chế độ bảo hiểm tai nạn lao động tự nguyện gồm có:"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "1. Hồ sơ hưởng chế độ bảo hiểm tai nạn lao động tự nguyện gồm có:"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "-",
+         "a) Số bảo hiểm xã hội;"
+        ]
+       ],
+       "new": null,
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "=",
+         "b) Giấy ra viện hoặc trích sao hồ sơ bệnh án sau khi đã điều trị tai nạn lao động đôi với trường hợp nội trú;"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "b) Giấy ra viện hoặc trích sao hồ sơ bệnh án sau khi đã điều trị tai nạn lao động đôi với trường hợp nội trú;"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "c) Biên bản giám định mức suy giảm khả năng lao động của Hội đồng giám định y khoa;"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "c) Biên bản giám định mức suy giảm khả năng lao động của Hội đồng giám định y khoa;"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "đ) Bản sao giấy chứng tử, trích lục khai tử hoặc giấy báo tử hoặc bản sao\nquyết định tuyên bố là đã chết của Tòa án đã có hiệu lực pháp luật, đối với trường hợp chết do tai nạn lao động:"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "đ) Bản sao giấy chứng tử, trích lục khai tử hoặc giấy báo tử hoặc bản sao\nquyết định tuyên bố là đã chết của Tòa án đã có hiệu lực pháp luật, đối với trường hợp chết do tai nạn lao động:"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "đ) Biên bản điều tra tai nạn lao động;"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "đ) Biên bản điều tra tai nạn lao động;"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "e) Đơn đề nghị giải quyết. chế độ tai nạn lao động của.người lao động hoặc thân nhân người bị nạn đối với trường hợp tai nạn lao động chết người theo mẫu quy định tại Phụ lục VII ban hành kèm theo Nghị định này;"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "e) Đơn đề nghị giải quyết. chế độ tai nạn lao động của.người lao động hoặc thân nhân người bị nạn đối với trường hợp tai nạn lao động chết người theo mẫu quy định tại Phụ lục VII ban hành kèm theo Nghị định này;"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "g) Bản chính hóa đơn, chứng từ hợp pháp liên quan về phí giám định suy giám khả năng lao động."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "g) Bản chính hóa đơn, chứng từ hợp pháp liên quan về phí giám định suy giám khả năng lao động."
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "2. Trường hợp kết quả giám định lại làm tăng mức suy giảm khả năng lao động được quy định tại khoản 4 Điều 7 của Nghị định này, Hồ sơ đề nghị bổ sung chế độ bảo hiểm tai nạn lao động tự nguyện gồm có:"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "2. Trường hợp kết quả giám định lại làm tăng mức suy giảm khả năng lao động được quy định tại khoản 4 Điều 7 của Nghị định này, Hồ sơ đề nghị bổ sung chế độ bảo hiểm tai nạn lao động tự nguyện gồm có:"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "-",
+         "a) Số bảo hiểm xã hội;"
+        ]
+       ],
+       "new": null,
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "=",
+         "b) Biên bản giám định mức suy giảm khả năng lao động của Hội đồng giám định y khoa;"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "b) Biên bản giám định mức suy giảm khả năng lao động của Hội đồng giám định y khoa;"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "c) Đơn đề nghị giải quyết bổ sung chế độ tai nạn lao động của người lao động theo mẫu quy định tại Phụ lục VHI ban hành kèm theo Nghị định này;"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "c) Đơn đề nghị giải quyết bổ sung chế độ tai nạn lao động của người lao động theo mẫu quy định tại Phụ lục VHI ban hành kèm theo Nghị định này;"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "d) Bản chính hóa đơn, chứng từ hợp pháp liên quan về phí giám định suy giảm khả năng lao động."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "d) Bản chính hóa đơn, chứng từ hợp pháp liên quan về phí giám định suy giảm khả năng lao động."
+        ]
+       ],
+       "same": true
       }
      ]
     },
     {
      "num": "26",
-     "heading": "Sửa đổi, bổ sung khoản 3 Điều 26",
-     "status": "chỉ có chữ mới",
+     "heading": "Điều 26. Trách nhiệm của Bộ Lao động - Thương binh và Xã hội",
+     "status": "sửa",
      "rows": [
       {
-       "old": null,
+       "old": [
+        [
+         "=",
+         "Điều 26. Trách nhiệm của Bộ Lao động - Thương binh và Xã hội"
+        ]
+       ],
        "new": [
         [
-         "+",
+         "=",
+         "Điều 26. Trách nhiệm của Bộ Lao động - Thương binh và Xã hội"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "1. Căn cứ khả năng đảm bảo cân đối Quỹ bảo hiểm tai nạn lao động tự nguyện, điều kiện phát triển kinh tế - xã hội, khả năng ngân sách nhà nước trong từng thời kỳ, Bộ Lao động - Thương binh và Xã hội trình Chính phủ\nquyết định điều chỉnh mức đóng, việc hỗ trợ tiền đóng bảo hiểm tai nạn lao động tự nguyện."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "1. Căn cứ khả năng đảm bảo cân đối Quỹ bảo hiểm tai nạn lao động tự nguyện, điều kiện phát triển kinh tế - xã hội, khả năng ngân sách nhà nước trong từng thời kỳ, Bộ Lao động - Thương binh và Xã hội trình Chính phủ\nquyết định điều chỉnh mức đóng, việc hỗ trợ tiền đóng bảo hiểm tai nạn lao động tự nguyện."
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "2. Chủ trì, phối hợp với các cơ quan có liên quan tổ chức thông tin, tuyên\ntuyển chính sách, pháp luật về bảo hiểm tai nạn lao động tự nguyện. Ứng đụng công nghệ thông tin trong quản lý bảo hiểm tai nạn lao động tự nguyện."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "2. Chủ trì, phối hợp với các cơ quan có liên quan tổ chức thông tin, tuyên\ntuyển chính sách, pháp luật về bảo hiểm tai nạn lao động tự nguyện. Ứng đụng công nghệ thông tin trong quản lý bảo hiểm tai nạn lao động tự nguyện."
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "3"
+        ],
+        [
+         "-",
+         ". Thanh tra"
+        ],
+        [
+         "=",
+         ", kiểm tra việc thực hiện pháp luật về bảo hiểm tai nạn lao động tự nguyện."
+        ]
+       ],
+       "new": [
+        [
+         "=",
          "3, Kiểm tra việc thực hiện pháp luật về bảo hiểm tai nạn lao động tự nguyện."
         ]
        ],
        "same": false
+      },
+      {
+       "old": [
+        [
+         "=",
+         "4. Giải quyết khiếu nại, tố cáo về bảo hiểm tai nạn lao động tự nguyện theo quy định của pháp luật. Hướng dẫn về điều tra lại các vụ tai nạn lao động đối với người lao động làm việc không theo hợp đồng lao động tham gia bảo hiểm tai nạn lao động tự nguyện."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "4. Giải quyết khiếu nại, tố cáo về bảo hiểm tai nạn lao động tự nguyện theo quy định của pháp luật. Hướng dẫn về điều tra lại các vụ tai nạn lao động đối với người lao động làm việc không theo hợp đồng lao động tham gia bảo hiểm tai nạn lao động tự nguyện."
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "5. Báo cáo Thủ tướng Chính phủ theo định kỳ hằng năm và đột xuất việc triên khai chính sách bảo hiệm tai nạn lao động tự nguyện."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "5. Báo cáo Thủ tướng Chính phủ theo định kỳ hằng năm và đột xuất việc triên khai chính sách bảo hiệm tai nạn lao động tự nguyện."
+        ]
+       ],
+       "same": true
       }
      ]
     },
     {
      "num": "30",
-     "heading": "Sửa đổi, bổ sung khoản 3 Điều 30",
-     "status": "chỉ có chữ mới",
+     "heading": "Điều 30. Trách nhiệm của Ủy ban nhân dân các cấp",
+     "status": "sửa",
      "rows": [
+      {
+       "old": [
+        [
+         "=",
+         "Điều 30. Trách nhiệm của Ủy ban nhân dân các cấp"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "Điều 30. Trách nhiệm của Ủy ban nhân dân các cấp"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "1. Trách nhiệm của Ủy ban nhân dân cấp tỉnh"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "1. Trách nhiệm của Ủy ban nhân dân cấp tỉnh"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "a) Chí đạo Sở Lao động - Thương binh và Xã hội thực hiện các nhiệm vụ quy định tại Điều 31 của Nghị định này;"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "a) Chí đạo Sở Lao động - Thương binh và Xã hội thực hiện các nhiệm vụ quy định tại Điều 31 của Nghị định này;"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "b) Chỉ đạo các cơ quan liên quan lập dự toán kinh phí hỗ trợ từ ngân sách của địa phương cho các đối tượng tham gia bảo hiểm tai nạn lao động tự nguyện, căn cứ vào số thực hiện trong năm trước liền kề hoặc tương đương với mức hỗ trợ bảo hiểm tự nguyện về hưu trí, tử tuất, đảm bảo tuân thủ theo quy định mọi khoản thu, chỉ ngân sách phải có dự toán;"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "b) Chỉ đạo các cơ quan liên quan lập dự toán kinh phí hỗ trợ từ ngân sách của địa phương cho các đối tượng tham gia bảo hiểm tai nạn lao động tự nguyện, căn cứ vào số thực hiện trong năm trước liền kề hoặc tương đương với mức hỗ trợ bảo hiểm tự nguyện về hưu trí, tử tuất, đảm bảo tuân thủ theo quy định mọi khoản thu, chỉ ngân sách phải có dự toán;"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "c) Thanh tra, kiểm tra việc thực hiện pháp luật về bảo hiểm tai nạn lao động tự nguyện trên địa bàn;"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "c) Thanh tra, kiểm tra việc thực hiện pháp luật về bảo hiểm tai nạn lao động tự nguyện trên địa bàn;"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "đ) Chủ tịch Ủy ban nhân dân cấp tỉnh có trách nhiệm báo cáo Hội đồng nhân dân cùng cấp bảo đảm ngân sách để hỗ trợ tiền đóng bảo hiểm tai nạn lao động tự nguyện cho người lao động tham gia theo quy định tại Nghị định này;"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "đ) Chủ tịch Ủy ban nhân dân cấp tỉnh có trách nhiệm báo cáo Hội đồng nhân dân cùng cấp bảo đảm ngân sách để hỗ trợ tiền đóng bảo hiểm tai nạn lao động tự nguyện cho người lao động tham gia theo quy định tại Nghị định này;"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "đ) Thực hiện trách nhiệm khác theo quy định của pháp luật."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "đ) Thực hiện trách nhiệm khác theo quy định của pháp luật."
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "-",
+         "2. Trách nhiệm của Ủy ban nhân dân cấp huyện"
+        ]
+       ],
+       "new": null,
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "-",
+         "a) Tổ chức thông tin, tuyên truyền chính sách, pháp luật về bảo hiểm tai nạn lao động tự nguyện trên địa bàn;"
+        ]
+       ],
+       "new": null,
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "-",
+         "b) Thanh tra, kiểm tra việc thực hiện pháp luật về bảo hiểm tai nạn lao động tự nguyện trên địa bàn. Thực hiện khai báo, thành lập Đoàn điều tra tai nạn cấp cơ sở để điều tra tai nạn lao động đối với người lao động làm việc không theo hợp đồng lao động tham gia bảo hiểm tai nạn lao động tự nguyện theo quy định tại Điều 18 của Nghị định này;"
+        ]
+       ],
+       "new": null,
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "-",
+         "c) Giải quyết khiếu nại, tố cáo về bảo hiểm tai nạn lao động tự nguyện theo quy định của pháp luật;"
+        ]
+       ],
+       "new": null,
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "-",
+         "đ) Kiến nghị với cơ quan có thẩm quyền xây dựng, sửa đổi, bổ sung chế độ, chính sách, pháp luật và xử ly vi phạm pháp luật về bảo hiểm tai nạn lao động tự nguyện;"
+        ]
+       ],
+       "new": null,
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "-",
+         "đ) Báo cáo định kỳ hằng năm và đột xuất với Ủy ban nhân dân cấp tỉnh, Sở Lao động - Thương binh và Xã hội theo quy định của pháp luật;"
+        ]
+       ],
+       "new": null,
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "-",
+         "e) Thực hiện trách nhiệm khác theo quy định của pháp luật."
+        ]
+       ],
+       "new": null,
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "-",
+         "3. Trách nhiệm của Ủy ban nhân dân cấp xã"
+        ]
+       ],
+       "new": null,
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "-",
+         "a) Thực hiện khai báo, thống kê, báo cáo tai nạn lao động theo quy định pháp luật hiện hành; tham gia Đoàn điều tra tai nạn cấp cơ sở để điều tra tai nạn lao động đối với người lao động làm việc không theo hợp đồng lao động tham gia bảo hiểm tai nạn lao động tự nguyện theo quy định tại Điều 18 của Nghị định này;"
+        ]
+       ],
+       "new": null,
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "-",
+         "b) Cung cấp danh sách hộ nghèo, hộ cận nghèo hằng năm cho cơ quan bảo hiểm xã hội để đối chiếu đối tượng đủ điều kiện được hỗ trợ và mức hỗ trợ đóng bảo hiểm tai nạn lao động;"
+        ]
+       ],
+       "new": null,
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "-",
+         "c) Thực hiện trách nhiệm khác theo quy định của pháp luật."
+        ]
+       ],
+       "new": null,
+       "same": false
+      },
       {
        "old": null,
        "new": [
@@ -257,18 +1863,136 @@
     },
     {
      "num": "31",
-     "heading": "Sửa đổi, bổ sung khoản 3 Điều 31",
-     "status": "chỉ có chữ mới",
+     "heading": "Điều 31. Trách nhiệm của Sở Lao động - Thương binh và Xã hội",
+     "status": "sửa",
      "rows": [
       {
-       "old": null,
+       "old": [
+        [
+         "=",
+         "Điều 31. Trách nhiệm của Sở Lao động - Thương binh và Xã hội"
+        ]
+       ],
        "new": [
         [
-         "+",
+         "=",
+         "Điều 31. Trách nhiệm của Sở Lao động - Thương binh và Xã hội"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "1. Chủ trì, phối hợp với các cơ quan có liên quan tổ chức thông tỉn, tuyên truyền chính sách, pháp luật về bảo hiểm tai nạn lao động tự nguyện."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "1. Chủ trì, phối hợp với các cơ quan có liên quan tổ chức thông tỉn, tuyên truyền chính sách, pháp luật về bảo hiểm tai nạn lao động tự nguyện."
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "2. Chủ trì, phối hợp với các cơ quan chức năng trong quá trình điều tra các vụ tai nạn lao động."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "2. Chủ trì, phối hợp với các cơ quan chức năng trong quá trình điều tra các vụ tai nạn lao động."
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "3"
+        ],
+        [
+         "-",
+         ". Thanh tra"
+        ],
+        [
+         "=",
+         ", kiểm tra việc thực hiện pháp luật về bảo hiểm tai nạn lao động tự nguyện."
+        ]
+       ],
+       "new": [
+        [
+         "=",
          "3, Kiểm tra việc thực hiện pháp luật về bảo hiểm tai nạn lao động tự nguyện."
         ]
        ],
        "same": false
+      },
+      {
+       "old": [
+        [
+         "=",
+         "4. Giải quyết khiếu nại, tố cáo về bảo hiểm tai nạn lao động tự nguyện theo quy định của pháp luật."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "4. Giải quyết khiếu nại, tố cáo về bảo hiểm tai nạn lao động tự nguyện theo quy định của pháp luật."
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "5. Kiến nghị với cơ quan có thẩm quyền xây dựng, sửa đổi, bổ sung chế độ, chính sách, pháp luật và xử lý vi phạm pháp luật về bảo hiểm tai nạn lao động tự nguyện."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "5. Kiến nghị với cơ quan có thẩm quyền xây dựng, sửa đổi, bổ sung chế độ, chính sách, pháp luật và xử lý vi phạm pháp luật về bảo hiểm tai nạn lao động tự nguyện."
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "6. Báo cáo định kỳ hằng năm và đột xuất với Bộ Lao động - Thưởng binh và Xã hội, Ủy ban nhân dân cấp tỉnh theo quy định của pháp luật. Ứng dụng công nghệ thông tin trong quản lý bảo hiểm tai nạn lao động tự nguyện. '"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "6. Báo cáo định kỳ hằng năm và đột xuất với Bộ Lao động - Thưởng binh và Xã hội, Ủy ban nhân dân cấp tỉnh theo quy định của pháp luật. Ứng dụng công nghệ thông tin trong quản lý bảo hiểm tai nạn lao động tự nguyện. '"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "7. Thực hiện trách nhiệm khác theo quy định của pháp luật."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "7. Thực hiện trách nhiệm khác theo quy định của pháp luật."
+        ]
+       ],
+       "same": true
       }
      ]
     }
@@ -276,59 +2000,59 @@
    "instructions": [
     {
      "text": "Sửa đổi, bổ sung tên Điều 14",
-     "result": "chưa có văn bản cũ"
+     "result": "ok"
     },
     {
      "text": "Sửa đổi, bổ sung khoản 3 Điều 15",
-     "result": "chưa có văn bản cũ"
+     "result": "ok"
     },
     {
      "text": "Sửa đổi, bổ sung khoản 1 Điều 16",
-     "result": "chưa có văn bản cũ"
+     "result": "ok"
     },
     {
      "text": "Sửa đổi, bổ sung điểm b khoản 2 như sau:",
-     "result": "chưa có văn bản cũ"
+     "result": "ok"
     },
     {
      "text": "Sửa đổi, bổ sung đoạn mở đầu và điểm a khoản 4 như sau:",
-     "result": "chưa có văn bản cũ"
+     "result": "ok"
     },
     {
      "text": "Sửa đổi, bổ sung điểm c.9 khoản 4 như sau:",
-     "result": "chưa có văn bản cũ"
+     "result": "ok"
     },
     {
      "text": "Sửa đổi, bổ sung điểm c khoản 1 Điều 20",
-     "result": "chưa có văn bản cũ"
+     "result": "ok"
     },
     {
      "text": "Sửa đổi, bổ sung khoản 2 Điều 21",
-     "result": "chưa có văn bản cũ"
+     "result": "ok"
     },
     {
      "text": "Bổ sung khoản 3 vào sau khoản 2 Điều 22",
-     "result": "chưa có văn bản cũ"
+     "result": "không đọc được nội dung mới"
     },
     {
      "text": "Sửa đổi, bổ sung khoản 3 Điều 26",
-     "result": "chưa có văn bản cũ"
+     "result": "ok"
     },
     {
      "text": "Sửa đổi, bổ sung khoản 3 Điều 30",
-     "result": "chưa có văn bản cũ"
+     "result": "ok"
     },
     {
      "text": "Sửa đổi, bổ sung khoản 3 Điều 31",
-     "result": "chưa có văn bản cũ"
+     "result": "ok"
     },
     {
      "text": "Thay thế cụm từ “mẫu văn bản xác nhận quy định tại Phụ lục IX” bằng cụm từ “Mẫu số 04 tại Phụ lục” tại khoản 2 Điều 19.",
-     "result": "chưa có văn bản cũ"
+     "result": "không thấy “mẫu văn bản xác nhận quy định tại Phụ lục IX” ở Điều 19"
     },
     {
      "text": "Bãi bỏ khoản 2 Điều 14; khoản 2 Điều 15; điểm b khoản 2 Điều 16; điểm a khoản 1 Điều 17; điểm a khoản 1 và điểm a khoản 2 Điều 22; khoản 2 Điều 30.",
-     "result": "chưa có văn bản cũ"
+     "result": "không thấy khoản 2 Điều 14"
     }
    ]
   }

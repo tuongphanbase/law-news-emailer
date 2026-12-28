@@ -2,6 +2,48 @@
  "updated": "2026-12-28",
  "documents": [
   {
+   "id": "220896",
+   "number": "82/2026/TT-BCT",
+   "title": "Bãi bỏ một số văn bản quy phạm pháp luật do Bộ trưởng Bộ Công Thương ban hành thuộc lĩnh vực tổ chức cán bộ",
+   "issued": "2026-12-26",
+   "status": "xong",
+   "error": null,
+   "amends": [
+    "02/2022/TT-BCT"
+   ],
+   "articles": 5,
+   "applied": 7,
+   "instructions": 7
+  },
+  {
+   "id": "220886",
+   "number": "66/2026/TT-BYT",
+   "title": "Sửa đổi, bổ sung một số điều của Thông tư số 32/2025/TT-BYT ngày 01 tháng 7 năm 2025 của Bộ trưởng Bộ Y tế quy định quản lý về chất lượng thuốc cổ truyền, vị thuốc cổ truyền, dược liệu",
+   "issued": "2026-12-25",
+   "status": "xong",
+   "error": null,
+   "amends": [
+    "32/2025/TT-BYT"
+   ],
+   "articles": 13,
+   "applied": 20,
+   "instructions": 20
+  },
+  {
+   "id": "220879",
+   "number": "457/2026/NĐ-CP",
+   "title": "Sửa đổi, bổ sung một số điều của Nghị định số 181/2024/NĐ-CP ngày 31 tháng 12 năm 2024 của Chính phủ quy định chi tiết một số điều của Luật Quản lý, sử dụng vũ khí, vật liệu nổ và công cụ hỗ trợ về vật liệu nổ công nghiệp và tiền chất thuốc nổ",
+   "issued": "2026-12-25",
+   "status": "xong",
+   "error": null,
+   "amends": [
+    "181/2024/NĐ-CP"
+   ],
+   "articles": 8,
+   "applied": 13,
+   "instructions": 13
+  },
+  {
    "id": "220852",
    "number": "64/2026/TT-BYT",
    "title": "Sửa đổi, bổ sung một số điều của Thông tư số 16/2020/TT-BYT ngày 29 tháng 10 năm 2020 của Bộ trưởng Bộ Y tế ban hành tiêu chuẩn và hướng dẫn xét tặng giải thưởng Hải Thượng Lãn Ông về công tác y dược cổ truyền đã được sửa đổi, bổ sung tại Thông tư số 24/2024/TT-BYT",
@@ -469,7 +511,7 @@
     "28/2025/QĐ-TTg"
    ],
    "articles": 1,
-   "applied": 0,
+   "applied": 1,
    "instructions": 1
   },
   {
@@ -629,7 +671,7 @@
     "143/2024/NĐ-CP"
    ],
    "articles": 11,
-   "applied": 0,
+   "applied": 11,
    "instructions": 14
   },
   {
@@ -654,8 +696,8 @@
    "amends": [
     "104/2025/NĐ-CP"
    ],
-   "articles": 45,
-   "applied": 0,
+   "articles": 34,
+   "applied": 45,
    "instructions": 47
   },
   {
@@ -705,7 +747,7 @@
     "113/2013/NĐ-CP"
    ],
    "articles": 13,
-   "applied": 0,
+   "applied": 13,
    "instructions": 16
   },
   {
@@ -718,8 +760,8 @@
    "amends": [
     "52/2026/NĐ-CP"
    ],
-   "articles": 12,
-   "applied": 0,
+   "articles": 21,
+   "applied": 15,
    "instructions": 18
   },
   {
@@ -732,8 +774,8 @@
    "amends": [
     "114/2018/NĐ-CP"
    ],
-   "articles": 36,
-   "applied": 0,
+   "articles": 29,
+   "applied": 44,
    "instructions": 56
   },
   {
@@ -760,8 +802,8 @@
    "amends": [
     "22/2023/QĐ-TTg"
    ],
-   "articles": 10,
-   "applied": 0,
+   "articles": 7,
+   "applied": 10,
    "instructions": 12
   },
   {
@@ -787,7 +829,7 @@
     "24/2023/QĐ-TTg"
    ],
    "articles": 3,
-   "applied": 0,
+   "applied": 3,
    "instructions": 3
   },
   {
@@ -801,7 +843,7 @@
     "08/2025/QĐ-TTg"
    ],
    "articles": 3,
-   "applied": 0,
+   "applied": 4,
    "instructions": 4
   },
   {
@@ -838,8 +880,8 @@
    "amends": [
     "15/2025/QĐ-TTg"
    ],
-   "articles": 6,
-   "applied": 0,
+   "articles": 4,
+   "applied": 7,
    "instructions": 12
   }
  ]

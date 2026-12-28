@@ -10,39 +10,212 @@
    "heading": "Điều 1. Sửa đổi, bổ sung một số điều của Quyết định số 24/2023/QĐ-TTg ngày 22 tháng 9 năm 2023 của Thủ tướng Chính „phủ quy định điều kiện xác định người bị phơi nhiễm với HIV, người bị nhiễm HIV do tai nạn rủi ro nghề nghiệp",
    "target": {
     "number": "24/2023/QĐ-TTg",
-    "title": null,
-    "pdf": null,
-    "url": null
+    "title": "Quy định điều kiện xác định người bị phơi nhiễm với HIV, người bị nhiễm HIV do tai nạn rủi ro nghề nghiệp",
+    "pdf": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2023/9/24-ttg.signed.pdf",
+    "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=208696"
    },
    "articles": [
     {
      "num": "4",
-     "heading": "Sửa đổi Điều 4 như sau:",
-     "status": "chỉ có chữ mới",
+     "heading": "Điều 4. Thẩm quyền cấp giầy chứng nhận bị phơi nhiễm với HIV, bị nhiễm HIV do tai nạn rủi ro nghề nghiệp.",
+     "status": "sửa",
      "rows": [
       {
-       "old": null,
-       "new": [
+       "old": [
         [
-         "+",
-         "Điều 4. Thẩm quyền cấp giầy chứng nhận bị phơi nhiễm với HIV, bị nhiễm HIV do tai nạn rủi ro nghề nghiệp."
+         "=",
+         "Điều 4. Thẩm quyền cấp "
+        ],
+        [
+         "-",
+         "giấy"
+        ],
+        [
+         "=",
+         " chứng nhận bị phơi nhiễm với "
+        ],
+        [
+         "-",
+         "HIY"
+        ],
+        [
+         "=",
+         ", bị nhiễm HIV do tai nạn rủi ro nghề nghiệp"
         ]
        ],
+       "new": [
+        [
+         "=",
+         "Điều 4. Thẩm quyền cấp "
+        ],
+        [
+         "+",
+         "giầy"
+        ],
+        [
+         "=",
+         " chứng nhận bị phơi nhiễm với "
+        ],
+        [
+         "+",
+         "HIV"
+        ],
+        [
+         "=",
+         ", bị nhiễm HIV do tai nạn rủi ro nghề nghiệp"
+        ],
+        [
+         "+",
+         "."
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "-",
+         "1. Bộ Y tế cấp giấy chứng nhận bị phơi nhiễm với HIV, DỊ nhiễm HIV do tai nạn rủi ro nghề nghiệp cho các đối tượng thuộc thẩm quyền quản lý."
+        ]
+       ],
+       "new": null,
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "-",
+         "2. Bộ Quốc phòng cấp giấy chứng nhận bị phơi nhiễm với HIV, bị nhiễm HIV do tai nạn rủi ro nghề nghiệp cho các đối tượng thuộc thẩm quyền quán lý."
+        ]
+       ],
+       "new": null,
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "-",
+         "3. Bộ Công an cấp giấy chứng nhận bị phơi nhiễm với HIV, bị nhiễm HIV do tai nạn rủi ro nghề nghiệp cho các đối tượng thuộc thẩm quyền quản lý."
+        ]
+       ],
+       "new": null,
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "-",
+         "4. Sở [?] tế các tỉnh, thành phố trực thuộc trung ương cấp giấy chứng nhận bị phơi nhiễm với HIV,bị nhiễm HIV do tai nạn rủi ro nghề nghiệp cho các đối tượng thuộc thẩm quyền quần lý và các đối tượng thuộc thẩm quyền quản. lý của các bộ, ngành khác trừ trường hợp quy định tại các khoản 1, 2 và 3 Điều này."
+        ]
+       ],
+       "new": null,
        "same": false
       }
      ]
     },
     {
      "num": "5",
-     "heading": "Sửa đổi điểm c, điểm d khoản 1 và điểm b khoản 2 Điều 5 như sau:",
-     "status": "chỉ có chữ mới",
+     "heading": "Điều 5. Hồ sơ cấp giấy chứng nhận bị phơi nhiễm với HIV, bị nhiễm",
+     "status": "sửa",
      "rows": [
       {
-       "old": null,
+       "old": [
+        [
+         "=",
+         "Điều 5. Hồ sơ cấp giấy chứng nhận bị phơi nhiễm với HIV, bị nhiễm"
+        ]
+       ],
        "new": [
         [
+         "=",
+         "Điều 5. Hồ sơ cấp giấy chứng nhận bị phơi nhiễm với HIV, bị nhiễm"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "HIV đo tai nạn rủi ro nghề nghiệp"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "HIV đo tai nạn rủi ro nghề nghiệp"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "1. Hồ sơ cấp giấy chứng nhận bị phơi nhiễm với HIV do tai nạn rủi ro nghề nghiệp gồm:"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "1. Hồ sơ cấp giấy chứng nhận bị phơi nhiễm với HIV do tai nạn rủi ro nghề nghiệp gồm:"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "a) Công văn đề nghị cấp giấy chứng nhận bị phơi nhiễm với HTV do tai nạn rủi ro nghề nghiệp theo quy định tại Mẫu số 01 Phụ lục ban hành kèm theo Quyết định này;"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "a) Công văn đề nghị cấp giấy chứng nhận bị phơi nhiễm với HTV do tai nạn rủi ro nghề nghiệp theo quy định tại Mẫu số 01 Phụ lục ban hành kèm theo Quyết định này;"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "b) Biên bản tai nạn rủi ro nghề nghiệp;"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "b) Biên bản tai nạn rủi ro nghề nghiệp;"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "c)"
+        ],
+        [
+         "-",
+         " Bản chính hoặc"
+        ],
+        [
+         "=",
+         " bản sao kết quả xét nghiệm HIV âm tính;"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "c) Bản sao kết quả xét nghiệm HIV âm tính;"
+        ],
+        [
          "+",
-         "c) Bản sao kết quả xét nghiệm HIV âm tính;” ® Bản sao kết quả xét nghiệm HIV dương tính của nguồn gây phơi nhiễm HIV (nếu có).”a"
+         "” ® Bản sao kết quả xét nghiệm HIV dương tính của nguồn gây phơi nhiễm HIV (nếu có).”a"
         ]
        ],
        "same": false
@@ -56,14 +229,154 @@
         ]
        ],
        "same": false
+      },
+      {
+       "old": [
+        [
+         "=",
+         "đ) Bán chính hoặc bản sao kết quả xét nghiệm HIV dương tính của nguồn gây phơi nhiễm HIV (nếu có)."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "đ) Bán chính hoặc bản sao kết quả xét nghiệm HIV dương tính của nguồn gây phơi nhiễm HIV (nếu có)."
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "2. Hồ sơ cấp giấy chứng nhận bị nhiễm HV do tai nạn rủi ro nghề nghiệp, gồm:"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "2. Hồ sơ cấp giấy chứng nhận bị nhiễm HV do tai nạn rủi ro nghề nghiệp, gồm:"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "a) Công văn đề nghị cấp giấy chứng nhận bị nhiễm HIV do tai nạn rủi ro nghề nghiệp theo quy định tại Mẫu số 02 Phụ lục ban hành kèm theo Quyết định này;"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "a) Công văn đề nghị cấp giấy chứng nhận bị nhiễm HIV do tai nạn rủi ro nghề nghiệp theo quy định tại Mẫu số 02 Phụ lục ban hành kèm theo Quyết định này;"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "-",
+         "b) Bản chính hoặc bản sao một trong các giấy tờ Sau: kết quả xét nghiệm HIV dương tính, tóm tắt hô sơ bệnh án của người nhiễm HIV do tai nạn rủi ro nghề nghiệp."
+        ]
+       ],
+       "new": null,
+       "same": false
       }
      ]
     },
     {
      "num": "6",
-     "heading": "Sửa đổi, bổ sung điểm c khoản 2 và điểm a khoản 3 Điều 6 như sau:",
-     "status": "chỉ có chữ mới",
+     "heading": "Điều 6. Trình tự cấp giấy chứng nhận bị phơi nhiễm với HIYV, bị nhiễm HIV do tai nạn rủi ro nghề nghiệp",
+     "status": "sửa",
      "rows": [
+      {
+       "old": [
+        [
+         "=",
+         "Điều 6. Trình tự cấp giấy chứng nhận bị phơi nhiễm với HIYV, bị nhiễm HIV do tai nạn rủi ro nghề nghiệp"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "Điều 6. Trình tự cấp giấy chứng nhận bị phơi nhiễm với HIYV, bị nhiễm HIV do tai nạn rủi ro nghề nghiệp"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "-_1: Cơ quan, tổ chức, đơn vị quản lý người bị phơi nhiễm với HIV, bị nhiễm HIV do tai nạn rủi r0 nghề nghiệp (sau đây gọi là cơ quan quản lý) gửi 01 bộ hồ Sơ cho cơ quan có thẩm quyền cấp giấy chứng nhận quy định tại Điều 4 Quyết định này. ˆ m\n., 2. Cách thức nộp) hồ SƠ:\nN 2%, \"à) Trực tiếp; ”et\n..."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "-_1: Cơ quan, tổ chức, đơn vị quản lý người bị phơi nhiễm với HIV, bị nhiễm HIV do tai nạn rủi r0 nghề nghiệp (sau đây gọi là cơ quan quản lý) gửi 01 bộ hồ Sơ cho cơ quan có thẩm quyền cấp giấy chứng nhận quy định tại Điều 4 Quyết định này. ˆ m\n., 2. Cách thức nộp) hồ SƠ:\nN 2%, \"à) Trực tiếp; ”et\n..."
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "b) Qua đường bưu chính;"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "b) Qua đường bưu chính;"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "c) Trên môi trường điện tử."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "c) Trên môi trường điện tử."
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "3. Trình tự kiểm tra, tiếp nhận hỗ sơ và cấp giấy chứng nhận:"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "3. Trình tự kiểm tra, tiếp nhận hỗ sơ và cấp giấy chứng nhận:"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "-",
+         "a) Trường hợp hồ sơ hợp lệ, trong thời hạn 05 ngày làm việc kể từ ngày tiếp nhận đủ hồ sơ, cơ quan có thẩm quyền cấp giấy chứng nhận bị phơi nhiễm với HIV, bị nhiễm HTIV do tai nạn rủi ro nghề nghiệp. Giấy chứng nhận bị phơi nhiễm với HIV, bị nhiễm HIV do tai nạn rủi ro nghề nghiệp theo quy định tại Mẫu số 04 và Mẫu số 05 Phụ lục ban hành kèm theo Quyết định này;"
+        ]
+       ],
+       "new": null,
+       "same": false
+      },
       {
        "old": null,
        "new": [
@@ -83,6 +396,21 @@
         ]
        ],
        "same": false
+      },
+      {
+       "old": [
+        [
+         "=",
+         "b) Trường hợp hồ sơ không hợp lệ, trong vòng 02 ngày làm việc kể từ ngày tiếp nhận hồ sơ cơ quan có thẩm quyền phải có văn bản thông báo nêu rõ lý do và hướng dẫn cho cơ quan quản lý bổ sung hồ sơ."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "b) Trường hợp hồ sơ không hợp lệ, trong vòng 02 ngày làm việc kể từ ngày tiếp nhận hồ sơ cơ quan có thẩm quyền phải có văn bản thông báo nêu rõ lý do và hướng dẫn cho cơ quan quản lý bổ sung hồ sơ."
+        ]
+       ],
+       "same": true
       }
      ]
     }
@@ -90,15 +418,15 @@
    "instructions": [
     {
      "text": "Sửa đổi Điều 4 như sau:",
-     "result": "chưa có văn bản cũ"
+     "result": "ok"
     },
     {
      "text": "Sửa đổi điểm c, điểm d khoản 1 và điểm b khoản 2 Điều 5 như sau:",
-     "result": "chưa có văn bản cũ"
+     "result": "ok"
     },
     {
      "text": "Sửa đổi, bổ sung điểm c khoản 2 và điểm a khoản 3 Điều 6 như sau:",
-     "result": "chưa có văn bản cũ"
+     "result": "ok"
     }
    ]
   }

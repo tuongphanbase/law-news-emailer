@@ -10,111 +10,499 @@
    "heading": "Điều 1. Sửa đổi, bổ sung Điều 3",
    "target": {
     "number": "113/2013/NĐ-CP",
-    "title": null,
-    "pdf": null,
-    "url": null
+    "title": "Về hoạt động mỹ thuật",
+    "pdf": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2013/10/113-nd.pdf",
+    "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=170074"
    },
    "articles": [
     {
      "num": "3",
-     "heading": "Sửa đổi, bổ sung Điều 3",
-     "status": "chỉ có chữ mới",
+     "heading": "Điều 3. Giải thích từ ngữ",
+     "status": "sửa",
      "rows": [
       {
-       "old": null,
-       "new": [
+       "old": [
         [
-         "+",
+         "=",
          "Điều 3. Giải thích từ ngữ"
         ]
        ],
-       "same": false
-      },
-      {
-       "old": null,
        "new": [
         [
-         "+",
+         "=",
+         "Điều 3. Giải thích từ ngữ"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
          "Trong Nghị định này, các từ ngữ dưới đây được hiểu như sau:"
         ]
        ],
-       "same": false
-      },
-      {
-       "old": null,
        "new": [
         [
+         "=",
+         "Trong Nghị định này, các từ ngữ dưới đây được hiểu như sau:"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "1. Tác phẩm mỹ thuật là tác phẩm được thể hiện bởi đường nét, màu sắc, hình "
+        ],
+        [
+         "-",
+         "khôi, bô"
+        ],
+        [
+         "=",
+         " cục, bao "
+        ],
+        [
+         "-",
+         "gôm"
+        ],
+        [
+         "=",
+         ":"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "1. Tác phẩm mỹ thuật là tác phẩm được thể hiện bởi đường nét, màu sắc, hình "
+        ],
+        [
          "+",
-         "1. Tác phẩm mỹ thuật là tác phẩm được thể hiện bởi đường nét, màu sắc, hình khối, bố cục, bao gồm nghệ thuật tạo hình, tác phẩm mỹ thuật ứng dụng\nvà nghệ thuật đương đại:"
+         "khối, bố"
+        ],
+        [
+         "=",
+         " cục, bao "
+        ],
+        [
+         "+",
+         "gồm nghệ thuật tạo hình, tác phẩm mỹ thuật ứng dụng\nvà nghệ thuật đương đại"
+        ],
+        [
+         "=",
+         ":"
         ]
        ],
        "same": false
       },
       {
-       "old": null,
+       "old": [
+        [
+         "=",
+         "a) "
+        ],
+        [
+         "-",
+         "Hội hoạ"
+        ],
+        [
+         "=",
+         ": Tranh sơn mài, "
+        ],
+        [
+         "-",
+         "sơn dâu,"
+        ],
+        [
+         "=",
+         " lụa, bột màu, màu nước, "
+        ],
+        [
+         "-",
+         "giây dó và"
+        ],
+        [
+         "=",
+         " các chất liệu khác;"
+        ]
+       ],
        "new": [
         [
+         "=",
+         "a) "
+        ],
+        [
          "+",
-         "a) Nghệ thuật tạo hình gồm các thể loại:\n- Hội họa: Tranh sơn mài, tranh sơn dầu, tranh lụa, tranh bột màu, tranh màu nước, tranh giấy đó và tranh vẽ trên các chất liệu khác;\n- Đồ họa: Tranh khắc gỗ, tranh khắc kim loại, tranh khắc cao su, (ranh khắc thạch cao, tranh in độc bản, tranh in đá, tranh in lưới, tranh cô động và tranh khắc, in trên các chất liệu khác;\n- Điêu khắc: Tượng, đài, tượng đài, phù điêu, khối biểu tượng."
+         "Nghệ thuật tạo hình gồm các thể loại:\n- Hội họa"
+        ],
+        [
+         "=",
+         ": Tranh sơn mài, "
+        ],
+        [
+         "+",
+         "tranh sơn dầu, tranh"
+        ],
+        [
+         "=",
+         " lụa,"
+        ],
+        [
+         "+",
+         " tranh"
+        ],
+        [
+         "=",
+         " bột màu, "
+        ],
+        [
+         "+",
+         "tranh "
+        ],
+        [
+         "=",
+         "màu nước, "
+        ],
+        [
+         "+",
+         "tranh giấy đó và tranh vẽ trên"
+        ],
+        [
+         "=",
+         " các chất liệu khác;"
+        ],
+        [
+         "+",
+         "\n- Đồ họa: Tranh khắc gỗ, tranh khắc kim loại, tranh khắc cao su, (ranh khắc thạch cao, tranh in độc bản, tranh in đá, tranh in lưới, tranh cô động và tranh khắc, in trên các chất liệu khác;\n- Điêu khắc: Tượng, đài, tượng đài, phù điêu, khối biểu tượng."
         ]
        ],
        "same": false
       },
       {
-       "old": null,
+       "old": [
+        [
+         "=",
+         "b) "
+        ],
+        [
+         "-",
+         "Đồ hoạ: Tranh khắc số, khắc kim loại, khắc CaO SU, khắc thạch cao, m độc bản, in đá, in lưới, tranh cỗ động"
+        ],
+        [
+         "=",
+         ", thiết "
+        ],
+        [
+         "-",
+         "kê đỗ họa"
+        ],
+        [
+         "=",
+         " và các "
+        ],
+        [
+         "-",
+         "chất liệu khác;"
+        ]
+       ],
        "new": [
         [
+         "=",
+         "b) "
+        ],
+        [
          "+",
-         "b) Tác phẩm mỹ thuật ứng dụng bao gồm:\n- Thiết kế đồ họa: thiết kế biểu trưng, hệ thống nhận diện thương hiệu và bao bì, nhãn mác sản phâm;\n- Thiết kế thời trang; - Thiết kế nội thất, ngoại thất, thiết kế trang trí sự kiện;\n- Thiết kế, sáng tạo, tạo dáng sản phẩm, tạo mẫu sản phẩm và các hình thức thiệt kê mỹ thuật khác."
+         "Tác phẩm mỹ thuật ứng dụng bao gồm:\n- Thiết kế đồ họa: thiết kế biểu trưng, hệ thống nhận diện thương hiệu và bao bì, nhãn mác sản phâm;\n- Thiết kế thời trang; - Thiết kế nội thất, ngoại thất"
+        ],
+        [
+         "=",
+         ", thiết "
+        ],
+        [
+         "+",
+         "kế trang trí sự kiện;\n- Thiết kế, sáng tạo, tạo dáng sản phẩm, tạo mẫu sản phẩm"
+        ],
+        [
+         "=",
+         " và các "
+        ],
+        [
+         "+",
+         "hình thức thiệt kê mỹ thuật khác."
         ]
        ],
        "same": false
       },
       {
-       "old": null,
+       "old": [
+        [
+         "=",
+         "c) "
+        ],
+        [
+         "-",
+         "Điêu khắc: Tượng, tượng đài, phù điêu, đài, khối biểu tượng;"
+        ]
+       ],
        "new": [
         [
+         "=",
+         "c) "
+        ],
+        [
          "+",
-         "c) Nghệ thuật đương đại bao gồm: Nghệ thuật sắp đặt (installation ar), nghệ thuật hình ảnh động (video art), nghệ thuật vẽ trên cơ thể người (body painting), nghệ thuật trình diễn (performance art) và các hình thức nghệ thuật khác gắn liền với mỹ thuật."
+         "Nghệ thuật đương đại bao gồm: Nghệ thuật sắp đặt (installation ar), nghệ thuật hình ảnh động (video art), nghệ thuật vẽ trên cơ thể người (body painting), nghệ thuật trình diễn (performance art) và các hình thức nghệ thuật khác gắn liền với mỹ thuật."
         ]
        ],
        "same": false
       },
       {
-       "old": null,
+       "old": [
+        [
+         "-",
+         "đ) Nghệ thuật sắp đặt và các hình thức nghệ thuật đương đại khác."
+        ]
+       ],
+       "new": null,
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "=",
+         "2. Triển lãm mỹ thuật là việc"
+        ],
+        [
+         "-",
+         " trưng bày,"
+        ],
+        [
+         "=",
+         " công bố, giới thiệu tác phẩm mỹ thuật đến công chúng, bao gồm triển lãm quy mô "
+        ],
+        [
+         "-",
+         "toản"
+        ],
+        [
+         "=",
+         " quốc, khu vực, tỉnh, thành "
+        ],
+        [
+         "-",
+         "phế"
+        ],
+        [
+         "=",
+         " trực thuộc Trung ương; triển lãm do các tổ chức, cơ quan, nhóm, cá nhân thực hiện; triển lãm của Việt Nam tại nước ngoài và triển lãm của nước ngoài tổ chức tại Việt Nam."
+        ]
+       ],
        "new": [
         [
+         "=",
+         "2. Triển lãm mỹ thuật là việc công bố, giới thiệu tác phẩm mỹ thuật đến công chúng"
+        ],
+        [
          "+",
-         "2. Triển lãm mỹ thuật là việc công bố, giới thiệu tác phẩm mỹ thuật đến công chúng tại không gian nhất định hoặc trên không gian mạng, bao gồm triển lãm quy mô toàn quốc, khu vực, tỉnh, thành phố trực thuộc trung ương; triển lãm do các tổ chức, cơ quan, nhóm, cá nhân thực hiện; triển lãm của Việt Nam tại nước ngoài và triển lãm của nước ngoài tổ chức tại Việt Nam."
+         " tại không gian nhất định hoặc trên không gian mạng"
+        ],
+        [
+         "=",
+         ", bao gồm triển lãm quy mô "
+        ],
+        [
+         "+",
+         "toàn"
+        ],
+        [
+         "=",
+         " quốc, khu vực, tỉnh, thành "
+        ],
+        [
+         "+",
+         "phố"
+        ],
+        [
+         "=",
+         " trực thuộc trung ương; triển lãm do các tổ chức, cơ quan, nhóm, cá nhân thực hiện; triển lãm của Việt Nam tại nước ngoài và triển lãm của nước ngoài tổ chức tại Việt Nam."
         ]
        ],
        "same": false
       },
       {
-       "old": null,
+       "old": [
+        [
+         "=",
+         "3. Tượng đài, tranh hoành tráng là "
+        ],
+        [
+         "-",
+         "tác phẩm."
+        ],
+        [
+         "=",
+         " mỹ thuật "
+        ],
+        [
+         "-",
+         "có"
+        ],
+        [
+         "=",
+         " chất liệu bền vững, kích thước "
+        ],
+        [
+         "-",
+         "lớn"
+        ],
+        [
+         "=",
+         ", có tính biểu tượng cao, "
+        ],
+        [
+         "-",
+         "đặt cố"
+        ],
+        [
+         "=",
+         " định nơi công cộng."
+        ]
+       ],
        "new": [
         [
+         "=",
+         "3. Tượng đài, tranh hoành tráng là "
+        ],
+        [
          "+",
-         "3. Tượng đài, tranh hoành tráng là công trình mỹ thuật bằng chất liệu bền vững, có kích thước phù hợp với không gian, cảnh quan kiến trúc, nội dung thể hiện hình tượng danh nhân văn hóa, anh hùng dân tộc, lãnh tụ cách mạng, sự kiện chính trị, mang ý nghĩa lịch sử, văn hóa, xã hội, có tính biểu tượng cao, được xây dựng đặt cô định nơi công cộng."
+         "công trình"
+        ],
+        [
+         "=",
+         " mỹ thuật "
+        ],
+        [
+         "+",
+         "bằng"
+        ],
+        [
+         "=",
+         " chất liệu bền vững, "
+        ],
+        [
+         "+",
+         "có "
+        ],
+        [
+         "=",
+         "kích thước "
+        ],
+        [
+         "+",
+         "phù hợp với không gian, cảnh quan kiến trúc, nội dung thể hiện hình tượng danh nhân văn hóa, anh hùng dân tộc, lãnh tụ cách mạng, sự kiện chính trị, mang ý nghĩa lịch sử, văn hóa, xã hội"
+        ],
+        [
+         "=",
+         ", có tính biểu tượng cao, "
+        ],
+        [
+         "+",
+         "được xây dựng đặt cô"
+        ],
+        [
+         "=",
+         " định nơi công cộng."
         ]
        ],
        "same": false
       },
       {
-       "old": null,
+       "old": [
+        [
+         "=",
+         "4. Mẫu phác thảo tượng đài, tranh hoành tráng là bản gốc "
+        ],
+        [
+         "-",
+         "đề thê hiện và"
+        ],
+        [
+         "=",
+         " hoàn chỉnh tác "
+        ],
+        [
+         "-",
+         "phâm"
+        ],
+        [
+         "=",
+         "."
+        ]
+       ],
        "new": [
         [
+         "=",
+         "4. Mẫu phác thảo tượng đài, "
+        ],
+        [
          "+",
-         "4. Mẫu phác thảo tượng đài, phù điêu, tranh hoành tráng là bản gốc thể hiện để hoàn chỉnh tác phẩm ở các bước tiếp theo."
+         "phù điêu, "
+        ],
+        [
+         "=",
+         "tranh hoành tráng là bản gốc "
+        ],
+        [
+         "+",
+         "thể hiện để"
+        ],
+        [
+         "=",
+         " hoàn chỉnh tác "
+        ],
+        [
+         "+",
+         "phẩm ở các bước tiếp theo"
+        ],
+        [
+         "=",
+         "."
         ]
        ],
        "same": false
       },
       {
-       "old": null,
+       "old": [
+        [
+         "=",
+         "5."
+        ],
+        [
+         "-",
+         " Nghệ thuật sắp đặt là loại hình nghệ thuật sắp xếp các vật thể, hình thể, hình ảnh tĩnh hoặc động có nội dung và tính thâm mỹ.\n.„%"
+        ],
+        [
+         "=",
+         " Giám định tác phẩm mỹ thuật là xác định giá trị nghệ thuật, nguồn gôc, tác giả "
+        ],
+        [
+         "-",
+         "và chủ sở hữu "
+        ],
+        [
+         "=",
+         "tác phâm mỹ thuật."
+        ],
+        [
+         "-",
+         "\n7, Sao chép tác phẩm mỹ thuật là việc làm ra một hoặc nhiều bản sao của tác phâm dưới bắt kỳ hình thức nào."
+        ]
+       ],
        "new": [
         [
-         "+",
+         "=",
          "5. Giám định tác phẩm mỹ thuật là xác định giá trị nghệ thuật, nguồn gôc, tác giả tác phâm mỹ thuật."
         ]
        ],
@@ -133,88 +521,589 @@
      ]
     },
     {
-     "num": "10",
-     "heading": "Sửa đổi, bổ sung Điều 10",
-     "status": "chỉ có chữ mới",
+     "num": "5",
+     "heading": "Điều 5. Nội dung quản lý nhà nước về mỹ thuật",
+     "status": "sửa",
      "rows": [
       {
-       "old": null,
+       "old": [
+        [
+         "=",
+         "Điều 5. Nội dung quản lý nhà nước về mỹ thuật"
+        ]
+       ],
        "new": [
         [
-         "+",
+         "=",
+         "Điều 5. Nội dung quản lý nhà nước về mỹ thuật"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "1. Xây dựng, trình cơ quan có thẩm quyền ban hành hoặc ban hành theo thẩm quyền và tổ chức thực hiện các chính sách, pháp luật về hoạt động mỹ thuật; phổ biến, giáo dục pháp luật về mỹ thuật."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "1. Xây dựng, trình cơ quan có thẩm quyền ban hành hoặc ban hành theo thẩm quyền và tổ chức thực hiện các chính sách, pháp luật về hoạt động mỹ thuật; phổ biến, giáo dục pháp luật về mỹ thuật."
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "2. Nghiên cứu khoa học, đào tạo, bồi đưỡng đội ngũ cán bộ chuyên môn và quản lý mỹ thuật."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "2. Nghiên cứu khoa học, đào tạo, bồi đưỡng đội ngũ cán bộ chuyên môn và quản lý mỹ thuật."
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "3. Cấp, thu hồi giấy phép trong hoạt động mỹ thuật."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "3. Cấp, thu hồi giấy phép trong hoạt động mỹ thuật."
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "4. Tổ chức thực biện công tác thi đua, khen thưởng trong hoạt động mỹ thuật; tuyển chọn và trao giải thưởng đối với cá nhân và tác phẩm mỹ thuật."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "4. Tổ chức thực biện công tác thi đua, khen thưởng trong hoạt động mỹ thuật; tuyển chọn và trao giải thưởng đối với cá nhân và tác phẩm mỹ thuật."
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "5. Tổ chức thực hiện hợp tác quốc tế trong hoạt động mỹ thuật."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "5. Tổ chức thực hiện hợp tác quốc tế trong hoạt động mỹ thuật."
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "-",
+         "6. Thanh tra, kiểm tra, giải quyết khiếu nại, tế cáo và xử lý vi phạm pháp luật trong hoạt động mỹ thuật."
+        ]
+       ],
+       "new": null,
+       "same": false
+      }
+     ]
+    },
+    {
+     "num": "10",
+     "heading": "Điều 10. Quản lý tổ chức thi sáng tác tác phẩm mỹ thuật",
+     "status": "sửa",
+     "rows": [
+      {
+       "old": [
+        [
+         "=",
          "Điều 10. Quản lý tổ chức thi sáng tác tác phẩm mỹ thuật"
         ]
        ],
+       "new": [
+        [
+         "=",
+         "Điều 10. Quản lý tổ chức thi sáng tác tác phẩm mỹ thuật"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "-",
+         "1. Bộ Văn hoá, Thể thao và Du lịch quản lý tổ chức thỉ sáng tác tác phẩm mỹ thuật quy mô toàn quốc hoặc khu vực."
+        ]
+       ],
+       "new": null,
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "-",
+         "2. Sở Văn hoá, Thể thao và Du lịch quán lý tổ chức thi sáng tác tác phẩm mỹ thuật quy mô cấp tỉnh."
+        ]
+       ],
+       "new": null,
        "same": false
       }
      ]
     },
     {
      "num": "13",
-     "heading": "Sửa đổi, bổ sung Điều 13",
-     "status": "chỉ có chữ mới",
+     "heading": "Điều 13. Địa điểm tổ chức triển lãm",
+     "status": "sửa",
      "rows": [
       {
-       "old": null,
+       "old": [
+        [
+         "=",
+         "Điều 13. Địa điểm tổ chức triển lãm"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "Điều 13. Địa điểm tổ chức triển lãm"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "-",
+         "Địa điểm"
+        ],
+        [
+         "=",
+         " tổ chức triển lãm phải có diện tích, trang thiết bị đáp ứng với quy mô của triển lãm"
+        ],
+        [
+         "-",
+         ", đảm bảo các điêu"
+        ],
+        [
+         "=",
+         " kiện về trật tự an toàn xã hội, văn "
+        ],
+        [
+         "-",
+         "mỉnh"
+        ],
+        [
+         "=",
+         " công cộng, vệ sinh môi trường "
+        ],
+        [
+         "-",
+         "vả"
+        ],
+        [
+         "=",
+         " phòng, "
+        ],
+        [
+         "-",
+         "chông cháy nô."
+        ]
+       ],
        "new": [
         [
          "+",
-         "Điều 13. Địa điểm tổ chức triển lãm"
+         "1."
+        ],
+        [
+         "=",
+         " Tổ chức triển lãm"
+        ],
+        [
+         "+",
+         " tại không gian nhất định"
+        ],
+        [
+         "=",
+         " phải có diện tích, trang thiết bị đáp ứng với quy mô của triển lãm"
+        ],
+        [
+         "+",
+         "; bảo đảm các điều"
+        ],
+        [
+         "=",
+         " kiện về trật tự an toàn xã hội, văn "
+        ],
+        [
+         "+",
+         "minh"
+        ],
+        [
+         "=",
+         " công cộng, vệ sinh môi trường "
+        ],
+        [
+         "+",
+         "và"
+        ],
+        [
+         "=",
+         " phòng, "
+        ],
+        [
+         "+",
+         "chống cháy nỗ.\nØ, Tổ chức triển lãm trên không gian mạng phải có bản thiết kế mô tả phương án tổ chức trưng bày trên không gian mạng và tác phẩm mỹ thuật, nội dung tác phẩm trưng bày không vì #hy các quy định tại Điều [?] Nghị định này và Điều 7 Luật An ninh mạng."
+        ]
+       ],
+       "same": false
+      }
+     ]
+    },
+    {
+     "num": "14",
+     "heading": "Điều 14. Thẩm quyền cấp giấy phép triển lãm",
+     "status": "sửa",
+     "rows": [
+      {
+       "old": [
+        [
+         "=",
+         "Điều 14. Thẩm quyền cấp giấy phép triển lãm"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "Điều 14. Thẩm quyền cấp giấy phép triển lãm"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "1. Bộ Văn hoá, Thể thao và Du lịch cấp giấy phép đối với:"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "1. Bộ Văn hoá, Thể thao và Du lịch cấp giấy phép đối với:"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "a) Triển lãm mỹ thuật có quy mô toàn quốc, khu vực do các cơ quan\nTrung ương tổ chức;"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "a) Triển lãm mỹ thuật có quy mô toàn quốc, khu vực do các cơ quan\nTrung ương tổ chức;"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "b) Triển lãm mỹ thuật Việt Nam do tổ chức quốc tế, tổ chức nước ngoài tổ chức;"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "b) Triển lãm mỹ thuật Việt Nam do tổ chức quốc tế, tổ chức nước ngoài tổ chức;"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "e) Triển lãm mỹ thuật nước ngoài tại Việt Nam do tổ chức Việt Nam hoặc tổ chức nước ngoài tại Việt Nam tổ chức;"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "e) Triển lãm mỹ thuật nước ngoài tại Việt Nam do tổ chức Việt Nam hoặc tổ chức nước ngoài tại Việt Nam tổ chức;"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "-",
+         "d) Đưa tác phẩm mỹ thuật Việt Nam ra nước ngoài"
+        ],
+        [
+         "=",
+         " triển lãm "
+        ],
+        [
+         "-",
+         "mang danh nghĩa đại diện cho"
+        ],
+        [
+         "=",
+         " quốc gia Việt Nam."
+        ]
+       ],
+       "new": [
+        [
+         "+",
+         "đ),"
+        ],
+        [
+         "=",
+         " Triển lãm "
+        ],
+        [
+         "+",
+         "trên không gian mạng do các cơ quan —. ương và tổ chức quốc tế tổ chức trên không gian mạng"
+        ],
+        [
+         "=",
+         " quốc gia Việt Nam."
         ]
        ],
        "same": false
       },
       {
-       "old": null,
-       "new": [
+       "old": [
         [
-         "+",
-         "1. Tổ chức triển lãm tại không gian nhất định phải có diện tích, trang thiết bị đáp ứng với quy mô của triển lãm; bảo đảm các điều kiện về trật tự an toàn xã hội, văn minh công cộng, vệ sinh môi trường và phòng, chống cháy nỗ.\nØ, Tổ chức triển lãm trên không gian mạng phải có bản thiết kế mô tả phương án tổ chức trưng bày trên không gian mạng và tác phẩm mỹ thuật, nội dung tác phẩm trưng bày không vì #hy các quy định tại Điều [?] Nghị định này và Điều 7 Luật An ninh mạng."
+         "=",
+         "2. Ủy ban nhân dân cấp tỉnh cấp giấy phép đối với:"
         ]
        ],
-       "same": false
-      }
-     ]
-    },
-    {
-     "num": "14",
-     "heading": "Bổ sung điểm đ sau điểm d tại khoản 1 như sau:",
-     "status": "chỉ có chữ mới",
-     "rows": [
+       "new": [
+        [
+         "=",
+         "2. Ủy ban nhân dân cấp tỉnh cấp giấy phép đối với:"
+        ]
+       ],
+       "same": true
+      },
       {
-       "old": null,
-       "new": [
+       "old": [
         [
-         "+",
-         "đ), Triển lãm trên không gian mạng do các cơ quan —. ương và tổ chức quốc tế tổ chức trên không gian mạng quốc gia Việt Nam."
+         "=",
+         "a) Triển lãm mỹ thuật tại địa phương đo cơ quan, tổ chức thuộc địa phương, cá nhân, nhóm cá nhân người Việt Nam hoặc người nước ngoài tổ chức;"
         ]
        ],
-       "same": false
-      }
-     ]
-    },
-    {
-     "num": "14",
-     "heading": "Bổ sung điểm c sau điểm b tại khoản 2 như sau:",
-     "status": "chỉ có chữ mới",
-     "rows": [
+       "new": [
+        [
+         "=",
+         "a) Triển lãm mỹ thuật tại địa phương đo cơ quan, tổ chức thuộc địa phương, cá nhân, nhóm cá nhân người Việt Nam hoặc người nước ngoài tổ chức;"
+        ]
+       ],
+       "same": true
+      },
       {
-       "old": null,
+       "old": [
+        [
+         "-",
+         "b) Đưa tác phẩm mỹ thuật"
+        ],
+        [
+         "=",
+         " Việt Nam "
+        ],
+        [
+         "-",
+         "ra"
+        ],
+        [
+         "=",
+         " nước ngoài "
+        ],
+        [
+         "-",
+         "triển lãm không mang danh nghĩa đại diện cho"
+        ],
+        [
+         "=",
+         " quốc gia Việt Nam."
+        ]
+       ],
        "new": [
         [
          "+",
-         "ce) Triển lãm trên không gian mạng do cơ quan, tổ chức thuộc địa phương, cá nhân, nhóm cá nhân người Việt Nam hoặc người nước ngoài thường trú tại địa phương tổ chức trên không gian mạng quốc gia Việt Nam."
+         "ce) Triển lãm trên không gian mạng do cơ quan, tổ chức thuộc địa phương, cá nhân, nhóm cá nhân người"
+        ],
+        [
+         "=",
+         " Việt Nam "
+        ],
+        [
+         "+",
+         "hoặc người"
+        ],
+        [
+         "=",
+         " nước ngoài "
+        ],
+        [
+         "+",
+         "thường trú tại địa phương tổ chức trên không gian mạng"
+        ],
+        [
+         "=",
+         " quốc gia Việt Nam."
         ]
        ],
        "same": false
+      },
+      {
+       "old": [
+        [
+         "=",
+         "3. Cơ quan nhà nước có thẩm quyền cấp giấy phép triển lãm quy định tại các Khoản 1, 2 Điều này chịu trách nhiệm về nội dung triển lãm và kiểm tra, giám sát triển lãm."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "3. Cơ quan nhà nước có thẩm quyền cấp giấy phép triển lãm quy định tại các Khoản 1, 2 Điều này chịu trách nhiệm về nội dung triển lãm và kiểm tra, giám sát triển lãm."
+        ]
+       ],
+       "same": true
       }
      ]
     },
     {
      "num": "15",
-     "heading": "Sửa đổi, bổ sung khoản 2 như sau:",
-     "status": "chỉ có chữ mới",
+     "heading": "Điều 15. Hồ sơ, thủ tục cấn giấy phép triển lãm",
+     "status": "sửa",
      "rows": [
+      {
+       "old": [
+        [
+         "=",
+         "Điều 15. Hồ sơ, thủ tục cấn giấy phép triển lãm"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "Điều 15. Hồ sơ, thủ tục cấn giấy phép triển lãm"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "1. Tổ chức, cá nhân đề nghị cấp phép triển lãm gửi trực tiếp hoặc qua đường bưu điện 01 bộ hồ sơ đến cơ quan nhà nước có thẩm quyền quy định tại Điều 14 Nghị định này."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "1. Tổ chức, cá nhân đề nghị cấp phép triển lãm gửi trực tiếp hoặc qua đường bưu điện 01 bộ hồ sơ đến cơ quan nhà nước có thẩm quyền quy định tại Điều 14 Nghị định này."
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "-",
+         "2. Hồ sơ gồm:"
+        ]
+       ],
+       "new": null,
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "-",
+         "a) Đơn đề nghị cấp giấy phép (mẫu số 1);"
+        ]
+       ],
+       "new": null,
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "-",
+         "b) Danh sách tác giả, tác phẩm, chất liệu, kích thước tác phẩm, năm sáng tác;"
+        ]
+       ],
+       "new": null,
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "-",
+         "c) Mỗi tác phẩm một ảnh màu kích thước 10x15 cm. Riêng đối với triển lãm nghệ thuật sắp đặt phải có ảnh chính diện, bên phải và bên trái tác phẩm, kèm theo văn bản trình bày ý tưởng nội dung tác phẩm. Trường hợp tác phẩm có chữ nước ngoài thì phải có bản dịch ra tiếng Việt. Tổ chức, cá nhân phải chịu trách nhiệm về nội dung bản dịch;"
+        ]
+       ],
+       "new": null,
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "-",
+         "đ) Đối với triển lãm ngoài trời được tổ chức tại Việt Nam phải có văn bản của chủ địa điểm triên lãm cam kết đảm bảo các điều kiện về trật tự, an toàn xã hội, văn minh công cộng, vệ sinh môi trường và phòng chông cháy nỗ;"
+        ]
+       ],
+       "new": null,
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "-",
+         "đ) Đối với trường hợp đưa tác phẩm mỹ thuật ra nước ngoài triển lãm, ngoài đơn đề nghị cấp giấy phép (mẫu số 2) và hồ sơ quy định tại các Điểm b và c Khoản này phải kèm theo giây mời hoặc văn bản thoả thuận của đối tác nước ngoài và bản dịch tiếng Việt (có xác nhận của cơ quan có thẩm quyền)."
+        ]
+       ],
+       "new": null,
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "-",
+         "3. Trong thời bạn 07 ngày làm việc, kể từ ngày nhận hồ sơ đầy đủ, hợp lệ, cơ quan nhà nước có thẩm quyền quy định tại Điều 14 Nghị định này xem xét cấp giấy phép; trường hợp không cấp giấy phép phải trả lời bằng văn bản, nêu rõ lý do."
+        ]
+       ],
+       "new": null,
+       "same": false
+      },
       {
        "old": null,
        "new": [
@@ -264,14 +1153,7 @@
         ]
        ],
        "same": false
-      }
-     ]
-    },
-    {
-     "num": "15",
-     "heading": "Sửa đổi, bổ sung khoản 3 như sau:",
-     "status": "chỉ có chữ mới",
-     "rows": [
+      },
       {
        "old": null,
        "new": [
@@ -281,54 +1163,827 @@
         ]
        ],
        "same": false
+      },
+      {
+       "old": [
+        [
+         "=",
+         "4. Sau khi được cấp giấy phép triển lãm mỹ thuật (mẫu số 3) nếu có thay đổi về nội dung, thời gian, địa điểm, thiết kế trưng bày triển lãm thì tổ chức, cá nhân tổ chức triển lãm phải làm lại thủ tục xin cấp giấy phép.\n- 5. Giấy phép cấp cho triển lãm mỹ thuật đưa ra trưng bày ở nước ngoài (mẫu số 4) là căn cứ đề làm thủ tục hái quan."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "4. Sau khi được cấp giấy phép triển lãm mỹ thuật (mẫu số 3) nếu có thay đổi về nội dung, thời gian, địa điểm, thiết kế trưng bày triển lãm thì tổ chức, cá nhân tổ chức triển lãm phải làm lại thủ tục xin cấp giấy phép.\n- 5. Giấy phép cấp cho triển lãm mỹ thuật đưa ra trưng bày ở nước ngoài (mẫu số 4) là căn cứ đề làm thủ tục hái quan."
+        ]
+       ],
+       "same": true
       }
      ]
     },
     {
-     "num": "23",
-     "heading": "Sửa đổi, bổ sung điểm c khoản 1 như sau:",
-     "status": "chỉ có chữ mới",
+     "num": "20",
+     "heading": "Điều 20. Quy hoạch tượng đài, tranh hoành tráng",
+     "status": "bãi bỏ",
      "rows": [
       {
-       "old": null,
-       "new": [
+       "old": [
         [
-         "+",
-         "c) Hội đồng nghệ thuật phải có ít nhất 2/3 số thành viên hội đồng là các nhà điêu khắc, họa sỹ (đôi với công trình tượng đài phải có ít nhât 1/2 thành viên là nhà điêu khắc) có trình độ từ thạc sĩ chuyên ngành trở lên, có uy tín, có kinh nghiệm xây dựng tượng đài, tranh hoành tráng hoặc đã đạt Giải thưởng Nhà nước, Giải thưởng Hồ Chí Minh, trong đó có 01 thành viên là kiên trúc sư, số thành viên còn lại là đại diệnechủ đâu tư, đại diện ngành văn hóa, thể thao và du lịch và cơ quan khác có liên quan;"
+         "-",
+         "Điều 20. Quy hoạch tượng đài, tranh hoành tráng"
         ]
        ],
+       "new": null,
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "-",
+         "1. Quy hoạch tượng đài, tranh hoành tráng là căn cứ để xây dựng kế hoạch, làm cơ sở lập dự án đầu tư xây dựng tượng đài, tranh hoành tráng."
+        ]
+       ],
+       "new": null,
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "-",
+         "2. Thẩm quyền phê duyệt quy hoạch:\n„ 8) Quy hoạch tượng đài, tranh hoành tráng cấp quốc gia do Bộ Văn hóa, Thê thao và Du lịch xây dựng, trình Thủ tướng Chính phủ phê duyệt, sau khi có ý kiên băng văn bản của các Bộ, ngành liên quan;"
+        ]
+       ],
+       "new": null,
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "-",
+         "b) Quy hoạch tượng đải, tranh hoành trắng cấp tỉnh do Sở Văn hóa, Thể thao và Du lịch xây dựng, trình Chủ tịch Ủy ban nhân dân cập tỉnh phê duyệt, sau khi có ý kiên băng văn bản của Bộ Văn hóa, Thê thao và Du lịch."
+        ]
+       ],
+       "new": null,
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "-",
+         "3. Nội dung cơ bản quy hoạch tượng đài, tranh hoành tráng:"
+        ]
+       ],
+       "new": null,
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "-",
+         "a) Sự cần thiết lập quy hoạch;"
+        ]
+       ],
+       "new": null,
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "-",
+         "b) Căn cứ lập quy hoạch;"
+        ]
+       ],
+       "new": null,
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "-",
+         "e) Quan điểm và nguyên tắc;"
+        ]
+       ],
+       "new": null,
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "-",
+         "đ) Mục tiêu quy hoạch;"
+        ]
+       ],
+       "new": null,
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "-",
+         "đ) Các tiêu chí nội dung, nghệ thuật, kỹ thuật, kiến trúc, quy mô quy hoạch;"
+        ]
+       ],
+       "new": null,
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "-",
+         "e) Giải pháp thực hiện quy hoạch;\ngø) Tổ chức thực hiện quy hoạch."
+        ]
+       ],
+       "new": null,
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "-",
+         "4. Hồ sơ trình cơ quan nhà nước có thẩm quyền phê duyệt quy định tại Khoản 2 Điều này bao gôm:"
+        ]
+       ],
+       "new": null,
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "-",
+         "a) Tờ trình;"
+        ]
+       ],
+       "new": null,
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "-",
+         "b) Thuyết minh nội dung quy hoạch và dự thảo Quyết định phê duyệt quy hoạch;\n©) Bản sao ý kiến đồng ý của các Bộ, ngành có liên quan (đối với quy\nhoạch cấp quốc gla), ý kiến đồng ý của Bộ Văn hóa, Thể thao và Du lịch (đối với quy hoạch cập tỉnh).\n$. Thời gian phê duyệt quy hoạch:\nTrong thời hạn 30 ngày đối với quy hoạch cấp quốc gia, 15 ngày đối với\nquy hoạch cấp tỉnh, kể từ khi nhận hỗ sơ đầy đủ, hợp lệ, cơ quan nhà nước có thẩm quyền quy định tại Khoản 2 Điều này phê duyệt quy hoạch.\nTrường hợp đặc biệt phải kéo dài thời gian phê duyệt quy hoạch thì thời hạn tối đa là 60 ngày đối với quy hoạch cấp quốc gia và 30 ngày đối với quy hoạch cấp tỉnh."
+        ]
+       ],
+       "new": null,
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "-",
+         "6. Điều chỉnh quy hoạch tượng đài, tranh hoành tráng:"
+        ]
+       ],
+       "new": null,
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "-",
+         "a) Việc điều chỉnh quy hoạch tượng đải, tranh hoành tráng được thực hiện theo quy định tại các Khoản 2, 3 và 5 Điều này."
+        ]
+       ],
+       "new": null,
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "-",
+         "b) Hồ sơ đề nghị điều chỉnh quy hoạch gồm:\n- Tờ trình;\n- Đề cương để án công trình bao gồm: Sự cân thiết phải điều chỉnh quy hoạch, nội dung tượng đài, tranh hoành tráng, địa điểm xây dựng, dự kiến quy\nmô, chất liệu, hình thức đầu tư, dự kiến tổng mức đầu tư, nguồn vốn và thời gian thực hiện."
+        ]
+       ],
+       "new": null,
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "-",
+         "7. Xây dựng công trình tượng đài, tranh hoành tráng chưa có quy hoạch:"
+        ]
+       ],
+       "new": null,
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "-",
+         "a) Trường hợp cần xây dựng tượng đài, tranh hoành tráng cấp quốc gia hoặc cấp tỉnh khi chưa có trong quy hoạch đã được phê duyệt, thì phải thực hiện việc điều chỉnh quy hoạch theo quy định tại Khoản 6 Điều này trước khi lập dự án đầu tư;"
+        ]
+       ],
+       "new": null,
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "-",
+         "b) Trường hợp cần xây dựng tượng đài, tranh hoành tráng cấp quốc gia hoặc cấp tỉnh khi chưa có quy hoạch thì chủ đầu tư làm hồ sơ đề nghị Bộ Văn hóa, Thể thao và Du lịch hoặc Ủy ban nhân dân cấp tỉnh xem xét chấp thuận làm cơ sở thực hiện đầu tư xây dựng."
+        ]
+       ],
+       "new": null,
        "same": false
       }
      ]
     },
     {
      "num": "23",
-     "heading": "Sửa đổi, bổ sung điểm đ khoản 1 như sau:",
-     "status": "chỉ có chữ mới",
+     "heading": "Điều 23. Hội đồng nghệ thuật tượng đài, tranh hoành tráng",
+     "status": "sửa",
      "rows": [
       {
-       "old": null,
+       "old": [
+        [
+         "=",
+         "Điều 23. Hội đồng nghệ thuật tượng đài, tranh hoành tráng"
+        ]
+       ],
        "new": [
         [
+         "=",
+         "Điều 23. Hội đồng nghệ thuật tượng đài, tranh hoành tráng"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "1. Thành lập Hội đồng nghệ thuật:"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "1. Thành lập Hội đồng nghệ thuật:"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "a) Cơ quan có thẩm quyền quyết định đầu tư dự án phải thành lập Hội đồng nghệ thuật ngay khi triển khai dự án để tư vấn về nghệ thuật;"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "a) Cơ quan có thẩm quyền quyết định đầu tư dự án phải thành lập Hội đồng nghệ thuật ngay khi triển khai dự án để tư vấn về nghệ thuật;"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "b) Số lượng thành viên Hội đồng nghệ thuật là số lẻ từ 07 đến 13 thành viên trong đó có chủ tịch và phó chủ tịch;"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "b) Số lượng thành viên Hội đồng nghệ thuật là số lẻ từ 07 đến 13 thành viên trong đó có chủ tịch và phó chủ tịch;"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "c) Hội đồng nghệ thuật phải có "
+        ],
+        [
+         "-",
+         "trên"
+        ],
+        [
+         "=",
+         " 2/"
+        ],
+        [
+         "-",
+         "2"
+        ],
+        [
+         "=",
+         " số thành viên là các nhà "
+        ],
+        [
+         "-",
+         "điều"
+        ],
+        [
+         "=",
+         " khắc, họa sỹ có trình độ từ "
+        ],
+        [
+         "-",
+         "đại học"
+        ],
+        [
+         "=",
+         " trở lên, có uy tín, có kinh nghiệm xây dựng tượng đài, tranh hoành tráng, trong đó có 01 thành viên là "
+        ],
+        [
+         "-",
+         "kiến"
+        ],
+        [
+         "=",
+         " trúc sư"
+        ],
+        [
+         "-",
+         ";"
+        ],
+        [
+         "=",
+         " số thành viên còn lại là đại "
+        ],
+        [
+         "-",
+         "diện chủ đầu tr,"
+        ],
+        [
+         "=",
+         " ngành văn hóa, thể thao và du lịch và cơ quan khác có liên quan;"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "c) Hội đồng nghệ thuật phải có "
+        ],
+        [
          "+",
-         "đ) Trước khi quyết. định thành lập Hội đồng nghệ thuật, cơ quan có thẩm quyền quyết định đầu tư phải có văn bản xin ý kiên Bộ Văn hóa, Thê thao và Du lịch về danh sách thành viên Hội đồng nghệ thuật, kèm theo bản sao bằng cấp, danh mục các hoạt động găn với lĩnh vực chuyên ngành hoặc bản sao giải thưởng của các thành viên đáp ứng quy định tại điêm c khoản 1 Điều này.\nTrong thời gian 07 ngày làm việc, kể từ ngày nhận được văn bản, Bộ Văn hóa, Thể thao và Du lịch phải có văn bản trả lời."
+         "ít nhất"
+        ],
+        [
+         "=",
+         " 2/"
+        ],
+        [
+         "+",
+         "3"
+        ],
+        [
+         "=",
+         " số thành viên "
+        ],
+        [
+         "+",
+         "hội đồng "
+        ],
+        [
+         "=",
+         "là các nhà "
+        ],
+        [
+         "+",
+         "điêu"
+        ],
+        [
+         "=",
+         " khắc, họa sỹ"
+        ],
+        [
+         "+",
+         " (đôi với công trình tượng đài phải có ít nhât 1/2 thành viên là nhà điêu khắc)"
+        ],
+        [
+         "=",
+         " có trình độ từ "
+        ],
+        [
+         "+",
+         "thạc sĩ chuyên ngành"
+        ],
+        [
+         "=",
+         " trở lên, có uy tín, có kinh nghiệm xây dựng tượng đài, tranh hoành tráng"
+        ],
+        [
+         "+",
+         " hoặc đã đạt Giải thưởng Nhà nước, Giải thưởng Hồ Chí Minh"
+        ],
+        [
+         "=",
+         ", trong đó có 01 thành viên là "
+        ],
+        [
+         "+",
+         "kiên"
+        ],
+        [
+         "=",
+         " trúc sư"
+        ],
+        [
+         "+",
+         ","
+        ],
+        [
+         "=",
+         " số thành viên còn lại là đại "
+        ],
+        [
+         "+",
+         "diệnechủ đâu tư, đại diện"
+        ],
+        [
+         "=",
+         " ngành văn hóa, thể thao và du lịch và cơ quan khác có liên quan;"
         ]
        ],
        "same": false
+      },
+      {
+       "old": [
+        [
+         "-",
+         "d) Tác giả, nhà thầu thi công không được tham gia Hội đồng nghệ thuật;\n8"
+        ],
+        [
+         "=",
+         ") Trước khi quyết định thành lập Hội đồng nghệ thuật, cơ quan có thẩm quyền quyết định đầu tư phải có văn bản xin ý "
+        ],
+        [
+         "-",
+         "kiến"
+        ],
+        [
+         "=",
+         " Bộ Văn hóa, "
+        ],
+        [
+         "-",
+         "Thể"
+        ],
+        [
+         "=",
+         " thao và Du lịch về danh sách thành viên Hội đồng nghệ thuật.\nTrong thời gian "
+        ],
+        [
+         "-",
+         "Ø7"
+        ],
+        [
+         "=",
+         " ngày làm việc, kể từ ngày nhận được văn bản, Bộ Văn hóa, Thể thao và Du lịch phải có văn bản trả lời."
+        ]
+       ],
+       "new": [
+        [
+         "+",
+         "đ"
+        ],
+        [
+         "=",
+         ") Trước khi quyết"
+        ],
+        [
+         "+",
+         "."
+        ],
+        [
+         "=",
+         " định thành lập Hội đồng nghệ thuật, cơ quan có thẩm quyền quyết định đầu tư phải có văn bản xin ý "
+        ],
+        [
+         "+",
+         "kiên"
+        ],
+        [
+         "=",
+         " Bộ Văn hóa, "
+        ],
+        [
+         "+",
+         "Thê"
+        ],
+        [
+         "=",
+         " thao và Du lịch về danh sách thành viên Hội đồng nghệ thuật"
+        ],
+        [
+         "+",
+         ", kèm theo bản sao bằng cấp, danh mục các hoạt động găn với lĩnh vực chuyên ngành hoặc bản sao giải thưởng của các thành viên đáp ứng quy định tại điêm c khoản 1 Điều này"
+        ],
+        [
+         "=",
+         ".\nTrong thời gian "
+        ],
+        [
+         "+",
+         "07"
+        ],
+        [
+         "=",
+         " ngày làm việc, kể từ ngày nhận được văn bản, Bộ Văn hóa, Thể thao và Du lịch phải có văn bản trả lời."
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "=",
+         "2. Chức năng, nhiệm vụ của Hội đồng nghệ thuật:"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "2. Chức năng, nhiệm vụ của Hội đồng nghệ thuật:"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "a) Tư vẫn cho chủ đầu tư: - Xét chọn mẫu phác thảo bước một và bước hai;\n\"Gópý kiến hồ sơ quy hoạch và thiết kế cơ sở mặt bằng, không gian\ntông thê công trình;\n- Nghiệm thu các bước thi công mỹ thuật và nghiệm thu toàn bộ phần mỹ thuật công trình."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "a) Tư vẫn cho chủ đầu tư: - Xét chọn mẫu phác thảo bước một và bước hai;\n\"Gópý kiến hồ sơ quy hoạch và thiết kế cơ sở mặt bằng, không gian\ntông thê công trình;\n- Nghiệm thu các bước thi công mỹ thuật và nghiệm thu toàn bộ phần mỹ thuật công trình."
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "b) Tư vấn cho nhà thầu trong quá trình thí công thể hiện phần mỹ thuật công trình."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "b) Tư vấn cho nhà thầu trong quá trình thí công thể hiện phần mỹ thuật công trình."
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "3. Phương thức làm việc của Hội đồng nghệ thuật:"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "3. Phương thức làm việc của Hội đồng nghệ thuật:"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "a) Hội đồng nghệ thuật làm việc theo nguyên tắc công khai, dân chủ, bình đẳng, quyết định theo đa số bằng hình thức bỏ phiêu kín; thực hiện theo\nquy chế, tiêu chí do chủ đầu tư ban hành và các quy định khác của pháp luật có liên quan;"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "a) Hội đồng nghệ thuật làm việc theo nguyên tắc công khai, dân chủ, bình đẳng, quyết định theo đa số bằng hình thức bỏ phiêu kín; thực hiện theo\nquy chế, tiêu chí do chủ đầu tư ban hành và các quy định khác của pháp luật có liên quan;"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "b) Phiên họp của Hội đồng nghệ thuật phải có trên 2/3 số thành viên Hội đồng tham dự mới hợp lệ; quyết ‹ định của Hội đồng có giá trị khi được trên 1⁄2 tổng số thành viên Hội đông đồng ý;"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "b) Phiên họp của Hội đồng nghệ thuật phải có trên 2/3 số thành viên Hội đồng tham dự mới hợp lệ; quyết ‹ định của Hội đồng có giá trị khi được trên 1⁄2 tổng số thành viên Hội đông đồng ý;"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "c) Các thành viên Hội đồng nghệ thuật có quyền bảo lưu ý kiến nhưng phải chấp hành quyết định của Hội đồng."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "c) Các thành viên Hội đồng nghệ thuật có quyền bảo lưu ý kiến nhưng phải chấp hành quyết định của Hội đồng."
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "4. Chỉ phí hoạt động của Hội đồng nghệ thuật do chủ đầu tư bố trí trong tông dự toán công trình theo quy định.\nĐiền 24. Chuẩn bị đầu tư dự án xây đựng tượng đài, tranh hoành tráng"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "4. Chỉ phí hoạt động của Hội đồng nghệ thuật do chủ đầu tư bố trí trong tông dự toán công trình theo quy định.\nĐiền 24. Chuẩn bị đầu tư dự án xây đựng tượng đài, tranh hoành tráng"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "1. Lập đề cương dự án đầu tư xây đựng tượng đài, tranh hoành tráng:"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "1. Lập đề cương dự án đầu tư xây đựng tượng đài, tranh hoành tráng:"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "a) Các dự án đầu tư xây dựng tượng đài, tranh hoành tráng phải lập để cương dự án đầu tư xây đựng trình cơ quan có thẩm quyền;"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "a) Các dự án đầu tư xây dựng tượng đài, tranh hoành tráng phải lập để cương dự án đầu tư xây đựng trình cơ quan có thẩm quyền;"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "b) Đề cương dự án đầu tư xây dựng tượng đài, tranh hoành tráng gềm:\nNội dung chủ đề, hình thức nghệ thuật, quy mô, khối lượng các hạng mục, chất liệu và địa điểm xây dựng; hình thức đâu tư, dự kiến mức đầu tư, nguồn vốn đầu tư và thời gian thực hiện."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "b) Đề cương dự án đầu tư xây dựng tượng đài, tranh hoành tráng gềm:\nNội dung chủ đề, hình thức nghệ thuật, quy mô, khối lượng các hạng mục, chất liệu và địa điểm xây dựng; hình thức đâu tư, dự kiến mức đầu tư, nguồn vốn đầu tư và thời gian thực hiện."
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "2. Sáng tác và xét chọn mẫu phác thảo:"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "2. Sáng tác và xét chọn mẫu phác thảo:"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "a) Căn cứ đề cương dự án quy định tại Khoản 1 Điều này, chủ đầu tư xây đựng quy chê và thê lệ sáng tác mẫu phác thảo, việc sáng tác mẫu phác thảo được thực hiện theo hai bước:\n- Bước một: Mẫu phác thảo tượng đài có chiều cao từ 70 em trở lên; mẫu phác thảo phù điêu, tranh hoành tráng có kích thước, tỷ lệ tương ứng với phần tượng; đối với tranh hoành tráng] hoặc phù điêu không gắn với tượng (độc lập) thì phác thảo có diện tích 80 cm? có thể thực hiện bằng chất liệu dự kiến xây dựng; kèm theo thuyết mỉnh ý tưởng nghệ thuật và bản thiết kế cơ sở quy hoạch tông thể.\n- Bước hai: Mẫu phác thảo tượng đài được thể hiện nâng cao từ mẫu phác thảo được chọn ở bước một, có kích thước từ 130 cm trở lên; mẫu phác thảo phù điêu, tranh hoành tráng có kích thước, tỷ lệ tương ứng với phần tượng; đối với tranh hoành tráng hoặc phù điêu không gắn với tượng (độc lập) thì phác thảo có diện tích 120 cm; kèm theo thuyết minh ý tưởng nghệ thuật và bản thiết kế cơ sở quy hoạch tổng thể;"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "a) Căn cứ đề cương dự án quy định tại Khoản 1 Điều này, chủ đầu tư xây đựng quy chê và thê lệ sáng tác mẫu phác thảo, việc sáng tác mẫu phác thảo được thực hiện theo hai bước:\n- Bước một: Mẫu phác thảo tượng đài có chiều cao từ 70 em trở lên; mẫu phác thảo phù điêu, tranh hoành tráng có kích thước, tỷ lệ tương ứng với phần tượng; đối với tranh hoành tráng] hoặc phù điêu không gắn với tượng (độc lập) thì phác thảo có diện tích 80 cm? có thể thực hiện bằng chất liệu dự kiến xây dựng; kèm theo thuyết mỉnh ý tưởng nghệ thuật và bản thiết kế cơ sở quy hoạch tông thể.\n- Bước hai: Mẫu phác thảo tượng đài được thể hiện nâng cao từ mẫu phác thảo được chọn ở bước một, có kích thước từ 130 cm trở lên; mẫu phác thảo phù điêu, tranh hoành tráng có kích thước, tỷ lệ tương ứng với phần tượng; đối với tranh hoành tráng hoặc phù điêu không gắn với tượng (độc lập) thì phác thảo có diện tích 120 cm; kèm theo thuyết minh ý tưởng nghệ thuật và bản thiết kế cơ sở quy hoạch tổng thể;"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "b) Mẫu phác thảo bước một và bước hai phải được Hội đồng nghệ thuật xét chọn;"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "b) Mẫu phác thảo bước một và bước hai phải được Hội đồng nghệ thuật xét chọn;"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "e) Chủ đầu tư trình cấp có thẩm quyền quyết định đầu tư phê duyệt mẫu phác thảo bước hai đã được Hội đông nghệ thuật chọn, làm căn cứ xây dựng dự án, dự toán, thiệt kế thi công công trình;"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "e) Chủ đầu tư trình cấp có thẩm quyền quyết định đầu tư phê duyệt mẫu phác thảo bước hai đã được Hội đông nghệ thuật chọn, làm căn cứ xây dựng dự án, dự toán, thiệt kế thi công công trình;"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "đ) Hồ sơ đề nghị phê duyệt mẫu phác thảo bước hai (02 bộ), gồm: - Tờ trình;\n- Ảnh mẫu phác thảo bước hai được chọn chụp bến chiều, kích thước 18x24 em;\n- Biên bán làm việc của Hội đồng nghệ thuật."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "đ) Hồ sơ đề nghị phê duyệt mẫu phác thảo bước hai (02 bộ), gồm: - Tờ trình;\n- Ảnh mẫu phác thảo bước hai được chọn chụp bến chiều, kích thước 18x24 em;\n- Biên bán làm việc của Hội đồng nghệ thuật."
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "đ) Cấp có thẩm quyền quyết định đầu tư phê duyệt mẫu phác thảo sau 15 ngày, kể từ ngày nhận hỗ sơ đây đủ, hợp lệ."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "đ) Cấp có thẩm quyền quyết định đầu tư phê duyệt mẫu phác thảo sau 15 ngày, kể từ ngày nhận hỗ sơ đây đủ, hợp lệ."
+        ]
+       ],
+       "same": true
       }
      ]
     },
     {
      "num": "27",
-     "heading": "Sửa đổi, bổ sung Điều 27",
-     "status": "chỉ có chữ mới",
+     "heading": "Điều 27. Chấp thuận nội dung mỹ thuật công trình tượng đài,",
+     "status": "sửa",
      "rows": [
       {
-       "old": null,
+       "old": [
+        [
+         "=",
+         "Điều 27. "
+        ],
+        [
+         "-",
+         "Cấp giấy phép xây đựng"
+        ],
+        [
+         "=",
+         " tượng đài,"
+        ],
+        [
+         "-",
+         " tranh hoành tráng"
+        ]
+       ],
        "new": [
         [
+         "=",
+         "Điều 27. "
+        ],
+        [
          "+",
-         "Điều 27. Chấp thuận nội dung mỹ thuật công trình tượng đài,"
+         "Chấp thuận nội dung mỹ thuật công trình"
+        ],
+        [
+         "=",
+         " tượng đài,"
         ]
        ],
        "same": false
@@ -344,101 +1999,445 @@
        "same": false
       },
       {
-       "old": null,
+       "old": [
+        [
+         "=",
+         "1. "
+        ],
+        [
+         "-",
+         "Ủy ban nhân dân cấp tỉnh cấp giấy"
+        ],
+        [
+         "=",
+         " phép xây dựng tượng đài, tranh hoành tráng"
+        ],
+        [
+         "-",
+         "."
+        ]
+       ],
        "new": [
         [
+         "=",
+         "1. "
+        ],
+        [
          "+",
-         "1. Văn bản chấp thuận nội dung mỹ thuật công trình tượng đài, tranh\nhoành tráng là thành phân hồ sơ đê nghị cấp giây phép xây dựng tượng đài,\ntranh hoành tráng theo quy định tại khoản 3 Điều 57 Nghị định sô 217/2026/NĐ-CP ngày 19 tháng 6 năm 2026 của Chính phủ quy định chi tiết\nmột số điều của Luật Xây dựng về quản lý hoạt động xây dựng. Ủy ban nhân dân cập tỉnh thẩm định và ban hành văn bản chập thuận nội dung mỹ thuật đối với công trình tượng đài, tranh hoành tráng."
+         "Văn bản chấp thuận nội dung mỹ thuật công trình tượng đài, tranh\nhoành tráng là thành phân hồ sơ đê nghị cấp giây"
+        ],
+        [
+         "=",
+         " phép xây dựng tượng đài,\ntranh hoành tráng"
+        ],
+        [
+         "+",
+         " theo quy định tại khoản 3 Điều 57 Nghị định sô 217/2026/NĐ-CP ngày 19 tháng 6 năm 2026 của Chính phủ quy định chi tiết\nmột số điều của Luật Xây dựng về quản lý hoạt động xây dựng. Ủy ban nhân dân cập tỉnh thẩm định và ban hành văn bản chập thuận nội dung mỹ thuật đối với công trình tượng đài, tranh hoành tráng."
         ]
        ],
        "same": false
       },
       {
-       "old": null,
+       "old": [
+        [
+         "=",
+         "2. Ủy ban nhân dân "
+        ],
+        [
+         "-",
+         "cấp"
+        ],
+        [
+         "=",
+         " tỉnh phải "
+        ],
+        [
+         "-",
+         "xin"
+        ],
+        [
+         "=",
+         " ý kiến bằng văn bản của Bộ Văn hóa, "
+        ],
+        [
+         "-",
+         "Thể"
+        ],
+        [
+         "=",
+         " thao và Du lịch trước khi "
+        ],
+        [
+         "-",
+         "cấp phép xây dựng"
+        ],
+        [
+         "=",
+         " đối với các công trình tượng đài, tranh hoành tráng sau đây:"
+        ]
+       ],
        "new": [
         [
+         "=",
+         "2. Ủy ban nhân dân "
+        ],
+        [
          "+",
-         "2. Ủy ban nhân dân cắp tỉnh phải lấy ý kiến bằng văn bản của Bộ Văn hóa, Thê thao và Du lịch trước khi ban hành văn bản chấp thuận nội dung mỹ thuật đối với các công trình tượng đài, tranh hoành tráng sau đây:"
+         "cắp"
+        ],
+        [
+         "=",
+         " tỉnh phải "
+        ],
+        [
+         "+",
+         "lấy"
+        ],
+        [
+         "=",
+         " ý kiến bằng văn bản của Bộ Văn hóa, "
+        ],
+        [
+         "+",
+         "Thê"
+        ],
+        [
+         "=",
+         " thao và Du lịch trước khi "
+        ],
+        [
+         "+",
+         "ban hành văn bản chấp thuận nội dung mỹ thuật"
+        ],
+        [
+         "=",
+         " đối với các công trình tượng đài, tranh hoành tráng sau đây:"
         ]
        ],
        "same": false
       },
       {
-       "old": null,
+       "old": [
+        [
+         "=",
+         "a) Công trình tượng đài, tranh hoành "
+        ],
+        [
+         "-",
+         "trắng"
+        ],
+        [
+         "=",
+         " cấp quốc gia;"
+        ]
+       ],
        "new": [
         [
+         "=",
+         "a) Công trình tượng đài, tranh hoành "
+        ],
+        [
          "+",
-         "a) Công trình tượng đài, tranh hoành tráng cấp quốc gia;"
+         "tráng"
+        ],
+        [
+         "=",
+         " cấp quốc gia;"
         ]
        ],
        "same": false
       },
       {
-       "old": null,
+       "old": [
+        [
+         "=",
+         "b) Công trình tượng đài, tranh hoành tráng về Chủ tịch Hồ Chí Minh;"
+        ]
+       ],
        "new": [
         [
+         "=",
+         "b) Công trình tượng đài, tranh hoành tráng về Chủ tịch Hồ Chí Minh;"
+        ],
+        [
          "+",
-         "b) Công trình tượng đài, tranh hoành tráng về Chủ tịch Hồ Chí Minh;\n0 Công trình tượng đài, tranh hoành tráng xây dựng trong khu di tích quốc gia đặc biệt, di tích quốc gia, di sản thê giới."
+         "\n0 Công trình tượng đài, tranh hoành tráng xây dựng trong khu di tích quốc gia đặc biệt, di tích quốc gia, di sản thê giới."
         ]
        ],
        "same": false
       },
       {
-       "old": null,
+       "old": [
+        [
+         "-",
+         "c) Công trình tượng đài, tranh hoành trắng xây dựng trong khu di tích lịch sử văn hóa, danh lam thắng cảnh đã được Nhà nước xếp hạng."
+        ]
+       ],
+       "new": null,
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "=",
+         "3. Hồ sơ "
+        ],
+        [
+         "-",
+         "xin cấp giấy phép (02 bệ) gửi trực tiếp hoặc qua đường bưu điện tới"
+        ],
+        [
+         "=",
+         " Ủy ban nhân dân cấp tỉnh"
+        ],
+        [
+         "-",
+         ". Hô"
+        ],
+        [
+         "=",
+         " sơ bao "
+        ],
+        [
+         "-",
+         "gồm"
+        ],
+        [
+         "=",
+         ":"
+        ]
+       ],
        "new": [
         [
+         "=",
+         "3. Hồ sơ "
+        ],
+        [
          "+",
-         "3. Hồ sơ đề nghị chấp thuận nội dung mỹ thuật gửi đến Ủy ban nhân dân cấp tỉnh trực tiệp tại bộ phận một cửa, qua dịch vụ bưu chính (02 bộ) hoặc trực tuyến trên Cổng dịch vụ công Quốc gia. Hồ sơ bao gôm:"
+         "đề nghị chấp thuận nội dung mỹ thuật gửi đến"
+        ],
+        [
+         "=",
+         " Ủy ban nhân dân cấp tỉnh"
+        ],
+        [
+         "+",
+         " trực tiệp tại bộ phận một cửa, qua dịch vụ bưu chính (02 bộ) hoặc trực tuyến trên Cổng dịch vụ công Quốc gia. Hồ"
+        ],
+        [
+         "=",
+         " sơ bao "
+        ],
+        [
+         "+",
+         "gôm"
+        ],
+        [
+         "=",
+         ":"
         ]
        ],
        "same": false
       },
       {
-       "old": null,
+       "old": [
+        [
+         "=",
+         "a) Đơn đề nghị "
+        ],
+        [
+         "-",
+         "cấp giấy phép"
+        ],
+        [
+         "=",
+         " (mẫu số 7);"
+        ]
+       ],
        "new": [
         [
+         "=",
+         "a) Đơn đề nghị "
+        ],
+        [
          "+",
-         "a) Đơn đề nghị chấp thuận nội dung mỹ thuật (mẫu số 7);"
+         "chấp thuận nội dung mỹ thuật"
+        ],
+        [
+         "=",
+         " (mẫu số 7);"
         ]
        ],
        "same": false
       },
       {
-       "old": null,
+       "old": [
+        [
+         "=",
+         "b) Quyết định chọn mẫu phác thảo bước hai của cơ quan có thẩm quyền quyết định đầu tư, kèm theo ảnh, phác thảo chụp "
+        ],
+        [
+         "-",
+         "bôn"
+        ],
+        [
+         "=",
+         " mặt cỡ ảnh 18x24 cm có kèm chú thích"
+        ],
+        [
+         "-",
+         ";"
+        ]
+       ],
        "new": [
         [
+         "=",
+         "b) Quyết định chọn mẫu phác thảo bước hai của cơ quan có thẩm quyền quyết định đầu tư, kèm theo ảnh, phác thảo chụp "
+        ],
+        [
          "+",
-         "b) Quyết định chọn mẫu phác thảo bước hai của cơ quan có thẩm quyền quyết định đầu tư, kèm theo ảnh, phác thảo chụp bốn mặt cỡ ảnh 18x24 cm có kèm chú thích, nội dung ảnh phải thể hiện đúng tác phẩm gốc. Đối với hồ sơ nộp trực tuyến, tác phẩm gửi là file ảnh kỹ thuật số, dung lượng dưới 4 MB,\nđộ phân giải tối thiểu 300 dpi."
+         "bốn"
+        ],
+        [
+         "=",
+         " mặt cỡ ảnh 18x24 cm có kèm chú thích"
+        ],
+        [
+         "+",
+         ", nội dung ảnh phải thể hiện đúng tác phẩm gốc. Đối với hồ sơ nộp trực tuyến, tác phẩm gửi là file ảnh kỹ thuật số, dung lượng dưới 4 MB,\nđộ phân giải tối thiểu 300 dpi."
         ]
        ],
        "same": false
       },
       {
-       "old": null,
+       "old": [
+        [
+         "-",
+         "c) Các thành phần hỗ sơ khác theo quy định của pháp luật về đầu tư xây dựng."
+        ]
+       ],
+       "new": null,
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "=",
+         "4. Thời "
+        ],
+        [
+         "-",
+         "gian cấp giấy phép:"
+        ]
+       ],
        "new": [
         [
+         "=",
+         "4. Thời "
+        ],
+        [
          "+",
-         "4. Thời hạn ban hành văn bản chấp thuận:\n8) Trong thời hạn 07 ngày làm việc kể từ ngày nhận đủ hồ sơ hợp lệ, Ủy ban nhân dân cấp tỉnh phải ban hành văn bản chấp thuận (mẫu sô 08).\nTrường hợp không chấp thuận phải trả lời băng văn bản và nêu rõ lý do;"
+         "hạn ban hành văn bản chấp thuận:\n8) Trong thời hạn 07 ngày làm việc kể từ ngày nhận đủ hồ sơ hợp lệ, Ủy ban nhân dân cấp tỉnh phải ban hành văn bản chấp thuận (mẫu sô 08).\nTrường hợp không chấp thuận phải trả lời băng văn bản và nêu rõ lý do;"
         ]
        ],
        "same": false
       },
       {
-       "old": null,
+       "old": [
+        [
+         "-",
+         "a) Thời hạn cấp giấy phép (mẫu số 8) không quá 07 ngày làm việc, kể từ ngày nhận hô sơ đây đủ, hợp lệ;"
+        ]
+       ],
+       "new": null,
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "=",
+         "b) Đối với các công trình tượng đài, tranh hoành tráng quy định tại Khoản 2 Điều này, thời hạn "
+        ],
+        [
+         "-",
+         "cấp giấy phép"
+        ],
+        [
+         "=",
+         " không quá 20 ngày, kể từ ngày nhận hô sơ"
+        ],
+        [
+         "-",
+         " đây đủ,"
+        ],
+        [
+         "=",
+         " hợp lệ."
+        ]
+       ],
        "new": [
         [
+         "=",
+         "b) Đối với các công trình tượng đài, tranh hoành tráng quy định tại khoản 2 Điều này, thời hạn "
+        ],
+        [
          "+",
-         "b) Đối với các công trình tượng đài, tranh hoành tráng quy định tại khoản 2 Điều này, thời hạn ban hành văn bản chấp thuận không quá 20 ngày làm việc, kể từ ngày nhận đủ hô sơ hợp lệ."
+         "ban hành văn bản chấp thuận"
+        ],
+        [
+         "=",
+         " không quá 20 ngày"
+        ],
+        [
+         "+",
+         " làm việc"
+        ],
+        [
+         "=",
+         ", kể từ ngày nhận "
+        ],
+        [
+         "+",
+         "đủ "
+        ],
+        [
+         "=",
+         "hô sơ hợp lệ."
         ]
        ],
        "same": false
       },
       {
-       "old": null,
+       "old": [
+        [
+         "=",
+         "5. Việc xin ý kiến bằng văn bản của Bộ Văn hóa, "
+        ],
+        [
+         "-",
+         "Thể"
+        ],
+        [
+         "=",
+         " thao và Du lịch quy định tại Khoản 2 Điều này thực hiện theo quy định sau:"
+        ],
+        [
+         "-",
+         "\n) Ủy ban nhân dân cấp tỉnh gửi trực tiếp hoặc qua đường bưu điện 02 bộ hồ sơ đến Bộ Văn hóa, Thể thao và Du lịch. Hồ sơ gôm:\n- Văn bản đề nghị; - Tóm tắt Đề án."
+        ]
+       ],
        "new": [
         [
+         "=",
+         "5. Việc xin ý kiến bằng văn bản của Bộ Văn hóa, "
+        ],
+        [
          "+",
-         "5. Việc xin ý kiến bằng văn bản của Bộ Văn hóa, Thê thao và Du lịch quy định tại Khoản 2 Điều này thực hiện theo quy định sau:"
+         "Thê"
+        ],
+        [
+         "=",
+         " thao và Du lịch quy định tại Khoản 2 Điều này thực hiện theo quy định sau:"
         ]
        ],
        "same": false
@@ -454,11 +2453,32 @@
        "same": false
       },
       {
-       "old": null,
+       "old": [
+        [
+         "=",
+         "b) Trong thời hạn không quá "
+        ],
+        [
+         "-",
+         "20"
+        ],
+        [
+         "=",
+         " ngày, kể từ ngày nhận hồ sơ đầy đủ, hợp lệ, Bộ Văn hóa, Thê thao và Du lịch có văn bản trả lời."
+        ]
+       ],
        "new": [
         [
+         "=",
+         "b) Trong thời hạn không quá "
+        ],
+        [
          "+",
-         "b) Trong thời hạn không quá 15 ngày, kể từ ngày nhận hồ sơ đầy đủ, hợp lệ, Bộ Văn hóa, Thê thao và Du lịch có văn bản trả lời."
+         "15"
+        ],
+        [
+         "=",
+         " ngày, kể từ ngày nhận hồ sơ đầy đủ, hợp lệ, Bộ Văn hóa, Thê thao và Du lịch có văn bản trả lời."
         ]
        ],
        "same": false
@@ -466,36 +2486,276 @@
      ]
     },
     {
-     "num": "30",
-     "heading": "Sửa đổi, bổ sung Điều 30",
-     "status": "chỉ có chữ mới",
+     "num": "28",
+     "heading": "Điều 28. Chỉ định thầu thi công tượng đài, (tranh hoành trắng",
+     "status": "sửa",
      "rows": [
       {
-       "old": null,
+       "old": [
+        [
+         "=",
+         "Điều 28. Chỉ định thầu thi công tượng đài, (tranh hoành trắng"
+        ]
+       ],
        "new": [
         [
+         "=",
+         "Điều 28. Chỉ định thầu thi công tượng đài, (tranh hoành trắng"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "1. Việc chỉ định thầu thi công tượng đài, tranh hoành tráng thực hiện theo quy định của pháp luật về đầu thâu."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "1. Việc chỉ định thầu thi công tượng đài, tranh hoành tráng thực hiện theo quy định của pháp luật về đầu thâu."
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "2. Nhà thầu được chỉ định thi công tượng đài, tranh hoành tráng phải đáp ứng các điêu kiện sau:"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "2. Nhà thầu được chỉ định thi công tượng đài, tranh hoành tráng phải đáp ứng các điêu kiện sau:"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "a) Có các nhà điêu khắc, họa sỹ đủ năng lực, trong đó ít nhất 01 người đã chủ trì thi công từ 02 công trình tượng, đài, tranh hoành tráng cấp tỉnh trở lên;"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "a) Có các nhà điêu khắc, họa sỹ đủ năng lực, trong đó ít nhất 01 người đã chủ trì thi công từ 02 công trình tượng, đài, tranh hoành tráng cấp tỉnh trở lên;"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "b) Đủ điều kiện về cơ sở vật chất, nhà xưởng để thi công;"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "b) Đủ điều kiện về cơ sở vật chất, nhà xưởng để thi công;"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "c) Đủ năng lực tài chính;"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "c) Đủ năng lực tài chính;"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "đ) Được sự thỏa thuận bằng văn bản của tác giả."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "đ) Được sự thỏa thuận bằng văn bản của tác giả."
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "-",
+         "3. Công trình tượng đài, tranh hoành tráng quy mô nhỏ, giá trị tương đương 30% nhóm C theo quy định của pháp luật vệ đầu tư xây dựng thì tác giả được quyền trực tiếp nhận thầu ' nhưng phải đáp ứng các điều kiện quy định tại các Điểm b và e Khoản 2 Điều này."
+        ]
+       ],
+       "new": null,
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "=",
+         "4. Đơn vị được chỉ định thầu thi công tượng đài, đranh hoành tráng phải ký hợp đồng với chủ đầu tư. Nội dung hợp đồng, quyền và nghĩa vụ của đơn vị được chỉ định thầu phần mỹ thuật được thực hiện theo pháp luật về đầu tư xây dựng."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "4. Đơn vị được chỉ định thầu thi công tượng đài, đranh hoành tráng phải ký hợp đồng với chủ đầu tư. Nội dung hợp đồng, quyền và nghĩa vụ của đơn vị được chỉ định thầu phần mỹ thuật được thực hiện theo pháp luật về đầu tư xây dựng."
+        ]
+       ],
+       "same": true
+      }
+     ]
+    },
+    {
+     "num": "30",
+     "heading": "Điều 30. Thi công và nghiệm thu phần mỹ thuật, bàn giao tượng đài tranh hoành tráng",
+     "status": "sửa",
+     "rows": [
+      {
+       "old": [
+        [
+         "=",
+         "Điều 30. Thi công và nghiệm thu, bàn giao tượng đài"
+        ],
+        [
+         "-",
+         ","
+        ],
+        [
+         "=",
+         " tranh hoành tráng"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "Điều 30. Thi công và nghiệm thu"
+        ],
+        [
          "+",
-         "Điều 30. Thi công và nghiệm thu phần mỹ thuật, bàn giao tượng đài tranh hoành tráng"
+         " phần mỹ thuật"
+        ],
+        [
+         "=",
+         ", bàn giao tượng đài tranh hoành tráng"
         ]
        ],
        "same": false
       },
       {
-       "old": null,
+       "old": [
+        [
+         "=",
+         "1. Thi công thể hiện tượng đài, tranh "
+        ],
+        [
+         "-",
+         "hoảnh"
+        ],
+        [
+         "=",
+         " tráng được thực hiện theo các bước cơ bản sau: Thể hiện mẫu tỷ lệ 1"
+        ],
+        [
+         "-",
+         "/"
+        ],
+        [
+         "=",
+         "1; làm khuôn, tạo mẫu; thi công chất liệu; dàn dựng, lắp đặt."
+        ]
+       ],
        "new": [
         [
+         "=",
+         "1. Thi công thể hiện tượng đài, tranh "
+        ],
+        [
          "+",
-         "1. Thi công thể hiện tượng đài, tranh hoành tráng được thực hiện theo các bước cơ bản sau: Thể hiện mẫu tỷ lệ 1:1; làm khuôn, tạo mẫu; thi công chất liệu; dàn dựng, lắp đặt."
+         "hoành"
+        ],
+        [
+         "=",
+         " tráng được thực hiện theo các bước cơ bản sau: Thể hiện mẫu tỷ lệ 1"
+        ],
+        [
+         "+",
+         ":"
+        ],
+        [
+         "=",
+         "1; làm khuôn, tạo mẫu; thi công chất liệu; dàn dựng, lắp đặt."
         ]
        ],
        "same": false
       },
       {
-       "old": null,
+       "old": [
+        [
+         "=",
+         "2."
+        ],
+        [
+         "-",
+         " Cơ quan có thẩm quyền quyết định đầu tư hoặc"
+        ],
+        [
+         "=",
+         " chủ đầu tư có trách nhiệm nghiệm thu công trình"
+        ],
+        [
+         "-",
+         ". Chủ đâu tư có trách nhiệm"
+        ],
+        [
+         "=",
+         " bàn giao công trình sau khi được nghiệm thu."
+        ]
+       ],
        "new": [
         [
+         "=",
+         "2. Chủ đầu tư có trách nhiệm "
+        ],
+        [
          "+",
-         "2. Chủ đầu tư có trách nhiệm tổ chức nghiệm thu phần mỹ thuật công trình và bàn giao công trình sau khi được nghiệm thu."
+         "tổ chức "
+        ],
+        [
+         "=",
+         "nghiệm thu "
+        ],
+        [
+         "+",
+         "phần mỹ thuật "
+        ],
+        [
+         "=",
+         "công trình"
+        ],
+        [
+         "+",
+         " và"
+        ],
+        [
+         "=",
+         " bàn giao công trình sau khi được nghiệm thu."
         ]
        ],
        "same": false
@@ -524,56 +2784,339 @@
     },
     {
      "num": "32",
-     "heading": "Sửa đổi, bổ sung khoản 1 và khoản 2 Điều 32",
-     "status": "chỉ có chữ mới",
+     "heading": "Điều 32. Đỡ bỏ, di dòi địa điểm, chuyển chất liệu tượng đài, tranh hoành tráng",
+     "status": "sửa",
      "rows": [
       {
-       "old": null,
+       "old": [
+        [
+         "=",
+         "Điều 32. Đỡ bỏ, di dòi địa điểm, chuyển chất liệu tượng đài, tranh hoành tráng"
+        ]
+       ],
        "new": [
         [
+         "=",
+         "Điều 32. Đỡ bỏ, di dòi địa điểm, chuyển chất liệu tượng đài, tranh hoành tráng"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "1"
+        ],
+        [
+         "-",
+         "."
+        ],
+        [
+         "=",
+         " Việc dỡ bỏ, "
+        ],
+        [
+         "-",
+         "đi"
+        ],
+        [
+         "=",
+         " dời địa điểm, "
+        ],
+        [
+         "-",
+         "chuyên"
+        ],
+        [
+         "=",
+         " chất liệu tượng đài, tranh hoành "
+        ],
+        [
+         "-",
+         "trắng"
+        ],
+        [
+         "=",
+         " phải có dự án đầu tư được cấp thẩm quyền phê duyệt và phải có "
+        ],
+        [
+         "-",
+         "giây"
+        ],
+        [
+         "=",
+         " phép theo quy định tại Điều 27 Nghị định này."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "1"
+        ],
+        [
          "+",
-         "1, Việc dỡ bỏ, phá dỡ phải có văn bản Quyết định của cơ quan có thẩm quyền quyết định đầu tư; việc di dời địa điểm, chuyển chất liệu tượng đài, tranh hoành tráng phải có dự án đầu tư được cấp thẩm quyền phê duyệt và phải có giấy phép, hỗ sơ cấp phép theo các quy định tại Điều 27 Nghị định này."
+         ","
+        ],
+        [
+         "=",
+         " Việc dỡ bỏ, "
+        ],
+        [
+         "+",
+         "phá dỡ phải có văn bản Quyết định của cơ quan có thẩm quyền quyết định đầu tư; việc di"
+        ],
+        [
+         "=",
+         " dời địa điểm, "
+        ],
+        [
+         "+",
+         "chuyển"
+        ],
+        [
+         "=",
+         " chất liệu tượng đài, tranh hoành "
+        ],
+        [
+         "+",
+         "tráng"
+        ],
+        [
+         "=",
+         " phải có dự án đầu tư được cấp thẩm quyền phê duyệt và phải có "
+        ],
+        [
+         "+",
+         "giấy phép, hỗ sơ cấp"
+        ],
+        [
+         "=",
+         " phép theo"
+        ],
+        [
+         "+",
+         " các"
+        ],
+        [
+         "=",
+         " quy định tại Điều 27 Nghị định này."
         ]
        ],
        "same": false
       },
       {
-       "old": null,
+       "old": [
+        [
+         "=",
+         "2. Loại công trình phải đỡ bỏ:"
+        ]
+       ],
        "new": [
         [
+         "=",
+         "2. Loại công trình phải đỡ bỏ"
+        ],
+        [
          "+",
-         "2. Loại công trình phải đỡ bỏ, phá dỡ, di dời:"
+         ", phá dỡ, di dời"
+        ],
+        [
+         "=",
+         ":"
         ]
        ],
        "same": false
       },
       {
-       "old": null,
+       "old": [
+        [
+         "=",
+         "a) Công trình không phù hợp với quy hoạch "
+        ],
+        [
+         "-",
+         "xây dựng"
+        ],
+        [
+         "=",
+         " tượng đài, tranh hoành tráng"
+        ],
+        [
+         "-",
+         "; quy hoạch"
+        ],
+        [
+         "=",
+         " xây dựng"
+        ],
+        [
+         "-",
+         " đô thị và phát triển nông thôn"
+        ],
+        [
+         "=",
+         ";"
+        ]
+       ],
        "new": [
         [
+         "=",
+         "a) Công trình không"
+        ],
+        [
          "+",
-         "a) Công trình không còn phù hợp với quy hoạch có liên quan theo pháp luật vê quy hoạch;\n-_ b) Công trình tượng đài, tranh hoành tráng không còn đáp ứng được yêu cầu về nội dung, hình thức nghệ thuật và chất liệu xây dựng;"
+         " còn"
+        ],
+        [
+         "=",
+         " phù hợp với quy hoạch "
+        ],
+        [
+         "+",
+         "có liên quan theo pháp luật vê quy hoạch;\n-_ b) Công trình"
+        ],
+        [
+         "=",
+         " tượng đài, tranh hoành tráng"
+        ],
+        [
+         "+",
+         " không còn đáp ứng được yêu cầu về nội dung, hình thức nghệ thuật và chất liệu"
+        ],
+        [
+         "=",
+         " xây dựng;"
         ]
        ],
        "same": false
       },
       {
-       "old": null,
+       "old": [
+        [
+         "-",
+         "b"
+        ],
+        [
+         "=",
+         ") Công trình "
+        ],
+        [
+         "-",
+         "tượng đài, tranh hoành tráng không còn đáp ứng được yêu cầu về nội dung, hình thức nghệ thuật và chất liệu"
+        ],
+        [
+         "=",
+         " xây dựng."
+        ]
+       ],
        "new": [
         [
          "+",
-         "c) Công trình xây dựng không chấp hành theo quy định của pháp luật về xây dựng."
+         "c"
+        ],
+        [
+         "=",
+         ") Công trình "
+        ],
+        [
+         "+",
+         "xây dựng không chấp hành theo quy định của pháp luật về"
+        ],
+        [
+         "=",
+         " xây dựng."
         ]
        ],
        "same": false
+      },
+      {
+       "old": [
+        [
+         "=",
+         "3. Yêu cầu đi đời, chuyển chất liệu:"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "3. Yêu cầu đi đời, chuyển chất liệu:"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "a) Công trình đi đời đến địa điểm mới hoặc chuyển chất liệu không được thay đôi về nội dung tác phẩm, đảm bảo chất lượng nghệ thuật và kỹ thuật;"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "a) Công trình đi đời đến địa điểm mới hoặc chuyển chất liệu không được thay đôi về nội dung tác phẩm, đảm bảo chất lượng nghệ thuật và kỹ thuật;"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "b) Phải có tư vấn về nghệ thuật của Hội đồng nghệ thuật theo quy định tại Điều 23 Nghị định này;\n©) Trường hợp di dời, chuyển chất liệu công trình có chỉnh sửa về bố cục tác phẩm thì phải được sự đồng ý của tác giả hoặc người đại diện hợp pháp của tác giả.\n, ChươngV' - TRẠI SÁNG TÁC ĐIÊU KHÁC"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "b) Phải có tư vấn về nghệ thuật của Hội đồng nghệ thuật theo quy định tại Điều 23 Nghị định này;\n©) Trường hợp di dời, chuyển chất liệu công trình có chỉnh sửa về bố cục tác phẩm thì phải được sự đồng ý của tác giả hoặc người đại diện hợp pháp của tác giả.\n, ChươngV' - TRẠI SÁNG TÁC ĐIÊU KHÁC"
+        ]
+       ],
+       "same": true
       }
      ]
     },
     {
      "num": "36",
-     "heading": "Sửa đổi, bổ sung khoản 1 Điều 36",
-     "status": "chỉ có chữ mới",
+     "heading": "Điều 36. Cấp giấy phép tổ chức trại sáng tác điều khắc",
+     "status": "sửa",
      "rows": [
+      {
+       "old": [
+        [
+         "=",
+         "Điều 36. Cấp giấy phép tổ chức trại sáng tác điều khắc"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "Điều 36. Cấp giấy phép tổ chức trại sáng tác điều khắc"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "-",
+         "1. Thẩm quyền cấp giấy phép:"
+        ]
+       ],
+       "new": null,
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "-",
+         "a) Bộ Văn hóa, Thẻ thao và Du lịch cấp giấy phép tổ chức trại sáng tác điêu khắc có sự tham gia của tổ chức, cá nhân nước ngoài;\nmm Ủy ban nhân dân cấp tỉnh cấp giấy phép tổ chức trại sáng tác điêu khắc không có sự tham gia của tổ chức, cá nhân nước ngoài."
+        ]
+       ],
+       "new": null,
+       "same": false
+      },
       {
        "old": null,
        "new": [
@@ -603,6 +3146,126 @@
         ]
        ],
        "same": false
+      },
+      {
+       "old": [
+        [
+         "=",
+         "2. Hồ sơ đề nghị cấp giấy phép gửi trực tiếp hoặc qua đường bưu điện 01 bộ tới cơ quan nhà nước có thẩm quyền quy định tại Khoản 1 Điều này. Hồ sơ bao gôm:"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "2. Hồ sơ đề nghị cấp giấy phép gửi trực tiếp hoặc qua đường bưu điện 01 bộ tới cơ quan nhà nước có thẩm quyền quy định tại Khoản 1 Điều này. Hồ sơ bao gôm:"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "a) Đơn đề nghị cấp giấy phép (mẫu số 9);"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "a) Đơn đề nghị cấp giấy phép (mẫu số 9);"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "b) Đề án được cấp có thẩm quyền phê duyệt;"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "b) Đề án được cấp có thẩm quyền phê duyệt;"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "c) Thể lệ."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "c) Thể lệ."
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "3. Thời hạn cấp giấy phép:"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "3. Thời hạn cấp giấy phép:"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "a) Trong thời hạn 07 ngày làm việc, kể từ ngày nhận hồ sơ đầy đủ, hợp lệ, cơ quan nhà nước có thẩm quyền quy định tại Khoản 1 Điều này có trách nhiệm xem xét cập giấy phép. Trường hợp không cấp giây phép phải trả lời băng văn bản và nêu rõ lý đo;"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "a) Trong thời hạn 07 ngày làm việc, kể từ ngày nhận hồ sơ đầy đủ, hợp lệ, cơ quan nhà nước có thẩm quyền quy định tại Khoản 1 Điều này có trách nhiệm xem xét cập giấy phép. Trường hợp không cấp giây phép phải trả lời băng văn bản và nêu rõ lý đo;"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "b) Giấy phép (mẫu số 10) có hiệu lực trong thời gian 12 tháng kể từ ngày ký; quá thời hạn trên mà không tổ chức trại sáng tác, chủ đầu tư có nhu cầu tổ chức trại sáng tác phải làm lại thủ tục xin cấp giấy phép;\ncơ) Sau khi được cấp giấy phép, muốn thay đổi nội dung giấy phép phải làm lại thủ tục xin cấp giấy phép."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "b) Giấy phép (mẫu số 10) có hiệu lực trong thời gian 12 tháng kể từ ngày ký; quá thời hạn trên mà không tổ chức trại sáng tác, chủ đầu tư có nhu cầu tổ chức trại sáng tác phải làm lại thủ tục xin cấp giấy phép;\ncơ) Sau khi được cấp giấy phép, muốn thay đổi nội dung giấy phép phải làm lại thủ tục xin cấp giấy phép."
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "4. Trong thời hạn 1Š ngày, kể từ ngày nghiệm thu tác phẩm của trại sáng tác, chủ đầu tư có trách nhiệm báo cáo kết quả thực hiện đề án cho cơ quan cấp giấy phép."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "4. Trong thời hạn 1Š ngày, kể từ ngày nghiệm thu tác phẩm của trại sáng tác, chủ đầu tư có trách nhiệm báo cáo kết quả thực hiện đề án cho cơ quan cấp giấy phép."
+        ]
+       ],
+       "same": true
       }
      ]
     }
@@ -610,67 +3273,67 @@
    "instructions": [
     {
      "text": "Sửa đổi, bổ sung Điều 3",
-     "result": "chưa có văn bản cũ"
+     "result": "ok"
     },
     {
      "text": "Sửa đổi, bổ sung Điều 10",
-     "result": "chưa có văn bản cũ"
+     "result": "ok"
     },
     {
      "text": "Sửa đổi, bổ sung Điều 13",
-     "result": "chưa có văn bản cũ"
+     "result": "ok"
     },
     {
      "text": "Bổ sung điểm đ sau điểm d tại khoản 1 như sau:",
-     "result": "chưa có văn bản cũ"
+     "result": "ok"
     },
     {
      "text": "Bổ sung điểm c sau điểm b tại khoản 2 như sau:",
-     "result": "chưa có văn bản cũ"
+     "result": "ok"
     },
     {
      "text": "Sửa đổi, bổ sung khoản 2 như sau:",
-     "result": "chưa có văn bản cũ"
+     "result": "ok"
     },
     {
      "text": "Sửa đổi, bổ sung khoản 3 như sau:",
-     "result": "chưa có văn bản cũ"
+     "result": "ok"
     },
     {
      "text": "Sửa đổi, bổ sung điểm c khoản 1 như sau:",
-     "result": "chưa có văn bản cũ"
+     "result": "ok"
     },
     {
      "text": "Sửa đổi, bổ sung điểm đ khoản 1 như sau:",
-     "result": "chưa có văn bản cũ"
+     "result": "ok"
     },
     {
      "text": "Sửa đổi, bổ sung Điều 27",
-     "result": "chưa có văn bản cũ"
+     "result": "ok"
     },
     {
      "text": "Sửa đổi, bổ sung Điều 30",
-     "result": "chưa có văn bản cũ"
+     "result": "ok"
     },
     {
      "text": "Sửa đổi, bổ sung khoản 1 và khoản 2 Điều 32",
-     "result": "chưa có văn bản cũ"
+     "result": "ok"
     },
     {
      "text": "Sửa đổi, bổ sung khoản 1 Điều 36",
-     "result": "chưa có văn bản cũ"
+     "result": "ok"
     },
     {
      "text": "Thay thế cụm từ “Sở Văn hóa, Thẻ thao và Du lịch” bằng cụm từ “Ủy ban nhân dân cấp tỉnh” tại khoản 2 Điều 16, điểm a khoản 2, khoản 3, khoản 4",
-     "result": "chưa có văn bản cũ"
+     "result": "không thấy “Sở Văn hóa, Thẻ thao và Du lịch” ở Điều 16"
     },
     {
      "text": "Thay thế cụm từ “đại học” bằng cụm từ “thạc sĩ mỹ thuật” tại điểm a khoản 1 Điều 29.",
-     "result": "chưa có văn bản cũ"
+     "result": "không thấy “đại học” ở Điều 29"
     },
     {
      "text": "Bãi bỏ điểm d khoản 2 Điều 15, bãi bỏ Điều 20, bãi bỏ khoản 3 Điều 28, bãi bỏ cụm từ “Thanh tra” tại khoản 6 Điều 5.",
-     "result": "chưa có văn bản cũ"
+     "result": "không thấy điểm d khoản 2 Điều 15"
     }
    ]
   }

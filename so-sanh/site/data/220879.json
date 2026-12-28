@@ -1,0 +1,3506 @@
+{
+ "id": "220879",
+ "number": "457/2026/NĐ-CP",
+ "title": "Sửa đổi, bổ sung một số điều của Nghị định số 181/2024/NĐ-CP ngày 31 tháng 12 năm 2024 của Chính phủ quy định chi tiết một số điều của Luật Quản lý, sử dụng vũ khí, vật liệu nổ và công cụ hỗ trợ về vật liệu nổ công nghiệp và tiền chất thuốc nổ",
+ "issued": "2026-12-25",
+ "pdf": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/457_2026_ndcp_25122026-signed.signed.pdf",
+ "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=220879",
+ "sections": [
+  {
+   "heading": "Điều 1. Sửa đổi, bổ sung khoản 1 Điều 6",
+   "target": {
+    "number": "181/2024/NĐ-CP",
+    "title": "Quy định chi tiết một số đều của Luật Quản lý, sử dụng vũ khí, vật liệu nổ và công cụ hỗ trợ về vật liệu nổ công nghiệp và tiền chất thuốc nổ",
+    "pdf": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/01/181-nd.signed.pdf",
+    "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=212192"
+   },
+   "articles": [
+    {
+     "num": "6",
+     "heading": "Điều 6. Thẩm quyền cấp giấy chứng nhận huấn luyện kỹ thuật an toàn vật liệu nỗ công nghiệp",
+     "status": "sửa",
+     "rows": [
+      {
+       "old": [
+        [
+         "=",
+         "Điều 6. Thẩm quyền cấp giấy chứng nhận huấn luyện kỹ thuật an toàn vật liệu nỗ công nghiệp"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "Điều 6. Thẩm quyền cấp giấy chứng nhận huấn luyện kỹ thuật an toàn vật liệu nỗ công nghiệp"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "1"
+        ],
+        [
+         "-",
+         ". Cơ quan có thẩm quyền do Bộ Công Thương quy định cấp giấy chứng nhận đủ điều kiện sản xuất, giấy phép kinh doanh, giây phép sử dụng vật liệu nô công nghiệp, giấy phép dịch vụ nỗ mìn"
+        ],
+        [
+         "=",
+         " tổ chức kiểm tra, cấp"
+        ],
+        [
+         "-",
+         " giây"
+        ],
+        [
+         "=",
+         " chứng nhận "
+        ],
+        [
+         "-",
+         "huấn"
+        ],
+        [
+         "=",
+         " luyện kỹ thuật an "
+        ],
+        [
+         "-",
+         "toản"
+        ],
+        [
+         "=",
+         " vật liệu nỗ công nghiệp cho các "
+        ],
+        [
+         "-",
+         "đối"
+        ],
+        [
+         "=",
+         " tượng\nquy định tại Điều 5 Nghị định này "
+        ],
+        [
+         "-",
+         "của các"
+        ],
+        [
+         "=",
+         " tổ chức, doanh nghiệp "
+        ],
+        [
+         "-",
+         "thuộc thẩm quyền cấp phép"
+        ],
+        [
+         "=",
+         ", trừ các đối tượng quy định tại khoản 2 Điều này."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "1"
+        ],
+        [
+         "+",
+         ", Ủy ban nhân dân cấp tỉnh"
+        ],
+        [
+         "=",
+         " tổ chức kiểm tra, cấp"
+        ],
+        [
+         "+",
+         ", cấp lại giấy"
+        ],
+        [
+         "=",
+         " chứng nhận "
+        ],
+        [
+         "+",
+         "huân"
+        ],
+        [
+         "=",
+         " luyện kỹ thuật an "
+        ],
+        [
+         "+",
+         "toàn"
+        ],
+        [
+         "=",
+         " vật liệu nỗ công nghiệp cho các "
+        ],
+        [
+         "+",
+         "đôi"
+        ],
+        [
+         "=",
+         " tượng quy định tại\nĐiều 5 Nghị định này "
+        ],
+        [
+         "+",
+         "thuộc"
+        ],
+        [
+         "=",
+         " tổ chức, doanh nghiệp "
+        ],
+        [
+         "+",
+         "có hoạt động vật liệu nổ công nghiệp trên địa bàn quản lý"
+        ],
+        [
+         "=",
+         ", trừ các đối tượng quy định tại khoản 2 Điều này."
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "=",
+         "2. Cơ quan được Bộ Quốc phòng giao nhiệm vụ huấn luyện, kiểm tra, cấp giấy chứng nhận huấn luyện chủ trì tổ chức kiểm tra, cấp giây chứng nhận huấn luyện kỹ thuật an toàn vật liệu nỗ công nghiệp cho các đối tượng thuộc tổ chức, doanh nghiệp sản xuất, kinh doanh, sử dụng, vận chuyển vật liệu nỗ công nghiệp và dịch vụ nỗ mìn thuộc thẩm quyền quản lý của Bộ Quốc phòng."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "2. Cơ quan được Bộ Quốc phòng giao nhiệm vụ huấn luyện, kiểm tra, cấp giấy chứng nhận huấn luyện chủ trì tổ chức kiểm tra, cấp giây chứng nhận huấn luyện kỹ thuật an toàn vật liệu nỗ công nghiệp cho các đối tượng thuộc tổ chức, doanh nghiệp sản xuất, kinh doanh, sử dụng, vận chuyển vật liệu nỗ công nghiệp và dịch vụ nỗ mìn thuộc thẩm quyền quản lý của Bộ Quốc phòng."
+        ]
+       ],
+       "same": true
+      }
+     ]
+    },
+    {
+     "num": "7",
+     "heading": "Điều 7. Nội dung huấn luyện kỹ thuật an toàn vật liệu nỗ công nghiệp, ứng phó sự cố trong sản xuất, kinh doanh, sử dụng vật liệu nỗ công nghiệp",
+     "status": "sửa",
+     "rows": [
+      {
+       "old": [
+        [
+         "=",
+         "Điều 7. Nội dung huấn luyện kỹ thuật an toàn vật liệu nỗ công nghiệp, ứng phó sự cố trong sản xuất, kinh doanh vật liệu nỗ công nghiệp"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "Điều 7. Nội dung huấn luyện kỹ thuật an toàn vật liệu nỗ công nghiệp, ứng phó sự cố trong sản xuất, kinh doanh"
+        ],
+        [
+         "+",
+         ", sử dụng"
+        ],
+        [
+         "=",
+         " vật liệu nỗ công nghiệp"
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "-",
+         "1. Nội dung huấn luyện đối với người quản lý"
+        ]
+       ],
+       "new": null,
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "-",
+         "a) Quy định của pháp luật trong sản xuất, kinh doanh, sử dụng vật liệu nỗ\ncông nghiệp; danh mục vật Hiệu nỗ công nghiệp được phép sản xuất, kinh doanh và sử dụng ở Việt Nam;"
+        ]
+       ],
+       "new": null,
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "-",
+         "b) Yêu cầu an toàn khi tiếp xúc với vật liệu nỗ công nghiệp; biện pháp: về quản lý, kỹ thuật bảo đảm an toản trong sản xuất, bảo quản, vận chuyển, SỬ dụng, thử nghiệm và tiêu hủy vật liệu nô công nghiệp; dấu hiệu, biểu trưng và ký hiệu nguy hiểm của bao gói, thùng chứa và phương tiện vận chuyển;"
+        ]
+       ],
+       "new": null,
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "-",
+         "c) Nhận diện nguy cơ, yếu tố nguy hiểm, đánh giá rủi ro về các mặt an ninh, an toàn, phòng chống cháy nổ, thiên tai trong sản xuất, kinh doanh, sử dụng vật liệu nô công nghiệp;"
+        ]
+       ],
+       "new": null,
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "-",
+         "đ) Ứng phó sự cố liên quan đến sản xuất, kinh doanh vật liệu nỗ công nghiệp theo quy định tại khoản 8 Điều này đôi với người quản lý của tổ chức, doanh nghiệp sản xuất, kinh doanh vật liệu nỗ công nghiệp."
+        ]
+       ],
+       "new": null,
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "-",
+         "2. Nội dung huấn luyện đối với người lao động trực tiếp sản xuất vật liệu nô công nghiệp"
+        ]
+       ],
+       "new": null,
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "-",
+         "a) Quy định của pháp luật liên quan đến sản xuất vật liệu nỗ công nghiệp;"
+        ]
+       ],
+       "new": null,
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "-",
+         "b) Yêu cầu an toàn khi tiếp xúc với vật liệu nỗ công nghiệp, đặc tính kỹ thuật của vật liệu nỗ công nghiệp đang sản xuất;"
+        ]
+       ],
+       "new": null,
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "-",
+         "c) Yêu cầu an toàn khi vận hành máy, thiết bị sản xuất và phương pháp làm việc an toàn;"
+        ]
+       ],
+       "new": null,
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "-",
+         "d) Nhận diện nguy cơ, yếu tố nguy hiểm và đánh giá rủi ro trong sản xuất vật liệu nỗ công nghiệp về an ninh, an toàn, phòng chống cháy nỗ, thiên tai;"
+        ]
+       ],
+       "new": null,
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "-",
+         "đ) Ứng phó sự có liên quan đến sản xuất vật liệu nỗ công nghiệp theo quy định tại khoản 8 Điều này."
+        ]
+       ],
+       "new": null,
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "-",
+         "3. Nội dung huấn luyện đối với người được giao quản lý kho vật liệu nộ công nghiệp"
+        ]
+       ],
+       "new": null,
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "-",
+         "a) Quy định của pháp luật về bảo quán vật liệu nỗ công nghiệp: Yêu cầu về kho chứa; phương tiện, thiết bị bảo đảm an toàn, phòng cháy và chữa cháy,\nchống sét, kiểm soát tĩnh điện kho bảo quản vật liệu nỗ công nghiệp; ị"
+        ]
+       ],
+       "new": null,
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "-",
+         "b) Thành phần, tính chất, phân loại và yêu cầu về chất lượng vật liệu nỗ công nghiệp; các quy định về thử nghiệm, kiểm tra và biện pháp bảo đảm chất lượng vật liệu nỗ công nghiệp; quy định về tiêu hủy và phương pháp tiêu hủy\nvật liệu nỗ công nghiệp; yêu cầu về bao bì, ghi nhãn vật liệu nô công nghiệp;"
+        ]
+       ],
+       "new": null,
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "-",
+         "c) Cách sắp xếp, bảo quản vật liệu nỗ công nghiệp; yêu cầu về an toàn khi bốc xếp, bảo quản, vận chuyển vật liệu nô công nghiệp trong phạm vi kho và trên phương tiện vận chuyển; Ị"
+        ]
+       ],
+       "new": null,
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "-",
+         "đ) Quy trình xuất, nhập, thống kê vật liệu nỗ công nghiệp;"
+        ]
+       ],
+       "new": null,
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "-",
+         "đ) Trách nhiệm của người được giao quản lý kho vật liệu nỗ công nghiệp;"
+        ]
+       ],
+       "new": null,
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "-",
+         "e) Nhận diện nguy cơ, yếu tố nguy hiểm, đánh giá rủi ro trong bảo quản vật liệu nỗ công nghiệp về an ninh, an toàn, phòng chống cháy nó, thiên tai; '\nø) Ứng phó sự cố liên quan đến hoạt động vật liệu nỗ công nghiệp theo quy định tại khoản 8 Điều này đổi với người được giao quản lý kho vật liệu nô công nghiệp của tổ chức, doanh nghiệp sản xuất, kinh doanh vật liệu nỗ công nghiệp."
+        ]
+       ],
+       "new": null,
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "-",
+         "4. Nội dung huấn luyện đối với chỉ huy nỗ mìn\n8) Quy định pháp luật về sử dụng vật liệu nỗ công nghiệp; danh mục vật liệu nô công nghiệp được phép sản xuất, kinh doanh và sử dụng ở Việt Nam;"
+        ]
+       ],
+       "new": null,
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "-",
+         "b) Yêu cầu an toàn khi tiếp xúc với vật liệu nỗ công nghiệp; phân loại, kiểm tra chất lượng vật liệu nô công nghiệp; quy định vệ tiêu hủy và phương pháp tiêu hủy vật liệu nỗ công nghiệp; yêu cầu về bao bì, ghi nhãn vật liệu nỗ công nghiệp;"
+        ]
+       ],
+       "new": null,
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "-",
+         "c) Các phương pháp nỗ mìn; các biện pháp an toàn khi nỗ mìn; ảnh hưởng của nỗ mìn đối với công trình, môi trường và con người; xác định khoảng cách an toàn khi nỗ mìn; xây dựng phương án nỗ mìn; quy định về giám sát ảnh hưởng nỗ mìn; đặc điểm tình hình về vị trí địa lý, địa hình, địa chất và văn hóa khu vực nỗ mìn;"
+        ]
+       ],
+       "new": null,
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "-",
+         "đ) Phương pháp lập hộ chiếu nỗ mìn hoặc thiết kế nỗ mìn điển hình và chỉ đạo thi công bãi nỗ theo hộ chiếu nỗ mìn hoặc thiết kế nỗ mìn đã lập;"
+        ]
+       ],
+       "new": null,
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "-",
+         "đ) Công tác bảo quản vật liệu nỗ công nghiệp tại khu vực nỗ mìn;"
+        ]
+       ],
+       "new": null,
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "-",
+         "e) Vận chuyển vật liệu nỗ công nghiệp từ kho tới nơi sử dụng và ngược lại;\nø) Nhận diện nguy cơ và đánh giá rủi ro về an ninh, an toàn, phòng chống cháy nó, thiên tai trong sử dụng vật liệu nỗ công nghiệp."
+        ]
+       ],
+       "new": null,
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "-",
+         "5. Nội dung huấn luyện đối với thợ nỗ mìn"
+        ]
+       ],
+       "new": null,
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "-",
+         "a) Quy định pháp luật về sử dụng vật liệu nỗ công nghiệp; danh mục vật liệu nô công nghiệp được phép sản xuất, kinh doanh và sử dụng ở Việt Nam;"
+        ]
+       ],
+       "new": null,
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "-",
+         "b) Yêu cầu an toàn khi tiếp ; xúc với vật liệu nỗ công nghiệp; phân loại, kiểm tra chất lượng vật liệu nô công nghiệp; quy định về tiêu hủy và phương pháp tiêu hủy vật liệu nỗ công nghiệp; yêu cầu về bao bì, ghi nhãn vật liệu nô công nghiệp;"
+        ]
+       ],
+       "new": null,
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "-",
+         "c) Phương pháp nỗ mìn; các biện pháp an toàn khi nỗ mìn; ảnh hưởng của nỗ mìn đối với công trình, môi trường, con người; khoảng cách an toàn khi nỗ mìn; đặc điểm tình hình về vị trí địa lý, địa hình, địa chất và văn hóa khu vực\nnỗ mìn;"
+        ]
+       ],
+       "new": null,
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "-",
+         "đ) Thực hiện thi công nỗ mìn: Đọc và hiểu hộ chiếu nỗ mìn hoặc thiết kế nỗ mìn; bảo quản vật liệu nỗ công nghiệp tại nơi nỗ mìn; biện pháp an toàn khi làm ngòi mìn, mìn mồi, lắp đạn vào ống mang (đối với nỗ mìn trong khai thác dầu khí); công việc nạp mìn, nạp bua, đầu nôi mạng nỗ mìn; xử lý mìn câm; phương pháp nỏ, trình tự công việc, tín hiệu nổ, trách nhiệm của thợ nô mìn;\n6 |"
+        ]
+       ],
+       "new": null,
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "-",
+         "đ) Nhận diện nguy cơ và đánh giá rủi ro trong sử dụng vật liệu nỗ công | l nghiệp về an ninh, an toàn, phòng chông cháy nỗ, thiên tai. |"
+        ]
+       ],
+       "new": null,
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "-",
+         "6. Nội dung huấn luyện đối với Tgười phục vụ liên quan trực tiếp đến sản xuất, kinh doanh, sử dụng vật liệu nỗ công nghiệp"
+        ]
+       ],
+       "new": null,
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "-",
+         "a) Quy định của pháp luật liên quan đến sử dụng, bảo quản, vận chuyển Ì vật liệu nỗ công nghiệp; |"
+        ]
+       ],
+       "new": null,
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "-",
+         "b) Yêu cầu an toàn khi tiếp xúc với vật liệu nỗ công nghiệp; |"
+        ]
+       ],
+       "new": null,
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "-",
+         "c) Các dấu hiệu, biểu trưng và ký hiệu nguy hiểm của bao gói, thùng chứa\nvà phương tiện vận chuyển vật liệu nỗ công nghiệp;"
+        ]
+       ],
+       "new": null,
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "-",
+         "d) Các phương pháp, biện pháp bảo quản vật liệu nỗ công nghiệp trong kho, vị trí trung chuyển, trên phương tiện vận chuyển vật liệu nỗ công nghiệp và khu vực nô mìn;"
+        ]
+       ],
+       "new": null,
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "-",
+         "đ) Nhận diện nguy cơ có khả năng gây mất an toàn trong bốc dỡ, áp tải, vận chuyển, sử dụng và quy định bảo đảm an nỉnh, an toàn khi vận chuyển vật liệu nô công nghiệp; |"
+        ]
+       ],
+       "new": null,
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "-",
+         "e) Ứng phó sự có liên quan đến sản xuất, kinh doanh vật liệu nỗ công nghiệp theo quy định tại khoản 8 Điều này đối với người phục vụ của tổ chức, doanh nghiệp sản xuất, kinh doanh vật liệu nỗ công nghiệp. ["
+        ]
+       ],
+       "new": null,
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "-",
+         "7. Nội dung huấn luyện đối với người làm công tác phân tích, thử nghiệm vật liệu nỗ công nghiệp |"
+        ]
+       ],
+       "new": null,
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "-",
+         "a) Quy định của pháp luật về quản lý chất lượng vật liệu nỗ công nghiệp; tiêu chuẩn, quy chuẩn về các chỉ tiêu đánh giá chất lượng vật liệu nỗ công nghiệp;"
+        ]
+       ],
+       "new": null,
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "-",
+         "b) Yêu cầu an toàn khi tiếp xúc, bảo quản vật liệu nỗ công nghiệp; |"
+        ]
+       ],
+       "new": null,
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "-",
+         "c) Phân loại, ghi nhãn vật liệu nỗ công nghiệp; danh mục vật liệu nỗ công nghiệp được phép sản xuất, kinh doanh và sử dụng ở Việt Nam;"
+        ]
+       ],
+       "new": null,
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "-",
+         "đ) Các phương pháp kiểm tra, thử nghiệm; các biện pháp an toàn khi kiểm b đánh giá vật liệu nỗ công nghiệp; các phương pháp tiêu hủy vật liệu nỗ công nghiệp;"
+        ]
+       ],
+       "new": null,
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "-",
+         "đ) Quy trình phân tích, thử nghiệm các chỉ tiêu đánh giá chất lượng vật\nliệu nỗ công nghiệp; Ị\n- e) Ứng phó sự cố liên quan đến sản xuất, kinh doanh vật liệu nỗ công nghiệp theo quy định tại khoản 8 Điều này đối với người làm công tác phận tích, thử nghiệm vật liệu nỗ công nghiệp của tổ chức, doanh nghiệp sản xuất, kinh doanh vật liệu nỗ công nghiệp.\n§. Nội dung huấn luyện ứng phó sự cố ô trong sản xuất, kinh doanh vật liệu nô công nghiệp"
+        ]
+       ],
+       "new": null,
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "-",
+         "a) Phân loại và phương pháp phát hiện các tình huống khân cấp; các hành động khi phát hiện tình huống khẩn cấp;"
+        ]
+       ],
+       "new": null,
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "-",
+         "b) Xác định các tác động có thể gây nguy hiểm đối với người, phương tiện, thiết bị tại hiện trường và các vị trí, sơ đỗ thoát hiểm; quyết định cần thiết khi phải sơ tán;\n©) Các phương án, biện pháp cần thực hiện khi xảy ra tai nạn, sự cố mất an ninh, an toản vật liệu nỗ công nghiệp: Thông tin gọi cứu hộ, cứu nạn; cấp cứu tại chỗ; sử dụng các phương tiện cứu hộ xử lý sự có cháy, nỗ; liên lạc và báo cáo cơ quan có thẩm quyền; huy động nguồn lực bên trong và bên ngoài của cơ sở;"
+        ]
+       ],
+       "new": null,
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "-",
+         "d) Phương pháp, biện pháp ứng phó các tình huống khân cấp;"
+        ]
+       ],
+       "new": null,
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "-",
+         "đ) Công tác điều tra, đánh giá nguyên nhân, hậu quả của sự cố;"
+        ]
+       ],
+       "new": null,
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "-",
+         "e) Kế hoạch khắc phục hậu quả, khôi phục hoạt động của máy, thiết bị, công trình đã xảy ra sự cô."
+        ]
+       ],
+       "new": null,
+       "same": false
+      }
+     ]
+    },
+    {
+     "num": "8",
+     "heading": "Điều 8. Tổ chức huấn luyện kỹ thuật an toàn vật liệu nỗ công nghiệp, ứng phó sự cỗ trong sản xuất, kinh doanh vật liệu nỗ công nghiệp",
+     "status": "sửa",
+     "rows": [
+      {
+       "old": [
+        [
+         "=",
+         "Điều 8. Tổ chức huấn luyện kỹ thuật an toàn vật liệu nỗ công nghiệp, ứng phó sự cỗ trong sản xuất, kinh doanh vật liệu nỗ công nghiệp"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "Điều 8. Tổ chức huấn luyện kỹ thuật an toàn vật liệu nỗ công nghiệp, ứng phó sự cỗ trong sản xuất, kinh doanh vật liệu nỗ công nghiệp"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "1. Cơ quan có thẩm quyền quy định tại Điều 6 Nghị định này có trách nhiệm"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "1. Cơ quan có thẩm quyền quy định tại Điều 6 Nghị định này có trách nhiệm"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "a) Biên soạn tài liệu và tổ chức huấn luyện cho người quản lý theo nội dung quy định tại khoản 1 Điều 7 Nghị định này;"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "a) Biên soạn tài liệu và tổ chức huấn luyện cho người quản lý theo nội dung quy định tại khoản 1 Điều 7 Nghị định này;"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "b) Lựa chọn người huấn luyện phù hợp với quy định tại khoản 3 Điều này;\n©) Quản lý, theo dõi công tác huấn luyện kỹ thuật an toàn cho người quản lý của tổ chức, doanh nghiệp sản xuất, kinh doanh, sử dụng vật liệu nỗ công nghiệp."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "b) Lựa chọn người huấn luyện phù hợp với quy định tại khoản 3 Điều này;\n©) Quản lý, theo dõi công tác huấn luyện kỹ thuật an toàn cho người quản lý của tổ chức, doanh nghiệp sản xuất, kinh doanh, sử dụng vật liệu nỗ công nghiệp."
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "2. Tổ chức, doanh nghiệp sản xuất, kinh doanh, sử dụng vật liệu nỗ công nghiệp có trách nhiệm"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "2. Tổ chức, doanh nghiệp sản xuất, kinh doanh, sử dụng vật liệu nỗ công nghiệp có trách nhiệm"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "a) Biên soạn tài liệu và tổ chức huấn luyện cho các đối tượng quy định tại Điều 5 Nghị định này trừ người quản lý theo nội dung quy định từ khoản 2 đến\nkhoản 7 Điều 7 Nghị định này và phù hợp với tình hình sản xuất, kinh doanh, sử dụng vật liệu nỗ công nghiệp của tổ chức, doanh nghiệp;"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "a) Biên soạn tài liệu và tổ chức huấn luyện cho các đối tượng quy định tại Điều 5 Nghị định này trừ người quản lý theo nội dung quy định từ khoản 2 đến\nkhoản 7 Điều 7 Nghị định này và phù hợp với tình hình sản xuất, kinh doanh, sử dụng vật liệu nỗ công nghiệp của tổ chức, doanh nghiệp;"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "b) Lựa chọn người huấn luyện phù hợp với quy định tại khoản 3 Điều này;"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "b) Lựa chọn người huấn luyện phù hợp với quy định tại khoản 3 Điều này;"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "c) Đề nghị cơ quan có thẩm quyền. quy định tại Điều 6 Nghị định này huấn luyện, kiểm tra, cấp giấy chứng nhận huấn luyện kỹ thuật an toàn vật liệu nô công\nnghiệp cho người quản lý, kiêm tra, cấp giấy chứng nhận huấn luyện kỹ thuật an toàn cho các đối tượng quy định tại Điều 5 Nghị định này, trừ người quản lý;"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "c) Đề nghị cơ quan có thẩm quyền. quy định tại Điều 6 Nghị định này huấn luyện, kiểm tra, cấp giấy chứng nhận huấn luyện kỹ thuật an toàn vật liệu nô công\nnghiệp cho người quản lý, kiêm tra, cấp giấy chứng nhận huấn luyện kỹ thuật an toàn cho các đối tượng quy định tại Điều 5 Nghị định này, trừ người quản lý;"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "đ) Quản lý, theo dõi công tác huấn luyện kỹ thuật an toàn vật liệu nỗ công nghiệp cho các đối tượng quy định tại khoản 2, 3, 4, 5, 6, 7 Điều 5 Nghị định này."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "đ) Quản lý, theo dõi công tác huấn luyện kỹ thuật an toàn vật liệu nỗ công nghiệp cho các đối tượng quy định tại khoản 2, 3, 4, 5, 6, 7 Điều 5 Nghị định này."
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "đ) Quản lý, theo dõi công tác huấn luyện kỹ thuật an toàn vật liệu nỗ công nghiệp cho các đôi tượng quy định tại khoản 2, 3, 4, 5, 6, 7 Điều 5 Nghị định này; lưu giữ hô sơ huân luyện (kế hoạch, tài liệu huân luyện, danh sách người\nđược huấn luyện, kết quả huân luyện) đề phục vụ việc kiểm tra của cơ quan có thẩm quyền."
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "=",
+         "3. Người huấn luyện kỹ thuật an toàn vật liệu nỗ công nghiệp phải có trình, độ đại học trở lên thuộc một trong các chuyên ngành quy định tại khoản 1 Điều 4 Nghị định này và có kinh nghiệm thực tế làm việc về kỹ thuật, an toàn vật liệu nỗ công nghiệp từ 05 năm liên tục liền kề trở lên hoặc làm quản lý nhà nước trong lĩnh vực vật liệu nỗ công nghiệp từ 03 năm liên tục liền kề trở lên."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "3. Người huấn luyện kỹ thuật an toàn vật liệu nỗ công nghiệp phải có trình, độ đại học trở lên thuộc một trong các chuyên ngành quy định tại khoản 1 Điều 4 Nghị định này và có kinh nghiệm thực tế làm việc về kỹ thuật, an toàn vật liệu nỗ công nghiệp từ 05 năm liên tục liền kề trở lên hoặc làm quản lý nhà nước trong lĩnh vực vật liệu nỗ công nghiệp từ 03 năm liên tục liền kề trở lên."
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "4. Hình thức huấn luyện"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "4. Hình thức huấn luyện"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "a) Huấn luyện lần đầu: Các đối tượng quy định tại Điều 5 Nghị định này phải được huấn luyện và được cấp giấy chứng nhận huấn luyện kỹ thuật an toàn vật liệu nỗ công nghiệp trước khi thực hiện các hoạt động liên quan đến sản xuất, kinh doanh, sử dụng vật liệu nỗ công nghiệp. Thời gian huấn luyện ít nhất là 16 giờ đối với các đối tượng quy định tại khoản 2, khoản 3, khoản 4, khoản 5, khoản 6, khoản 7 Điều 5 Nghị định này và 12 giờ đối với đối tượng quy định tại khoản 1 Điều 5 Nghị định này;"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "a) Huấn luyện lần đầu: Các đối tượng quy định tại Điều 5 Nghị định này phải được huấn luyện và được cấp giấy chứng nhận huấn luyện kỹ thuật an toàn vật liệu nỗ công nghiệp trước khi thực hiện các hoạt động liên quan đến sản xuất, kinh doanh, sử dụng vật liệu nỗ công nghiệp. Thời gian huấn luyện ít nhất là 16 giờ đối với các đối tượng quy định tại khoản 2, khoản 3, khoản 4, khoản 5, khoản 6, khoản 7 Điều 5 Nghị định này và 12 giờ đối với đối tượng quy định tại khoản 1 Điều 5 Nghị định này;"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "b) Huấn luyện định kỳ: Các đối tượng quy định tại Điều 5 Nghị định này được huấn luyện "
+        ],
+        [
+         "-",
+         "02"
+        ],
+        [
+         "=",
+         " năm một lần. Thời gian huấn luyện bằng một nửa (1"
+        ],
+        [
+         "-",
+         "/"
+        ],
+        [
+         "=",
+         "2) thời gian huấn luyện lần đầu;"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "b)"
+        ],
+        [
+         "+",
+         ";"
+        ],
+        [
+         "=",
+         " Huấn luyện định kỳ: Các đối tượng quy định tại Điều 5 Nghị định này được huấn luyện "
+        ],
+        [
+         "+",
+         "03"
+        ],
+        [
+         "=",
+         " năm một lần. Thời gian huấn luyện bằng một nửa (1"
+        ],
+        [
+         "+",
+         "⁄"
+        ],
+        [
+         "=",
+         "2) thời gian huấn luyện lần đầu;"
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "=",
+         "c) Huấn luyện lại: Các đối tượng quy định tại Điều 5 Nghị định này phải thực hiện huấn luyện lại khi kết quả kiểm tra không đạt yêu cầu; thợ nô mìn, người lao động trực tiếp sản xuất vật liệu nỗ công nghiệp đã ngừng công việ từ 06 tháng trở lên hoặc có liên quan đến sự thay đối về công nghệ sản xuất, phương pháp sử dụng vật liệu nỗ công nghiệp. Thời gian huấn luyện bằng một nửa (1/2) thời gian huấn luyện lần đầu."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "c) Huấn luyện lại: Các đối tượng quy định tại Điều 5 Nghị định này phải thực hiện huấn luyện lại khi kết quả kiểm tra không đạt yêu cầu; thợ nô mìn, người lao động trực tiếp sản xuất vật liệu nỗ công nghiệp đã ngừng công việ từ 06 tháng trở lên hoặc có liên quan đến sự thay đối về công nghệ sản xuất, phương pháp sử dụng vật liệu nỗ công nghiệp. Thời gian huấn luyện bằng một nửa (1/2) thời gian huấn luyện lần đầu."
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "5, Tổ chức, doanh nghiệp được kết hợp huấn luyện kỹ thuật an toàn vật liệu nỗ công nghiệp với huấn luyện an toàn, vệ sinh lao động, huấn luyện an toàn hóa chất, huấn luyện nghiệp vụ phòng cháy, chữa cháy và cứu nạn, cứu hộ cho cùng đối tượng theo quy định của pháp luật có liên quan, bảo đảm đầy đủ nội dung huấn luyện quy định tại Điều 7 Nghị định này."
+        ]
+       ],
+       "same": false
+      }
+     ]
+    },
+    {
+     "num": "9",
+     "heading": "Điều 9. Thủ tục huấn luyện, kiểm tra, cấp, cấp lại giấy chứng nhận huấn luyện kỹ thuật an toàn vật liệu nỗ công nghiệp",
+     "status": "sửa",
+     "rows": [
+      {
+       "old": [
+        [
+         "=",
+         "Điều 9. Thủ tục huấn luyện, kiểm tra, cấp, cấp lại giấy chứng nhận huấn luyện kỹ thuật an toàn vật liệu nỗ công nghiệp"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "Điều 9. Thủ tục huấn luyện, kiểm tra, cấp, cấp lại giấy chứng nhận huấn luyện kỹ thuật an toàn vật liệu nỗ công nghiệp"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "1. Huấn luyện, kiểm tra, cấp giấy chứng nhận huấn luyện kỹ thuật an toàn vật liệu nỗ công nghiệp cho người quản lý"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "1. Huấn luyện, kiểm tra, cấp giấy chứng nhận huấn luyện kỹ thuật an toàn vật liệu nỗ công nghiệp cho người quản lý"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "a) Hồ sơ đề nghị huấn luyện, kiểm tra, cấp giấy chứng nhận huấn luyện kỹ thuật an toàn vật liệu nỗ công nghiệp cho người quản lý, bao gồm: Văn bản đề nghị theo Mẫu số "
+        ],
+        [
+         "-",
+         "01"
+        ],
+        [
+         "=",
+         " tại Phụ lục ban hành kèm theo Nghị định này; danh sách người đề nghị được huấn luyện, kiểm tra, cấp giấy chứng nhận huấn luyện theo Mẫu số 02 tại Phụ lục ban hành kèm theo Nghị định này; "
+        ],
+        [
+         "-",
+         "02 ảnh (3x4 cm) của người trong danh sách đề nghị huấn luyện, kiểm tra, cấp giấy chứng nhận huấn luyện; "
+        ],
+        [
+         "=",
+         "bản sao bằng cấp chuyên môn chứng minh việc đáp ứng quy định tại khoản 1 Điều 4 Nghị định này;"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "a) Hồ sơ đề nghị huấn luyện, kiểm tra, cấp giấy chứng nhận huấn luyện kỹ thuật an toàn vật liệu nỗ công nghiệp cho người quản lý, bao gồm: Văn bản đề nghị theo Mẫu số "
+        ],
+        [
+         "+",
+         "01a"
+        ],
+        [
+         "=",
+         " tại Phụ lục ban hành kèm theo Nghị định này; danh sách người đề nghị được huấn luyện, kiểm tra, cấp giấy chứng nhận huấn luyện theo Mẫu số 02 tại Phụ lục ban hành kèm theo Nghị định này; bản sao bằng"
+        ],
+        [
+         "+",
+         "."
+        ],
+        [
+         "=",
+         " cấp chuyên môn chứng minh việc đáp ứng quy định tại khoản 1"
+        ],
+        [
+         "+",
+         ", khoản 2"
+        ],
+        [
+         "=",
+         " Điều 4 Nghị định này"
+        ],
+        [
+         "+",
+         " đối với trường hợp cơ quan có thẩm quyền quy định tại Điều 6 Nghị định này không khai thác được thông tin trên hệ thống tra cứu văn bằng, chứng chỉ của Bộ Giáo dục và Đào tạo"
+        ],
+        [
+         "=",
+         ";"
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "=",
+         "b) Trong thời hạn "
+        ],
+        [
+         "-",
+         "05"
+        ],
+        [
+         "=",
+         " ngày làm việc, kể từ ngày nhận được hồ sơ đầy đủ, hợp lệ, cơ quan quy định tại Điều 6 Nghị định này phải thông báo kế hoạch huấn luyện, kiểm tra cho tổ chức, doanh nghiệp đề nghị; trường hợp hồ sơ không đầy đủ, hợp lệ, trong thời hạn 02 ngày làm việc kể từ ngày nhận được hồ sơ phải trả lời bằng văn bản và nêu rõ lý do;"
+        ],
+        [
+         "-",
+         " |"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "b) Trong thời hạn "
+        ],
+        [
+         "+",
+         "02"
+        ],
+        [
+         "=",
+         " ngày làm việc, kể từ ngày nhận được hồ sơ đầy đủ, hợp lệ, cơ quan quy định tại Điều 6 Nghị định này phải thông báo kế hoạch huấn luyện, kiểm tra cho tổ chức, doanh nghiệp đề nghị; trường hợp hồ sơ không đầy đủ, hợp lệ, trong thời hạn 02 ngày làm việc kể từ ngày nhận được hồ sơ phải trả lời bằng văn bản và nêu rõ lý do;"
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "=",
+         "c) Trong thời hạn "
+        ],
+        [
+         "-",
+         "10"
+        ],
+        [
+         "=",
+         " ngày làm việc, kể từ ngày thông báo kế hoạch huấn luyện, "
+        ],
+        [
+         "-",
+         "kiêm"
+        ],
+        [
+         "=",
+         " tra, cơ quan quy định tại Điều 6 Nghị định này phải tổ chức "
+        ],
+        [
+         "-",
+         "huân"
+        ],
+        [
+         "=",
+         " luyện, "
+        ],
+        [
+         "-",
+         "kiếm"
+        ],
+        [
+         "=",
+         " tra.\nNội dung kiểm tra phải phù hợp với nội"
+        ],
+        [
+         "-",
+         " ội"
+        ],
+        [
+         "=",
+         " dung huấn luyện quy định tại Điều 7 Nghị định này; giấy chứng nhận huấn luyện kỹ thuật an toàn vật liệu nỗ công nghiệp được cấp cho các đối tượng có kết quả kiểm tra từ 6/10 điểm trở lên;"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "c) Trong thời hạn "
+        ],
+        [
+         "+",
+         "05"
+        ],
+        [
+         "=",
+         " ngày làm việc, kể từ ngày thông báo kế hoạch huấn luyện, "
+        ],
+        [
+         "+",
+         "kiểm"
+        ],
+        [
+         "=",
+         " tra, cơ quan quy định tại Điều 6 Nghị định này phải tổ chức "
+        ],
+        [
+         "+",
+         "huấn"
+        ],
+        [
+         "=",
+         " luyện, "
+        ],
+        [
+         "+",
+         "kiêm"
+        ],
+        [
+         "=",
+         " tra.\nNội dung kiểm tra phải phù hợp với nội dung huấn luyện quy định tại Điều 7 Nghị định này; giấy chứng nhận huấn luyện kỹ thuật an toàn vật liệu nỗ công nghiệp được cấp cho các đối tượng có kết quả kiểm tra từ 6/10 điểm trở lên;"
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "=",
+         "d) Trong thời hạn "
+        ],
+        [
+         "-",
+         "05"
+        ],
+        [
+         "=",
+         " ngày làm việc kể từ ngày"
+        ],
+        [
+         "-",
+         " [?]"
+        ],
+        [
+         "=",
+         " kết thúc kiểm tra, cơ quan quy định tại Điều 6 Nghị định này thực hiện "
+        ],
+        [
+         "-",
+         "cập. giấy"
+        ],
+        [
+         "=",
+         " chứng nhận "
+        ],
+        [
+         "-",
+         "huấn"
+        ],
+        [
+         "=",
+         " luyện kỹ thuật an toàn vật liệu "
+        ],
+        [
+         "-",
+         "nỗ"
+        ],
+        [
+         "=",
+         " công nghiệp theo Mẫu số 03 tại Phụ lục ban hành kèm theo Nghị định này."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "d) Trong thời hạn "
+        ],
+        [
+         "+",
+         "03"
+        ],
+        [
+         "=",
+         " ngày làm việc kể từ ngày kết thúc kiểm tra, cơ quan quy định tại Điều 6 Nghị định này thực hiện "
+        ],
+        [
+         "+",
+         "cấp giây"
+        ],
+        [
+         "=",
+         " chứng nhận "
+        ],
+        [
+         "+",
+         "huân"
+        ],
+        [
+         "=",
+         " luyện kỹ thuật an toàn vật liệu "
+        ],
+        [
+         "+",
+         "nổ"
+        ],
+        [
+         "=",
+         " công nghiệp theo Mẫu số 03 tại Phụ lục ban hành kèm theo Nghị định này."
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "=",
+         "2. Kiểm tra, cấp giấy chứng nhận huấn luyện kỹ thuật an toàn vật liệu "
+        ],
+        [
+         "-",
+         "nỗ"
+        ],
+        [
+         "=",
+         " công nghiệp cho người liên quan đến sản xuất, kinh doanh, sử dụng vật liệu nỗ công nghiệp, trừ người quản lý"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "2. Kiểm tra, cấp giấy chứng nhận huấn luyện kỹ thuật an toàn vật liệu "
+        ],
+        [
+         "+",
+         "nổ"
+        ],
+        [
+         "=",
+         "\ncông nghiệp cho người liên quan đến sản xuất, kinh doanh, sử dụng vật liệu nỗ công nghiệp, trừ người quản lý"
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "=",
+         "a) Hồ sơ đề nghị kiểm tra, cấp giấy chứng nhận huấn luyện kỹ thuật an toàn vật liệu nỗ công nghiệp, bao gồm: Văn bản đề nghị theo Mẫu "
+        ],
+        [
+         "-",
+         "sô 01"
+        ],
+        [
+         "=",
+         " tại Phụ lục ban hành kèm theo Nghị định này; danh sách người đề nghị kiểm tra, "
+        ],
+        [
+         "-",
+         "cấp giấy"
+        ],
+        [
+         "=",
+         " chứng nhận huấn luyện theo Mẫu số 02 tại Phụ lục ban hành kèm theo"
+        ],
+        [
+         "-",
+         " Nghị định này; 02 ảnh (3x4 cm) của người trong danh sách đề nghị kiểm tra, cập giấy chứng nhận huấn luyện; kế hoạch huấn luyện; tài liệu huấn Juyện chỉ tiết phù hợp cho từng đối tượng theo quy định tại điểm a khoản 2 Điều [?]"
+        ],
+        [
+         "=",
+         " Nghị định này; bản sao bằng cấp chuyên môn chứng minh việc đáp ứng các quy định tại khoản "
+        ],
+        [
+         "-",
+         "2"
+        ],
+        [
+         "=",
+         ", khoản "
+        ],
+        [
+         "-",
+         "3"
+        ],
+        [
+         "=",
+         " Điều 4, khoản 3 Điều 8 Nghị định này;"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "a) Hồ sơ đề nghị kiểm tra, cấp giấy chứng nhận huấn luyện kỹ thuật an toàn vật liệu nỗ công nghiệp, bao gồm: Văn bản đề nghị theo Mẫu "
+        ],
+        [
+         "+",
+         "số 0Ib"
+        ],
+        [
+         "=",
+         " tại Phụ lục ban hành kèm theo Nghị định này; danh sách người đề nghị kiểm tra, "
+        ],
+        [
+         "+",
+         "cập giây"
+        ],
+        [
+         "=",
+         " chứng nhận huấn luyện theo Mẫu số 02 tại Phụ lục ban hành kèm theo Nghị định này; bản sao bằng cấp chuyên môn chứng minh việc đáp ứng các quy định tại khoản "
+        ],
+        [
+         "+",
+         "3"
+        ],
+        [
+         "=",
+         ", khoản "
+        ],
+        [
+         "+",
+         "4, khoản 5"
+        ],
+        [
+         "=",
+         " Điều 4, khoản 3 Điều 8 Nghị định này"
+        ],
+        [
+         "+",
+         " đôi với trường hợp cơ quan có thẩm quyền quy định tại Điều 6 Nghị định này\nkhông khai thác được thông tin trên hệ thống tra cứu văn bằng, chứng chỉ của Bộ Giáo dục và Đào tạo"
+        ],
+        [
+         "=",
+         ";"
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "=",
+         "b) Trong thời hạn "
+        ],
+        [
+         "-",
+         "05"
+        ],
+        [
+         "=",
+         " ngày làm việc, kể từ ngày nhận được hồ sơ đầy đủ,\nhợp lệ, cơ quan quy định tại Điều 6 Nghị định này phải thông báo kế hoạch\nkiểm tra cho tổ chức, doanh nghiệp đề nghị; trường hợp "
+        ],
+        [
+         "-",
+         "hỗ"
+        ],
+        [
+         "=",
+         " sơ không đầy đủ,\nhợp lệ, trong thời hạn 02 ngày làm việc, kể từ ngày nhận được hồ sơ phải trả lời bằng văn bản và nêu rõ lý do;"
+        ],
+        [
+         "-",
+         "\n©) Trong thời hạn 10 ngày làm việc, kể từ ngày thông báo kế hoạch kiểm tra, cơ quan quy định tại Điều 6 Nghị định này phải tổ chức kiểm tra.\nNội dung kiểm tra phải phù hợp với nội dung huấn luyện quy định tại Điều 7 Nghị định này; giấy chứng nhận huấn luyện kỹ thuật an toàn vật liệu nỗ công nghiệp được cấp cho các đối tượng có kết quả kiểm tra từ 6/10 điểm trở lên;"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "b) Trong thời hạn "
+        ],
+        [
+         "+",
+         "02"
+        ],
+        [
+         "=",
+         " ngày làm việc, kể từ ngày nhận được hồ sơ đầy đủ, hợp lệ, cơ quan quy định tại Điều 6 Nghị định này phải thông báo kế hoạch kiểm tra cho tổ chức, doanh nghiệp đề nghị; trường hợp "
+        ],
+        [
+         "+",
+         "hồ"
+        ],
+        [
+         "=",
+         " sơ không đầy đủ, hợp lệ, trong thời hạn 02 ngày làm việc, kể từ ngày nhận được hồ sơ phải trả lời bằng văn bản và nêu rõ lý do;"
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "-",
+         "đ) Trong thời hạn 05 ngày làm việc kể từ ngày kết thúc kiểm tra, cơ quan quy định tại Điều 6 Nghị định này thực hiện cấp giấy chứng nhận huấn luyện kỹ thuật an toàn vật liệu nỗ công nghiệp theo Mẫu số 03 tại Phụ lục ban hành kèm theo Nghị định này."
+        ]
+       ],
+       "new": null,
+       "same": false
+      },
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "c) Trong thời hạn 05 ngày làm việc, kể từ ngày thông báo kế hoạch kiểm tra, cơ quan quy định tại Điều 6 Nghị định này phải tổ chức kiểm tra.\nNội dung kiểm tra phải phù hợp với nội dung huấn luyện quy định tại Điều 7 Nghị định này; giây chứng, nhận huân luyện kỹ thuật an toàn vật liệu nỗ công nghiệp được cấp cho các đối tượng có kết quả kiểm tra từ 6/10 điểm trở lên;"
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "d) Trong thời hạn 03 ngày làm việc kể từ ngày kết thúc kiểm tra, cơ quan quy định tại Điều 6 Nghị định này thực hiện cấp giây chứng nhận huấn luyện\nkỹ thuật an toàn vật liệu nổ công nghiệp theo Mẫu số 03 tại Phụ lục ban hành kèm theo Nghị định này."
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "=",
+         "3. Cấp lại giấy chứng nhận huấn luyện kỹ thuật an toàn vật liệu nỗ công nghiệp"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "3. Cấp lại giấy chứng nhận huấn luyện kỹ thuật an toàn vật liệu nỗ công nghiệp"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "a) Giấy chứng nhận huấn luyện kỹ thuật an toàn vật liệu "
+        ],
+        [
+         "-",
+         "nỗ"
+        ],
+        [
+         "=",
+         " công nghiệp được "
+        ],
+        [
+         "-",
+         "cấp"
+        ],
+        [
+         "=",
+         " lại trong các trường hợp sau: BỊ mất, hư hỏng, có sự thay đổi thông tin ghi trên giấy chứng nhận huấn luyện;"
+        ],
+        [
+         "-",
+         "\n10 |"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "a) Giấy chứng nhận huấn luyện kỹ thuật an toàn vật liệu "
+        ],
+        [
+         "+",
+         "nổ"
+        ],
+        [
+         "=",
+         " công nghiệp được "
+        ],
+        [
+         "+",
+         "cập"
+        ],
+        [
+         "=",
+         " lại trong các trường hợp sau: Bị mất, hư hỏng, có sự thay đổi thông tin ghi trên giấy chứng nhận huấn luyện;"
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "=",
+         "b) Giấy chứng nhận huấn luyện kỹ thuật an toàn vật liệu nỗ công nghiệp được "
+        ],
+        [
+         "-",
+         "| : cấp"
+        ],
+        [
+         "=",
+         " lại có thời hạn hiệu lực như "
+        ],
+        [
+         "-",
+         "giấy"
+        ],
+        [
+         "=",
+         " chứng nhận huấn luyện đã cấp trước đó;"
+        ],
+        [
+         "-",
+         "\n©) Hồ sơ đề nghị cấp lại giấy chứng nhận huấn luyện kỹ thuật an toàn ái liệu nô công nghiệp, bao gồm: Văn bản đề nghị theo Mẫu số 01 tại Phụ lục ban hành kèm theo Nghị định này; danh sách người đề nghị cấp lại giấy chứng nhận huấn luyện theo Mẫu số 02 tại Phụ lục ban hành kèm theo Nghị định này; 02 ảnh (3x4 em) của người trong danh sách đề nghị cấp lại giấy chứng| nhận huấn luyện; |"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "b) Giấy chứng nhận huấn luyện kỹ thuật an toàn vật liệu nỗ công nghiệp được "
+        ],
+        [
+         "+",
+         "cập"
+        ],
+        [
+         "=",
+         " lại có thời hạn hiệu lực như "
+        ],
+        [
+         "+",
+         "giây"
+        ],
+        [
+         "=",
+         " chứng nhận huấn luyện đã cấp trước đó;"
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "-",
+         "đ) Trong thời hạn 03 ngày làm việc kể từ ngày nhận được hồ sơ đầy đủ; hợp lệ, cơ quan quy định tại Điều 6 Nghị định này cấp lại giấy chứng nhận huấn luyện kỹ thuật an toàn; trường hợp hồ sơ không đầy đủ, hợp lệ, trong thời hạn 02 ngày làm việc, kể từ ngày nhận được hồ sơ phải trả lời bằng văn bản và nêu rõ lý do. |"
+        ]
+       ],
+       "new": null,
+       "same": false
+      },
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "c) Hồ sơ đề nghị cấp lại giấy chứng nhận huấn luyện kỹ thuật an toàn vật liệu nỗ công nghiệp, bao gôm: Văn bản đề nghị theo. Mâu sô 01b tại Phụ lục ban hành kèm theo Nghị định này; danh sách người đề nghị cập lại giây chứng\nnhận huấn luyện theo Mẫu số 02 tại Phụ lục ban hành kèm theo Nghị định này;"
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "d) Trong thời hạn 1,5 ngày làm việc kể từ ngày nhận được hồ sơ đầy đủ, hợp lệ, cơ quan quy định tại Điều 6 Nghị định này cấp lại giấy chứng nhận huấn luyện kỹ thuật an toàn vật liệu nổ công nghiệp; trường hợp hồ sơ không đầy đủ, hợp lệ, trong thời hạn 01 ngày làm việc, kể từ ngày nhận được hồ sơ phải trả lời bằng văn bản và nêu rõ lý do."
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "=",
+         "4. Hồ sơ quy định tại điểm a khoản 1, điểm a khoản 2, điểm "
+        ],
+        [
+         "-",
+         "e"
+        ],
+        [
+         "=",
+         " khoản 3 Điều này nộp 01 bộ trên "
+        ],
+        [
+         "-",
+         "Cổng"
+        ],
+        [
+         "=",
+         " dịch vụ công quốc gia"
+        ],
+        [
+         "-",
+         ", Hệ thống thông tin giải quyết thủ tục hành chính của Bộ Công Thương đối với các tổ chức, doanh nghiệp thuộc"
+        ],
+        [
+         "=",
+         " thẩm quyền "
+        ],
+        [
+         "-",
+         "cấp giây chứng nhận huấn luyện của Bộ Công Thương, Hệ thống thông tin"
+        ],
+        [
+         "=",
+         " giải quyết"
+        ],
+        [
+         "-",
+         " thủ tục hành chính của Bộ Quốc phòng đối với các tổ chức, doanh nghiệp thuộc thẩm quyền cấp giấy chứng nhận huấn luyện của Bộ Quốc phòng, Hệ thống thông tin “giải quyết thủ tục hành chính của tỉnh, thành phố trực thuộc {rung ương nơi tổ chức, doanh nghiệp sản xuất, kinh doanh, sử dụng vật liệu nỗ công nghiệp đối với các tổ chức, doanh nghiệp thuộc thẩm quyền cấp giấy chứng nhận huấn luyện của Sở Công Thương"
+        ],
+        [
+         "=",
+         " hoặc gửi qua đường bưu chính hoặc nộp trực tiếp tại cơ quan có thẩm quyền quy định tại Điều 6 Nghị định này. "
+        ],
+        [
+         "-",
+         "|"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "4. Hồ sơ quy định tại điểm a khoản 1, điểm"
+        ],
+        [
+         "+",
+         "."
+        ],
+        [
+         "=",
+         " a khoản 2, điểm "
+        ],
+        [
+         "+",
+         "c"
+        ],
+        [
+         "=",
+         " khoản 3 Điều này nộp 01 bộ trên "
+        ],
+        [
+         "+",
+         "Công"
+        ],
+        [
+         "=",
+         " Dịch vụ công quốc gia"
+        ],
+        [
+         "+",
+         " đến cơ quan có"
+        ],
+        [
+         "=",
+         " thẩm quyền "
+        ],
+        [
+         "+",
+         "để"
+        ],
+        [
+         "=",
+         " giải quyết hoặc gửi qua đường bưu chính hoặc nộp trực tiếp tại cơ quan có thẩm quyền quy định tại Điều 6 Nghị định này.\n"
+        ],
+        [
+         "+",
+         "Cơ quan có thẩm quyền quy định tại Điều 6 Nghị định này có trách nhiệm tra cứu thông tin văn bằng, chứng chỉ trong hồ sơ đề nghị trên hệ thống tra cứu văn bằng, chứng chỉ của Bộ Giáo dục và Đào tạo; trường hợp không khai thác được thông tin thì thông báo để tổ chức, doanh nghiệp nộp bổ sung bản sao bằng cấp chuyên môn cùng với việc trả lời về hồ sơ theo quy định tại Điều này."
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "=",
+         "5. Giấy chứng nhận huấn luyện kỹ thuật an toàn vật liệu nỗ công nghiệp "
+        ],
+        [
+         "-",
+         "só"
+        ],
+        [
+         "=",
+         " hiệu lực trong thời hạn "
+        ],
+        [
+         "-",
+         "02"
+        ],
+        [
+         "=",
+         " năm kể từ ngày "
+        ],
+        [
+         "-",
+         "cập"
+        ],
+        [
+         "=",
+         " và có giá trị trên phạm vi toàn quốc."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "5. Giấy chứng nhận huấn luyện kỹ thuật an toàn vật liệu nỗ công nghiệp "
+        ],
+        [
+         "+",
+         "khi thực hiện thủ tục hành chính trên Cổng Dịch vụ công quốc gia, được ban hành bằng văn bản điện tử có giá trị pháp lý như văn bản giây. Giấy chứng nhận huấn luyện kỹ thuật an toàn vật liệu nỗ công nghiệp có"
+        ],
+        [
+         "=",
+         " hiệu lực trong thời hạn "
+        ],
+        [
+         "+",
+         "03"
+        ],
+        [
+         "=",
+         " năm kể từ ngày "
+        ],
+        [
+         "+",
+         "cấp"
+        ],
+        [
+         "=",
+         " Và có giá trị trên phạm vi toàn quốc."
+        ],
+        [
+         "+",
+         "\nTrường hợp giấy chứng nhận huấn luyện kỹ thuật an toàn vật liệu nỗ công nghiệp hết thời hạn hiệu lực, việc kiểm tra, cấp giấy. — nhận huấn luyện được thực hiện theo quy định tại khoản 1, khoản 2 Điều này."
+        ]
+       ],
+       "same": false
+      }
+     ]
+    },
+    {
+     "num": "11",
+     "heading": "Điều 11. Thẩm quyền cấp giấy chứng nhận huấn luyện kỹ thuật an toàn tiền chất thuốc nỗ",
+     "status": "sửa",
+     "rows": [
+      {
+       "old": [
+        [
+         "=",
+         "Điều 11. Thẩm quyền cấp giấy chứng nhận huấn luyện kỹ thuật an toàn tiền chất thuốc nỗ"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "Điều 11. Thẩm quyền cấp giấy chứng nhận huấn luyện kỹ thuật an toàn tiền chất thuốc nỗ"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "1."
+        ],
+        [
+         "-",
+         " Cơ quan chuyên môn thuộc"
+        ],
+        [
+         "=",
+         " Ủy ban nhân dân "
+        ],
+        [
+         "-",
+         "tỉnh, thành phố trực thuộc trung ương chủ trì"
+        ],
+        [
+         "=",
+         " tổ chức kiểm tra, cấp giấy chứng nhận huấn luyện kỹ thuật an toàn cho các đối tượng trên địa bàn quản lý, trừ các đối tượng quy định tại khoản 2 Điều này."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "1. Ủy ban nhân dân "
+        ],
+        [
+         "+",
+         "cấp tỉnh"
+        ],
+        [
+         "=",
+         " tổ chức kiểm tra, cấp"
+        ],
+        [
+         "+",
+         ", cấp lại"
+        ],
+        [
+         "=",
+         " giấy chứng nhận huấn luyện kỹ thuật an toàn "
+        ],
+        [
+         "+",
+         "tiền chất thuốc nỗ "
+        ],
+        [
+         "=",
+         "cho các đối tượng"
+        ],
+        [
+         "+",
+         " thuộc tổ chức, doanh nghiệp có bảo quản tiền chất thuốc nỗ"
+        ],
+        [
+         "=",
+         " trên địa bàn quản lý, trừ các đối tượng quy định tại khoản 2 Điều này."
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "=",
+         "2. Cơ quan được Bộ Quốc phòng giao nhiệm vụ kiểm tra, cấp giấy chứng nhận huấn luyện chủ trì tổ chức "
+        ],
+        [
+         "-",
+         "kiểm"
+        ],
+        [
+         "=",
+         " tra, cấp"
+        ],
+        [
+         "-",
+         " giấy"
+        ],
+        [
+         "=",
+         " chứng nhận huấn luyện kỹ thuật an toàn "
+        ],
+        [
+         "-",
+         "tiền"
+        ],
+        [
+         "=",
+         " chất thuốc nỗ cho"
+        ],
+        [
+         "-",
+         " các"
+        ],
+        [
+         "=",
+         " người được giao quản lý kho, nơi cất giữ tiền chất thuốc nỗ thuộc quyền quản lý của Bộ Quốc phòng."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "2. Cơ quan được Bộ Quốc phòng giao nhiệm vụ kiểm tra, cấp"
+        ],
+        [
+         "+",
+         ", cấp lại"
+        ],
+        [
+         "=",
+         " giấy chứng nhận huấn luyện chủ trì tổ chức "
+        ],
+        [
+         "+",
+         "kiêm"
+        ],
+        [
+         "=",
+         " tra, cấp"
+        ],
+        [
+         "+",
+         ", cấp lại giây"
+        ],
+        [
+         "=",
+         " chứng nhận\nhuấn luyện kỹ thuật an toàn "
+        ],
+        [
+         "+",
+         "tiên."
+        ],
+        [
+         "=",
+         " chất thuốc nỗ cho người được giao quản lý kho, nơi cất giữ tiền chất thuốc nỗ thuộc quyền quản lý của Bộ Quốc phòng."
+        ]
+       ],
+       "same": false
+      }
+     ]
+    },
+    {
+     "num": "13",
+     "heading": "Điều 13. Tổ chức huấn luyện kỹ thuật an toàn tiền chất thuốc nỗ",
+     "status": "sửa",
+     "rows": [
+      {
+       "old": [
+        [
+         "=",
+         "Điều 13. Tổ chức huấn luyện kỹ thuật an toàn tiền chất thuốc nỗ"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "Điều 13. Tổ chức huấn luyện kỹ thuật an toàn tiền chất thuốc nỗ"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "1. Tổ chức, doanh nghiệp quản lý tiền chất thuốc nổ có trách nhiệm:"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "1. Tổ chức, doanh nghiệp quản lý tiền chất thuốc nổ có trách nhiệm:"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "a) Biên soạn tài liệu và tổ chức huấn luyện cho người được giao quản lý kho, nơi cất giữ tiền chất thuốc nỗ theo nội dung quy định tại Điều 12 Nghị định này và phủ hợp với tình hình bảo quản tiền chất thuốc nỗ của tổ chức;"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "a) Biên soạn tài liệu và tổ chức huấn luyện cho người được giao quản lý kho, nơi cất giữ tiền chất thuốc nỗ theo nội dung quy định tại Điều 12 Nghị định này và phủ hợp với tình hình bảo quản tiền chất thuốc nỗ của tổ chức;"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "b) Lựa chọn người huấn luyện phù hợp với quy định tại khoản 2 Điều này;"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "b) Lựa chọn người huấn luyện phù hợp với quy định tại khoản 2 Điều này;"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "c) Đề nghị cơ quan có thẩm quyền quy định tại Điều 11 Nghị định này kiểm tra, cập giấy chứng nhận huấn luyện kỹ thuật an toàn tiên chất thuốc nỗ cho người được giao quản lý kho, nơi cất giữ tiền chất thuốc nỗ;"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "c) Đề nghị cơ quan có thẩm quyền quy định tại Điều 11 Nghị định này kiểm tra, cập giấy chứng nhận huấn luyện kỹ thuật an toàn tiên chất thuốc nỗ cho người được giao quản lý kho, nơi cất giữ tiền chất thuốc nỗ;"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "đ) Quản lý, theo dõi công tác huấn luyện cho người được giao quản lý kho, nơi cất giữ tiền chất thuốc nỗ;"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "đ) Quản lý, theo dõi công tác huấn luyện cho người được giao quản lý kho, nơi cất giữ tiền chất thuốc nỗ;"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "đ) Căn cứ tình hình sản xuất, tổ chức, doanh nghiệp có bảo quản tiền chất thuốc nỗ có thể kết hợp tổ chức huấn luyện kỹ thuật an toàn tiền chất thuốc nô, với huấn luyện nghiệp vụ phòng cháy, chữa cháy và cứu nạn, cứu hộ. Việc tổ chức huấn luyện nghiệp vụ phòng cháy, chữa cháy và cứu nạn, cứu hộ phải| đảm bảo quy định của pháp luật về phòng cháy, chữa cháy và cứu nạn, cứu hộ."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "đ) Căn cứ tình hình sản xuất, tổ chức, doanh nghiệp có bảo quản tiền chất thuốc nỗ có thể kết hợp tổ chức huấn luyện kỹ thuật an toàn tiền chất thuốc nô, với huấn luyện nghiệp vụ phòng cháy, chữa cháy và cứu nạn, cứu hộ. Việc tổ chức huấn luyện nghiệp vụ phòng cháy, chữa cháy và cứu nạn, cứu hộ phải| đảm bảo quy định của pháp luật về phòng cháy, chữa cháy và cứu nạn, cứu hộ."
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "đ) Trường hợp tổ chức, doanh nghiệp kết hợp huấn luyện kỹ thuật an toàn tiền chất thuốc nỗ với huấn luyện an toàn, vệ sinh lao động, huấn luyện an toàn hóa chất, huấn luyện nghiệp vụ phòng cháy, chữa cháy và cứu nạn, cứu hộ cho cùng đối tượng theo quy định của pháp luật có liên quan thì phải bảo đảm đầy đủ nội dung huấn luyện kỹ thuật an toàn tiền chất thuốc nỗ theo quy định của Nghị định này."
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "=",
+         "2. Người huấn luyện kỹ thuật an toàn tiền chất thuốc nỗ phải có trình đội đại học trở lên và có kinh nghiệm thực. tế làm việc về kỹ thuật an toàn tiền chất thuốc nổ, an toàn hóa chất, vật liệu nỗ công nghiệp từ 05 năm liền kề trở lên hoặc làm việc trong lĩnh vực quản lý nhà nước về vật liệu nỗ công nghiệp, tiền chất thuốc nô, hóa chất từ 03 năm liền kể trở lên; có kiến thức pháp luật về tiền chất thuốc nô."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "2. Người huấn luyện kỹ thuật an toàn tiền chất thuốc nỗ phải có trình đội đại học trở lên và có kinh nghiệm thực. tế làm việc về kỹ thuật an toàn tiền chất thuốc nổ, an toàn hóa chất, vật liệu nỗ công nghiệp từ 05 năm liền kề trở lên hoặc làm việc trong lĩnh vực quản lý nhà nước về vật liệu nỗ công nghiệp, tiền chất thuốc nô, hóa chất từ 03 năm liền kể trở lên; có kiến thức pháp luật về tiền chất thuốc nô."
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "3. Hình thức huấn luyện"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "3. Hình thức huấn luyện"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "a) Huấn luyện lần đầu: Các đối tượng quy định tại khoản 1 Điều 10 Nghị định này phải được huấn luyện trước khi được giao quản lý kho bảo quản tiềm chất thuốc nỗ. Thời gian huấn luyện ít nhất là 12 giờ;"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "a) Huấn luyện lần đầu: Các đối tượng quy định tại khoản 1 Điều 10 Nghị định này phải được huấn luyện trước khi được giao quản lý kho bảo quản tiềm chất thuốc nỗ. Thời gian huấn luyện ít nhất là 12 giờ;"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "b) "
+        ],
+        [
+         "-",
+         "Huân"
+        ],
+        [
+         "=",
+         " luyện định kỳ: Các "
+        ],
+        [
+         "-",
+         "đôi"
+        ],
+        [
+         "=",
+         " tượng quy định tại khoản 1 Điều 10 Nghị định này được "
+        ],
+        [
+         "-",
+         "huân luyện 02"
+        ],
+        [
+         "=",
+         " năm một "
+        ],
+        [
+         "-",
+         "lân"
+        ],
+        [
+         "=",
+         ". Thời gian "
+        ],
+        [
+         "-",
+         "huân luyện băng"
+        ],
+        [
+         "=",
+         " một nửa\n(1"
+        ],
+        [
+         "-",
+         "⁄"
+        ],
+        [
+         "=",
+         "2) thời gian huấn luyện lần đầu;"
+        ],
+        [
+         "-",
+         "\nh ⁄ 3 : Ị"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "b) "
+        ],
+        [
+         "+",
+         "Huấn"
+        ],
+        [
+         "=",
+         " luyện định kỳ: Các "
+        ],
+        [
+         "+",
+         "đối"
+        ],
+        [
+         "=",
+         " tượng quy định tại khoản 1 Điều 10 Nghị định này được "
+        ],
+        [
+         "+",
+         "huấn luyện 03"
+        ],
+        [
+         "=",
+         " năm một "
+        ],
+        [
+         "+",
+         "lần"
+        ],
+        [
+         "=",
+         ". Thời gian "
+        ],
+        [
+         "+",
+         "huấn luyện bằng"
+        ],
+        [
+         "=",
+         " một nửa (1"
+        ],
+        [
+         "+",
+         "/"
+        ],
+        [
+         "=",
+         "2) thời gian huấn luyện lần đầu;"
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "=",
+         "c) Huân luyện lại: Các đôi tượng quy định tại khoản 1 Điều 10 Nghị định\nnày phải thực hiện huấn luyện lại khi kết quả kiểm tra không đạt yêu câu. Thời gian huấn luyện bằng một nửa (1/2) thời gian huấn luyện lần đầu. |"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "c) Huân luyện lại: Các đôi tượng quy định tại khoản 1 Điều 10 Nghị định\nnày phải thực hiện huấn luyện lại khi kết quả kiểm tra không đạt yêu câu. Thời gian huấn luyện bằng một nửa (1/2) thời gian huấn luyện lần đầu. |"
+        ]
+       ],
+       "same": true
+      }
+     ]
+    },
+    {
+     "num": "14",
+     "heading": "Điều 14. Thủ tục kiểm tra, cấp, kỹ thuật an toàn tiền chất thuốc nổ",
+     "status": "sửa",
+     "rows": [
+      {
+       "old": [
+        [
+         "=",
+         "Điều 14. Thủ tục kiểm tra, cấp"
+        ],
+        [
+         "-",
+         " giấy chứng nhận huấn luyện"
+        ],
+        [
+         "=",
+         " kỹ thuật an toàn tiền chất thuốc "
+        ],
+        [
+         "-",
+         "nỗ |"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "Điều 14. Thủ tục kiểm tra, cấp"
+        ],
+        [
+         "+",
+         ","
+        ],
+        [
+         "=",
+         " kỹ thuật an toàn tiền chất thuốc "
+        ],
+        [
+         "+",
+         "nổ"
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "=",
+         "1. Hồ sơ đề nghị kiểm tra, cấp giấy chứng nhận huấn luyện kỹ thuật "
+        ],
+        [
+         "-",
+         "ản toàn tiền"
+        ],
+        [
+         "=",
+         " chất thuốc "
+        ],
+        [
+         "-",
+         "nỗ"
+        ],
+        [
+         "=",
+         ", bao "
+        ],
+        [
+         "-",
+         "gồm: Giấy"
+        ],
+        [
+         "=",
+         " đề nghị theo Mẫu số "
+        ],
+        [
+         "-",
+         "01"
+        ],
+        [
+         "=",
+         " tại Phụ lục"
+        ],
+        [
+         "-",
+         " `"
+        ],
+        [
+         "=",
+         " ban hành kèm theo Nghị định này; danh sách người đề nghị được kiểm tra, cấp "
+        ],
+        [
+         "-",
+         "giấy"
+        ],
+        [
+         "=",
+         " chứng nhận huấn luyện kỹ thuật an toàn theo Mẫu số 02 tại Phụ lục ban hành kèm theo Nghị định này; "
+        ],
+        [
+         "-",
+         "02 ảnh (34 cm) của người trong danh sách đề nghị kiểm tra, cấp giấy chứng nhận huấn luyện kỹ thuật an toàn tiền chất thuốc nỗ; "
+        ],
+        [
+         "=",
+         "tài liệu huấn luyện chỉ tiết quy định tại "
+        ],
+        [
+         "-",
+         "điểm"
+        ],
+        [
+         "=",
+         " a khoản 1 Điều 13; bản sao bằng cấp chứng minh việc đáp ứng các quy định tại khoản 2 Điều 13 Nghị định này"
+        ],
+        [
+         "-",
+         "; Ị"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "1. Hồ SƠ đề nghị kiểm tra, cấp giấy chứng nhận huấn luyện kỹ thuật "
+        ],
+        [
+         "+",
+         "an toàn tiên"
+        ],
+        [
+         "=",
+         " chất thuốc "
+        ],
+        [
+         "+",
+         "nổ"
+        ],
+        [
+         "=",
+         ", bao "
+        ],
+        [
+         "+",
+         "øôm: Văn bản"
+        ],
+        [
+         "=",
+         " đề nghị theo Mẫu số "
+        ],
+        [
+         "+",
+         "01b"
+        ],
+        [
+         "=",
+         " tại Phụ lục ban hành kèm theo Nghị định này; danh sách người đề nghị được kiểm tra, cấp "
+        ],
+        [
+         "+",
+         "giây"
+        ],
+        [
+         "=",
+         " chứng nhận huấn luyện kỹ thuật an toàn theo Mẫu số 02 tại Phụ lục ban hành kèm theo Nghị định này; tài liệu huấn luyện chỉ tiết quy định tại "
+        ],
+        [
+         "+",
+         "điêm"
+        ],
+        [
+         "=",
+         " a khoản 1 Điều 13"
+        ],
+        [
+         "+",
+         " Nghị định này"
+        ],
+        [
+         "=",
+         "; bản sao bằng cấp chứng minh việc đáp ứng các quy định tại khoản 2 Điều 13 Nghị định này"
+        ],
+        [
+         "+",
+         " đối với trường hợp cơ quan có thẩm quyền quy định tại Điều 11 Nghị định này không khai thác được thông tin trên hệ thống tra cứu văn bằng, chứng chỉ của Bộ Giáo dục và Đào tạo.\ncập lại giây chứng nhận huân luyện"
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "=",
+         "2. Trong thời hạn "
+        ],
+        [
+         "-",
+         "05"
+        ],
+        [
+         "=",
+         " ngày làm việc, kể từ ngày nhận được hồ sơ đầy đủ, hợp lệ, cơ quan quy định tại Điều 11 Nghị định này phải thông báo kế hoạch kiểm tra cho tổ chức đề nghị; trường hợp hồ sơ chưa đầy đủ, hợp lệ, trong thời hạn 02 ngày làm việc, kể từ ngày nhận được hồ sơ phải trả lời bằng văn bản và nêu rõ "
+        ],
+        [
+         "-",
+         "ly"
+        ],
+        [
+         "=",
+         " do."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "2. Trong thời hạn "
+        ],
+        [
+         "+",
+         "02"
+        ],
+        [
+         "=",
+         " ngày làm việc, kể từ ngày nhận được hồ sơ đầy đủ, hợp lệ, cơ quan quy định tại Điều 11 Nghị định này phải thông báo kế hoạch kiểm tra cho tổ chức"
+        ],
+        [
+         "+",
+         ", doanh nghiệp"
+        ],
+        [
+         "=",
+         " đề nghị; trường hợp hồ sơ chưa đầy đủ, hợp lệ, trong thời hạn 02 ngày làm việc, kể từ ngày nhận được hồ sơ phải trả lời bằng văn bản và nêu rõ "
+        ],
+        [
+         "+",
+         "lý"
+        ],
+        [
+         "=",
+         " do."
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "=",
+         "3. Trong thời hạn "
+        ],
+        [
+         "-",
+         "10"
+        ],
+        [
+         "=",
+         " ngày làm việc, kể từ ngày thông báo kế hoạch kiểm tra, cơ quan quy định tại Điều "
+        ],
+        [
+         "-",
+         "11"
+        ],
+        [
+         "=",
+         " Nghị định này phải tổ chức kiểm tra.\nNội dung kiểm tra phải phù hợp với nội dung huấn luyện quy định tại Điều 13 Nghị định này; giấy chứng nhận huấn luyện kỹ thuật an toàn tiền chất thuốc "
+        ],
+        [
+         "-",
+         "nỗ"
+        ],
+        [
+         "=",
+         " được cấp cho các đối tượng có kết quả kiểm tra từ 6/10 điểm trở lên."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "3. Trong thời hạn "
+        ],
+        [
+         "+",
+         "05"
+        ],
+        [
+         "=",
+         " ngày làm việc, kể từ ngày thông báo kế hoạch kiểm tra, cơ quan quy định tại Điều "
+        ],
+        [
+         "+",
+         "II"
+        ],
+        [
+         "=",
+         " Nghị định này phải tổ chức kiểm tra.\nNội dung kiểm tra phải phù hợp với nội dung huấn luyện quy định tại Điều "
+        ],
+        [
+         "+",
+         "12 và tài liệu huân luyện quy định tại điểm a khoản 1 Điều "
+        ],
+        [
+         "=",
+         "13 Nghị định này; giấy chứng nhận huấn luyện kỹ thuật an toàn tiền chất thuốc "
+        ],
+        [
+         "+",
+         "nổ"
+        ],
+        [
+         "=",
+         " được cấp cho các đối tượng có kết quả kiểm tra từ 6/10 điểm trở lên."
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "=",
+         "4. Trong thời hạn "
+        ],
+        [
+         "-",
+         "03"
+        ],
+        [
+         "=",
+         " ngày làm việc kể từ ngày kết thúc kiểm tra, cơ quan quy định tại Điều 11 Nghị định này thực hiện cấp giấy chứng nhận huấn luyện kỹ thuật an toàn tiền chất thuốc "
+        ],
+        [
+         "-",
+         "nỗ"
+        ],
+        [
+         "=",
+         " theo Mẫu số 03 tại Phụ lục ban hành kèm theo Nghị định này."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "4. Trong thời hạn "
+        ],
+        [
+         "+",
+         "02"
+        ],
+        [
+         "=",
+         " ngày làm việc kể từ ngày kết thúc kiểm tra, cơ quan quy định tại Điều 11 Nghị định này thực hiện cấp giấy chứng nhận huấn luyện kỹ thuật an toàn tiền chất thuốc "
+        ],
+        [
+         "+",
+         "nề"
+        ],
+        [
+         "=",
+         " theo Mẫu số 03 tại Phụ lục ban hành kèm theo Nghị định này."
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "=",
+         "5. Cấp lại giấy chứng nhận huấn luyện kỹ thuật an toàn tiền chất thuốc "
+        ],
+        [
+         "-",
+         "nỗ"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "5. Cấp lại giấy chứng nhận huấn luyện kỹ thuật an toàn tiền chất thuốc "
+        ],
+        [
+         "+",
+         "nổ"
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "=",
+         "a) Giấy chứng nhận huấn luyện kỹ thuật an toàn tiền chất thuốc "
+        ],
+        [
+         "-",
+         "nỗ"
+        ],
+        [
+         "=",
+         " được cấp lại trong các trường hợp sau: BỊ "
+        ],
+        [
+         "-",
+         "mật;"
+        ],
+        [
+         "=",
+         " hư hỏng"
+        ],
+        [
+         "-",
+         ";"
+        ],
+        [
+         "=",
+         " có sự thay "
+        ],
+        [
+         "-",
+         "đối"
+        ],
+        [
+         "=",
+         " thông tin ghi trên giây chứng nhận "
+        ],
+        [
+         "-",
+         "huân"
+        ],
+        [
+         "=",
+         " luyện;"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "a) Giấy chứng nhận huấn luyện kỹ thuật an toàn tiền chất thuốc "
+        ],
+        [
+         "+",
+         "nể"
+        ],
+        [
+         "=",
+         " được cấp lại trong các trường hợp sau: Bị "
+        ],
+        [
+         "+",
+         "mắt,"
+        ],
+        [
+         "=",
+         " hư hỏng"
+        ],
+        [
+         "+",
+         ","
+        ],
+        [
+         "=",
+         " có sự thay "
+        ],
+        [
+         "+",
+         "đổi"
+        ],
+        [
+         "=",
+         " thông tin ghi trên giây chứng nhận "
+        ],
+        [
+         "+",
+         "huấn"
+        ],
+        [
+         "=",
+         " luyện;"
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "=",
+         "b) Giấy chứng nhận huấn luyện kỹ thuật an toàn tiền chất thuốc "
+        ],
+        [
+         "-",
+         "nỗ được cấp"
+        ],
+        [
+         "=",
+         " lại có thời hạn hiệu lực như giây chứng nhận "
+        ],
+        [
+         "-",
+         "huân"
+        ],
+        [
+         "=",
+         " luyện đã "
+        ],
+        [
+         "-",
+         "cập"
+        ],
+        [
+         "=",
+         " trước đó;"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "b) Giấy chứng nhận huấn luyện kỹ thuật an toàn tiền chất thuốc "
+        ],
+        [
+         "+",
+         "nổ được cập"
+        ],
+        [
+         "=",
+         " lại có thời hạn hiệu lực như giây chứng nhận "
+        ],
+        [
+         "+",
+         "huấn"
+        ],
+        [
+         "=",
+         " luyện đã "
+        ],
+        [
+         "+",
+         "cấp"
+        ],
+        [
+         "=",
+         " trước đó;"
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "=",
+         "c) Hồ sơ đề nghị"
+        ],
+        [
+         "-",
+         " cấp lại: Giấy đề nghị cấp lại giấy chứng nhận huắn luyện kỹ thuật an toàn tiền chất thuốc nỗ theo Mẫu số 01 tại Phụ lục ban hành kèm theo Nghị định này; 02 ảnh (3x4 cm) và danh sách đối tượng"
+        ],
+        [
+         "=",
+         " cấp lại giấy chứng nhận huấn luyện kỹ thuật an toàn tiền chất thuốc "
+        ],
+        [
+         "-",
+         "nỗ;"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "c) Hồ sơ đề nghị cấp lại giấy chứng nhận huấn luyện kỹ thuật an toàn tiền chất thuốc "
+        ],
+        [
+         "+",
+         "nổ, bao gồm: Văn bản đề nghị theo Mẫu số 01b tại Phụ lục ban hành kèm theo Nghị định này; danh sách người đề nghị cấp lại giấy chứng nhận huấn luyện kỹ thuật an toàn tiền chất thuốc nổ theo Mẫu số 02 tại Phụ lục ban hành kèm theo Nghị định này;"
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "=",
+         "d) Trong thời hạn "
+        ],
+        [
+         "-",
+         "03"
+        ],
+        [
+         "=",
+         " ngày làm việc kể từ ngày nhận được hồ sơ "
+        ],
+        [
+         "-",
+         "đây"
+        ],
+        [
+         "=",
+         " đủ, hợp lệ, cơ quan quy định tại Điều 11 Nghị định này cấp lại giấy chứng nhận huấn luyện kỹ thuật an toàn tiền chất thuốc nỗ; trường hợp hồ sơ chưa đầy đủ, hợp lệ, trong thời hạn "
+        ],
+        [
+         "-",
+         "02"
+        ],
+        [
+         "=",
+         " ngày làm việc, kể từ ngày nhận được "
+        ],
+        [
+         "-",
+         "hồ"
+        ],
+        [
+         "=",
+         " sơ phải trả lời bằng văn bản và nêu rõ lý "
+        ],
+        [
+         "-",
+         "đo"
+        ],
+        [
+         "=",
+         "."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "d) Trong thời hạn "
+        ],
+        [
+         "+",
+         "1,5"
+        ],
+        [
+         "=",
+         " ngày làm việc kể từ ngày nhận được hồ sơ "
+        ],
+        [
+         "+",
+         "đầy"
+        ],
+        [
+         "=",
+         " đủ, hợp lệ, cơ quan quy định tại Điều 11 Nghị định này cấp lại giấy chứng nhận huấn luyện kỹ thuật an toàn tiền chất thuốc nỗ; trường hợp hồ sơ chưa đầy đủ, hợp lệ, trong thời hạn "
+        ],
+        [
+         "+",
+         "01"
+        ],
+        [
+         "=",
+         " ngày làm việc, kể từ ngày nhận được "
+        ],
+        [
+         "+",
+         "hỗ"
+        ],
+        [
+         "=",
+         " sơ phải trả lời bằng văn bản và nêu rõ lý "
+        ],
+        [
+         "+",
+         "do"
+        ],
+        [
+         "=",
+         "."
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "=",
+         "6. Hồ sơ quy định tại khoản 1, điểm "
+        ],
+        [
+         "-",
+         "c"
+        ],
+        [
+         "=",
+         " khoản 5 Điều này nộp "
+        ],
+        [
+         "-",
+         "trên Công"
+        ],
+        [
+         "=",
+         " dịch vụ công quốc gia"
+        ],
+        [
+         "-",
+         ", Hệ thống. thông tỉn giải quyết thủ tục hành chính của Bộ Quốc phòng đối với các tổ chức, doanh nghiệp thuộc"
+        ],
+        [
+         "=",
+         " thẩm quyền "
+        ],
+        [
+         "-",
+         "cấp. giấy chứng nhận huấn luyện của Bộ Quốc phòng, Hệ thống thông tin"
+        ],
+        [
+         "=",
+         " giải quyết"
+        ],
+        [
+         "-",
+         " thủ tục hành chính của tỉnh, thành phố trực thuộc trung ương nơi tổ chức, doanh nghiệp sản xuất, kinh doanh, sử dụng tiên chất thuốc nỗ đối với các tổ chức, doanh nghiệp thuộc thẩm quyền cấp giấy chứng nhận huấn luyện của Sở Công Thương"
+        ],
+        [
+         "=",
+         " hoặc gửi qua đường bưu chính hoặc nộp trực tiếp tại cơ quan có thẩm quyền quy định tại Điều 11 Nghị định này."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "6. Hồ sơ quy định tại khoản 1, điểm "
+        ],
+        [
+         "+",
+         "e"
+        ],
+        [
+         "=",
+         " khoản 5 Điều này nộp "
+        ],
+        [
+         "+",
+         "01 bộ trên Cổng"
+        ],
+        [
+         "=",
+         " Dịch vụ công quốc gia"
+        ],
+        [
+         "+",
+         " đến cơ quan có"
+        ],
+        [
+         "=",
+         " thẩm quyền "
+        ],
+        [
+         "+",
+         "để"
+        ],
+        [
+         "=",
+         " giải quyết hoặc gửi\nqua đường bưu chính hoặc nộp trực tiếp tại cơ quan có thẩm quyền quy định tại Điều 11 Nghị định này."
+        ],
+        [
+         "+",
+         "\nCơ quan có thẩm quyền quy định tại Điều 11 Nghị định này có trách nhiệm tra cứu thông tin văn băng, chứng chỉ trong hồ sơ đề nghị trên hệ thống tra cứu văn bằng, chứng chỉ của Bộ Giáo dục và Đào tạo; trường hợp không khai thác được thông tin thì thông báo để tổ chức, doanh nghiệp nộp bổ sung bản sao bằng cấp chuyên môn cùng với việc trả lời về hồ sơ theo quy định tại Điều này."
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "=",
+         "7. Giấy chứng nhận huấn luyện kỹ thuật an toàn tiền chất thuốc nỗ có hiệu lực trong thời hạn "
+        ],
+        [
+         "-",
+         "02"
+        ],
+        [
+         "=",
+         " năm kể từ ngày cấp và có giá trị trên phạm vi toàn quốc."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "7"
+        ],
+        [
+         "+",
+         ". Giấy chứng nhận huấn luyện kỹ thuật an toàn tiền chất thuốc nỗ khi thực hiện thủ tục hành chính trên Cổng Dịch vụ công, quốc gia, được ban hành bằng văn bản điện tử có giá trị pháp lý như văn bản giây"
+        ],
+        [
+         "=",
+         ". Giấy chứng nhận huấn luyện kỹ thuật an toàn tiền chất thuốc nỗ có hiệu lực trong thời hạn "
+        ],
+        [
+         "+",
+         "03"
+        ],
+        [
+         "=",
+         " năm kể từ ngày cấp và có giá trị trên phạm vi toàn quốc."
+        ],
+        [
+         "+",
+         "\nTrường hợp giấy chứng nhận huấn luyện kỹ thuật an toàn tiền chất thuốc nô hệt thời hạn hiệu lực, việc kiêm tra, cấp giây chứng nhận huân luyện được thực hiện theo quy định tại khoản 1, 2, 3 và 4 Điều này."
+        ]
+       ],
+       "same": false
+      }
+     ]
+    },
+    {
+     "num": "18",
+     "heading": "Điều 18. Trách nhiệm thi hành |",
+     "status": "sửa",
+     "rows": [
+      {
+       "old": [
+        [
+         "=",
+         "Điều 18. Trách nhiệm thi hành |"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "Điều 18. Trách nhiệm thi hành |"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "1. Trách nhiệm của Bộ Công Thương |"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "1. Trách nhiệm của Bộ Công Thương |"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "a) Chủ trì, hướng dẫn việc thực hiện các quy định pháp luật trong quản lý, sử đụng vật liệu nỗ công nghiệp, tiền chất thuốc nỗ;"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "a) Chủ trì, hướng dẫn việc thực hiện các quy định pháp luật trong quản lý, sử đụng vật liệu nỗ công nghiệp, tiền chất thuốc nỗ;"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "-",
+         "b) Huấn luyện, kiểm tra, cấp, cấp lại giấy chứng nhận huấn luyện kỹ thuật an toàn vật liệu nô công nghiệp thuộc thẩm quyền quản lý;"
+        ]
+       ],
+       "new": null,
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "=",
+         "c) Tổng hợp, thống kê tình hình thực hiện quản lý, sử dụng vật liệu nô công nghiệp, tiền chất thuốc nỗ trong phạm vi cả nước, báo cáo Chính phú về tình hình quản lý, sử dụng vật liệu nô công nghiệp, tiền chất thuốc nỗ trên toàn quốc theo quy định; |"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "c) Tổng hợp, thống kê tình hình thực hiện quản lý, sử dụng vật liệu nô công nghiệp, tiền chất thuốc nỗ trong phạm vi cả nước, báo cáo Chính phú về tình hình quản lý, sử dụng vật liệu nô công nghiệp, tiền chất thuốc nỗ trên toàn quốc theo quy định; |"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "-",
+         "d) Thực hiện hợp tác quốc tế trong quản lý, sử dụng vật liệu nỗ công nghiệp, tiền chất thuốc nỗ;"
+        ]
+       ],
+       "new": null,
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "=",
+         "đ)"
+        ],
+        [
+         "-",
+         " Thanh tra,"
+        ],
+        [
+         "=",
+         " kiểm tra, giải quyết khiếu nại, tố cáo, xử lý vi phạm hành chính về quản lý, sử dụng vật liệu nỗ công nghiệp, tiền chất thuốc "
+        ],
+        [
+         "-",
+         "nỗ"
+        ],
+        [
+         "=",
+         "."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "đ) Kiểm tra, giải quyết khiếu nại, tố cáo, xử lý vi phạm hành chính về quản lý, sử dụng vật liệu "
+        ],
+        [
+         "+",
+         "nô công nghiệp, | tiền chất thuốc nổ; theo dõi, hướng dẫn, kiểm tra việc huấn luyện, kiểm tra, cấp, cấp lại và cập nhật vào cơ sở dữ liệu giấy chứng nhận huấn luyện kỹ thuật an toàn vật liệu nô công nghiệp, tiền chất thuốc nô của Ủy ban nhân dân cấp tỉnh; quản lý, hướng, dẫn việc cập nhật\nthông tin giấy chứng nhận. huấn luyện vào cơ sở dữ liệu về vật liệu "
+        ],
+        [
+         "=",
+         "nỗ công nghiệp, tiền chất thuốc "
+        ],
+        [
+         "+",
+         "nổ"
+        ],
+        [
+         "=",
+         "."
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "đ) Thanh tra, kiểm tra, giải quyết khiếu nại, tố cáo, xử lý vi phạm hành chính về quản lý, sử dụng vật liệu nỗ công nghiệp, tiền chất thuốc nỗ."
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "=",
+         "2. Trách nhiệm của Bộ Công an |"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "2. Trách nhiệm của Bộ Công an |"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "a) Tổ chức kiểm tra, cấp giấy chứng nhận đủ điều kiện về an ninh, trật tự; thấm duyệt, kiểm tra, nghiệm thu về phòng cháy và chữa cháy. đối với kho, phương tiện chuyên dùng vận chuyển vật liệu nỗ công nghiệp, tiền chất thuốc nỗ cho các, tổ chức hoạt động vật liệu nỗ công nghiệp, tiền chất thuốc nỗ; kiểm tra, cấp giấy phép vận chuyển vật liệu nô công nghiệp, tiền chất thuốc nỗ cho các tổ chức không thuộc thẩm quyền quản lý của Bộ Quốc phòng;\nỊ\nỊ"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "a) Tổ chức kiểm tra, cấp giấy chứng nhận đủ điều kiện về an ninh, trật tự; thấm duyệt, kiểm tra, nghiệm thu về phòng cháy và chữa cháy. đối với kho, phương tiện chuyên dùng vận chuyển vật liệu nỗ công nghiệp, tiền chất thuốc nỗ cho các, tổ chức hoạt động vật liệu nỗ công nghiệp, tiền chất thuốc nỗ; kiểm tra, cấp giấy phép vận chuyển vật liệu nô công nghiệp, tiền chất thuốc nỗ cho các tổ chức không thuộc thẩm quyền quản lý của Bộ Quốc phòng;\nỊ\nỊ"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "b) Thanh tra, kiểm tra việc thực hiện các quy định về an ninh trật tự, vận chuyển, phòng cháy, chữa cháy và cứu nạn, cứu hộ của các tổ chức, cá nhân tham gia hoạt động vật liệu nỗ công nghiệp, tiền chất thuốc nỗ thuộc thẩm quyền quản lý của Bộ Công an."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "b) Thanh tra, kiểm tra việc thực hiện các quy định về an ninh trật tự, vận chuyển, phòng cháy, chữa cháy và cứu nạn, cứu hộ của các tổ chức, cá nhân tham gia hoạt động vật liệu nỗ công nghiệp, tiền chất thuốc nỗ thuộc thẩm quyền quản lý của Bộ Công an."
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "3. Trách nhiệm của Bộ Quốc phòng"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "3. Trách nhiệm của Bộ Quốc phòng"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "a) Huấn luyện, kiểm tra, cấp, cấp lại giấy chứng nhận huấn luyện kỹ thuật an toàn vật liệu nỗ công nghiệp, tiên chất thuốc nỗ cho các đôi tượng thuộc thẩm quyền quản lý theo quy định của Nghị định này;"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "a) Huấn luyện, kiểm tra, cấp, cấp lại giấy chứng nhận huấn luyện kỹ thuật an toàn vật liệu nỗ công nghiệp, tiên chất thuốc nỗ cho các đôi tượng thuộc thẩm quyền quản lý theo quy định của Nghị định này;"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "b) Thanh tra, kiểm tra, giải quyết khiếu nại, tố cáo, xử lý vi phạm liên quan đến quản lý, sử dụng vật liệu nễ công nghiệp, tiền chất thuốc nỗ thuộc thẩm quyền quản lý của Bộ Quốc phòng."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "b) Thanh tra, kiểm tra, giải quyết khiếu nại, tố cáo, xử lý vi phạm liên quan đến quản lý, sử dụng vật liệu nễ công nghiệp, tiền chất thuốc nỗ thuộc thẩm quyền quản lý của Bộ Quốc phòng."
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "4"
+        ],
+        [
+         "-",
+         "."
+        ],
+        [
+         "=",
+         " Trách nhiệm của Ủy ban nhân dân "
+        ],
+        [
+         "-",
+         "các cấp"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "4"
+        ],
+        [
+         "+",
+         ","
+        ],
+        [
+         "=",
+         " Trách nhiệm của Ủy ban nhân dân "
+        ],
+        [
+         "+",
+         "cấp tỉnh"
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "=",
+         "a)"
+        ],
+        [
+         "-",
+         " Chỉ đạo cơ quan được giao cấp, cấp lại, cấp điều chỉnh giấy phép sử dụng vật liệu nỗ công nghiệp"
+        ],
+        [
+         "=",
+         " tổ chức huấn luyện, kiểm tra, cấp giấy chứng nhận huấn luyện kỹ thuật an toàn vật liệu "
+        ],
+        [
+         "-",
+         "nỗ"
+        ],
+        [
+         "=",
+         " công nghiệp, tiền chất thuốc "
+        ],
+        [
+         "-",
+         "nỗ"
+        ],
+        [
+         "=",
+         " cho các đối tượng thuộc thẩm quyền quản lý theo quy định của Nghị định này;"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "a) Tổ chức huấn luyện, kiểm tra, cấp"
+        ],
+        [
+         "+",
+         ", cấp lại"
+        ],
+        [
+         "=",
+         " giấy chứng nhận huấn luyện kỹ thuật an toàn vật liệu "
+        ],
+        [
+         "+",
+         "nô"
+        ],
+        [
+         "=",
+         " công nghiệp, tiền chất thuốc "
+        ],
+        [
+         "+",
+         "nổ"
+        ],
+        [
+         "=",
+         " cho các đối tượng thuộc thẩm quyền quản lý theo quy định của Nghị định này;"
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "=",
+         "b) Thanh tra, kiểm tra, giải quyết khiếu nại, tố cáo, xử lý vi phạm hành chính về quản lý, sử dụng vật liệu nỗ công nghiệp, "
+        ],
+        [
+         "-",
+         "tiên"
+        ],
+        [
+         "=",
+         " chất thuốc "
+        ],
+        [
+         "-",
+         "nô"
+        ],
+        [
+         "=",
+         " tại địa phương."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "b) Thanh tra, kiểm tra, giải quyết khiếu nại, tố cáo, xử lý vi phạm hành chính về quản lý, sử dụng vật liệu nỗ công nghiệp, "
+        ],
+        [
+         "+",
+         "tiền"
+        ],
+        [
+         "=",
+         " chất thuốc "
+        ],
+        [
+         "+",
+         "nỗ"
+        ],
+        [
+         "=",
+         " tại địa phương."
+        ]
+       ],
+       "same": false
+      }
+     ]
+    }
+   ],
+   "instructions": [
+    {
+     "text": "Sửa đổi, bổ sung khoản 1 Điều 6",
+     "result": "ok"
+    },
+    {
+     "text": "Sửa đổi, bổ sung tên của Điều 7",
+     "result": "ok"
+    },
+    {
+     "text": "Sửa đổi, bổ sung điểm d khoản 2 như sau:",
+     "result": "ok (khoản mới)"
+    },
+    {
+     "text": "Sửa đổi, bổ sung điểm b khoản 4 như sau:",
+     "result": "ok"
+    },
+    {
+     "text": "Bổ sung khoản 5 vào sau khoản 4 như sau:",
+     "result": "ok"
+    },
+    {
+     "text": "Sửa đổi, bổ sung Điều 9",
+     "result": "ok"
+    },
+    {
+     "text": "Sửa đổi, bổ sung Điều 11",
+     "result": "ok"
+    },
+    {
+     "text": "Sửa đổi, bổ sung điểm đ khoản 1 như sau:",
+     "result": "ok (khoản mới)"
+    },
+    {
+     "text": "Sửa đổi, bổ sung điểm b khoản 3 như sau:",
+     "result": "ok"
+    },
+    {
+     "text": "Sửa đổi, bổ sung Điều 14",
+     "result": "ok"
+    },
+    {
+     "text": "Bãi bỏ điểm b khoản 1.",
+     "result": "ok"
+    },
+    {
+     "text": "Sửa đổi, bổ sung điểm đ khoản 1 như sau:",
+     "result": "ok"
+    },
+    {
+     "text": "Sửa đổi, bổ sung khoản 4 như sau:",
+     "result": "ok"
+    }
+   ]
+  }
+ ]
+}

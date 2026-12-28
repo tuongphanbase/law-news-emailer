@@ -10,32 +10,66 @@
    "heading": "Điều 1. Sửa đổi, bổ sung Điều 6 của Quyết định số 28/2025/QĐ-TTg ngày 24/8/2025 quy định tiêu chí xác định tuyến, địa bàn trọng điểm phức tạp về ma túy, địa bàn không ma túy như sau:",
    "target": {
     "number": "28/2025/QĐ-TTg",
-    "title": null,
-    "pdf": null,
-    "url": null
+    "title": "Ban hành tiêu chí xác định tuyến, địa bàn trọng điểm phức tạp về ma túy, địa bàn không ma túy",
+    "pdf": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/8/28-ttg.signed.pdf",
+    "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=215036"
    },
    "articles": [
     {
      "num": "6",
-     "heading": "Sửa đổi, bổ sung Điều 6 của Quyết định số 28/2025/QĐ-TTg ngày 24/8/2025 quy định tiêu chí xác định tuyến, địa bàn trọng điểm phức tạp về ma túy, địa bàn không ma túy như sau:",
-     "status": "chỉ có chữ mới",
+     "heading": "Điều 6. Tiêu chí xác định địa bàn không ma túy",
+     "status": "sửa",
      "rows": [
       {
-       "old": null,
+       "old": [
+        [
+         "=",
+         "Điều 6. Tiêu chí xác định địa bàn không ma "
+        ],
+        [
+         "-",
+         "tuý"
+        ]
+       ],
        "new": [
         [
+         "=",
+         "Điều 6. Tiêu chí xác định địa bàn không ma "
+        ],
+        [
          "+",
-         "Điều 6. Tiêu chí xác định địa bàn không ma túy"
+         "túy"
         ]
        ],
        "same": false
       },
       {
-       "old": null,
+       "old": [
+        [
+         "=",
+         "1."
+        ],
+        [
+         "-",
+         " Không có người hiện đang cư trú trên"
+        ],
+        [
+         "=",
+         " địa bàn "
+        ],
+        [
+         "-",
+         "nghiện ma tuý, sử dụng trái phép chất ma tuý, trừ người đang tham gia điều trị nghiện ma tuý bằng thuốc thay thê, người đang cai nghiện tại gia đình, cộng đồng và người đang bị quản lý sau cai nghiện ma tuý."
+        ]
+       ],
        "new": [
         [
+         "=",
+         "1. Địa bàn "
+        ],
+        [
          "+",
-         "1. Địa bàn cấp xã không ma túy Địa bàn cấp xã được xác định là địa bàn không ma túy khi có đủ các tiêu chí sau:"
+         "cấp xã không ma túy Địa bàn cấp xã được xác định là địa bàn không ma túy khi có đủ các tiêu chí sau:"
         ]
        ],
        "same": false
@@ -91,13 +125,76 @@
        "same": false
       },
       {
-       "old": null,
-       "new": [
+       "old": [
         [
-         "+",
-         "2. Địa bàn cấp tỉnh không ma túy.\nĐịa bàn cấp tỉnh được xác định là địa bàn không ma túy khi có ít nhất 90% địa bàn cấp xã không ma túy, các địa bàn cấp xã còn lại là địa bàn trọng điểm phức tạp loại III."
+         "=",
+         "2."
+        ],
+        [
+         "-",
+         " Không có người hiện đang cư trú trên"
+        ],
+        [
+         "=",
+         " địa bàn "
+        ],
+        [
+         "-",
+         "vi phạm pháp luật về ma tuý trên"
+        ],
+        [
+         "=",
+         " địa bàn"
+        ],
+        [
+         "-",
+         ", không có đối tượng bị truy nã do phạm tội về ma tuý lẫn trến trên"
+        ],
+        [
+         "=",
+         " địa bàn."
         ]
        ],
+       "new": [
+        [
+         "=",
+         "2. Địa bàn "
+        ],
+        [
+         "+",
+         "cấp tỉnh không ma túy."
+        ],
+        [
+         "=",
+         "\nĐịa bàn"
+        ],
+        [
+         "+",
+         " cấp tỉnh được xác định là"
+        ],
+        [
+         "=",
+         " địa bàn"
+        ],
+        [
+         "+",
+         " không ma túy khi có ít nhất 90% địa bàn cấp xã không ma túy, các địa bàn cấp xã còn lại là địa bàn trọng điểm phức tạp loại III"
+        ],
+        [
+         "=",
+         "."
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "-",
+         "3. Không có điểm tổ chức, chứa chấp sử dụng trái phép chất ma tuý."
+        ]
+       ],
+       "new": null,
        "same": false
       }
      ]
@@ -106,7 +203,7 @@
    "instructions": [
     {
      "text": "Sửa đổi, bổ sung Điều 6 của Quyết định số 28/2025/QĐ-TTg ngày 24/8/2025 quy định tiêu chí xác định tuyến, địa bàn trọng điểm phức tạp về ma túy, địa bàn không ma túy như sau:",
-     "result": "chưa có văn bản cũ"
+     "result": "ok"
     }
    ]
   }

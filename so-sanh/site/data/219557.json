@@ -10,32 +10,50 @@
    "heading": "Điều 1. Sửa đổi, bổ sung một số điều của Quyết định số 22/2023/QĐ- -TTg ngày 17 tháng 8 năm 2023 của Thủ tướng Chính phủ về tín dụng đối với người chấp hành xong án phạt tù như sau:",
    "target": {
     "number": "22/2023/QĐ-TTg",
-    "title": null,
-    "pdf": null,
-    "url": null
+    "title": "Về tín dụng đối với người chấp hành xong án phạt tù",
+    "pdf": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2023/8/22-2023-ttg.signed.pdf",
+    "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=208509"
    },
    "articles": [
     {
      "num": "1",
-     "heading": "Sửa đổi, bỗổ sung Điều 1 như sau:",
-     "status": "chỉ có chữ mới",
+     "heading": "Điều 1. Phạm vi điều chỉnh",
+     "status": "sửa",
      "rows": [
       {
-       "old": null,
-       "new": [
+       "old": [
         [
-         "+",
+         "=",
          "Điều 1. Phạm vi điều chỉnh"
         ]
        ],
-       "same": false
-      },
-      {
-       "old": null,
        "new": [
         [
+         "=",
+         "Điều 1. Phạm vi điều chỉnh"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "Quyết định này quy định về chính sách tín dụng đối với người chấp hành xong án phạt tù, cơ sở sản xuất kinh doanh có sử dụng người lao động là người chấp hành xong án phạt tù được vay vốn từ Ngân hàng Chính sách xã hội"
+        ],
+        [
+         "-",
+         " để đào tạo nghề và sản xuất, kinh doanh, tạo việc làm."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "Quyết định này quy định về chính sách tín dụng đối với người chấp hành xong án phạt tù, cơ sở sản xuất kinh doanh có sử dụng người lao động là người chấp hành xong án phạt tù được vay vốn từ Ngân hàng Chính sách xã hội"
+        ],
+        [
          "+",
-         "Quyết định này quy định về chính sách tín dụng đối với người chấp hành xong án phạt tù, cơ sở sản xuất kinh doanh có sử dụng người lao động là người chấp hành xong án phạt tù được vay vốn từ Ngân hàng Chính sách xã hội, bao gôm:"
+         ", bao gôm:"
         ]
        ],
        "same": false
@@ -64,32 +82,245 @@
     },
     {
      "num": "3",
-     "heading": "Sửa đổi điểm a khoản 2 Điều 3 như sau:",
-     "status": "chỉ có chữ mới",
+     "heading": "Điều 3. Đôi tượng và điều kiện vay vốn",
+     "status": "sửa",
      "rows": [
       {
-       "old": null,
+       "old": [
+        [
+         "=",
+         "Điều 3. Đôi tượng và điều kiện vay vốn"
+        ]
+       ],
        "new": [
         [
+         "=",
+         "Điều 3. Đôi tượng và điều kiện vay vốn"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "Đối tượng vay vốn và điêu kiện vay vôn bao gồm: 1, Đôi tượng vay vỗn"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "Đối tượng vay vốn và điêu kiện vay vôn bao gồm: 1, Đôi tượng vay vỗn"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "a) Người chấp hành xong án phạt tù bao gồm người chấp hành xong thời hạn chấp hành án phạt tù đã được cập giấy chứng nhận chấp hành xong án phạt tù quy định tại Luật Thi hành án hình sự và người được đặc xá đã được cập giây chứng nhận đặc xá quy định tại Luật Đặc xá;"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "a) Người chấp hành xong án phạt tù bao gồm người chấp hành xong thời hạn chấp hành án phạt tù đã được cập giấy chứng nhận chấp hành xong án phạt tù quy định tại Luật Thi hành án hình sự và người được đặc xá đã được cập giây chứng nhận đặc xá quy định tại Luật Đặc xá;"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "b) Cơ sở sản xuất kinh doanh bao gồm doanh nghiệp nhỏ và vừa, hợp tác xã, tổ hợp tác, hộ kinh doanh có sử dụng lao động là người chấp hành xong án phạt tù."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "b) Cơ sở sản xuất kinh doanh bao gồm doanh nghiệp nhỏ và vừa, hợp tác xã, tổ hợp tác, hộ kinh doanh có sử dụng lao động là người chấp hành xong án phạt tù."
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "2. Điêu kiện vay vôn"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "2. Điêu kiện vay vôn"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "a) Người chấp"
+        ],
+        [
+         "-",
+         "."
+        ],
+        [
+         "=",
+         " hành xong án phạt tù: Có nhu cầu vay vốn; có tên trong danh sách người chấp hành xong án phạt tù về cư trú tại địa phương, chấp hành tốt các quy định của pháp luật, không tham gia các tệ nạn xã hội, do Công an cấp xã lập và được Ủy ban nhân dân cấp xã xác nhận theo Mẫu số 01 kèm theo Quyết"
+        ],
+        [
+         "-",
+         "."
+        ],
+        [
+         "=",
+         " định này. Thời gian kể từ khi chấp hành xong án phạt "
+        ],
+        [
+         "-",
+         "tử"
+        ],
+        [
+         "=",
+         " đến thời điểm vay "
+        ],
+        [
+         "-",
+         "vn"
+        ],
+        [
+         "=",
+         " tối đa là "
+        ],
+        [
+         "-",
+         "05:năm;"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "a) Người chấp hành xong án phạt tù: Có nhu cầu vay vốn; có tên trong danh sách người chấp hành xong án phạt tù về cư trú tại địa phương, chấp hành tốt các quy định của pháp luật, không"
+        ],
+        [
          "+",
-         "a) Người chấp hành xong án phạt tù: Có nhu cầu vay vốn; có tên trong danh sách người chấp hành xong án phạt tù về cư trú tại địa phương, chấp hành tốt các quy định của pháp luật, không, tham gia các tệ nạn xã hội, do Công an cấp xã lập và được Ủy ban nhân dân cấp xã xác nhận theo Mẫu số 01 kèm theo Quyết định này. Thời gian kể từ khi chấp hành xong án phạt tù đến thời điểm vay vốn tối đa là 10 năm. Trường hợp vay vốn để đi làm việc ở nước ngoài theo hợp đồng thì người chấp hành xong án phạt tù đã ký kết hợp đồng với doanh nghiệp dịch vụ, đơn vị sự nghiệp đưa người lao động đi làm việc ở nước ngoài theo quy định của pháp luật"
+         ","
+        ],
+        [
+         "=",
+         " tham gia các tệ nạn xã hội, do Công an cấp xã lập và được Ủy ban nhân dân cấp xã xác nhận theo Mẫu số 01 kèm theo Quyết định này. Thời gian kể từ khi chấp hành xong án phạt "
+        ],
+        [
+         "+",
+         "tù"
+        ],
+        [
+         "=",
+         " đến thời điểm vay "
+        ],
+        [
+         "+",
+         "vốn"
+        ],
+        [
+         "=",
+         " tối đa là "
+        ],
+        [
+         "+",
+         "10 năm. Trường hợp vay vốn để đi làm việc ở nước ngoài theo hợp đồng thì người chấp hành xong án phạt tù đã ký kết hợp đồng với doanh nghiệp dịch vụ, đơn vị sự nghiệp đưa người lao động đi làm việc ở nước ngoài theo quy định của pháp luật"
         ]
        ],
        "same": false
-      }
-     ]
-    },
-    {
-     "num": "3",
-     "heading": "Sửa đổi, bổ sung khoản 3 Điều 3 như sau:",
-     "status": "chỉ có chữ mới",
-     "rows": [
+      },
       {
-       "old": null,
+       "old": [
+        [
+         "=",
+         "b) Cơ sở sản xuất kinh đoanh: Được thành lập và hoạt động hợp pháp theo quy định của pháp luật; sử dụng tối thiểu 10% tổng số lao động là người chấp hành xong án phạt tù đáp ứng các điều kiện nêu tại điểm a khoản này và ký hợp đồng lao động theo quy định của pháp luật về lao động; có phương án vay vốn và được Ủy ban nhân dân cấp xã nơi thực hiện phương án xác nhận theo Mẫu\nsố 02 kèm theo Quyết định này."
+        ]
+       ],
        "new": [
         [
+         "=",
+         "b) Cơ sở sản xuất kinh đoanh: Được thành lập và hoạt động hợp pháp theo quy định của pháp luật; sử dụng tối thiểu 10% tổng số lao động là người chấp hành xong án phạt tù đáp ứng các điều kiện nêu tại điểm a khoản này và ký hợp đồng lao động theo quy định của pháp luật về lao động; có phương án vay vốn và được Ủy ban nhân dân cấp xã nơi thực hiện phương án xác nhận theo Mẫu\nsố 02 kèm theo Quyết định này."
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "3. Người chấp hành xong án phạt tù và cơ sở sản xuất kinh doanh "
+        ],
+        [
+         "-",
+         "quy định tại khoản [?] và khoản 2 Điều này phải thuộc trường hợp không còn"
+        ],
+        [
+         "=",
+         " dư nợ"
+        ],
+        [
+         "-",
+         " tại Ngân hàng Chính sách xã hội đối với"
+        ],
+        [
+         "=",
+         " các chương trình tín dụng khác có cùng mục đích sử dụng vốn vay để đào tạo nghề và sản xuất"
+        ],
+        [
+         "-",
+         ","
+        ],
+        [
+         "=",
+         " kinh doanh, tạo việc\nlàm theo quy định "
+        ],
+        [
+         "-",
+         "của pháp luật."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "3."
+        ],
+        [
          "+",
-         "3. Trường hợp người chấp hành xong án phạt tù và cơ sở sản xuất kinh doanh đang có dư nợ các chương trình tín dụng khác có cùng mục đích sử dụng vốn vay để đào tạo nghề và sản xuất kinh doanh, tạo việc làm thì tổng dư nợ cho vay của người chấp hành xong án phạt tù, cơ sở sản xuất kinh doanh theo Quyết định này và các chương trình tín dụng khác có cùng mục đích không vượt quá mức cho vay tối đa theo quy định tại Quyết định này"
+         " Trường hợp"
+        ],
+        [
+         "=",
+         " người chấp hành xong án phạt tù và cơ sở sản xuất kinh doanh "
+        ],
+        [
+         "+",
+         "đang có"
+        ],
+        [
+         "=",
+         " dư nợ các chương trình tín dụng khác có cùng mục đích sử dụng vốn vay để đào tạo nghề và sản xuất kinh doanh, tạo việc làm "
+        ],
+        [
+         "+",
+         "thì tổng dư nợ cho vay của người chấp hành xong án phạt tù, cơ sở sản xuất kinh doanh theo Quyết định này và các chương trình tín dụng khác có cùng mục đích không vượt quá mức cho vay tối đa "
+        ],
+        [
+         "=",
+         "theo quy định "
+        ],
+        [
+         "+",
+         "tại Quyết định này"
         ]
        ],
        "same": false
@@ -98,9 +329,39 @@
     },
     {
      "num": "4",
-     "heading": "Sửa đổi, bổ sung điểm a khoản 1 Điều 4 như sau:",
-     "status": "chỉ có chữ mới",
+     "heading": "Điều 4. Phương thức cho vay",
+     "status": "sửa",
      "rows": [
+      {
+       "old": [
+        [
+         "=",
+         "Điều 4. Phương thức cho vay"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "Điều 4. Phương thức cho vay"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "1. Đối với người chấp hành xong án phạt tù"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "1. Đối với người chấp hành xong án phạt tù"
+        ]
+       ],
+       "same": true
+      },
       {
        "old": null,
        "new": [
@@ -112,22 +373,142 @@
        "same": false
       },
       {
-       "old": null,
+       "old": [
+        [
+         "=",
+         "a) Thực hiện phương thức cho vay thông qua hộ gia đình. Đại diện hộ gia đình của người chấp hành xong án phạt tù là người đứng tên vay vốn và giao "
+        ],
+        [
+         "-",
+         "địch"
+        ],
+        [
+         "=",
+         " với Ngân hàng Chính sách xã hội. Trường hợp trong hộ gia đình không còn thành viên nào từ đủ 18 tuổi trở lên hoặc thành viên còn lại không còn sức\nlao động, không có đủ năng lực hành vi dân sự đầy đủ theo quy định của pháp luật thì người chấp hành xong án phạt tù trực tiếp đứng tên vay "
+        ],
+        [
+         "-",
+         "vôn"
+        ],
+        [
+         "=",
+         " tại Ngân hàng Chính sách xã hội"
+        ],
+        [
+         "-",
+         ";"
+        ]
+       ],
        "new": [
         [
+         "=",
+         "a) Thực hiện phương thức cho vay thông qua hộ gia đình. Đại diện hộ gia đình của người chấp hành xong án phạt tù là người đứng tên vay vốn và giao "
+        ],
+        [
          "+",
-         "a) Thực hiện phương thức cho vay thông qua hộ gia đình. Đại diện hộ gia đình của người chấp hành xong án phạt tù là người đứng tên vay vốn và giao dịch với Ngân hàng Chính sách xã hội. Trường hợp trong hộ gia đình không còn thành viên nào từ đủ 18 tuổi trở lên hoặc thành viên còn lại không còn sức lao động, không có đủ năng lực hành vi dân sự đầy đủ theo quy định của pháp luật thì người chấp hành xong án phạt tù trực tiếp đứng tên vay vốn tại Ngân hàng Chính sách xã hội.\nRiêng đối với người chấp hành xong án phạt tù là người lao động vay vốn để đi làm việc ở nước ngoài theo hợp đồng, Ngân hàng Chính sách xã hội áp dụng phương thức cho vay trực tiếp đến khách hàng"
+         "dịch"
+        ],
+        [
+         "=",
+         " với Ngân hàng Chính sách xã hội. Trường hợp trong hộ gia đình không còn thành viên nào từ đủ 18 tuổi trở lên hoặc thành viên còn lại không còn sức lao động, không có đủ năng lực hành vi dân sự đầy đủ theo quy định của pháp luật thì người chấp hành xong án phạt tù trực tiếp đứng tên vay "
+        ],
+        [
+         "+",
+         "vốn"
+        ],
+        [
+         "=",
+         " tại Ngân hàng Chính sách xã hội"
+        ],
+        [
+         "+",
+         ".\nRiêng đối với người chấp hành xong án phạt tù là người lao động vay vốn để đi làm việc ở nước ngoài theo hợp đồng, Ngân hàng Chính sách xã hội áp dụng phương thức cho vay trực tiếp đến khách hàng"
         ]
        ],
        "same": false
+      },
+      {
+       "old": [
+        [
+         "=",
+         "b) Ngân hàng Chính sách xã hội nơi cho vay thực hiện cho vay theo phương thức ủy thác cho các tổ chức chính trị - xã hội."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "b) Ngân hàng Chính sách xã hội nơi cho vay thực hiện cho vay theo phương thức ủy thác cho các tổ chức chính trị - xã hội."
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "2. Đối với cơ sở sản xuất kinh doanh\nNgân hàng Chính sách xã hội nơi cho vay thực hiện cho vay trực tiếp."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "2. Đối với cơ sở sản xuất kinh doanh\nNgân hàng Chính sách xã hội nơi cho vay thực hiện cho vay trực tiếp."
+        ]
+       ],
+       "same": true
       }
      ]
     },
     {
      "num": "5",
-     "heading": "Bổ sung khoản 3 Điều 5 như sau:",
-     "status": "chỉ có chữ mới",
+     "heading": "Điều 5. Mục đích sử dụng vốn vay",
+     "status": "sửa",
      "rows": [
+      {
+       "old": [
+        [
+         "=",
+         "Điều 5. Mục đích sử dụng vốn vay"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "Điều 5. Mục đích sử dụng vốn vay"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "1. Đối với vay vốn để đào tạo nghề\nChi phí cho việc học tập, sinh hoạt của người chấp hành xong án phạt tù trong thời gian theo học tại các trường đại học (hoặc tương đương đại học), cao đẳng, trung cấp chuyên nghiệp và các cơ sở giáo dục nghề nghiệp được thành lập và hoạt động theo quy định của pháp luật Việt Nam. Chi phí này bao gồm:\nTiền học phí; chi phí mua sắm sách vở, phương tiện học tập; chỉ phí ăn, ở, đi lạt."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "1. Đối với vay vốn để đào tạo nghề\nChi phí cho việc học tập, sinh hoạt của người chấp hành xong án phạt tù trong thời gian theo học tại các trường đại học (hoặc tương đương đại học), cao đẳng, trung cấp chuyên nghiệp và các cơ sở giáo dục nghề nghiệp được thành lập và hoạt động theo quy định của pháp luật Việt Nam. Chi phí này bao gồm:\nTiền học phí; chi phí mua sắm sách vở, phương tiện học tập; chỉ phí ăn, ở, đi lạt."
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "2. Đối với vay vốn để sản xuất, kinh doanh, tạo việc làm\nChỉ phí để sản xuất, kinh doanh, tạo việc làm gồm chỉ phí cho việc thực hiện các hoạt động sản xuất, kinh doanh, tạo việc làm."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "2. Đối với vay vốn để sản xuất, kinh doanh, tạo việc làm\nChỉ phí để sản xuất, kinh doanh, tạo việc làm gồm chỉ phí cho việc thực hiện các hoạt động sản xuất, kinh doanh, tạo việc làm."
+        ]
+       ],
+       "same": true
+      },
       {
        "old": null,
        "new": [
@@ -142,32 +523,106 @@
     },
     {
      "num": "6",
-     "heading": "Sửa đổi, bổ sung khoản 1 Điều 6 như sau:",
-     "status": "chỉ có chữ mới",
+     "heading": "Điều 6. Mức vốn cho vay",
+     "status": "sửa",
      "rows": [
       {
-       "old": null,
+       "old": [
+        [
+         "=",
+         "Điều 6. Mức vốn cho vay"
+        ]
+       ],
        "new": [
         [
+         "=",
+         "Điều 6. Mức vốn cho vay"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "1"
+        ],
+        [
+         "-",
+         "."
+        ],
+        [
+         "=",
+         " Đối với vay vốn để đào tạo nghề\nMức vốn cho vay tối đa là "
+        ],
+        [
+         "-",
+         "04"
+        ],
+        [
+         "=",
+         " triệu đồng/tháng/người chấp hành xong án phạt tù"
+        ],
+        [
+         "-",
+         "."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "1"
+        ],
+        [
          "+",
-         "1, Đối với vay vốn để đào tạo nghề\nMức vốn cho vay tối đa là 10 triệu đồng/tháng/người chấp hành xong án phạt tù"
+         ","
+        ],
+        [
+         "=",
+         " Đối với vay vốn để đào tạo nghề\nMức vốn cho vay tối đa là "
+        ],
+        [
+         "+",
+         "10"
+        ],
+        [
+         "=",
+         " triệu đồng/tháng/người chấp hành xong án phạt tù"
         ]
        ],
        "same": false
-      }
-     ]
-    },
-    {
-     "num": "6",
-     "heading": "Sửa đổi, bổ sung khoản 2 Điều 6 như sau:",
-     "status": "chỉ có chữ mới",
-     "rows": [
+      },
       {
-       "old": null,
+       "old": [
+        [
+         "=",
+         "2. Đối với vay "
+        ],
+        [
+         "-",
+         "vôn đề"
+        ],
+        [
+         "=",
+         " sản xuất, kinh doanh, tạo việc làm"
+        ],
+        [
+         "-",
+         "\n4) Người chấp hành xong án phạt tù: Mức vốn cho vay tối đa là 100 triệu đồng/người chấp hành xong án phạt tù;"
+        ]
+       ],
        "new": [
         [
+         "=",
+         "2. Đối với vay "
+        ],
+        [
          "+",
-         "2. Đối với vay vốn để sản xuất, kinh doanh, tạo việc làm"
+         "vốn để"
+        ],
+        [
+         "=",
+         " sản xuất, kinh doanh, tạo việc làm"
         ]
        ],
        "same": false
@@ -183,11 +638,56 @@
        "same": false
       },
       {
-       "old": null,
+       "old": [
+        [
+         "=",
+         "b) Cơ sở sản xuất kinh doanh: Mức vốn cho vay tối đa là "
+        ],
+        [
+         "-",
+         "02"
+        ],
+        [
+         "=",
+         " tỷ đồng/dự án và không quá "
+        ],
+        [
+         "-",
+         "100"
+        ],
+        [
+         "=",
+         " triệu đồng/người lao động tại cơ sở sản xuất kinh doanh"
+        ],
+        [
+         "-",
+         "."
+        ]
+       ],
        "new": [
         [
+         "=",
+         "b) Cơ sở sản xuất kinh doanh: Mức vốn cho vay tối đa là "
+        ],
+        [
          "+",
-         "b) Cơ sở sản xuất kinh doanh: Mức vốn cho vay tối đa là 10 tỷ đồng/dự án và không quá 200 triệu đồng/người lao động tại cơ sở sản xuất kinh doanh;"
+         "10"
+        ],
+        [
+         "=",
+         " tỷ đồng/dự án và không quá "
+        ],
+        [
+         "+",
+         "200"
+        ],
+        [
+         "=",
+         " triệu đồng/người lao động tại cơ sở sản xuất kinh doanh"
+        ],
+        [
+         "+",
+         ";"
         ]
        ],
        "same": false
@@ -201,14 +701,7 @@
         ]
        ],
        "same": false
-      }
-     ]
-    },
-    {
-     "num": "6",
-     "heading": "Bổ sung khoản 3 Điều 6 như sau:",
-     "status": "chỉ có chữ mới",
-     "rows": [
+      },
       {
        "old": null,
        "new": [
@@ -223,9 +716,99 @@
     },
     {
      "num": "8",
-     "heading": "Bổ sung khoản 3 Điều 8 như sau:",
-     "status": "chỉ có chữ mới",
+     "heading": "Điều 8. Thời hạn cho vay",
+     "status": "sửa",
      "rows": [
+      {
+       "old": [
+        [
+         "=",
+         "Điều 8. Thời hạn cho vay"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "Điều 8. Thời hạn cho vay"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "1. Đối với vay vốn để đào tạo nghề"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "1. Đối với vay vốn để đào tạo nghề"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "a) Thời hạn cho vay là khoảng thời gian được tính từ ngày người chấp hành xong án phạt tù bắt đầu nhận vốn vay cho đến ngày trả hết nợ (gốc và lãi).\nThời hạn cho vay bao gồm thời hạn phát tiền vay và thời hạn trả nợ;"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "a) Thời hạn cho vay là khoảng thời gian được tính từ ngày người chấp hành xong án phạt tù bắt đầu nhận vốn vay cho đến ngày trả hết nợ (gốc và lãi).\nThời hạn cho vay bao gồm thời hạn phát tiền vay và thời hạn trả nợ;"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "b) Thời hạn phát tiền vay là khoảng thời gian tính từ ngày người chấp hành xong án phạt tù nhận món vay đầu tiên cho đến ngày kết thúc khoá học, kể cả thời gian người chấp hành xong án phạt tù được các cơ sở đào tạo nghề cho phép nghỉ học có thời hạn và được bảo lưu kết quả học tập (nếu có);"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "b) Thời hạn phát tiền vay là khoảng thời gian tính từ ngày người chấp hành xong án phạt tù nhận món vay đầu tiên cho đến ngày kết thúc khoá học, kể cả thời gian người chấp hành xong án phạt tù được các cơ sở đào tạo nghề cho phép nghỉ học có thời hạn và được bảo lưu kết quả học tập (nếu có);"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "c) Thời hạn trả nợ được chia thành các kỳ hạn trả nợ đo Ngân hàng Chính sách xã hội quy định, như sau:\nĐối với các chương trình đào tạo có thời gian đào tạo không quá một năm, thời hạn trả nợ tối đa bằng 02 lần thời hạn phát tiền vay.\nĐối với các chương trình đào tạo khác, thời hạn trả nợ tối đa bằng thời hạn phát tiên vay."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "c) Thời hạn trả nợ được chia thành các kỳ hạn trả nợ đo Ngân hàng Chính sách xã hội quy định, như sau:\nĐối với các chương trình đào tạo có thời gian đào tạo không quá một năm, thời hạn trả nợ tối đa bằng 02 lần thời hạn phát tiền vay.\nĐối với các chương trình đào tạo khác, thời hạn trả nợ tối đa bằng thời hạn phát tiên vay."
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "2. Đối với vay vốn để sản xuất, kinh doanh, tạo việc làm\nThời hạn cho vay tối đa 120 tháng. Thời hạn cho vay cụ thể do Ngân hàng Chính sách. xã hội xem xét, quyết định trên cơ sở căn cứ vào nguồn vốn, chu kỳ sản xuất, kinh doanh, khả năng trả nợ của khách hàng vay vốn đề thỏa thuận\nvới khách hàng vay vốn."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "2. Đối với vay vốn để sản xuất, kinh doanh, tạo việc làm\nThời hạn cho vay tối đa 120 tháng. Thời hạn cho vay cụ thể do Ngân hàng Chính sách. xã hội xem xét, quyết định trên cơ sở căn cứ vào nguồn vốn, chu kỳ sản xuất, kinh doanh, khả năng trả nợ của khách hàng vay vốn đề thỏa thuận\nvới khách hàng vay vốn."
+        ]
+       ],
+       "same": true
+      },
       {
        "old": null,
        "new": [
@@ -240,18 +823,23 @@
     },
     {
      "num": "10",
-     "heading": "Sửa đổi, bổ sung khoản 2 Điều 10 như sau:",
-     "status": "chỉ có chữ mới",
+     "heading": "Điều 10. Bảo đảm tiền vay",
+     "status": "sửa",
      "rows": [
       {
-       "old": null,
-       "new": [
+       "old": [
         [
-         "+",
+         "=",
          "Điều 10. Bảo đảm tiền vay"
         ]
        ],
-       "same": false
+       "new": [
+        [
+         "=",
+         "Điều 10. Bảo đảm tiền vay"
+        ]
+       ],
+       "same": true
       },
       {
        "old": null,
@@ -274,13 +862,60 @@
        "same": false
       },
       {
-       "old": null,
-       "new": [
+       "old": [
         [
-         "+",
-         "1. Khách hàng vay vốn có trách nhiệm sử dụng vốn vay đúng mục đích và trả nợ vay đầy đủ, đúng hạn cho Ngân hàng Chính sách xã hội."
+         "=",
+         "1. "
+        ],
+        [
+         "-",
+         "Người chấp hành xong án phạt tù"
+        ],
+        [
+         "=",
+         " vay vốn "
+        ],
+        [
+         "-",
+         "đào tạo nghề và vay vốn để sản xuất, kinh doanh, tạo việc làm không phải thực hiện bảo đảm tiền vay"
+        ],
+        [
+         "=",
+         "."
         ]
        ],
+       "new": [
+        [
+         "=",
+         "1. "
+        ],
+        [
+         "+",
+         "Khách hàng"
+        ],
+        [
+         "=",
+         " vay vốn "
+        ],
+        [
+         "+",
+         "có trách nhiệm sử dụng vốn vay đúng mục đích và trả nợ vay đầy đủ, đúng hạn cho Ngân hàng Chính sách xã hội"
+        ],
+        [
+         "=",
+         "."
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "-",
+         "2. Cơ sở sản xuất kinh doanh sử dụng lao động là người chấp hành xong án phạt tù vay vốn trên 100 triệu đồng phải thực hiện bảo đảm tiền vay theo quy định của pháp luật và Ngân hàng Chính sách xã hội về bảo đảm thực hiện\nnghĩa vụ vay vốn."
+        ]
+       ],
+       "new": null,
        "same": false
       }
      ]
@@ -289,51 +924,51 @@
    "instructions": [
     {
      "text": "Sửa đổi, bỗổ sung Điều 1 như sau:",
-     "result": "chưa có văn bản cũ"
+     "result": "ok"
     },
     {
      "text": "Sửa đổi, bổ sung Điều 3 như sau:",
-     "result": "chưa có văn bản cũ"
+     "result": "không đọc được nội dung mới"
     },
     {
      "text": "Sửa đổi điểm a khoản 2 Điều 3 như sau:",
-     "result": "chưa có văn bản cũ"
+     "result": "ok"
     },
     {
      "text": "Sửa đổi, bổ sung khoản 3 Điều 3 như sau:",
-     "result": "chưa có văn bản cũ"
+     "result": "ok"
     },
     {
      "text": "Sửa đổi, bổ sung điểm a khoản 1 Điều 4 như sau:",
-     "result": "chưa có văn bản cũ"
+     "result": "ok"
     },
     {
      "text": "Bổ sung khoản 3 Điều 5 như sau:",
-     "result": "chưa có văn bản cũ"
+     "result": "ok"
     },
     {
      "text": "Sửa đổi, bổ sung Điều 6 như sau:",
-     "result": "chưa có văn bản cũ"
+     "result": "không đọc được nội dung mới"
     },
     {
      "text": "Sửa đổi, bổ sung khoản 1 Điều 6 như sau:",
-     "result": "chưa có văn bản cũ"
+     "result": "ok"
     },
     {
      "text": "Sửa đổi, bổ sung khoản 2 Điều 6 như sau:",
-     "result": "chưa có văn bản cũ"
+     "result": "ok"
     },
     {
      "text": "Bổ sung khoản 3 Điều 6 như sau:",
-     "result": "chưa có văn bản cũ"
+     "result": "ok"
     },
     {
      "text": "Bổ sung khoản 3 Điều 8 như sau:",
-     "result": "chưa có văn bản cũ"
+     "result": "ok"
     },
     {
      "text": "Sửa đổi, bổ sung khoản 2 Điều 10 như sau:",
-     "result": "chưa có văn bản cũ"
+     "result": "ok"
     }
    ]
   }

@@ -718,6 +718,42 @@
    "status": "xong",
    "tries": 1,
    "targets": []
+  },
+  "220879": {
+   "id": "220879",
+   "number": "457/2026/NĐ-CP",
+   "issued": "2026-12-25",
+   "title": "Sửa đổi, bổ sung một số điều của Nghị định số 181/2024/NĐ-CP ngày 31 tháng 12 năm 2024 của Chính phủ quy định chi tiết một số điều của Luật Quản lý, sử dụng vũ khí, vật liệu nổ và công cụ hỗ trợ về vật liệu nổ công nghiệp và tiền chất thuốc nổ",
+   "pdf": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/457_2026_ndcp_25122026-signed.signed.pdf",
+   "status": "xong",
+   "tries": 1,
+   "targets": [
+    "181/2024/NĐ-CP"
+   ]
+  },
+  "220896": {
+   "id": "220896",
+   "number": "82/2026/TT-BCT",
+   "issued": "2026-12-26",
+   "title": "Bãi bỏ một số văn bản quy phạm pháp luật do Bộ trưởng Bộ Công Thương ban hành thuộc lĩnh vực tổ chức cán bộ",
+   "pdf": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/82-bct.signed.pdf",
+   "status": "xong",
+   "tries": 1,
+   "targets": [
+    "02/2022/TT-BCT"
+   ]
+  },
+  "220886": {
+   "id": "220886",
+   "number": "66/2026/TT-BYT",
+   "issued": "2026-12-25",
+   "title": "Sửa đổi, bổ sung một số điều của Thông tư số 32/2025/TT-BYT ngày 01 tháng 7 năm 2025 của Bộ trưởng Bộ Y tế quy định quản lý về chất lượng thuốc cổ truyền, vị thuốc cổ truyền, dược liệu",
+   "pdf": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/66-byt.signed.pdf",
+   "status": "xong",
+   "tries": 1,
+   "targets": [
+    "32/2025/TT-BYT"
+   ]
   }
  },
  "catalog": {
@@ -2274,12 +2310,162 @@
    "title": "Về xây dựng và thực hiện hương ước, quy ước của cộng đồng dân cư",
    "issued": "2023-08-16",
    "pdf": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2023/8/61-cp.signed.pdf"
+  },
+  "457/2026/NĐ-CP": {
+   "id": "220879",
+   "title": "Sửa đổi, bổ sung một số điều của Nghị định số 181/2024/NĐ-CP ngày 31 tháng 12 năm 2024 của Chính phủ quy định chi tiết một số điều của Luật Quản lý, sử dụng vũ khí, vật liệu nổ và công cụ hỗ trợ về vật liệu nổ công nghiệp và tiền chất thuốc nổ",
+   "issued": "2026-12-25",
+   "pdf": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/457_2026_ndcp_25122026-signed.signed.pdf"
+  },
+  "455/2026/NĐ-CP": {
+   "id": "220884",
+   "title": "Về cơ chế tài chính và đánh giá hiệu quả hoạt động đối với Ngân hàng Chính sách xã hội",
+   "issued": "2026-12-25",
+   "pdf": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/455_2026_ndcp_25122026-signed.signed.pdf"
+  },
+  "453/2026/NĐ-CP": {
+   "id": "220878",
+   "title": "Quy định về xử phạt vi phạm hành chính trong lĩnh vực hàng không dân dụng",
+   "issued": "2026-12-25",
+   "pdf": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/453_2026_ndcp_25122026-signed.signed.pdf"
+  },
+  "82/2026/TT-BCT": {
+   "id": "220896",
+   "title": "Bãi bỏ một số văn bản quy phạm pháp luật do Bộ trưởng Bộ Công Thương ban hành thuộc lĩnh vực tổ chức cán bộ",
+   "issued": "2026-12-26",
+   "pdf": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/82-bct.signed.pdf"
+  },
+  "187/2026/TT-BTC": {
+   "id": "220898",
+   "title": "Quy định nội dung và mức chi xây dựng danh mục thiết bị đào tạo trình độ sơ cấp, trung cấp và cao đẳng",
+   "issued": "2026-12-25",
+   "pdf": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/187-btc.signed.pdf"
+  },
+  "79/2026/TT-BKHCN": {
+   "id": "220895",
+   "title": "Quy định về kiểm tra và quản lý đo lường, chất lượng đối với vàng trang sức, mỹ nghệ, vàng miếng và vàng nguyên liệu trong sản xuất, nhập khẩu và lưu thông trên thị trường",
+   "issued": "2026-12-25",
+   "pdf": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/79-bkhcn.signed.pdf"
+  },
+  "66/2026/TT-BYT": {
+   "id": "220886",
+   "title": "Sửa đổi, bổ sung một số điều của Thông tư số 32/2025/TT-BYT ngày 01 tháng 7 năm 2025 của Bộ trưởng Bộ Y tế quy định quản lý về chất lượng thuốc cổ truyền, vị thuốc cổ truyền, dược liệu",
+   "issued": "2026-12-25",
+   "pdf": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/66-byt.signed.pdf"
+  },
+  "78/2026/TT-BKHCN": {
+   "id": "220894",
+   "title": "Quy định bảo đảm an toàn bức xạ, an toàn hạt nhân đối với nhà máy điện hạt nhân sử dụng công nghệ lò phản ứng hạt nhân mô-đun nhỏ và trình tự, thủ tục, biểu mẫu trong hoạt động cấp phép nhà máy điện hạt nhân",
+   "issued": "2026-12-24",
+   "pdf": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/78-bkhcn.signed.pdf"
+  },
+  "02/2022/TT-BCT": {
+   "id": "205211",
+   "title": "Quy định mã số, tiêu chuẩn chuyên môn, nghiệp vụ và xếp lương đối với các ngạch công chức Quản lý thị trường",
+   "issued": "2022-01-20",
+   "pdf": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2022/01/02-bct.pdf"
+  },
+  "181/2024/NĐ-CP": {
+   "id": "212192",
+   "title": "Quy định chi tiết một số đều của Luật Quản lý, sử dụng vũ khí, vật liệu nổ và công cụ hỗ trợ về vật liệu nổ công nghiệp và tiền chất thuốc nổ",
+   "issued": "2024-12-31",
+   "pdf": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/01/181-nd.signed.pdf"
+  },
+  "32/2025/TT-BYT": {
+   "id": "214395",
+   "title": "Quy định quản lý về chất lượng thuốc cổ truyền, vị thuốc cổ truyền, dược liệu",
+   "issued": "2025-07-01",
+   "pdf": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/7/32-byt.pdf"
+  },
+  "28/2025/QĐ-TTg": {
+   "id": "215036",
+   "title": "Ban hành tiêu chí xác định tuyến, địa bàn trọng điểm phức tạp về ma túy, địa bàn không ma túy",
+   "issued": "2025-08-24",
+   "pdf": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/8/28-ttg.signed.pdf"
+  },
+  "143/2024/NĐ-CP": {
+   "id": "211619",
+   "title": "Quy định về bảo hiểm tai nạn lao động theo hình thức tự nguyện đối với người lao động làm việc không theo hợp đồng lao động",
+   "issued": "2024-11-01",
+   "pdf": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2024/11/143-cp.signed.pdf"
+  },
+  "104/2025/NĐ-CP": {
+   "id": "213663",
+   "title": "Quy định chi tiết một số điều và biện pháp thi hành Luật Công chứng",
+   "issued": "2025-05-15",
+   "pdf": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/5/104-ndcp.signed.pdf"
+  },
+  "113/2013/NĐ-CP": {
+   "id": "170074",
+   "title": "Về hoạt động mỹ thuật",
+   "issued": "2013-10-02",
+   "pdf": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2013/10/113-nd.pdf"
+  },
+  "352/2026/NĐ-CP": {
+   "id": "219480",
+   "title": "Sửa đổi, bổ sung một số điều của Nghị định số 123/2025/NĐ-CP ngày 11 tháng 6 năm 2025 của Chính phủ quy định chi tiết về thiết kế kỹ thuật tổng thể và cơ chế đặc thù cho một số dự án đường sắt và Nghị định số 67/2026/NĐ-CP ngày 04 tháng 3 năm 2026 của Chính phủ quy định chi tiết và biện pháp thi hành về thiết kế kỹ thuật tổng thể của dự án đầu tư xây dựng tuyến đường sắt quốc gia, tuyến đường sắt địa phương",
+   "issued": "2026-09-11",
+   "pdf": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/9/352_2026_nd-cp_11092026-signed.signed.pdf"
+  },
+  "252/2026/NĐ-CP": {
+   "id": "218690",
+   "title": "Quy định chi tiết một số điều và biện pháp để tổ chức, hướng dẫn thi hành Luật Quản lý thuế",
+   "issued": "2026-06-30",
+   "pdf": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/7/252-ndcp.signed.pdf"
+  },
+  "152/2026/NĐ-CP": {
+   "id": "218079",
+   "title": "Quy định chi tiết một số điều và biện pháp thi hành Luật Thi hành án dân sự",
+   "issued": "2026-05-13",
+   "pdf": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/5/152-2ndcp.signed.pdf"
+  },
+  "52/2026/NĐ-CP": {
+   "id": "216874",
+   "title": "Quy định việc quản lý, sử dụng tài sản tại cơ quan Đảng Cộng sản Việt Nam",
+   "issued": "2026-02-02",
+   "pdf": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/01/52-ndcp.signed.pdf"
+  },
+  "114/2018/NĐ-CP": {
+   "id": "194684",
+   "title": "Về quản lý an toàn đập, hồ chứa nước",
+   "issued": "2018-09-04",
+   "pdf": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2018/09/114-2018-nd-cp.signed.pdf"
+  },
+  "155/2007/QĐ-TTG": {
+   "id": "41615",
+   "title": "Ban hành Quy chế phối hợp liên ngành phòng, chống tệ nạn mại dâm",
+   "issued": "2007-09-25",
+   "pdf": null
+  },
+  "22/2023/QĐ-TTg": {
+   "id": "208509",
+   "title": "Về tín dụng đối với người chấp hành xong án phạt tù",
+   "issued": "2023-08-17",
+   "pdf": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2023/8/22-2023-ttg.signed.pdf"
+  },
+  "24/2023/QĐ-TTg": {
+   "id": "208696",
+   "title": "Quy định điều kiện xác định người bị phơi nhiễm với HIV, người bị nhiễm HIV do tai nạn rủi ro nghề nghiệp",
+   "issued": "2023-09-22",
+   "pdf": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2023/9/24-ttg.signed.pdf"
+  },
+  "08/2025/QĐ-TTg": {
+   "id": "213302",
+   "title": "Về chế độ bồi dưỡng giám định tư pháp",
+   "issued": "2025-04-04",
+   "pdf": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/4/08-2025-qd-ttg.signed.pdf"
+  },
+  "15/2025/QĐ-TTg": {
+   "id": "213950",
+   "title": "Quy định tiêu chuẩn, định mức sử dụng máy móc, thiết bị",
+   "issued": "2025-06-14",
+   "pdf": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/6/15-ttg.signed.pdf"
   }
  },
  "old_tries": {
-  "16/2020/TT-BYT": 2,
-  "50/2010/QĐ-TTg": 2,
-  "161/2024/NĐ-CP": 2,
+  "16/2020/TT-BYT": 3,
+  "50/2010/QĐ-TTg": 3,
+  "161/2024/NĐ-CP": 3,
   "151/2024/NĐ-CP": 1,
   "332/2025/NĐ-CP": 1,
   "101/2026/NĐ-CP": 1,
@@ -2289,22 +2475,22 @@
   "32/2021/TT-BGDĐT": 1,
   "41/2016/TT-NHNN": 1,
   "27/2018/TT-NHNN": 1,
-  "23/2020/TT-NHNN": 2,
-  "16/2024/TT-NHNN": 2,
+  "23/2020/TT-NHNN": 3,
+  "16/2024/TT-NHNN": 3,
   "31/2024/TT-NHNN": 1,
   "31/2025/TT-NHNN": 1,
-  "55/2025/TT-NHNN": 1,
-  "68/2025/TT-NHNN": 1,
+  "55/2025/TT-NHNN": 2,
+  "68/2025/TT-NHNN": 2,
   "01/2026/TT-NHNN": 1,
   "26/2023/NĐ-CP": 1,
   "24/2020/NĐ-CP": 1,
-  "24/2014/TT-BQP": 1,
+  "24/2014/TT-BQP": 2,
   "105/2023/TT-BQP": 1,
-  "24/2026/TT-BQP": 1,
+  "24/2026/TT-BQP": 2,
   "30/2025/TT-BQP": 1,
-  "41/2020/TT-BQP": 1,
-  "143/2023/TT-BQP": 1,
-  "26/2026/TT-BNNMT": 1,
+  "41/2020/TT-BQP": 2,
+  "143/2023/TT-BQP": 2,
+  "26/2026/TT-BNNMT": 2,
   "105/2020/NĐ-CP": 1,
   "40/2026/QĐ-TTg": 1,
   "320/2025/NĐ-CP": 1,
@@ -2318,13 +2504,27 @@
   "13/2016/NĐ-CP": 1,
   "14/2016/NĐ-CP": 1,
   "168/2018/NĐ-CP": 1,
-  "21/2019/NĐ-CP": 1,
+  "21/2019/NĐ-CP": 2,
   "72/2020/NĐ-CP": 1,
-  "40/2012/NĐ-CP": 1,
+  "40/2012/NĐ-CP": 2,
   "49/2024/NĐ-CP": 1,
   "33/2025/NĐ-CP": 1,
   "19/2023/NĐ-CP": 1,
   "49/2019/NĐ-CP": 1,
-  "61/2023/NĐ-CP": 1
+  "61/2023/NĐ-CP": 1,
+  "02/2022/TT-BCT": 1,
+  "181/2024/NĐ-CP": 1,
+  "32/2025/TT-BYT": 1,
+  "28/2025/QĐ-TTg": 1,
+  "143/2024/NĐ-CP": 1,
+  "104/2025/NĐ-CP": 1,
+  "113/2013/NĐ-CP": 1,
+  "52/2026/NĐ-CP": 1,
+  "114/2018/NĐ-CP": 1,
+  "155/2007/QĐ-TTg": 1,
+  "22/2023/QĐ-TTg": 1,
+  "24/2023/QĐ-TTg": 1,
+  "08/2025/QĐ-TTg": 1,
+  "15/2025/QĐ-TTg": 1
  }
 }
