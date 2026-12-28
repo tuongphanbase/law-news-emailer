@@ -10,56 +10,387 @@
    "heading": "Chương I SỬA ĐỔI, BỔ SUNG MỘT SÓ ĐIỀU CỦA NGHỊ ĐỊNH SÓ 13/2016/NĐ-CP NGÀY 19 THÁNG 02 NĂM2016 CỦA CHÍNH PHỦ QUY ĐỊNH TRÌNH TỰ, THỦ TỤC ĐĂNG KÝ VÀ CHÉ ĐỘ, CHÍNH SÁCH CỦA CÔNG DÂN TRONG THỜI GIAN ĐĂNG KÝ, KHÁM, KIÊM TRA SỨC KHỎE NGHĨA VỤ QUÂN SỰ ĐƯỢC SỬA ĐỔI, BỔ SUNG BỞI NGHỊ ĐỊNH SÓ 220/2025/NĐ-CP NGÀY 7 THÁNG 8 NĂM 2025 CỦA CHÍNH PHỦ",
    "target": {
     "number": "13/2016/NĐ-CP",
-    "title": null,
-    "pdf": null,
-    "url": null
+    "title": "Quy định trình tự, thủ tục đăng ký và chế độ, chính sách của công dân trong thời gian đăng ký, khám, kiểm tra sức khỏe nghĩa vụ quân sự",
+    "pdf": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2016/02/13.signed.pdf",
+    "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=183512"
    },
    "articles": [
     {
      "num": "3",
-     "heading": "Sửa đổi, bổ sung khoản 1 Điều 3",
-     "status": "chỉ có chữ mới",
+     "heading": "Điều 3. Hồ sơ, mẫu biểu đăng ký nghĩa vụ quân sự",
+     "status": "sửa",
      "rows": [
       {
-       "old": null,
+       "old": [
+        [
+         "=",
+         "Điều 3. Hồ sơ, mẫu biểu đăng ký nghĩa vụ quân sự"
+        ]
+       ],
        "new": [
         [
+         "=",
+         "Điều 3. Hồ sơ, mẫu biểu đăng ký nghĩa vụ quân sự"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "1"
+        ],
+        [
+         "-",
+         "."
+        ],
+        [
+         "=",
+         " Hồ sơ đăng ký nghĩa vụ quân sự được lập "
+        ],
+        [
+         "-",
+         "thành 01 bộ và được"
+        ],
+        [
+         "=",
+         " quản lý tại Ban Chỉ huy quân sự "
+        ],
+        [
+         "-",
+         "huyện, quận, thị xã, thành phế thuộc tỉnh và đơn vị hành chính tương đương (sau đây gọi chung là Ban Chỉ huy quân sự cấp huyện)"
+        ],
+        [
+         "=",
+         "."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "1"
+        ],
+        [
          "+",
-         "1, Hồ sơ đăng ký nghĩa vụ quân sự được lập và quản lý tại Ban Chỉ huy quân sự cấp xã."
+         ","
+        ],
+        [
+         "=",
+         " Hồ sơ đăng ký nghĩa vụ quân sự được lập "
+        ],
+        [
+         "+",
+         "và"
+        ],
+        [
+         "=",
+         " quản lý tại Ban Chỉ huy quân sự "
+        ],
+        [
+         "+",
+         "cấp xã"
+        ],
+        [
+         "=",
+         "."
         ]
        ],
        "same": false
+      },
+      {
+       "old": [
+        [
+         "=",
+         "2. Bộ trưởng Bộ Quốc phòng quy định hệ thống mẫu biểu đăng ký nghĩa vụ quân sự, gồm:"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "2. Bộ trưởng Bộ Quốc phòng quy định hệ thống mẫu biểu đăng ký nghĩa vụ quân sự, gồm:"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "a) Lệnh gọi đăng ký nghĩa vụ quân sự;"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "a) Lệnh gọi đăng ký nghĩa vụ quân sự;"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "b) Phiếu tự khai sức khỏe nghĩa vụ quân sự;"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "b) Phiếu tự khai sức khỏe nghĩa vụ quân sự;"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "c) Phiếu quân nhân dự bị;"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "c) Phiếu quân nhân dự bị;"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "đ) Giấy chứng nhận đăng ký nghĩa vụ quân sự;"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "đ) Giấy chứng nhận đăng ký nghĩa vụ quân sự;"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "đ) Giấy chứng nhận đăng ký quân nhân dự bị;"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "đ) Giấy chứng nhận đăng ký quân nhân dự bị;"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "e) Giấy giới thiệu đi chuyển đăng ký nghĩa vụ quân sự; 8) Giấy giới thiệu di chuyển quân nhân đự bị;"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "e) Giấy giới thiệu đi chuyển đăng ký nghĩa vụ quân sự; 8) Giấy giới thiệu di chuyển quân nhân đự bị;"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "h) Số danh sách công dân nam đủ 17 tuổi trong năm; ¡) Số đăng ký công dân sẵn sảng nhập ngũ;"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "h) Số danh sách công dân nam đủ 17 tuổi trong năm; ¡) Số đăng ký công dân sẵn sảng nhập ngũ;"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "k) Số đăng ký quân nhân dự bị."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "k) Số đăng ký quân nhân dự bị."
+        ]
+       ],
+       "same": true
       }
      ]
     },
     {
      "num": "4",
-     "heading": "Sửa đổi, bổ sung khoản 2 như sau:",
-     "status": "chỉ có chữ mới",
+     "heading": "Điều 4. Đăng ký nghĩa vụ quân sự lần đầu",
+     "status": "sửa",
      "rows": [
       {
-       "old": null,
+       "old": [
+        [
+         "=",
+         "Điều 4. Đăng ký nghĩa vụ quân sự lần đầu"
+        ]
+       ],
        "new": [
         [
+         "=",
+         "Điều 4. Đăng ký nghĩa vụ quân sự lần đầu"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "1. Chỉ huy trưởng Ban Chỉ huy quân sự huyện, quận, thị xã, thành phố thuộc tỉnh và đơn vị hành chính tương đương (sau đây gọi chung là Chỉ huy trưởng Ban Chỉ huy quân sự cấp huyện) ký Lệnh gọi đăng ký nghĩa vụ quân sự, Giấy chứng nhận đăng ký nghĩa vụ quân sự và giao cho Ban Chỉ huy quân sự xã, phường, thị trấn, cơ quan, tổ chức (sau đây gọi chung là Ban Chỉ huy quân sự cấp xã) thực hiện."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "1. Chỉ huy trưởng Ban Chỉ huy quân sự huyện, quận, thị xã, thành phố thuộc tỉnh và đơn vị hành chính tương đương (sau đây gọi chung là Chỉ huy trưởng Ban Chỉ huy quân sự cấp huyện) ký Lệnh gọi đăng ký nghĩa vụ quân sự, Giấy chứng nhận đăng ký nghĩa vụ quân sự và giao cho Ban Chỉ huy quân sự xã, phường, thị trấn, cơ quan, tổ chức (sau đây gọi chung là Ban Chỉ huy quân sự cấp xã) thực hiện."
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "2. Hồ sơ"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "2. Hồ sơ"
+        ],
+        [
          "+",
-         "2. Hồ sơ: Phiếu tự khai sức khỏe nghĩa vụ quân sự."
+         ": Phiếu tự khai sức khỏe nghĩa vụ quân sự."
         ]
        ],
        "same": false
-      }
-     ]
-    },
-    {
-     "num": "4",
-     "heading": "Sửa đổi, bổ sung điểm a, điểm c và điểm d khoản 3 như sau:",
-     "status": "chỉ có chữ mới",
-     "rows": [
+      },
       {
-       "old": null,
+       "old": [
+        [
+         "-",
+         "a) Phiếu tự khai sức khỏe nghĩa vụ quân sự;"
+        ]
+       ],
+       "new": null,
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "-",
+         "b) Bản chụp giấy chứng minh nhân dân hoặc giấy khai sinh (mang theo bản chính để đối chiếu)."
+        ]
+       ],
+       "new": null,
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "=",
+         "3. Trình tự thực hiện"
+        ]
+       ],
        "new": [
         [
+         "=",
+         "3. Trình tự thực hiện"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "a) Trước thời hạn "
+        ],
+        [
+         "-",
+         "10 ngày"
+        ],
+        [
+         "=",
+         ", tính đến ngày đăng ký nghĩa vụ quân sự, Ban Chỉ huy quân sự cấp xã có trách nhiệm chuyển"
+        ],
+        [
+         "-",
+         " Lệnh"
+        ],
+        [
+         "=",
+         " gọi đăng ký nghĩa vụ quân sự đến công dân. Trường hợp cơ quan, tổ chức không có Ban Chỉ huy quân sự, thì người đứng đầu hoặc người đại diện hợp pháp của cơ quan, tổ chức có trách nhiệm "
+        ],
+        [
+         "-",
+         "chuyển Lệnh"
+        ],
+        [
+         "=",
+         " gọi đăng ký nghĩa vụ quân sự đến công dân;"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "a) Trước thời hạn "
+        ],
+        [
          "+",
-         "a) Trước thời hạn 05 ngày làm việc, tính đến ngày đăng ký nghĩa vụ quân sự, Ban Chỉ huy quân sự cấp xã, cơ quan, tổ chức có trách nhiệm chuyển. quyết định gọi đăng ký nghĩa vụ quân sự đến công dân. Trường hợp cơ quan, tổ chức không có Ban Chỉ huy quân sự, thì người đứng đầu hoặc người đại diện hợp pháp của cơ quan, tổ chức có trách nhiệm chuyền quyết định gọi đăng ký nghĩa vụ quân sự đến công dân;"
+         "05 ngày làm việc"
+        ],
+        [
+         "=",
+         ", tính đến ngày đăng ký nghĩa vụ quân sự, Ban Chỉ huy quân sự cấp xã"
+        ],
+        [
+         "+",
+         ", cơ quan, tổ chức"
+        ],
+        [
+         "=",
+         " có trách nhiệm chuyển"
+        ],
+        [
+         "+",
+         ". quyết định"
+        ],
+        [
+         "=",
+         " gọi đăng ký nghĩa vụ quân sự đến công dân. Trường hợp cơ quan, tổ chức không có Ban Chỉ huy quân sự, thì người đứng đầu hoặc người đại diện hợp pháp của cơ quan, tổ chức có trách nhiệm "
+        ],
+        [
+         "+",
+         "chuyền quyết định"
+        ],
+        [
+         "=",
+         " gọi đăng ký nghĩa vụ quân sự đến công dân;"
         ]
        ],
        "same": false
@@ -83,14 +414,164 @@
         ]
        ],
        "same": false
+      },
+      {
+       "old": [
+        [
+         "=",
+         "b) Sau khi nhận được Lệnh gọi đăng kỹ nghĩa vụ quân sự của Chỉ huy trưởng Ban Chỉ huy quân sự cấp huyện, công dân thuộc đối tượng quy định tại Điều 12 Luật Nghĩa vụ quân sự có trách nhiệm đến Ban Chỉ huy quân sự cấp xã để trực tiếp đăng ký nghĩa vụ quân sự. Trường hợp cơ quan, tổ chức không có Ban Chỉ huy quân sự, thì người đứng đầu hoặc người đại diện hợp pháp của cơ quan, tổ chức có trách nhiệm chuyển Lệnh gọi đăng ký nghĩa vụ quân sự đến công dân, tổ chức cho công dân đăng ký nghĩa vụ quân sự lần đầu tại nơi cư trú;"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "b) Sau khi nhận được Lệnh gọi đăng kỹ nghĩa vụ quân sự của Chỉ huy trưởng Ban Chỉ huy quân sự cấp huyện, công dân thuộc đối tượng quy định tại Điều 12 Luật Nghĩa vụ quân sự có trách nhiệm đến Ban Chỉ huy quân sự cấp xã để trực tiếp đăng ký nghĩa vụ quân sự. Trường hợp cơ quan, tổ chức không có Ban Chỉ huy quân sự, thì người đứng đầu hoặc người đại diện hợp pháp của cơ quan, tổ chức có trách nhiệm chuyển Lệnh gọi đăng ký nghĩa vụ quân sự đến công dân, tổ chức cho công dân đăng ký nghĩa vụ quân sự lần đầu tại nơi cư trú;"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "e) Trong thời hạn 01 ngày, Ban Chỉ huy quân sự cấp xã có trách nhiệm đối chiếu bản gốc giấy chứng minh nhân dân hoặc giấy khai sinh; hướng dẫn công dân kê khai Phiếu tự khai sức khỏe nghĩa vụ quân sự, đăng ký các thông tin cần thiết của công đân vào Số danh sách công dân nam đủ 17 tuổi trong năm, Số đăng ký công dân sẵn sàng nhập ngũ và chuyển Giấy chứng nhận đăng ký nghĩa vụ quân sự cho công dân ngay sau khi đăng ký;"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "e) Trong thời hạn 01 ngày, Ban Chỉ huy quân sự cấp xã có trách nhiệm đối chiếu bản gốc giấy chứng minh nhân dân hoặc giấy khai sinh; hướng dẫn công dân kê khai Phiếu tự khai sức khỏe nghĩa vụ quân sự, đăng ký các thông tin cần thiết của công đân vào Số danh sách công dân nam đủ 17 tuổi trong năm, Số đăng ký công dân sẵn sàng nhập ngũ và chuyển Giấy chứng nhận đăng ký nghĩa vụ quân sự cho công dân ngay sau khi đăng ký;"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "đ) Trong thời hạn 10 ngảy, Ban Chỉ huy quân sự cấp xã tổng hợp 'kết quả báo cáo Ban Chỉ huy quân sự cấp huyện; Ban Chỉ huy quân sự cấp huyện quản lý hồ sơ công dân đã đăng ký nghĩa vụ quân sự lần đầu. Tổng hợp kết quả báo cáo Bộ Chỉ huy quân sự tỉnh, thành phế trực thuộc Trung ương, Bộ Tư lệnh Thủ đô Hà Nội, Bộ Tư lệnh Thành phó Hồ Chí Minh (sau đây gọi chung là Bộ Chỉ huy quân sự cấp tỉnh)."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "đ) Trong thời hạn 10 ngảy, Ban Chỉ huy quân sự cấp xã tổng hợp 'kết quả báo cáo Ban Chỉ huy quân sự cấp huyện; Ban Chỉ huy quân sự cấp huyện quản lý hồ sơ công dân đã đăng ký nghĩa vụ quân sự lần đầu. Tổng hợp kết quả báo cáo Bộ Chỉ huy quân sự tỉnh, thành phế trực thuộc Trung ương, Bộ Tư lệnh Thủ đô Hà Nội, Bộ Tư lệnh Thành phó Hồ Chí Minh (sau đây gọi chung là Bộ Chỉ huy quân sự cấp tỉnh)."
+        ]
+       ],
+       "same": true
       }
      ]
     },
     {
      "num": "5",
-     "heading": "Sửa đổi, bổ sung khoản 3 Điều 5",
-     "status": "chỉ có chữ mới",
+     "heading": "Điều 5. Đăng ký phục vụ trong ngạch dự bị",
+     "status": "sửa",
      "rows": [
+      {
+       "old": [
+        [
+         "=",
+         "Điều 5. Đăng ký phục vụ trong ngạch dự bị"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "Điều 5. Đăng ký phục vụ trong ngạch dự bị"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "1. Chỉ huy trưởng Ban Chỉ huy quân sự cấp huyện ký Lệnh gọi đăng ký nghĩa vụ quân sự đối với công dân thuộc đôi tượng quy định tại Khoản 1, Khoản 2 Điều 18 Luật nghĩa vụ quân sự đăng ký nghĩa vụ quân sự phục vụ trong ngạch dự bị, Giây chứng nhận đăng ký quân nhân dự bị và giao cho Ban Chỉ huy quân sự cấp xã thực hiện."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "1. Chỉ huy trưởng Ban Chỉ huy quân sự cấp huyện ký Lệnh gọi đăng ký nghĩa vụ quân sự đối với công dân thuộc đôi tượng quy định tại Khoản 1, Khoản 2 Điều 18 Luật nghĩa vụ quân sự đăng ký nghĩa vụ quân sự phục vụ trong ngạch dự bị, Giây chứng nhận đăng ký quân nhân dự bị và giao cho Ban Chỉ huy quân sự cấp xã thực hiện."
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "2. Hồ sơ"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "2. Hồ sơ"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "a) Phiếu quân nhân dự bị;"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "a) Phiếu quân nhân dự bị;"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "b) Bản chụp quyết định xuất ngũ, thôi việc trong Quân đội nhân dân hoặc thôi phục vụ trong lực lượng Công an nhân dân (mang theo bản chính đê đối chiếu) đối với hạ sĩ quan, binh sĩ; quân nhân chuyên nghiệp; công nhân và viên chức quốc phòng xuất ngũ, thôi việc trong Quân đội nhân dân, lực lượng\nCảnh sát biển và công dân thôi phục vụ trong Công an nhân dân."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "b) Bản chụp quyết định xuất ngũ, thôi việc trong Quân đội nhân dân hoặc thôi phục vụ trong lực lượng Công an nhân dân (mang theo bản chính đê đối chiếu) đối với hạ sĩ quan, binh sĩ; quân nhân chuyên nghiệp; công nhân và viên chức quốc phòng xuất ngũ, thôi việc trong Quân đội nhân dân, lực lượng\nCảnh sát biển và công dân thôi phục vụ trong Công an nhân dân."
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "-",
+         "3. Trình tự thực hiện"
+        ]
+       ],
+       "new": null,
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "-",
+         "a) Trước thời hạn 10 ngày, tính đến ngày đăng ký phục vụ trong ngạch dự bị, Ban Chỉ huy quân sự cập xã có trách nhiệm chuyển Lệnh gọi đăng ký nghĩa vụ quân sự đến công dân thuộc đối tượng quy định tại Khoản ], Khoản 2 Điều 18 Luật Nghĩa vụ quân sự vào tháng 4 hằng năm. Trường hợp cơ quan, tổ chức không có Ban Chỉ huy quân sự, thì người đứng đầu hoặc người đại diện hợp pháp của cơ quan, tổ chức có trách nhiệm chuyển Lệnh\ngọi đăng ký nghĩa vụ quân sự đến công dân.\nTrong thời hạn 15 ngày làm việc, kể từ ngày công dân thuộc đối tượng quy định tại Khoản 3 Điều 18 Luật Nghĩa vụ quân sự về địa phương cư trú có trách nhiệm đến Ban Chỉ huy quân sự cập xã để trực tiếp đăng ký phục vụ trong ngạch dự bị vào các ngày trong năm (theo lịch làm việc của Ban Chỉ huy quân sự cấp xã);"
+        ]
+       ],
+       "new": null,
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "-",
+         "b) Trong thời hạn 01 ngày, Ban Chỉ huy quân sự cấp xã có trách nhiệm lập phiếu quân nhân dự bị, vào Số đăng ký quân nhân dự bị và chuyển Giấy chứng nhận đăng ký quân nhân dự bị cho công dân đã đăng ký phục vụ trong ngạch dự bị. Trường hợp cơ quan, tổ chức không có Ban Chỉ huy quân sự, thì người đứng đầu hoặc người đại diện hợp pháp của cơ quan, tổ chức có trách nhiệm tổ chức cho công dân đăng ký phục vụ trong ngạch dự bị tại nơi cư trú;\n€) Trong thời hạn 10 ngày, Ban Chỉ huy quân sự cấp xã tổng hợp báo cáo Ban Chỉ huy quân sự cấp huyện. Ban Chỉ huy quân sự cấp huyện có trách nhiệm tổng hợp vào Số đăng ký quân nhân dự bị."
+        ]
+       ],
+       "new": null,
+       "same": false
+      },
       {
        "old": null,
        "new": [
@@ -135,89 +616,732 @@
     },
     {
      "num": "6",
-     "heading": "Sửa đổi, bổ sung khoản 2 Điều 6",
-     "status": "chỉ có chữ mới",
+     "heading": "Điều 6. Đăng ký nghĩa vụ quân sự bổ sung",
+     "status": "sửa",
      "rows": [
       {
-       "old": null,
+       "old": [
+        [
+         "=",
+         "Điều 6. Đăng ký nghĩa vụ quân sự bổ sung"
+        ]
+       ],
        "new": [
         [
-         "+",
+         "=",
+         "Điều 6. Đăng ký nghĩa vụ quân sự bổ sung"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "1. Hồ sơ"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "1. Hồ sơ"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "a) Bản chụp Giấy chứng nhận đăng ký nghĩa vụ quân sự hoặc Giấy chứng nhận đăng ký quân nhân dự bị (mang theo bản chính để đối chiếu)."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "a) Bản chụp Giấy chứng nhận đăng ký nghĩa vụ quân sự hoặc Giấy chứng nhận đăng ký quân nhân dự bị (mang theo bản chính để đối chiếu)."
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "b) Bản chụp các giấy tờ liên quan đến những thay đổi chức vụ công tác, trình độ học vấn, trình độ chuyên môn, tình trạng sức khỏe và thông tin khác có liên quan đến nghĩa vụ quân sự (mang theo bản chính để đối chiếu)."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "b) Bản chụp các giấy tờ liên quan đến những thay đổi chức vụ công tác, trình độ học vấn, trình độ chuyên môn, tình trạng sức khỏe và thông tin khác có liên quan đến nghĩa vụ quân sự (mang theo bản chính để đối chiếu)."
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
          "2. Trình tự thực hiện"
         ]
        ],
-       "same": false
-      },
-      {
-       "old": null,
        "new": [
         [
+         "=",
+         "2. Trình tự thực hiện"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "a) Trong thời hạn "
+        ],
+        [
+         "-",
+         "10 ngày"
+        ],
+        [
+         "=",
+         ", kể từ ngày có sự thay đổi chức vụ công tác, trình độ học vấn, trình độ chuyên môn, tình trạng sức khỏe và thông tin khác có liên quan đến nghĩa vụ quân sự, công dân "
+        ],
+        [
+         "-",
+         "phải trực tiếp đến Ban Chỉ huy quân sự cập xã để trực tiếp"
+        ],
+        [
+         "=",
+         " đăng ký nghĩa vụ quân sự "
+        ],
+        [
+         "-",
+         "bổ sung"
+        ],
+        [
+         "=",
+         ";"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "a) Trong thời hạn "
+        ],
+        [
          "+",
-         "a) Trong thời hạn 05 ngày làm việc, kể từ ngày có sự thay đổi chức vụ công tác, trình độ học vấn, trình độ chuyên môn, tình trạng sức khỏe và thông tin khác có liên quan đến nghĩa vụ quân sự, công dân có trách nhiệm đăng ký nghĩa vụ quân sự bề sung trực tuyến hoặc đến đăng ký trực tiếp tại Ban Chỉ huy quân sự cấp xã;"
+         "05 ngày làm việc"
+        ],
+        [
+         "=",
+         ", kể từ ngày có sự thay đổi chức vụ công tác, trình độ học vấn, trình độ chuyên môn, tình trạng sức khỏe và thông tin khác có liên quan đến nghĩa vụ quân sự, công dân "
+        ],
+        [
+         "+",
+         "có trách nhiệm"
+        ],
+        [
+         "=",
+         " đăng ký nghĩa vụ quân sự "
+        ],
+        [
+         "+",
+         "bề sung trực tuyến hoặc đến đăng ký trực tiếp tại Ban Chỉ huy quân sự cấp xã"
+        ],
+        [
+         "=",
+         ";"
         ]
        ],
        "same": false
       },
       {
-       "old": null,
-       "new": [
+       "old": [
         [
-         "+",
-         "b) Trong thời hạn 01 ngày làm việc, Ban Chỉ huy quân sự cấp xã thực hiện đăng ký nghĩa vụ quân sự bổ sung; sửa đổi những thông tin thay đổi của công dân đã đăng ký nghĩa vụ quân sự bổ sung. Trường hợp cơ quan, tổ chức không có Ban Chỉ huy quân sự, thì người đứng đầu hoặc người đại diện hợp pháp của cơ quan, tổ chức có trách nhiệm tổ chức cho công dân đăng ký nghĩa vụ quân sự bổ sung tại nơi cư trú;\n©) Trong thời hạn 05 ngày làm việc, tính từ ngày công dân hoàn thành việc đăng ký nghĩa vụ quân sự bổ sung, Ban Chỉ huy quân sự cấp xã tổng hợp kết quả báo cáo Bộ Tư lệnh Thủ đô Hà Nội, Bộ Tư lệnh Thành phố Hồ Chí Minh, Bộ Chỉ huy quân sự cấp tỉnh về đăng ký nghĩa vụ quân sự bổ sung."
+         "=",
+         "b) Trong thời hạn 01 ngày, Ban Chỉ huy quân sự cấp xã thực hiện đăng ký nghĩa vụ quân sự bổ sung; sửa đổi"
+        ],
+        [
+         "-",
+         ", bổ sung"
+        ],
+        [
+         "=",
+         " những thông tin thay đổi của công dân "
+        ],
+        [
+         "-",
+         "vào Số"
+        ],
+        [
+         "=",
+         " đăng ký "
+        ],
+        [
+         "-",
+         "công dân sẵn sàng nhập ngũ, Số đăng ký quân nhân dự bị, Phiếu quân nhân dự bị"
+        ],
+        [
+         "=",
+         ". Trường hợp cơ quan, tổ chức không có Ban Chỉ\nhuy quân sự, thì người đứng đầu hoặc người đại diện hợp pháp của cơ quan, tổ chức có trách nhiệm tổ chức cho công dân đăng ký nghĩa vụ quân sự bổ sung tại nơi cư trú;"
         ]
        ],
+       "new": [
+        [
+         "=",
+         "b) Trong thời hạn 01 ngày"
+        ],
+        [
+         "+",
+         " làm việc"
+        ],
+        [
+         "=",
+         ", Ban Chỉ huy quân sự cấp xã thực hiện đăng ký nghĩa vụ quân sự bổ sung; sửa đổi những thông tin thay đổi của công dân "
+        ],
+        [
+         "+",
+         "đã"
+        ],
+        [
+         "=",
+         " đăng ký "
+        ],
+        [
+         "+",
+         "nghĩa vụ quân sự bổ sung"
+        ],
+        [
+         "=",
+         ". Trường hợp cơ quan, tổ chức không có Ban Chỉ huy quân sự, thì người đứng đầu hoặc người đại diện hợp pháp của cơ quan, tổ chức có trách nhiệm tổ chức cho công dân đăng ký nghĩa vụ quân sự bổ sung tại nơi cư trú;"
+        ],
+        [
+         "+",
+         "\n©) Trong thời hạn 05 ngày làm việc, tính từ ngày công dân hoàn thành việc đăng ký nghĩa vụ quân sự bổ sung, Ban Chỉ huy quân sự cấp xã tổng hợp kết quả báo cáo Bộ Tư lệnh Thủ đô Hà Nội, Bộ Tư lệnh Thành phố Hồ Chí Minh, Bộ Chỉ huy quân sự cấp tỉnh về đăng ký nghĩa vụ quân sự bổ sung."
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "-",
+         "c) Trong thời hạn 10 ngày, Ban Chỉ huy quân sự cấp xã tổng hợp, báo cáo Ban Chỉ huy quân sự cấp huyện về đăng ký nghĩa vụ quân sự bổ sung.\nBan Chỉ huy quân sự cấp huyện bổ sung những thông tin thay đổi của công dân vào Sổ đăng ký công dân sẵn sàng nhập ngũ, Số đăng ký quân nhân dự bị, Phiếu quân nhân dự bị."
+        ]
+       ],
+       "new": null,
        "same": false
       }
      ]
     },
     {
      "num": "7",
-     "heading": "Sửa đổi, bổ sung khoản 1 như sau:",
-     "status": "chỉ có chữ mới",
+     "heading": "Điều 7. Đăng ký nghĩa vụ quân sự khi thay đổi nơi cư trú hoặc nơi làm việc, học tập",
+     "status": "sửa",
      "rows": [
       {
-       "old": null,
+       "old": [
+        [
+         "=",
+         "Điều 7. Đăng ký nghĩa vụ quân sự khi thay đổi nơi cư trú hoặc nơi làm việc, học tập"
+        ]
+       ],
        "new": [
         [
+         "=",
+         "Điều 7. Đăng ký nghĩa vụ quân sự khi thay đổi nơi cư trú hoặc nơi làm việc, học tập"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "1"
+        ],
+        [
+         "-",
+         "."
+        ],
+        [
+         "=",
+         " Đăng ký nghĩa vụ quân sự chuyển đi"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "1"
+        ],
+        [
          "+",
-         "1, Đăng ký nghĩa vụ quân sự chuyển đi"
+         ","
+        ],
+        [
+         "=",
+         " Đăng ký nghĩa vụ quân sự chuyển đi"
         ]
        ],
        "same": false
       },
       {
-       "old": null,
+       "old": [
+        [
+         "=",
+         "a) Hồ sơ"
+        ],
+        [
+         "-",
+         "\n- Giấy giới thiệu di chuyển đăng ký nghĩa vụ quân sự hoặc Giấy giới thiệu di chuyên quân nhân dự bị;\n- Bản chụp"
+        ],
+        [
+         "=",
+         " Giấy chứng nhận đăng ký nghĩa vụ quân "
+        ],
+        [
+         "-",
+         ": sự hoặc Giấy chứng nhận đăng ký quân nhân dự bị (mang theo bản chính để đối chiếu);\n- Bản chụp giấy giới thiệu chuyển hộ khẩu do cơ quan công an huyện, quận, thị xã, thành phô thuộc tỉnh và đơn vị hành chính tương đương về thay đổi nơi cư trú hoặc"
+        ],
+        [
+         "=",
+         " quyết định của người đứng đầu cơ quan, "
+        ],
+        [
+         "-",
+         "t "
+        ],
+        [
+         "=",
+         "tổ chức về thay đổi nơi làm việc"
+        ],
+        [
+         "-",
+         ", học tập mới (mang theo bản chính để đổi chiếu)"
+        ],
+        [
+         "=",
+         "."
+        ]
+       ],
        "new": [
         [
+         "=",
+         "a) Hồ sơ\nGiấy chứng nhận đăng ký nghĩa vụ quân "
+        ],
+        [
          "+",
-         "a) Hồ sơ\nGiấy chứng nhận đăng ký nghĩa vụ quân sự;\nQuyết định của người đứng đầu cơ quan, tổ chức về thay đổi nơi làm việc."
+         "sự;"
+        ],
+        [
+         "=",
+         "\nQuyết định của người đứng đầu cơ quan, tổ chức về thay đổi nơi làm việc."
         ]
        ],
        "same": false
       },
       {
-       "old": null,
+       "old": [
+        [
+         "=",
+         "b) Trình tự thực hiện\nCông dân đã đăng ký nghĩa vụ quân sự khi thay "
+        ],
+        [
+         "-",
+         "đôi"
+        ],
+        [
+         "=",
+         " nơi cư trú hoặc nơi làm việc, học tập "
+        ],
+        [
+         "-",
+         "trực tiếp đến Ban Chỉ huy quân sự cấp xã"
+        ],
+        [
+         "=",
+         " làm thủ tục đăng ký nghĩa vụ quân sự chuyển đi. Trường hợp cơ quan, tổ chức không có Ban Chỉ huy quân sự, thì người đứng đầu hoặc người đại diện hợp pháp của cơ quan, tổ chức có trách nhiệm tổ chức cho công dân làm thủ tục đăng ký nghĩa vụ quân sự "
+        ],
+        [
+         "-",
+         "chuyên"
+        ],
+        [
+         "=",
+         " đi tại nơi cư trú;\nTrong thời hạn 01 ngày, Ban Chỉ huy quân sự cấp xã có trách nhiệm làm thủ tục cho công "
+        ],
+        [
+         "-",
+         "đân"
+        ],
+        [
+         "=",
+         " thực hiện đăng ký nghĩa vụ quân sự "
+        ],
+        [
+         "-",
+         "chuyển"
+        ],
+        [
+         "=",
+         " đi và cấp Giấy giới thiệu di chuyên đăng ký nghĩa vụ quân sự hoặc Giấy giới thiệu di chuyển quân nhân dự bị cho công dân, Phiếu quân nhân dự bị; đưa ra khỏi Số đăng ký công dân sẵn sàng nhập ngũ hoặc "
+        ],
+        [
+         "-",
+         "Số"
+        ],
+        [
+         "=",
+         " đăng ký quân nhân dự bị.\nTrong thời hạn "
+        ],
+        [
+         "-",
+         "10 ngày"
+        ],
+        [
+         "=",
+         ", Ban Chỉ huy quân sự cấp xã tổng hợp kết quả báo cáo "
+        ],
+        [
+         "-",
+         "Ban"
+        ],
+        [
+         "=",
+         " Chỉ huy quân sự cấp "
+        ],
+        [
+         "-",
+         "huyện. Ban Chỉ huy quân sự cấp huyện tổng hợp, đưa ra khỏi Số đăng ký công dân sẵn sảng nhập ngũ hoặc Số đăng ký quân nhân dự bị đối với công dân thay đổi nơi cư trú hoặc nơi làm việc, học tập ngoài địa bàn huyện."
+        ]
+       ],
        "new": [
         [
+         "=",
+         "b) Trình tự thực hiện\nCông dân đã đăng ký nghĩa vụ quân sự khi thay "
+        ],
+        [
          "+",
-         "b) Trình tự thực hiện\nCông dân đã đăng ký nghĩa vụ quân sự khi thay đổi nơi cư trú hoặc nơi làm việc, học tập có trách nhiệm làm thủ tục đăng ký nghĩa vụ quân sự chuyển đi trực tuyến hoặc đến đăng ký trực tiếp tại Ban Chỉ huy quân sự cấp xã. Trường hợp cơ quan, tổ chức không có Ban Chỉ huy quân sự, thì người đứng đầu hoặc người đại diện hợp pháp của cơ quan, tổ chức có trách nhiệm tổ chức cho công dân làm thủ tục đăng ký nghĩa vụ quân sự chuyển đi tại nơi cư trú;\nTrong thời hạn 01 ngày làm việc, Ban Chỉ huy quân sự cấp xã có trách nhiệm làm thủ tục cho công dân thực hiện đăng ký nghĩa vụ quân sự chuyền đi và cấp Giấy giới thiệu di chuyên đăng ký nghĩa vụ quân sự hoặc Giấy giới thiệu di chuyển quân nhân dự bị cho công dân, Phiếu quân nhân dự bị; đưa ra khỏi Số đăng ký công dân sẵn sàng nhập ngũ hoặc Sổ đăng ký quân nhân dự bị.\nTrong thời hạn 05 ngày làm việc, tính từ ngày công dân hoàn thành việc đăng ký nghĩa vụ quân sự chuyển đi, Ban Chỉ huy quân sự cấp xã tổng hợp kết quả báo cáo Bộ Tư lệnh Thủ đô Hà Nội, Bộ Tư lệnh Thành phố Hồ Chí Minh, Bộ Chỉ huy quân sự cấp tỉnh."
+         "đổi"
+        ],
+        [
+         "=",
+         " nơi cư trú hoặc nơi làm việc, học tập "
+        ],
+        [
+         "+",
+         "có trách nhiệm"
+        ],
+        [
+         "=",
+         " làm thủ tục đăng ký nghĩa vụ quân sự chuyển đi"
+        ],
+        [
+         "+",
+         " trực tuyến hoặc đến đăng ký trực tiếp tại Ban Chỉ huy quân sự cấp xã"
+        ],
+        [
+         "=",
+         ". Trường hợp cơ quan, tổ chức không có Ban Chỉ huy quân sự, thì người đứng đầu hoặc người đại diện hợp pháp của cơ quan, tổ chức có trách nhiệm tổ chức cho công dân làm thủ tục đăng ký nghĩa vụ quân sự "
+        ],
+        [
+         "+",
+         "chuyển"
+        ],
+        [
+         "=",
+         " đi tại nơi cư trú;\nTrong thời hạn 01 ngày"
+        ],
+        [
+         "+",
+         " làm việc"
+        ],
+        [
+         "=",
+         ", Ban Chỉ huy quân sự cấp xã có trách nhiệm làm thủ tục cho công "
+        ],
+        [
+         "+",
+         "dân"
+        ],
+        [
+         "=",
+         " thực hiện đăng ký nghĩa vụ quân sự "
+        ],
+        [
+         "+",
+         "chuyền"
+        ],
+        [
+         "=",
+         " đi và cấp Giấy giới thiệu di chuyên đăng ký nghĩa vụ quân sự hoặc Giấy giới thiệu di chuyển quân nhân dự bị cho công dân, Phiếu quân nhân dự bị; đưa ra khỏi Số đăng ký công dân sẵn sàng nhập ngũ hoặc "
+        ],
+        [
+         "+",
+         "Sổ"
+        ],
+        [
+         "=",
+         " đăng ký quân nhân dự bị.\nTrong thời hạn "
+        ],
+        [
+         "+",
+         "05 ngày làm việc, tính từ ngày công dân hoàn thành việc đăng ký nghĩa vụ quân sự chuyển đi"
+        ],
+        [
+         "=",
+         ", Ban Chỉ huy quân sự cấp xã tổng hợp kết quả báo cáo "
+        ],
+        [
+         "+",
+         "Bộ Tư lệnh Thủ đô Hà Nội, Bộ Tư lệnh Thành phố Hồ Chí Minh, Bộ"
+        ],
+        [
+         "=",
+         " Chỉ huy quân sự cấp "
+        ],
+        [
+         "+",
+         "tỉnh."
         ]
        ],
        "same": false
-      }
-     ]
-    },
-    {
-     "num": "7",
-     "heading": "Sửa đổi, bổ sung điểm b khoản 2 như sau:",
-     "status": "chỉ có chữ mới",
-     "rows": [
+      },
       {
-       "old": null,
+       "old": [
+        [
+         "=",
+         "2. Đăng ký nghĩa vụ quân sự chuyển đến"
+        ]
+       ],
        "new": [
         [
+         "=",
+         "2. Đăng ký nghĩa vụ quân sự chuyển đến"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "a) Hồ sơ\n- Giấy giới thiệu di chuyển đăng ký nghĩa vụ quân sự hoặc Giấy giới thiệu đi chuyên quân nhân dự bị;\n- Phiếu quân nhân dự bị."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "a) Hồ sơ\n- Giấy giới thiệu di chuyển đăng ký nghĩa vụ quân sự hoặc Giấy giới thiệu đi chuyên quân nhân dự bị;\n- Phiếu quân nhân dự bị."
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "b) Trình tự thực hiện\nTrong thời hạn "
+        ],
+        [
+         "-",
+         "10 ngày"
+        ],
+        [
+         "=",
+         ", kể từ ngày đến nơi cư trú hoặc nơi làm việc, học tập mới, công dân có trách nhiệm "
+        ],
+        [
+         "-",
+         "đến Ban Chỉ huy quân sự cấp xã để trực tiếp "
+        ],
+        [
+         "=",
+         "đăng ký nghĩa vụ quân sự chuyển đến"
+        ],
+        [
+         "-",
+         ". “"
+        ],
+        [
+         "=",
+         "Trường hợp cơ quan, tổ chức không có Ban Chỉ huy quân sự thì người đứng đầu hoặc người đại "
+        ],
+        [
+         "-",
+         "điện"
+        ],
+        [
+         "=",
+         " hợp pháp của cơ quan, tổ chức có trách nhiệm tổ chức cho công "
+        ],
+        [
+         "-",
+         "đân"
+        ],
+        [
+         "=",
+         " đăng ký nghĩa vụ quân sự "
+        ],
+        [
+         "-",
+         "chuyên"
+        ],
+        [
+         "=",
+         " đến tại nơi cư trú.\nTrong thời hạn 01 ngày, Ban Chỉ huy quân sự cấp xã, cơ quan, tổ chức có trách nhiệm hướng"
+        ],
+        [
+         "-",
+         "."
+        ],
+        [
+         "=",
+         " dẫn cho công dân đăng ký nghĩa vụ quân sự "
+        ],
+        [
+         "-",
+         "chuyển"
+        ],
+        [
+         "=",
+         " đến; vào Số đăng ký công dân sẵn sàng nhập ngũ hoặc Số đăng ký quân nhân dự bị; lập Phiếu quân nhân dự bị.\nTrong thời hạn "
+        ],
+        [
+         "-",
+         "10 ngày"
+        ],
+        [
+         "=",
+         ", Ban Chỉ huy quân sự cấp xã "
+        ],
+        [
+         "-",
+         "tông"
+        ],
+        [
+         "=",
+         " hợp kết quả\n"
+        ],
+        [
+         "-",
+         "ˆ "
+        ],
+        [
+         "=",
+         "báo cáo "
+        ],
+        [
+         "-",
+         "Ban"
+        ],
+        [
+         "=",
+         " Chỉ huy quân sự cấp "
+        ],
+        [
+         "-",
+         "huyện. Ban Chỉ huy quân sự cấp huyện tông\nhợp, quản lý danh sách công dân đăng ký nghĩa vụ quân sự chuyên đến, Phiếu\nquân nhân dự bị; vào Số đăng ký công dân sẵn sàng nhập ngũ hoặc Số đăng ký quân nhân dự bị."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "b) Trình tự thực hiện\nTrong thời hạn "
+        ],
+        [
          "+",
-         "b) Trình tự thực hiện\nTrong thời hạn 05 ngày làm việc, kể từ ngày đến nơi cư trú hoặc nơi làm việc, học tập mới, công dân có trách nhiệm đăng ký nghĩa vụ quân sự chuyển đến trực tuyến hoặc đến đăng ký trực tiếp tại Ban Chỉ huy quân sự cấp xã.\nTrường hợp cơ quan, tổ chức không có Ban Chỉ huy quân sự thì người đứng đầu hoặc người đại diện hợp pháp của cơ quan, tổ chức có trách nhiệm tổ chức cho công dân đăng ký nghĩa vụ quân sự chuyển đến tại nơi cư trú.\nTrong thời hạn 01 ngày làm việc, Ban Chỉ huy quân sự cấp xã, cơ quan, tổ chức có trách nhiệm hướng dẫn cho công dân đăng ký nghĩa vụ. quân sự chuyền đến; vào Số đăng ký công dân sẵn sàng nhập ngũ hoặc Số đăng ký quân nhân dự bị; lập Phiếu quân nhân dự bị.\nTrong thời hạn 05 ngày làm việc, tính từ ngày công dân hoàn thành việc đăng ký nghĩa vụ quân sự chuyển đến, Ban Chỉ huy quân sự cấp xã tổng hợp kết quả báo cáo Bộ Tư lệnh Thủ đô Hà Nội, Bộ Tư lệnh Thành phó Hồ Chí Minh, Bộ Chỉ huy quân sự cấp tỉnh."
+         "05 ngày làm việc"
+        ],
+        [
+         "=",
+         ", kể từ ngày đến nơi cư trú hoặc nơi làm việc, học tập mới, công dân có trách nhiệm đăng ký nghĩa vụ quân sự chuyển đến"
+        ],
+        [
+         "+",
+         " trực tuyến hoặc đến đăng ký trực tiếp tại Ban Chỉ huy quân sự cấp xã.\n"
+        ],
+        [
+         "=",
+         "Trường hợp cơ quan, tổ chức không có Ban Chỉ huy quân sự thì người đứng đầu hoặc người đại "
+        ],
+        [
+         "+",
+         "diện"
+        ],
+        [
+         "=",
+         " hợp pháp của cơ quan, tổ chức có trách nhiệm tổ chức cho công "
+        ],
+        [
+         "+",
+         "dân"
+        ],
+        [
+         "=",
+         " đăng ký nghĩa vụ quân sự "
+        ],
+        [
+         "+",
+         "chuyển"
+        ],
+        [
+         "=",
+         " đến tại nơi cư trú.\nTrong thời hạn 01 ngày"
+        ],
+        [
+         "+",
+         " làm việc"
+        ],
+        [
+         "=",
+         ", Ban Chỉ huy quân sự cấp xã, cơ quan, tổ chức có trách nhiệm hướng dẫn cho công dân đăng ký nghĩa vụ"
+        ],
+        [
+         "+",
+         "."
+        ],
+        [
+         "=",
+         " quân sự "
+        ],
+        [
+         "+",
+         "chuyền"
+        ],
+        [
+         "=",
+         " đến; vào Số đăng ký công dân sẵn sàng nhập ngũ hoặc Số đăng ký quân nhân dự bị; lập Phiếu quân nhân dự bị.\nTrong thời hạn "
+        ],
+        [
+         "+",
+         "05 ngày làm việc, tính từ ngày công dân hoàn thành việc đăng ký nghĩa vụ quân sự chuyển đến"
+        ],
+        [
+         "=",
+         ", Ban Chỉ huy quân sự cấp xã "
+        ],
+        [
+         "+",
+         "tổng"
+        ],
+        [
+         "=",
+         " hợp kết quả báo cáo "
+        ],
+        [
+         "+",
+         "Bộ Tư lệnh Thủ đô Hà Nội, Bộ Tư lệnh Thành phó Hồ Chí Minh, Bộ"
+        ],
+        [
+         "=",
+         " Chỉ huy quân sự cấp "
+        ],
+        [
+         "+",
+         "tỉnh."
         ]
        ],
        "same": false
@@ -226,35 +1350,188 @@
     },
     {
      "num": "8",
-     "heading": "Sửa đổi, bổ sung khoản 2 Điều 8",
-     "status": "chỉ có chữ mới",
+     "heading": "Điều 8. Đăng ký nghĩa vụ quân sự tạm vắng",
+     "status": "sửa",
      "rows": [
       {
-       "old": null,
+       "old": [
+        [
+         "=",
+         "Điều 8. Đăng ký nghĩa vụ quân sự tạm vắng"
+        ]
+       ],
        "new": [
         [
-         "+",
+         "=",
+         "Điều 8. Đăng ký nghĩa vụ quân sự tạm vắng"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "1. Hồ sơ\nBản chụp Giấy chứng nhận đăng ký nghĩa vụ quân sự hoặc Giấy chứng nhận đăng ký quân nhân đự bị (mang theo bản chính để đối chiếu)."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "1. Hồ sơ\nBản chụp Giấy chứng nhận đăng ký nghĩa vụ quân sự hoặc Giấy chứng nhận đăng ký quân nhân đự bị (mang theo bản chính để đối chiếu)."
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
          "2. Trình tự thực hiện"
         ]
        ],
-       "same": false
-      },
-      {
-       "old": null,
        "new": [
         [
+         "=",
+         "2. Trình tự thực hiện"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "a) Công dân đã đăng ký nghĩa vụ quân sự, khi đi khỏi nơi cư trú hoặc nơi làm việc, học tập từ 03 tháng trở lên phải "
+        ],
+        [
+         "-",
+         "đến Ban Chỉ huy quân sự cấp xã đã đăng ký nghĩa vụ quân sự để trực tiếp "
+        ],
+        [
+         "=",
+         "đăng ký nghĩa vụ quân sự tạm vắng.\nTrường hợp cơ quan, tổ chức không có Ban Chỉ huy quân sự, thì người đứng đầu hoặc người đại "
+        ],
+        [
+         "-",
+         "điện"
+        ],
+        [
+         "=",
+         " hợp pháp của cơ quan, tổ chức có trách nhiệm tổ chức cho công dân đăng ký nghĩa vụ quân sự tạm vắng tại nơi cư trú.\nTrong thời "
+        ],
+        [
+         "-",
+         "bạn 10 ngày"
+        ],
+        [
+         "=",
+         ", kể từ ngày trở về nơi cư trú hoặc nơi làm việc, học tập, công dân đã đăng ký nghĩa vụ quân sự tạm vắng phải "
+        ],
+        [
+         "-",
+         "đến Ban Chí"
+        ],
+        [
+         "=",
+         " huy quân sự cấp xã"
+        ],
+        [
+         "-",
+         " đề trực tiếp đăng ký lại"
+        ],
+        [
+         "=",
+         ";"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "a) Công dân đã đăng ký nghĩa vụ quân sự, khi đi khỏi nơi cư trú hoặc nơi làm việc, học tập từ 03 tháng trở lên phải đăng ký nghĩa vụ quân sự tạm vắng"
+        ],
+        [
          "+",
-         "a) Công dân đã đăng ký nghĩa vụ quân sự, khi đi khỏi nơi cư trú hoặc nơi làm việc, học tập từ 03 tháng trở lên phải đăng ký nghĩa vụ quân sự tạm vắng trực tuyến hoặc đến đăng ký trực tiếp tại Ban Chỉ huy quân sự cấp xã. Trường hợp cơ quan, tổ chức không có Ban Chỉ huy quân sự, thì người đứng đầu hoặc người đại diện hợp pháp của cơ quan, tổ chức có trách nhiệm tổ chức cho công dân đăng ký nghĩa vụ quân sự tạm vắng tại nơi cư trú.\nTrong thời hạn 05 ngày làm việc, kể từ ngày trở về nơi cư trú hoặc nơi làm việc, học tập, công dân đã đăng ký nghĩa vụ quân sự tạm vắng phải đăng ký lại băng hình thức trực tuyến hoặc đến đăng ký trực tiếp tại Ban Chỉ huy quân sự cấp xã;"
+         " trực tuyến hoặc đến đăng ký trực tiếp tại Ban Chỉ huy quân sự cấp xã"
+        ],
+        [
+         "=",
+         ". Trường hợp cơ quan, tổ chức không có Ban Chỉ huy quân sự, thì người đứng đầu hoặc người đại "
+        ],
+        [
+         "+",
+         "diện"
+        ],
+        [
+         "=",
+         " hợp pháp của cơ quan, tổ chức có trách nhiệm tổ chức cho công dân đăng ký nghĩa vụ quân sự tạm vắng tại nơi cư trú.\nTrong thời "
+        ],
+        [
+         "+",
+         "hạn 05 ngày làm việc"
+        ],
+        [
+         "=",
+         ", kể từ ngày trở về nơi cư trú hoặc nơi làm việc, học tập, công dân đã đăng ký nghĩa vụ quân sự tạm vắng phải "
+        ],
+        [
+         "+",
+         "đăng ký lại băng hình thức trực tuyến hoặc đến đăng ký trực tiếp tại Ban Chỉ"
+        ],
+        [
+         "=",
+         " huy quân sự cấp xã;"
         ]
        ],
        "same": false
       },
       {
-       "old": null,
+       "old": [
+        [
+         "=",
+         "b) Trong thời hạn 01 ngày, Ban Chỉ huy quân sự cấp xã có trách nhiệm làm thủ tục đăng ký nghĩa vụ quân sự tạm văng; bổ sung "
+        ],
+        [
+         "-",
+         "các "
+        ],
+        [
+         "=",
+         "thông tin vào Số đăng ký công dân sẵn sàng nhập ngũ hoặc "
+        ],
+        [
+         "-",
+         "Số"
+        ],
+        [
+         "=",
+         " đăng ký quân nhân dự bị; lập danh sách công dân đăng ký nghĩa vụ quân sự tạm vắng hoặc đăng ký lại cho công dân (trường hợp công dân trở về);"
+        ],
+        [
+         "-",
+         "\n©) Trong thời hạn 10 ngày, Ban Chỉ huy quân sự cấp xã tổng hợp kết quả báo cáo Ban Chỉ huy quân sự cấp huyện."
+        ]
+       ],
        "new": [
         [
+         "=",
+         "b) Trong thời hạn 01 ngày"
+        ],
+        [
          "+",
-         "b) Trong thời hạn 01 ngày làm việc, Ban Chỉ huy quân sự cấp xã có trách nhiệm làm thủ tục đăng ký nghĩa vụ quân sự tạm văng; bổ sung thông tin vào Số đăng ký công dân sẵn sàng nhập ngũ hoặc Sổ đăng ký quân nhân dự bị; lập danh sách công dân đăng ký nghĩa vụ quân sự tạm vắng hoặc đăng ký lại cho công dân (trường hợp công dân trở về);"
+         " làm việc"
+        ],
+        [
+         "=",
+         ", Ban Chỉ huy quân sự cấp xã có trách nhiệm làm thủ tục đăng ký nghĩa vụ quân sự tạm văng; bổ sung thông tin vào Số đăng ký công dân sẵn sàng nhập ngũ hoặc "
+        ],
+        [
+         "+",
+         "Sổ"
+        ],
+        [
+         "=",
+         " đăng ký quân nhân dự bị; lập danh sách công dân đăng ký nghĩa vụ quân sự tạm vắng hoặc đăng ký lại cho công dân (trường hợp công dân trở về);"
         ]
        ],
        "same": false
@@ -273,35 +1550,248 @@
     },
     {
      "num": "9",
-     "heading": "Sửa đổi, bổ sung khoản 2 Điều 9",
-     "status": "chỉ có chữ mới",
+     "heading": "Điều 9. Đăng ký miễn gọi nhập ngũ trong thời chiến",
+     "status": "sửa",
      "rows": [
       {
-       "old": null,
+       "old": [
+        [
+         "=",
+         "Điều 9. Đăng ký miễn gọi nhập ngũ trong thời chiến"
+        ]
+       ],
        "new": [
         [
-         "+",
+         "=",
+         "Điều 9. Đăng ký miễn gọi nhập ngũ trong thời chiến"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "1. Hồ sơ\nBản chụp. Quyết định bể nhiệm chức vụ (mang theo bản chính để đối chiếu) hoặc giấy xác nhận của người đứng đầu cơ quan, tổ chức đối với chức danh công tác thuộc điện miễn gọi nhập ngũ trong thời chiến."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "1. Hồ sơ\nBản chụp. Quyết định bể nhiệm chức vụ (mang theo bản chính để đối chiếu) hoặc giấy xác nhận của người đứng đầu cơ quan, tổ chức đối với chức danh công tác thuộc điện miễn gọi nhập ngũ trong thời chiến."
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
          "2. Trình tự thực hiện"
         ]
        ],
-       "same": false
-      },
-      {
-       "old": null,
        "new": [
         [
+         "=",
+         "2. Trình tự thực hiện"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "a) Trong thời hạn "
+        ],
+        [
+         "-",
+         "10 ngày"
+        ],
+        [
+         "=",
+         ", kể từ ngày công dân đã đăng ký nghĩa vụ quân sự nhận được quyết định "
+        ],
+        [
+         "-",
+         "bỗổ"
+        ],
+        [
+         "=",
+         " nhiệm hoặc được biên chế vào chức danh thuộc "
+        ],
+        [
+         "-",
+         "điện"
+        ],
+        [
+         "=",
+         " miễn gọi nhập ngũ trong thời chiến, thì cơ quan, tổ chức nơi công dân công tác cử đại diện mang quyết định bổ nhiệm hoặc "
+        ],
+        [
+         "-",
+         "giấy"
+        ],
+        [
+         "=",
+         " xác nhận chức danh thuộc diện miễn gọi nhập ngũ trong thời chiến đến Ban Chỉ huy quân sự cấp xã để làm thủ tục đưa ra khỏi danh sách đăng ký nghĩa vụ quân sự. Công dân đã được đưa ra khỏi danh sách đăng ký nghĩa vụ quân sự "
+        ],
+        [
+         "-",
+         "nếu"
+        ],
+        [
+         "=",
+         " không còn giữ chức vụ hoặc chức danh thuộc diện miễn gọi nhập"
+        ],
+        [
+         "-",
+         " '"
+        ],
+        [
+         "=",
+         " ngũ trong thời chiến thì cơ quan, tổ chức nơi công dân công tác cử đại diện đến Ban Chỉ huy quân sự cấp xã để đăng ký nghĩa vụ quân sự lại"
+        ],
+        [
+         "-",
+         "."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "a) Trong thời hạn "
+        ],
+        [
          "+",
-         "a) Trong thời hạn 05 ngày làm việc, kể từ ngày công dân đã đăng ký nghĩa vụ quân sự nhận được quyết định bổ nhiệm hoặc được biên chế vào chức danh thuộc diện miễn gọi nhập ngũ trong thời chiến, thì cơ quan, tổ chức nơi công dân công tác thông báo hoặc cử đại diện mang quyết định bổ nhiệm hoặc giây xác nhận chức danh thuộc diện miễn gọi nhập ngũ trong thời chiến đến Ban Chỉ huy quân sự cấp xã để làm thủ tục đưa ra khỏi danh sách đăng ký nghĩa vụ quân sự. Công dân đã được đưa ra khỏi danh sách đăng ký nghĩa Vụ quân sự nêu không còn giữ chức vụ hoặc chức danh thuộc diện miễn gọi nhập ngũ trong thời chiến thì cơ quan, tổ chức nơi công dân công tác thông báo hoặc cử đại diện đến Ban Chỉ huy quân sự cấp xã để đăng ký nghĩa vụ quân sự lại;"
+         "05 ngày làm việc"
+        ],
+        [
+         "=",
+         ", kể từ ngày công dân đã đăng ký nghĩa vụ quân sự nhận được quyết định "
+        ],
+        [
+         "+",
+         "bổ"
+        ],
+        [
+         "=",
+         " nhiệm hoặc được biên chế vào chức danh thuộc "
+        ],
+        [
+         "+",
+         "diện"
+        ],
+        [
+         "=",
+         " miễn gọi nhập ngũ trong thời chiến, thì cơ quan, tổ chức nơi công dân công tác "
+        ],
+        [
+         "+",
+         "thông báo hoặc "
+        ],
+        [
+         "=",
+         "cử đại diện mang quyết định bổ nhiệm hoặc "
+        ],
+        [
+         "+",
+         "giây"
+        ],
+        [
+         "=",
+         " xác nhận chức danh thuộc diện miễn gọi nhập ngũ trong thời chiến đến Ban Chỉ huy quân sự cấp xã để làm thủ tục đưa ra khỏi danh sách đăng ký nghĩa vụ quân sự. Công dân đã được đưa ra khỏi danh sách đăng ký nghĩa Vụ quân sự "
+        ],
+        [
+         "+",
+         "nêu"
+        ],
+        [
+         "=",
+         " không còn giữ chức vụ hoặc chức danh thuộc diện miễn gọi nhập ngũ trong thời chiến thì cơ quan, tổ chức nơi công dân công tác"
+        ],
+        [
+         "+",
+         " thông báo hoặc"
+        ],
+        [
+         "=",
+         " cử đại diện đến Ban Chỉ huy quân sự cấp xã để đăng ký nghĩa vụ quân sự lại"
+        ],
+        [
+         "+",
+         ";"
         ]
        ],
        "same": false
       },
       {
-       "old": null,
+       "old": [
+        [
+         "=",
+         "b) Trong thời hạn "
+        ],
+        [
+         "-",
+         "10 ngày"
+        ],
+        [
+         "=",
+         ", Ban Chỉ huy quân sự cấp xã tổng hợp kết quả báo cáo "
+        ],
+        [
+         "-",
+         "Ban"
+        ],
+        [
+         "=",
+         " Chỉ huy quân sự cấp "
+        ],
+        [
+         "-",
+         "huyện; Ban Chỉ huy quân sự cấp huyện tổng hợp"
+        ],
+        [
+         "=",
+         " danh sách để quản lý"
+        ],
+        [
+         "-",
+         " riêng"
+        ],
+        [
+         "=",
+         "."
+        ]
+       ],
        "new": [
         [
+         "=",
+         "b) Trong thời hạn "
+        ],
+        [
          "+",
-         "b) Trong thời hạn 05 ngày làm việc, tính từ ngày công dân hoàn thành việc đăng ký miễn gọi nhập ngũ trong thời chiến, Ban Chỉ huy quân sự cấp xã tổng hợp kết quả báo cáo Bộ Tư lệnh Thủ đô Hà Nội, Bộ Tư lệnh Thành phố Hồ Chí Minh, Bộ Chỉ huy quân sự cấp tỉnh; đồng thời lập danh sách để quản lý."
+         "05 ngày làm việc, tính từ ngày công dân hoàn thành việc đăng ký miễn gọi nhập ngũ trong thời chiến"
+        ],
+        [
+         "=",
+         ", Ban Chỉ huy quân sự cấp xã tổng hợp kết quả báo cáo "
+        ],
+        [
+         "+",
+         "Bộ Tư lệnh Thủ đô Hà Nội, Bộ Tư lệnh Thành phố Hồ Chí Minh, Bộ"
+        ],
+        [
+         "=",
+         " Chỉ huy quân sự cấp "
+        ],
+        [
+         "+",
+         "tỉnh; đồng thời lập"
+        ],
+        [
+         "=",
+         " danh sách để quản lý."
         ]
        ],
        "same": false
@@ -312,39 +1802,39 @@
    "instructions": [
     {
      "text": "Sửa đổi, bổ sung khoản 1 Điều 3",
-     "result": "chưa có văn bản cũ"
+     "result": "ok"
     },
     {
      "text": "Sửa đổi, bổ sung khoản 2 như sau:",
-     "result": "chưa có văn bản cũ"
+     "result": "ok"
     },
     {
      "text": "Sửa đổi, bổ sung điểm a, điểm c và điểm d khoản 3 như sau:",
-     "result": "chưa có văn bản cũ"
+     "result": "ok"
     },
     {
      "text": "Sửa đổi, bổ sung khoản 3 Điều 5",
-     "result": "chưa có văn bản cũ"
+     "result": "ok"
     },
     {
      "text": "Sửa đổi, bổ sung khoản 2 Điều 6",
-     "result": "chưa có văn bản cũ"
+     "result": "ok"
     },
     {
      "text": "Sửa đổi, bổ sung khoản 1 như sau:",
-     "result": "chưa có văn bản cũ"
+     "result": "ok"
     },
     {
      "text": "Sửa đổi, bổ sung điểm b khoản 2 như sau:",
-     "result": "chưa có văn bản cũ"
+     "result": "ok"
     },
     {
      "text": "Sửa đổi, bổ sung khoản 2 Điều 8",
-     "result": "chưa có văn bản cũ"
+     "result": "ok"
     },
     {
      "text": "Sửa đổi, bổ sung khoản 2 Điều 9",
-     "result": "chưa có văn bản cũ"
+     "result": "ok"
     }
    ]
   },
@@ -352,39 +1842,352 @@
    "heading": "Chương II SỬA ĐỔI, BỔ SUNG MỘT SÓ ĐIÊU CỦA NGHỊ ĐỊNH SÓ 14/2016/NĐ-CP NGÀY 15 THÁNG 3 NĂM 2016 CỦA CHÍNH PHỦ QUY ĐỊNH NGÀNH, NGHÈ CHUYÊN MÔN PHÙ HỢP YÊU CẦU CỦA QUÂN ĐỘI NHÂN DÂN ĐÓI VỚI CÔNG DÂN NỮ TRONG ĐỘ TUỔI THỰC HIỆN NGHĨA VỤ QUẦN SỰ; CÔNG DÂN THUỘC DIỆN MIỄN GỌI NHẬP NGŨ TRONG THỜI CHIẾN VÀ VIỆC HUÁN LUYỆN BINH SĨ DỰ BỊ HÀNG HAI ĐƯỢC SỬA ĐỔI, BỔ SUNG BỞI NGHỊ ĐỊNH SÓ 220/2025/NĐ-CP NGÀY 07 THÁNG 8 NĂM 2025 CỦA CHÍNH PHỦ",
    "target": {
     "number": "14/2016/NĐ-CP",
-    "title": null,
-    "pdf": null,
-    "url": null
+    "title": "Quy định ngành, nghề chuyên môn phù hợp yêu cầu của Quân đội nhân dân đối với công dân nữ trong độ tuổi thực hiện nghĩa vụ quân sự; công dân thuộc diện miễn gọi nhập ngũ trong thời chiến và việc huấn luyện binh sĩ dự bị hạng hai",
+    "pdf": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2016/03/14.signed.pdf",
+    "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=183847"
    },
    "articles": [
     {
      "num": "4",
-     "heading": "Sửa đổi, bổ sung điểm d khoản 2 như sau:",
-     "status": "chỉ có chữ mới",
+     "heading": "Điều 4. Sắp xếp, quản lý công đân nữ có ngành, nghề chuyên môn đã đăng ký phục vụ trong ngạch dự bị",
+     "status": "sửa",
      "rows": [
       {
-       "old": null,
+       "old": [
+        [
+         "=",
+         "Điều 4. Sắp xếp, quản lý công đân nữ có ngành, nghề chuyên môn đã đăng ký phục vụ trong ngạch dự bị"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "Điều 4. Sắp xếp, quản lý công đân nữ có ngành, nghề chuyên môn đã đăng ký phục vụ trong ngạch dự bị"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "1. Thủ tướng Chính phủ quyết định giao chỉ tiêu kế hoạch xây dựng và huy động lực lượng dự Đị động viên, Bộ trưởng Bộ Quốc phòng quyết định giao chỉ tiêu kế hoạch về quy mô, loại hình tổ chức, số lượng đơn vị dự bị động viên và căn cứ danh sách công dân nữ có ngành, nghề chuyên môn phù hợp yêu cầu của Quân đội nhân dân đã đăng ký phục vụ trong ngạch dự bị (sau đây gọi chung là nữ binh sĩ dự bị) để sắp xếp vào đơn vị dự bị động viên."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "1. Thủ tướng Chính phủ quyết định giao chỉ tiêu kế hoạch xây dựng và huy động lực lượng dự Đị động viên, Bộ trưởng Bộ Quốc phòng quyết định giao chỉ tiêu kế hoạch về quy mô, loại hình tổ chức, số lượng đơn vị dự bị động viên và căn cứ danh sách công dân nữ có ngành, nghề chuyên môn phù hợp yêu cầu của Quân đội nhân dân đã đăng ký phục vụ trong ngạch dự bị (sau đây gọi chung là nữ binh sĩ dự bị) để sắp xếp vào đơn vị dự bị động viên."
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "2. Nguyên tắc sắp xếp"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "2. Nguyên tắc sắp xếp"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "a) Sắp xếp nữ bính sĩ dự bị có chuyên môn phủ hợp với chức danh biên chế, nếu thiếu thì sắp xếp nữ binh sĩ dự bị có chuyên môn tương ứng;"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "a) Sắp xếp nữ bính sĩ dự bị có chuyên môn phủ hợp với chức danh biên chế, nếu thiếu thì sắp xếp nữ binh sĩ dự bị có chuyên môn tương ứng;"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "b) Sắp xếp những nữ binh sĩ dự bị có nơi cư trú gần nhau hoặc cùng nơi làm việc vào một đơn vị;"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "b) Sắp xếp những nữ binh sĩ dự bị có nơi cư trú gần nhau hoặc cùng nơi làm việc vào một đơn vị;"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "e) Sắp xếp nữ binh sĩ dự bị nhóm A vào đơn vị bảo đảm chiến đấu trực thuộc quân chủng, bình chủng, đơn vị bộ đội địa phương;"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "e) Sắp xếp nữ binh sĩ dự bị nhóm A vào đơn vị bảo đảm chiến đấu trực thuộc quân chủng, bình chủng, đơn vị bộ đội địa phương;"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "-",
+         "d"
+        ],
+        [
+         "=",
+         ") Sắp xếp nữ binh sĩ "
+        ],
+        [
+         "-",
+         "đự"
+        ],
+        [
+         "=",
+         " bị nhóm A, nhóm B vào các đơn vị sau:\nĐơn vị hậu cần"
+        ],
+        [
+         "-",
+         ","
+        ],
+        [
+         "=",
+         " kỹ thuật trực thuộc Bộ Quốc phòng, quân khu, quân đoàn, quân "
+        ],
+        [
+         "-",
+         "chúng"
+        ],
+        [
+         "=",
+         ", binh chủng, binh đoàn, Bộ Tư lệnh Thủ đô Hà Nội, Bộ Tư lệnh Thành phố Hồ Chí Minh, Bộ Chỉ huy quân sự "
+        ],
+        [
+         "-",
+         "tỉnh, thành phố trực thuộc Trung ương"
+        ],
+        [
+         "=",
+         ", Nhà trường quân đội; đơn vị chuyên môn dự bị do các Bộ, cơ quan ngang Bộ"
+        ],
+        [
+         "-",
+         ", cơ quan thuộc Chính phủ"
+        ],
+        [
+         "=",
+         " và Ủy ban nhân dân "
+        ],
+        [
+         "-",
+         "tỉnh, thành phố\ntrực thuộc Trung ương"
+        ],
+        [
+         "=",
+         " xây dựng; cơ quan trực thuộc Bộ Quốc phòng,"
+        ],
+        [
+         "-",
+         " Bộ Tư lệnh"
+        ],
+        [
+         "=",
+         " quân khu, quân đoàn, quân chủng, binh chủng, binh đoàn; cơ quan trực thuộc Bộ Tư lệnh Thủ đô Hà Nội, Bộ Tư lệnh Thành phố Hồ Chí Minh, Bộ Chỉ huy quân sự "
+        ],
+        [
+         "-",
+         "tỉnh, thành phố trực thuộc Trung ương và Ban Chỉ huy quân sự huyện, quận, thị xã, thành phố thuộc tỉnh và đơn vị hành chính tương đương"
+        ],
+        [
+         "=",
+         "."
+        ]
+       ],
        "new": [
         [
          "+",
-         "đ) Sắp xếp nữ binh sĩ dự bị nhóm A, nhóm B vào các đơn vị sau:\nĐơn vị hậu cần - kỹ thuật trực thuộc Bộ Quốc phòng, quân khu, quân đoàn, quân chủng, binh chủng, binh đoàn, Bộ đội Biên phòng, Bộ Tư lệnh Pháo binh - Tên lửa, Bộ Tư lệnh Thủ đô Hà Nội, Bộ Tư lệnh Thành phố Hồ Chí Minh, Bộ Chỉ huy quân sự cấp tỉnh, Nhà trường quân đội; đơn vị chuyên môn dự bị do các bộ, cơ quan ngang bộ và Ủy ban nhân dân cấp tỉnh xây dựng; cơ quan trực thuộc Bộ Quốc phòng, quân khu, quân đoàn, quân chủng, binh chủng, binh đoàn, Bộ đội Biên phòng, Bộ Tư lệnh Pháo binh - Tên lửa; cơ quan trực thuộc Bộ Tư lệnh Thủ đô Hà Nội, Bộ Tư lệnh Thành phố Hồ Chí Minh, Bộ Chỉ huy quân sự cấp tỉnh."
+         "đ"
+        ],
+        [
+         "=",
+         ") Sắp xếp nữ binh sĩ "
+        ],
+        [
+         "+",
+         "dự"
+        ],
+        [
+         "=",
+         " bị nhóm A, nhóm B vào các đơn vị sau:\nĐơn vị hậu cần"
+        ],
+        [
+         "+",
+         " -"
+        ],
+        [
+         "=",
+         " kỹ thuật trực thuộc Bộ Quốc phòng, quân khu, quân đoàn, quân "
+        ],
+        [
+         "+",
+         "chủng"
+        ],
+        [
+         "=",
+         ", binh chủng, binh đoàn"
+        ],
+        [
+         "+",
+         ", Bộ đội Biên phòng, Bộ Tư lệnh Pháo binh - Tên lửa"
+        ],
+        [
+         "=",
+         ", Bộ Tư lệnh Thủ đô Hà Nội, Bộ Tư lệnh Thành phố Hồ Chí Minh, Bộ Chỉ huy quân sự "
+        ],
+        [
+         "+",
+         "cấp tỉnh"
+        ],
+        [
+         "=",
+         ", Nhà trường quân đội; đơn vị chuyên môn dự bị do các bộ, cơ quan ngang bộ và Ủy ban nhân dân "
+        ],
+        [
+         "+",
+         "cấp tỉnh"
+        ],
+        [
+         "=",
+         " xây dựng; cơ quan trực thuộc Bộ Quốc phòng, quân khu, quân đoàn, quân chủng, binh chủng, binh đoàn"
+        ],
+        [
+         "+",
+         ", Bộ đội Biên phòng, Bộ Tư lệnh Pháo binh - Tên lửa"
+        ],
+        [
+         "=",
+         "; cơ quan trực thuộc Bộ Tư lệnh Thủ đô Hà Nội, Bộ Tư lệnh Thành phố Hồ Chí Minh, Bộ Chỉ huy quân sự "
+        ],
+        [
+         "+",
+         "cấp tỉnh"
+        ],
+        [
+         "=",
+         "."
         ]
        ],
        "same": false
-      }
-     ]
-    },
-    {
-     "num": "4",
-     "heading": "Sửa đổi, bổ sung khoản 3 như sau:",
-     "status": "chỉ có chữ mới",
-     "rows": [
+      },
       {
-       "old": null,
+       "old": [
+        [
+         "=",
+         "3"
+        ],
+        [
+         "-",
+         ". Ban Chỉ huy quân sự huyện, quận, thị xã, thành phố thuộc tỉnh và đơn vị hành chính tương đương (sau đây gọi chung là"
+        ],
+        [
+         "=",
+         " Ban Chỉ huy quân sự cấp "
+        ],
+        [
+         "-",
+         "huyện)"
+        ],
+        [
+         "=",
+         " chủ trì, phối hợp đơn vị tiếp nhận nữ binh sĩ dự bị và"
+        ],
+        [
+         "-",
+         " Ban Chỉ huy quân sự xã, phường, thị trấn,"
+        ],
+        [
+         "=",
+         " cơ quan, tổ chức nơi nữ binh sĩ dự bị đã đăng ký phục vụ trong ngạch dự bị, "
+        ],
+        [
+         "-",
+         "để"
+        ],
+        [
+         "=",
+         " tổ chức sắp xếp và quản lý nữ binh sĩ dự bị đã biên "
+        ],
+        [
+         "-",
+         "chế"
+        ],
+        [
+         "=",
+         " vào đơn vị dự bị động viên."
+        ],
+        [
+         "-",
+         "\nChương HT MIỄN GỌI NHẬP NGŨ TRONG THỜI CHIẾN"
+        ]
+       ],
        "new": [
         [
+         "=",
+         "3"
+        ],
+        [
          "+",
-         "3, Ban Chỉ huy quân sự cấp xã chủ trì, phối hợp với đơn vị tiếp nhận nữ binh sĩ dự bị và Cơ quan, tổ chức nơi nữ binh sĩ dự bị đã đăng ký phục vụ trong ngạch dự bị, đề tổ chức sắp xếp và quản lý nữ binh sĩ dự bị đã biên chê vào đơn vị dự bị động viên."
+         ","
+        ],
+        [
+         "=",
+         " Ban Chỉ huy quân sự cấp "
+        ],
+        [
+         "+",
+         "xã"
+        ],
+        [
+         "=",
+         " chủ trì, phối hợp"
+        ],
+        [
+         "+",
+         " với"
+        ],
+        [
+         "=",
+         " đơn vị tiếp nhận nữ binh sĩ dự bị và Cơ quan, tổ chức nơi nữ binh sĩ dự bị đã đăng ký phục vụ trong ngạch dự bị, "
+        ],
+        [
+         "+",
+         "đề"
+        ],
+        [
+         "=",
+         " tổ chức sắp xếp và quản lý nữ binh sĩ dự bị đã biên "
+        ],
+        [
+         "+",
+         "chê"
+        ],
+        [
+         "=",
+         " vào đơn vị dự bị động viên."
         ]
        ],
        "same": false
@@ -393,66 +2196,400 @@
     },
     {
      "num": "9",
-     "heading": "Sửa đổi, bổ sung khoản 1 như sau:",
-     "status": "chỉ có chữ mới",
+     "heading": "Điều 9. Xác nhận số lượng công dân đang làm việc tại cơ quan; tổ chức VÀ, việc phục vụ trong Quân đội nhân dân đối với công dân thuộc điện miễn gọi nhập ngũ",
+     "status": "sửa",
      "rows": [
       {
-       "old": null,
+       "old": [
+        [
+         "=",
+         "Điều 9. Xác nhận số lượng công dân đang làm việc tại cơ quan; tổ chức VÀ, việc phục vụ trong Quân đội nhân dân đối với công dân thuộc điện miễn gọi nhập ngũ"
+        ]
+       ],
        "new": [
         [
+         "=",
+         "Điều 9. Xác nhận số lượng công dân đang làm việc tại cơ quan; tổ chức VÀ, việc phục vụ trong Quân đội nhân dân đối với công dân thuộc điện miễn gọi nhập ngũ"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "1. Hằng năm, người đứng đầu các doanh nghiệp quy định tại Điểm o Khoản 2 Điều 7 của Nghị định này báo cáo số lượng công dân đang làm việc tại doanh nghiệp về Bộ Tư lệnh Thủ đô Hà Nội, Bộ Tư lệnh Thành phố Hồ Chí Minh, Bộ Chỉ huy quân sự "
+        ],
+        [
+         "-",
+         "tỉnh, thành phố trực thuộc Trung ương"
+        ],
+        [
+         "=",
+         " (sau đây gọi chung là Bộ Chỉ huy quân sự cấp tỉnh) nơi doanh nghiệp đặt trụ sở chính; Bộ Chỉ huy quân sự cấp tỉnh chủ trì, "
+        ],
+        [
+         "-",
+         "phôi"
+        ],
+        [
+         "=",
+         " hợp cơ quan liên quan "
+        ],
+        [
+         "-",
+         "thắm"
+        ],
+        [
+         "=",
+         " định, Chủ tịch Ủy ban nhân dân cấp tỉnh xác nhận."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "1. Hằng năm, người đứng đầu các doanh nghiệp quy định tại điểm o khoản 2 Điều 7 của Nghị định này báo cáo số lượng công dân đang làm việc tại doanh nghiệp về Bộ Tư lệnh Thủ đô Hà Nội, Bộ Tư lệnh Thành phố Hồ Chí Minh, Bộ Chỉ huy quân sự "
+        ],
+        [
          "+",
-         "1. Hằng năm, người đứng đầu các doanh nghiệp quy định tại điểm o khoản 2 Điều 7 của Nghị định này báo cáo số lượng công dân đang làm việc tại doanh nghiệp về Bộ Tư lệnh Thủ đô Hà Nội, Bộ Tư lệnh Thành phố Hồ Chí Minh, Bộ Chỉ huy quân sự cấp tỉnh (sau đây gọi chung là Bộ Chỉ huy quân sự cấp tỉnh) nơi\ndoanh nghiệp đặt trụ sở chính; Bộ Chỉ huy quân sự cấp tỉnh chủ trì, phối hợp cơ quan liên quan thâm định, Chủ tịch Ủy ban nhân dân cấp tỉnh xác nhận."
+         "cấp tỉnh"
+        ],
+        [
+         "=",
+         " (sau đây gọi chung là Bộ Chỉ huy quân sự cấp tỉnh) nơi\ndoanh nghiệp đặt trụ sở chính; Bộ Chỉ huy quân sự cấp tỉnh chủ trì, "
+        ],
+        [
+         "+",
+         "phối"
+        ],
+        [
+         "=",
+         " hợp cơ quan liên quan "
+        ],
+        [
+         "+",
+         "thâm"
+        ],
+        [
+         "=",
+         " định, Chủ tịch Ủy ban nhân dân cấp tỉnh xác nhận."
         ]
        ],
        "same": false
-      }
-     ]
-    },
-    {
-     "num": "9",
-     "heading": "Sửa đổi, bổ sung khoản 2 như sau:",
-     "status": "chỉ có chữ mới",
-     "rows": [
+      },
       {
-       "old": null,
+       "old": [
+        [
+         "=",
+         "2"
+        ],
+        [
+         "-",
+         "."
+        ],
+        [
+         "=",
+         " Ban Chỉ huy quân sự cấp "
+        ],
+        [
+         "-",
+         "huyện"
+        ],
+        [
+         "=",
+         " xác nhận tỷ lệ phần trăm số công dân được miễn gọi nhập ngũ của các cơ quan, tổ chức"
+        ],
+        [
+         "-",
+         ", nơi cơ quan, tổ chức đặt"
+        ],
+        [
+         "=",
+         " trụ sở chính."
+        ]
+       ],
        "new": [
         [
+         "=",
+         "2"
+        ],
+        [
          "+",
-         "2, Ban Chỉ huy quân sự cấp xã xác nhận tỷ lệ phần trăm số công dân được miễn gọi nhập ngũ của các cơ quan, tổ chức có trụ sở chính trên địa bàn cấp xã."
+         ","
+        ],
+        [
+         "=",
+         " Ban Chỉ huy quân sự cấp "
+        ],
+        [
+         "+",
+         "xã"
+        ],
+        [
+         "=",
+         " xác nhận tỷ lệ phần trăm số công dân được miễn gọi nhập ngũ của các cơ quan, tổ chức"
+        ],
+        [
+         "+",
+         " có"
+        ],
+        [
+         "=",
+         " trụ sở chính"
+        ],
+        [
+         "+",
+         " trên địa bàn cấp xã"
+        ],
+        [
+         "=",
+         "."
         ]
        ],
        "same": false
+      },
+      {
+       "old": [
+        [
+         "=",
+         "3. Công dân thuộc diện miễn gọi nhập ngũ nếu có đơn tình nguyện phục vụ trong Quân đội nhân dân và được sự đồng ý ý của người đứng đâu cơ quan, tổ chức quản lý, sử dụng công dân đó thì có thể được gọi nhập ngũ."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "3. Công dân thuộc diện miễn gọi nhập ngũ nếu có đơn tình nguyện phục vụ trong Quân đội nhân dân và được sự đồng ý ý của người đứng đâu cơ quan, tổ chức quản lý, sử dụng công dân đó thì có thể được gọi nhập ngũ."
+        ]
+       ],
+       "same": true
       }
      ]
     },
     {
      "num": "13",
-     "heading": "Sửa đổi, bổ sung khoản 2 như sau:",
-     "status": "chỉ có chữ mới",
+     "heading": "Điều 13. Giao chỉ tiêu huấn luyện binh sĩ dự bị hạng hai",
+     "status": "sửa",
      "rows": [
       {
-       "old": null,
+       "old": [
+        [
+         "=",
+         "Điều 13. Giao chỉ tiêu huấn luyện binh sĩ dự bị hạng hai"
+        ]
+       ],
        "new": [
         [
+         "=",
+         "Điều 13. Giao chỉ tiêu huấn luyện binh sĩ dự bị hạng hai"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "1. Hằng năm, Thủ tướng Chính phủ quyết định giao chỉ tiêu cho Ủy ban nhân dân cấp tỉnh và các Bộ, ngành tuyển chọn binh sĩ dự bị hạng hai giao cho các đơn vị quân đội tổ chức huân luyện."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "1. Hằng năm, Thủ tướng Chính phủ quyết định giao chỉ tiêu cho Ủy ban nhân dân cấp tỉnh và các Bộ, ngành tuyển chọn binh sĩ dự bị hạng hai giao cho các đơn vị quân đội tổ chức huân luyện."
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "2"
+        ],
+        [
+         "-",
+         "."
+        ],
+        [
+         "=",
+         " Căn cứ Quyết định của Thủ tướng Chính phủ, Chủ tịch Ủy ban nhân dân cấp tỉnh "
+        ],
+        [
+         "-",
+         "giao cho Ủy ban nhân dân cấp huyện chỉ tiêu tuyển chọn và gợi binh sĩ dự bị hạng hai tập trung huấn luyện; người đứng đầu các Bộ, ngành"
+        ],
+        [
+         "=",
+         " giao chỉ tiêu "
+        ],
+        [
+         "-",
+         "tuyên"
+        ],
+        [
+         "=",
+         " chọn binh sĩ dự bị hạng hai tập trung huấn luyện cho đơn vị trực thuộc."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "2"
+        ],
+        [
          "+",
-         "2, Căn cứ Quyết định của Thủ tướng Chính phủ, Chủ tịch Ủy ban nhân dân cấp tỉnh quyết định giao chỉ tiêu tuyển chọn binh sĩ dự bị hạng hai tập trung huấn luyện cho Ủy ban nhân dân cấp xã; người đứng đầu bộ, cơ quan ngang bộ giao chỉ tiêu tuyển chọn binh sĩ dự bị hạng hai tập trung huấn luyện cho cơ quan, đơn vị trực thuộc.\nCăn cứ Quyết định của Chủ tịch Ủy ban nhân dân cấp tỉnh hoặc người đứng đầu bộ, cơ quan ngang bộ, Chủ tịch Ủy ban nhân dân cấp xã, người đứng đầu cơ quan, đơn vị trực thuộc bộ, cơ quan ngang bộ quyết định tuyển chọn binh sĩ dự bị hạng hai tập trung huấn luyện."
+         ","
+        ],
+        [
+         "=",
+         " Căn cứ Quyết định của Thủ tướng Chính phủ, Chủ tịch Ủy ban nhân dân cấp tỉnh "
+        ],
+        [
+         "+",
+         "quyết định"
+        ],
+        [
+         "=",
+         " giao chỉ tiêu "
+        ],
+        [
+         "+",
+         "tuyển"
+        ],
+        [
+         "=",
+         " chọn binh sĩ dự bị hạng hai tập trung huấn luyện cho "
+        ],
+        [
+         "+",
+         "Ủy ban nhân dân cấp xã; người đứng đầu bộ, cơ quan ngang bộ giao chỉ tiêu tuyển chọn binh sĩ dự bị hạng hai tập trung huấn luyện cho cơ quan, "
+        ],
+        [
+         "=",
+         "đơn vị trực thuộc."
+        ],
+        [
+         "+",
+         "\nCăn cứ Quyết định của Chủ tịch Ủy ban nhân dân cấp tỉnh hoặc người đứng đầu bộ, cơ quan ngang bộ, Chủ tịch Ủy ban nhân dân cấp xã, người đứng đầu cơ quan, đơn vị trực thuộc bộ, cơ quan ngang bộ quyết định tuyển chọn binh sĩ dự bị hạng hai tập trung huấn luyện."
         ]
        ],
        "same": false
-      }
-     ]
-    },
-    {
-     "num": "13",
-     "heading": "Sửa đổi, bổ sung khoản 3 như sau:",
-     "status": "chỉ có chữ mới",
-     "rows": [
+      },
       {
-       "old": null,
+       "old": [
+        [
+         "=",
+         "3. Căn cứ Quyết định của Chủ tịch Ủy ban nhân dân cấp "
+        ],
+        [
+         "-",
+         "huyện"
+        ],
+        [
+         "=",
+         " hoặc người đứng đầu cơ quan, đơn vị trực thuộc "
+        ],
+        [
+         "-",
+         "các "
+        ],
+        [
+         "=",
+         "Bộ, "
+        ],
+        [
+         "-",
+         "ngành"
+        ],
+        [
+         "=",
+         " có binh sĩ dự bị hạng hai đăng ký nghĩa vụ quân sự trên địa "
+        ],
+        [
+         "-",
+         "bản cấp huyện"
+        ],
+        [
+         "=",
+         ", Chỉ huy trưởng Ban Chỉ huy quân sự cấp "
+        ],
+        [
+         "-",
+         "huyện"
+        ],
+        [
+         "=",
+         " gọi từng binh sĩ dự bị hạng hai tập trung, bàn giao cho các đơn vị quân đội được "
+        ],
+        [
+         "-",
+         "giaø"
+        ],
+        [
+         "=",
+         " nhiệm vụ huấn luyện."
+        ]
+       ],
        "new": [
         [
+         "=",
+         "3. Căn cứ Quyết định"
+        ],
+        [
          "+",
-         "3. Căn cứ Quyết định tuyển chọn binh sĩ dự bị hạng hai tập trung huấn luyện của Chủ tịch Ủy ban nhân dân cấp xã hoặc người đứng đầu cơ quan, đơn vị trực thuộc bộ, cơ quan ngang bộ có binh sĩ dự bị hạng hai đăng ký nghĩa vụ quân sự trên địa bàn cấp xã, Chỉ huy trưởng Ban Chỉ huy quân sự cấp Xã gọi từng binh sĩ dự bị hạng hai tập trung, kiểm tra sức khỏe, bàn giao cho các đơn vị Quân đội được giao nhiệm vụ huấn luyện."
+         " tuyển chọn binh sĩ dự bị hạng hai tập trung huấn luyện"
+        ],
+        [
+         "=",
+         " của Chủ tịch Ủy ban nhân dân cấp "
+        ],
+        [
+         "+",
+         "xã"
+        ],
+        [
+         "=",
+         " hoặc người đứng đầu cơ quan, đơn vị trực thuộc bộ, "
+        ],
+        [
+         "+",
+         "cơ quan ngang bộ"
+        ],
+        [
+         "=",
+         " có binh sĩ dự bị hạng hai đăng ký nghĩa vụ quân sự trên địa "
+        ],
+        [
+         "+",
+         "bàn cấp xã"
+        ],
+        [
+         "=",
+         ", Chỉ huy trưởng Ban Chỉ huy quân sự cấp "
+        ],
+        [
+         "+",
+         "Xã"
+        ],
+        [
+         "=",
+         " gọi từng binh sĩ dự bị hạng hai tập trung, "
+        ],
+        [
+         "+",
+         "kiểm tra sức khỏe, "
+        ],
+        [
+         "=",
+         "bàn giao cho các đơn vị Quân đội được "
+        ],
+        [
+         "+",
+         "giao"
+        ],
+        [
+         "=",
+         " nhiệm vụ huấn luyện."
         ]
        ],
        "same": false
@@ -461,9 +2598,69 @@
     },
     {
      "num": "15",
-     "heading": "Sửa đổi, bổ sung khoản 4 Điều 15",
-     "status": "chỉ có chữ mới",
+     "heading": "Điều 15. Thời gian, nội dung huấn luyện và việc chuyển hạng cho binh sĩ dự bị hạng hai thành binh sĩ dự bị hạng một",
+     "status": "sửa",
      "rows": [
+      {
+       "old": [
+        [
+         "=",
+         "Điều 15. Thời gian, nội dung huấn luyện và việc chuyển hạng cho binh sĩ dự bị hạng hai thành binh sĩ dự bị hạng một"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "Điều 15. Thời gian, nội dung huấn luyện và việc chuyển hạng cho binh sĩ dự bị hạng hai thành binh sĩ dự bị hạng một"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "1. Thời gian huấn luyện: 06 tháng."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "1. Thời gian huấn luyện: 06 tháng."
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "2. Nội dung huấn luyện, bao gồm: Giáo dục chính trị, pháp luật, huấn luyện quân sự, hậu cần, kỹ thuật."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "2. Nội dung huấn luyện, bao gồm: Giáo dục chính trị, pháp luật, huấn luyện quân sự, hậu cần, kỹ thuật."
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "3. Bộ trưởng Bộ Quốc phòng quy định nội đung, chương trình huấn luyện; số lần huấn luyện, thời gian huấn luyện của mỗi lần, nhưng 0! năm không quá 02 lần tập trung huấn luyện.\n4, Binh sĩ dự bị hạng hai huấn luyện đủ thời gian, đủ nội dung quy định tại Khoản 1, Khoản 2 Điều này thì được xét chuyên thành binh sĩ dự bị hạng một. Chỉ huy trưởng Ban Chỉ huy quân sự cấp huyện ra quyết định và cấp giấy chứng nhận binh sĩ dự bị."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "3. Bộ trưởng Bộ Quốc phòng quy định nội đung, chương trình huấn luyện; số lần huấn luyện, thời gian huấn luyện của mỗi lần, nhưng 0! năm không quá 02 lần tập trung huấn luyện.\n4, Binh sĩ dự bị hạng hai huấn luyện đủ thời gian, đủ nội dung quy định tại Khoản 1, Khoản 2 Điều này thì được xét chuyên thành binh sĩ dự bị hạng một. Chỉ huy trưởng Ban Chỉ huy quân sự cấp huyện ra quyết định và cấp giấy chứng nhận binh sĩ dự bị."
+        ]
+       ],
+       "same": true
+      },
       {
        "old": null,
        "new": [
@@ -480,31 +2677,31 @@
    "instructions": [
     {
      "text": "Sửa đổi, bổ sung điểm d khoản 2 như sau:",
-     "result": "chưa có văn bản cũ"
+     "result": "ok"
     },
     {
      "text": "Sửa đổi, bổ sung khoản 3 như sau:",
-     "result": "chưa có văn bản cũ"
+     "result": "ok"
     },
     {
      "text": "Sửa đổi, bổ sung khoản 1 như sau:",
-     "result": "chưa có văn bản cũ"
+     "result": "ok"
     },
     {
      "text": "Sửa đổi, bổ sung khoản 2 như sau:",
-     "result": "chưa có văn bản cũ"
+     "result": "ok"
     },
     {
      "text": "Sửa đổi, bổ sung khoản 2 như sau:",
-     "result": "chưa có văn bản cũ"
+     "result": "ok"
     },
     {
      "text": "Sửa đổi, bổ sung khoản 3 như sau:",
-     "result": "chưa có văn bản cũ"
+     "result": "ok"
     },
     {
      "text": "Sửa đổi, bổ sung khoản 4 Điều 15",
-     "result": "chưa có văn bản cũ"
+     "result": "ok (khoản mới)"
     }
    ]
   },
@@ -512,25 +2709,415 @@
    "heading": "Chương IH SỬA ĐỔI, BỔ SUNG MỘT SÓ ĐIÊU CỦA NGHỊ ĐỊNH SÓ 168/2018/NĐ-CP NGÀY 28 THÁNG 12 NĂM 2018 CỦA CHÍNH PHỦ VÈ CÔNG TÁC QUỐC PHÒNG Ở BỘ NGÀNH TRUNG ƯƠNG, ĐỊA PHƯƠNG ĐƯỢC SỬA ĐỔI, BỔ SUNG BỞI NGHỊ ĐỊNH SÓ 220/2025/NĐ-CP NGÀY 07 THÁNG 8 NĂM 2025 CỦA CHÍNH PHỦ",
    "target": {
     "number": "168/2018/NĐ-CP",
-    "title": null,
-    "pdf": null,
-    "url": null
+    "title": "Về công tác quốc phòng ở Bộ, ngành trung ương, địa phương",
+    "pdf": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2019/01/168.signed.pdf",
+    "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=195712"
    },
    "articles": [
     {
      "num": "11",
-     "heading": "Sửa đổi, bổ sung điểm e khoản 4 Điều 11",
-     "status": "chỉ có chữ mới",
+     "heading": "Điều 11. Trách nhiệm của địa phương",
+     "status": "sửa",
      "rows": [
       {
-       "old": null,
+       "old": [
+        [
+         "=",
+         "Điều 11. Trách nhiệm của địa phương"
+        ]
+       ],
        "new": [
         [
+         "=",
+         "Điều 11. Trách nhiệm của địa phương"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "1. Hội đồng: nhân dân\nˆ mình có trách. nhiệm thực Ì hiện quy định của -pháp luật về tổ chức. chính uyền, địa Phương và Điều 37 Luật Quốc: phòng. - ấn hộ ¿ `\nÌ áể cấp, long phạm. vì nhiệm : vụ, :quyền: “hạn tủa \"\nì quyền giaO; phối hợp với. cơ quan, tổ chức liên quan thực hiện kế hoạch bảo:"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "1. Hội đồng: nhân dân\nˆ mình có trách. nhiệm thực Ì hiện quy định của -pháp luật về tổ chức. chính uyền, địa Phương và Điều 37 Luật Quốc: phòng. - ấn hộ ¿ `\nÌ áể cấp, long phạm. vì nhiệm : vụ, :quyền: “hạn tủa \"\nì quyền giaO; phối hợp với. cơ quan, tổ chức liên quan thực hiện kế hoạch bảo:"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "2. Trách nhiệm của Ủy ban nhân dân cấp tỉnh -\n-8) Thực hiện nhiệm vụ, quyền hạn theo quy định của pháp luật về tổ chức chính quyền địa phương và Điều 38 Luật Quốc phòng;"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "2. Trách nhiệm của Ủy ban nhân dân cấp tỉnh -\n-8) Thực hiện nhiệm vụ, quyền hạn theo quy định của pháp luật về tổ chức chính quyền địa phương và Điều 38 Luật Quốc phòng;"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "b) Tuyên truyền, phổ biến quan điểm, đường lối, chủ trương của Đảng, chính sách, pháp luật của Nhà nước về quốc phòng; thực hiện giáo dục quốc phòng và an ninh theo quy định của pháp luật;\n€) Xây dựng tiềm lực, thực lực quốc phòng, hệ thống chính trị, khối đại đoàn kết toàn đân, cơ sở vững mạnh toàn diện đáp ú ứng yêu cầu xây dựng nền quốc phòng toàn dân, thế trận quốc phòng toàn dân gắn với nền an ninh nhân dân, thế trận an ninh nhân dân trong khu vực phòng thủ;\nd Kết hợp kinh tế - xã hội với quốc phòng và quốc phòng với kinh tế - xã hội; kết hợp quốc phòng với an ninh và đối ngoại theo quy định của pháp luật;"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "b) Tuyên truyền, phổ biến quan điểm, đường lối, chủ trương của Đảng, chính sách, pháp luật của Nhà nước về quốc phòng; thực hiện giáo dục quốc phòng và an ninh theo quy định của pháp luật;\n€) Xây dựng tiềm lực, thực lực quốc phòng, hệ thống chính trị, khối đại đoàn kết toàn đân, cơ sở vững mạnh toàn diện đáp ú ứng yêu cầu xây dựng nền quốc phòng toàn dân, thế trận quốc phòng toàn dân gắn với nền an ninh nhân dân, thế trận an ninh nhân dân trong khu vực phòng thủ;\nd Kết hợp kinh tế - xã hội với quốc phòng và quốc phòng với kinh tế - xã hội; kết hợp quốc phòng với an ninh và đối ngoại theo quy định của pháp luật;"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "đ) Chuẩn bị các điều kiện cần thiết bảo đảm động viên quốc phòng theo - quy định của pháp luật và cấp có thẩm quyền giao;"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "đ) Chuẩn bị các điều kiện cần thiết bảo đảm động viên quốc phòng theo - quy định của pháp luật và cấp có thẩm quyền giao;"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "e) Xây dựng kế hoạch và thực hiện các biện pháp về chiến tranh thông tin, chiên tranh không gian mạng;\nø) Chủ động xử lý có hiệu quả các tình huống liên quan đến quốc phòng; chuẩn bị mọi mặt, thực hiện lệnh, quyết định, biện pháp trong giới nghiêm, thiết quân luật, tình trạng khẩn cấp về quốc phòng, tình trạng chiến tranh, động viên cục bộ, tổng động viên, . đáp ứng yêu câu chiến đấu và phục vụ chiến đấu lâu đài của địa phương; sẵn sàng vũ trang toàn dân bảo vệ Tổ quốc theo quy định của pháp luật;"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "e) Xây dựng kế hoạch và thực hiện các biện pháp về chiến tranh thông tin, chiên tranh không gian mạng;\nø) Chủ động xử lý có hiệu quả các tình huống liên quan đến quốc phòng; chuẩn bị mọi mặt, thực hiện lệnh, quyết định, biện pháp trong giới nghiêm, thiết quân luật, tình trạng khẩn cấp về quốc phòng, tình trạng chiến tranh, động viên cục bộ, tổng động viên, . đáp ứng yêu câu chiến đấu và phục vụ chiến đấu lâu đài của địa phương; sẵn sàng vũ trang toàn dân bảo vệ Tổ quốc theo quy định của pháp luật;"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "h) Lãnh đạo, chỉ đạo xây dựng và hoạt động cơ quan quân sự địa phương cấp tỉnh - cơ quan thường trực công tác quốc phòng của địa phương;\n1) Chỉ đạo xây dựng, kiện toàn và hoạt động Ban chỉ huy quân sự của cơ quan, tổ chức, tổ chức kinh tế, đơn vị sự nghiệp công lập trên địa bàn; căn cứ yêu cầu, nhiệm vụ quốc phòng, đề nghị Bộ Quốc phòng bố trí sĩ quan. quân đội biệt phái làm công tác quốc phòng theo quy định của pháp luật;"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "h) Lãnh đạo, chỉ đạo xây dựng và hoạt động cơ quan quân sự địa phương cấp tỉnh - cơ quan thường trực công tác quốc phòng của địa phương;\n1) Chỉ đạo xây dựng, kiện toàn và hoạt động Ban chỉ huy quân sự của cơ quan, tổ chức, tổ chức kinh tế, đơn vị sự nghiệp công lập trên địa bàn; căn cứ yêu cầu, nhiệm vụ quốc phòng, đề nghị Bộ Quốc phòng bố trí sĩ quan. quân đội biệt phái làm công tác quốc phòng theo quy định của pháp luật;"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "k) Thực hiện chế độ, chính sách đối với lực lượng vũ trang nhân dân, thân nhân của người phục vụ trong lực lượng vũ trang nhân dân; chính sách hậu phương quân đội, chính sách ưu đãi người có công với cách mạng theo quy định của pháp luật, :\nš = ¬\n\" Phối hợp với. Bộ Quốc phòng, cơ quan, fÕ 'chức liên chiến. lược, quy hoạch, kế. hoạch, đề án, nhiệm -vụ quốc phòng cấp. CỐ. thâm\nđảm nhu câu dự trữ quốc gia cho quốc phòng;"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "k) Thực hiện chế độ, chính sách đối với lực lượng vũ trang nhân dân, thân nhân của người phục vụ trong lực lượng vũ trang nhân dân; chính sách hậu phương quân đội, chính sách ưu đãi người có công với cách mạng theo quy định của pháp luật, :\nš = ¬\n\" Phối hợp với. Bộ Quốc phòng, cơ quan, fÕ 'chức liên chiến. lược, quy hoạch, kế. hoạch, đề án, nhiệm -vụ quốc phòng cấp. CỐ. thâm\nđảm nhu câu dự trữ quốc gia cho quốc phòng;"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "m) Phối hợp với Bộ Quốc phòng, cơ quan, tổ chức liên quan chỉ đạo xây - dựng cơ sở vật chất, kỹ thuật; phát triển công nghiệp quốc phòng, an ninh; khoa học, công nghệ quân sự; huy động tiềm lực khoa học, công nghệ của cơ quan, tổ chức, cá nhân ở địa phương phục vụ quốc phòng;"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "m) Phối hợp với Bộ Quốc phòng, cơ quan, tổ chức liên quan chỉ đạo xây - dựng cơ sở vật chất, kỹ thuật; phát triển công nghiệp quốc phòng, an ninh; khoa học, công nghệ quân sự; huy động tiềm lực khoa học, công nghệ của cơ quan, tổ chức, cá nhân ở địa phương phục vụ quốc phòng;"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "n) Thanh tra, kiểm tra, sơ kết, tổng kết, báo cáo; thực hiện công tác thi đua khen thưởng: giải quyết khiếu nại, tố cáo, xử lý vi phạm công tác quốc phòng theo quy định của pháp luật;."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "n) Thanh tra, kiểm tra, sơ kết, tổng kết, báo cáo; thực hiện công tác thi đua khen thưởng: giải quyết khiếu nại, tố cáo, xử lý vi phạm công tác quốc phòng theo quy định của pháp luật;."
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "o) Thực hiện nhiệm vụ khác về quốc phòng theo c quy định của a pháp luật, Bộ trưởng Bộ Quốc phòng, Tư lệnh quân khu và cấp có thẩm quyền giao."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "o) Thực hiện nhiệm vụ khác về quốc phòng theo c quy định của a pháp luật, Bộ trưởng Bộ Quốc phòng, Tư lệnh quân khu và cấp có thẩm quyền giao."
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "3. Trách nhiệm của Ủy ban nhân dân cấp huyện\n2) Thực hiện quy định tại điểm a, điểm b, điểm c, điểm d, điểm đ, điểm e, điểm g, điểm k, điểm n, điểm o khoản 2 Điều này;"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "3. Trách nhiệm của Ủy ban nhân dân cấp huyện\n2) Thực hiện quy định tại điểm a, điểm b, điểm c, điểm d, điểm đ, điểm e, điểm g, điểm k, điểm n, điểm o khoản 2 Điều này;"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "b) Lãnh đạo, chỉ đạo xây dựng và hoạt động Ban chỉ huy quân sự cấp huyện - cơ quan thường trực công tác quốc phòng của địa phương;"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "b) Lãnh đạo, chỉ đạo xây dựng và hoạt động Ban chỉ huy quân sự cấp huyện - cơ quan thường trực công tác quốc phòng của địa phương;"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "c) Chỉ đạo xây dựng, kiện toàn và hoạt động Ban chỉ huy quân sự của cơ quan, tổ chức, tổ chức kinh tế, đơn vị sự nghiệp công lập trên địa bàn theo thẩm quyền;"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "c) Chỉ đạo xây dựng, kiện toàn và hoạt động Ban chỉ huy quân sự của cơ quan, tổ chức, tổ chức kinh tế, đơn vị sự nghiệp công lập trên địa bàn theo thẩm quyền;"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "đ) Phối hợp với cơ quan, tổ chức liên quan thực hiện chiến lược, quy hoạch, kế hoạch, đề án và nhiệm vụ quốc phòng được giao;"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "đ) Phối hợp với cơ quan, tổ chức liên quan thực hiện chiến lược, quy hoạch, kế hoạch, đề án và nhiệm vụ quốc phòng được giao;"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "đ) Phối hợp với cơ quan, tổ chức liên quan tham gia xây dựng cơ sở vật chất, kỹ thuật; phát triển công nghiệp quốc phòng, an ninh; khoa học, công nghệ quân sự; huy động tiềm lực khoa học, công nghệ của cơ quan, tổ chức,\ncá nhân ở cấp huyện phục vụ quốc phòng:"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "đ) Phối hợp với cơ quan, tổ chức liên quan tham gia xây dựng cơ sở vật chất, kỹ thuật; phát triển công nghiệp quốc phòng, an ninh; khoa học, công nghệ quân sự; huy động tiềm lực khoa học, công nghệ của cơ quan, tổ chức,\ncá nhân ở cấp huyện phục vụ quốc phòng:"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "e) Chuẩn bị các điều kiện cần thiết bảo đảm động viên quốc phòng theo -.quy định của pháp luật và cấp có thẩm quyền giao."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "e) Chuẩn bị các điều kiện cần thiết bảo đảm động viên quốc phòng theo -.quy định của pháp luật và cấp có thẩm quyền giao."
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "4. Trách nhiệm của Ủy ban nhân dân cấp xã .."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "4. Trách nhiệm của Ủy ban nhân dân cấp xã .."
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "a) Thực hiện quy định tại điểm 8, điểm b, điểm c, điểm d, điểm đ, điểm g, điểm k, điểm n, điểm o khoản 2 Điều này;"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "a) Thực hiện quy định tại điểm 8, điểm b, điểm c, điểm d, điểm đ, điểm g, điểm k, điểm n, điểm o khoản 2 Điều này;"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "b) Lãnh đạo, chỉ đạo xây dựng và hoạt động Ban chỉ huy quân sự cấp xã - cơ quan thường trực công tác quốc phòng của địa phương;\n©) Tham gia thực hiện chiến lược, quy hoạch, kế hoạch, đề án và nhiệm vụ ¡quốc phòng được giao;"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "b) Lãnh đạo, chỉ đạo xây dựng và hoạt động Ban chỉ huy quân sự cấp xã - cơ quan thường trực công tác quốc phòng của địa phương;\n©) Tham gia thực hiện chiến lược, quy hoạch, kế hoạch, đề án và nhiệm vụ ¡quốc phòng được giao;"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "d).Tham gia xây. dựng cơ sở vật chất, kỹ thuật: phục. vụ phát: tên: công nghiệp quốc phòng, an ninh; thực hiện quyết định của cấp có thẩm quyền về\nXã phục vụ quốc phòng; -\nhuy động tiềm lực khoa. học, công nghệ. của cơ quan, tổ chức, cá nhân ở cấp ¬ :\nli"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "d).Tham gia xây. dựng cơ sở vật chất, kỹ thuật: phục. vụ phát: tên: công nghiệp quốc phòng, an ninh; thực hiện quyết định của cấp có thẩm quyền về\nXã phục vụ quốc phòng; -\nhuy động tiềm lực khoa. học, công nghệ. của cơ quan, tổ chức, cá nhân ở cấp ¬ :\nli"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "đ) Thực hiện động viên quốc phòng theo quy định của pháp luật và cấp có thẩm quyền giao; ."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "đ) Thực hiện động viên quốc phòng theo quy định của pháp luật và cấp có thẩm quyền giao; ."
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "e) Thực hiện "
+        ],
+        [
+         "-",
+         "các biện pháp về chiến tranh thông tin, chiến tranh. không gian mạng theo"
+        ],
+        [
+         "=",
+         " nhiệm vụ được giao"
+        ],
+        [
+         "-",
+         "."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "e)"
+        ],
+        [
          "+",
-         "e) Phối hợp với các cơ quan, tổ chức liên quan tham gia thực hiện chiến lược, quy hoạch, kế hoạch, đề án và nhiệm vụ quốc phòng được giao;"
+         " Phối hợp với các cơ quan, tổ chức liên quan tham gia"
+        ],
+        [
+         "=",
+         " thực hiện "
+        ],
+        [
+         "+",
+         "chiến lược, quy hoạch, kế hoạch, đề án và"
+        ],
+        [
+         "=",
+         " nhiệm vụ "
+        ],
+        [
+         "+",
+         "quốc phòng "
+        ],
+        [
+         "=",
+         "được giao"
+        ],
+        [
+         "+",
+         ";"
         ]
        ],
        "same": false
+      },
+      {
+       "old": [
+        [
+         "=",
+         "5. Ủy ban Mặt trận TỔ. quốc Việt Nam của địa phương có trách nhiệm\nthực hiện nhiệm vụ, quyền hạn về quốc phòng theo quy định tại Điều 39 Luật Quốc phòng."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "5. Ủy ban Mặt trận TỔ. quốc Việt Nam của địa phương có trách nhiệm\nthực hiện nhiệm vụ, quyền hạn về quốc phòng theo quy định tại Điều 39 Luật Quốc phòng."
+        ]
+       ],
+       "same": true
       }
      ]
     }
@@ -538,7 +3125,7 @@
    "instructions": [
     {
      "text": "Sửa đổi, bổ sung điểm e khoản 4 Điều 11",
-     "result": "chưa có văn bản cũ"
+     "result": "ok"
     }
    ]
   },
@@ -985,32 +3572,150 @@
    "heading": "Chương V SỬA ĐỔI, BỔ SUNG MỘT SÓ ĐIỀU CỦA NGHỊ ĐỊNH SÓ 72/2020/NĐ-CP NGÀY 30 THÁNG 6 NĂM 2020 CỦA CHÍNH PHỦ QUY ĐỊNH CHI TIẾT MỘT SÓ ĐIỀU CỦA LUẬT DÂN QUÂN TỰ VỆ VÈ TỔ CHỨC XÂY DỤNG LỰC LƯỢNG VÀ CHÉ ĐỘ, CHÍNH SÁCH ĐÓI VỚI ĐÂN QUẦN TỰ VỆ ĐƯỢC SỬA ĐỔI, BỔ SUNG BỞI NGHỊ ĐỊNH SÓ 16/2025/NĐ-CP NGÀY 04 THÁNG 02 NĂM 2025 VÀ NGHỊ ĐỊNH SÓ 220/2025/NĐ-CP NGÀY 07 THÁNG 8 NĂM 2025 CỦA CHÍNH PHỦ",
    "target": {
     "number": "72/2020/NĐ-CP",
-    "title": null,
-    "pdf": null,
-    "url": null
+    "title": "Quy định chi tiết một số điều của Luật Dân quân tự vệ về tổ chức xây dựng lực lượng và chế độ, chính sách đối với Dân quân tự vệ",
+    "pdf": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2020/07/72.signed.pdf",
+    "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=200359"
    },
    "articles": [
     {
      "num": "1",
-     "heading": "Sửa đổi, bổ sung Điều 1",
-     "status": "chỉ có chữ mới",
+     "heading": "Điều 1. Phạm vi điều chỉnh",
+     "status": "sửa",
      "rows": [
       {
-       "old": null,
-       "new": [
+       "old": [
         [
-         "+",
+         "=",
          "Điều 1. Phạm vi điều chỉnh"
         ]
        ],
-       "same": false
-      },
-      {
-       "old": null,
        "new": [
         [
+         "=",
+         "Điều 1. Phạm vi điều chỉnh"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "Nghị định này quy định chi tiết một số điều của Luật Dân quân tự vệ về:\nPhân cấp quản lý đơn vị Dân quân tự vệ"
+        ],
+        [
+         "-",
+         ";"
+        ],
+        [
+         "=",
+         " số lượng Phó chỉ huy trưởng, tiêu chuẩn, định mức trang thiết bị làm việc của"
+        ],
+        [
+         "-",
+         " Ban chỉ huy quân sự cấp xã,"
+        ],
+        [
+         "=",
+         " Ban chỉ huy quân sự cơ quan, tổ chức; trang phục, sao mũ, phù hiệu của Dân quân tự vệ"
+        ],
+        [
+         "-",
+         ";"
+        ],
+        [
+         "=",
+         " mức hưởng chế độ phụ cấp"
+        ],
+        [
+         "-",
+         " các"
+        ],
+        [
+         "=",
+         " chức vụ chỉ huy Dân quân tự vệ"
+        ],
+        [
+         "-",
+         ";"
+        ],
+        [
+         "=",
+         " định mức bảo đảm chế độ, chính sách cho từng thành phần Dân quân tự vệ"
+        ],
+        [
+         "-",
+         ";"
+        ],
+        [
+         "=",
+         " điều kiện, mức hưởng, trình tự, thủ tục và cơ quan có trách nhiệm bảo đảm kinh phí, chế độ, chính sách cho Dân quân tự vệ không tham gia bảo hiểm xã hội, bảo hiểm "
+        ],
+        [
+         "-",
+         "M tế"
+        ],
+        [
+         "=",
+         " bị ốm đau, bị tai nạn, chết"
+        ],
+        [
+         "-",
+         "."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "Nghị định này quy định chi tiết một số điều của Luật Dân quân tự vệ về:\nPhân cấp quản lý đơn vị Dân quân tự vệ"
+        ],
+        [
          "+",
-         "Nghị định này quy định chi tiết một số điều của Luật Dân quân tự vệ về:\nPhân cấp quản lý đơn vị Dân quân tự vệ, số lượng phó chỉ huy trưởng, tiêu chuẩn, định mức trang thiết bị, làm việc của Ban Chỉ huy quân sự cơ quan, tổ\nchức; trang phục, sao mũ, phù hiệu của Dân quân tự vệ, mức hưởng chế độ phụ cấp chức vụ chỉ huy Dân quân tự vệ, định mức bảo đảm chế độ, chính sách cho từng thành phần Dân quân tự vệ, điều kiện, mức hưởng, trình tự, thủ tục và cơ quan có trách nhiệm bảo đảm kinh phí, chế độ, chính sách cho Dân quân tự vệ không tham gia bảo hiểm xã hội, bảo hiểm \\ tế, bị ốm đau, bị tai nạn, chết"
+         ","
+        ],
+        [
+         "=",
+         " số lượng phó chỉ huy trưởng, tiêu chuẩn, định mức trang thiết bị"
+        ],
+        [
+         "+",
+         ","
+        ],
+        [
+         "=",
+         " làm việc của Ban Chỉ huy quân sự cơ quan, tổ\nchức; trang phục, sao mũ, phù hiệu của Dân quân tự vệ"
+        ],
+        [
+         "+",
+         ","
+        ],
+        [
+         "=",
+         " mức hưởng chế độ phụ cấp chức vụ chỉ huy Dân quân tự vệ"
+        ],
+        [
+         "+",
+         ","
+        ],
+        [
+         "=",
+         " định mức bảo đảm chế độ, chính sách cho từng thành phần Dân quân tự vệ"
+        ],
+        [
+         "+",
+         ","
+        ],
+        [
+         "=",
+         " điều kiện, mức hưởng, trình tự, thủ tục và cơ quan có trách nhiệm bảo đảm kinh phí, chế độ, chính sách cho Dân quân tự vệ không tham gia bảo hiểm xã hội, bảo hiểm "
+        ],
+        [
+         "+",
+         "\\ tế,"
+        ],
+        [
+         "=",
+         " bị ốm đau, bị tai nạn, chết"
         ]
        ],
        "same": false
@@ -1019,62 +3724,199 @@
     },
     {
      "num": "4",
-     "heading": "Sửa đổi, bổ sung Điều 4",
-     "status": "chỉ có chữ mới",
+     "heading": "Điều 4. Số lượng Phó chỉ huy trưởng Ban Chỉ huy quân sự cơ quan, tổ chức",
+     "status": "sửa",
      "rows": [
       {
-       "old": null,
+       "old": [
+        [
+         "=",
+         "Điều 4. Số lượng Phó chỉ huy trưởng Ban chỉ huy quân sự "
+        ],
+        [
+         "-",
+         "cấp xã,"
+        ]
+       ],
        "new": [
         [
+         "=",
+         "Điều 4. Số lượng Phó chỉ huy trưởng Ban Chỉ huy quân sự "
+        ],
+        [
          "+",
-         "Điều 4. Số lượng Phó chỉ huy trưởng Ban Chỉ huy quân sự cơ quan, tổ chức"
+         "cơ quan, tổ chức"
         ]
        ],
        "same": false
       },
       {
-       "old": null,
-       "new": [
+       "old": [
         [
-         "+",
-         "Ban Chỉ huy quân sự cơ quan, tổ chức bố trí 01 Phó Chỉ huy trưởng. Căn cứ yêu cầu nhiệm vụ quốc phòng, quân sự và tổ chức, hoạt động của cơ quan, tổ chức, Tư lệnh Bộ Tư lệnh Thủ đô Hà Nội, Tư lệnh Bộ Tư lệnh Thành phố Hồ Chí Minh, Chỉ huy trưởng Bộ Chỉ huy quân sự cấp tỉnh xem xét, quyết định bể nhiệm không quá 02 Phó Chỉ huy trưởng theo đề nghị của người đứng đầu cơ quan, tổ chức."
+         "=",
+         "Ban chỉ huy quân sự cơ quan, tổ chức"
         ]
        ],
+       "new": [
+        [
+         "=",
+         "Ban Chỉ huy quân sự cơ quan, tổ chức"
+        ],
+        [
+         "+",
+         " bố trí 01 Phó Chỉ huy trưởng. Căn cứ yêu cầu nhiệm vụ quốc phòng, quân sự và tổ chức, hoạt động của cơ quan, tổ chức, Tư lệnh Bộ Tư lệnh Thủ đô Hà Nội, Tư lệnh Bộ Tư lệnh Thành phố Hồ Chí Minh, Chỉ huy trưởng Bộ Chỉ huy quân sự cấp tỉnh xem xét, quyết định bể nhiệm không quá 02 Phó Chỉ huy trưởng theo đề nghị của người đứng đầu cơ quan, tổ chức."
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "-",
+         "1. Số lượng Phó chỉ huy trưởng Ban chỉ huy quân sự cấp xã như sau:"
+        ]
+       ],
+       "new": null,
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "-",
+         "a) Đơn vị hành chính cấp xã loại 1, xã biên giới, ven biển, đảo được bố trí không quá 02 Phó chỉ huy trưởng. Căn cứ tình hình thực tế, Ủy ban nhân dân cấp tỉnh trình Hội đồng nhân dân cùng cấp quyết định số lượng Phó chỉ huy trưởng Ban chỉ huy quân sự cấp xã trong số lượng người hoạt động không chuyên trách ở cấp xã quy định tại khoản 4 Điều 2 Nghị định sô 34/2019/NĐ-CP ngày 24 tháng 4 năm 2019 của Chính phủ sửa đổi, bổ sung một số quy định về cán bộ, công chức cấp xã và người hoạt động không chuyên trách ở cấp xã, ở thôn, tổ dân phố;"
+        ]
+       ],
+       "new": null,
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "-",
+         "b) Đơn vị hành chính cấp xã không thuộc trường hợp quy định tại điểm a khoản 1 Điều này bô trí 01 Phó chỉ huy trưởng."
+        ]
+       ],
+       "new": null,
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "-",
+         "2. Ban chỉ huy quân sự cơ quan, tổ chức bố trí 01 Phó chỉ huy trưởng.\nCăn cứ yêu cầu nhiệm vụ quốc phòng, quân sự và tổ chức, hoạt động của cơ quan, tổ chức, Tư lệnh Bộ Tư lệnh Thủ đô Hà Nội, Tư lệnh Bộ Tư lệnh Thành phố Hồ Chí Minh, Chỉ huy trưởng Bộ chỉ huy quân sự cấp tỉnh xem xét, quyết định bỗ nhiệm không quá 02 Phó Chỉ huy trưởng theo đề nghị của người đứng đầu cơ quan, tổ chức."
+        ]
+       ],
+       "new": null,
        "same": false
       }
      ]
     },
     {
      "num": "5",
-     "heading": "Sửa đổi, bổ sung Điều 5",
-     "status": "chỉ có chữ mới",
+     "heading": "Điều 5. Tiêu chuẩn, định mức trang thiết bị làm việc của Ban Chỉ huy quân sự cơ quan, tổ chức, đơn vị dân quân thường trực",
+     "status": "sửa",
      "rows": [
       {
-       "old": null,
+       "old": [
+        [
+         "=",
+         "Điều 5. Tiêu chuẩn, định mức trang thiết bị làm việc của Ban chỉ huy quân sự "
+        ],
+        [
+         "-",
+         "cấp xã, Ban chỉ huy quân sự "
+        ],
+        [
+         "=",
+         "cơ quan, tổ chức, đơn vị dân quân thường trực"
+        ]
+       ],
        "new": [
         [
-         "+",
+         "=",
          "Điều 5. Tiêu chuẩn, định mức trang thiết bị làm việc của Ban Chỉ huy quân sự cơ quan, tổ chức, đơn vị dân quân thường trực"
         ]
        ],
        "same": false
       },
       {
-       "old": null,
+       "old": [
+        [
+         "=",
+         "1"
+        ],
+        [
+         "-",
+         ","
+        ],
+        [
+         "=",
+         " Tiêu chuẩn, định mức cơ bản trang thiết bị làm việc của Ban chỉ huy quân sự "
+        ],
+        [
+         "-",
+         "cập xã"
+        ],
+        [
+         "=",
+         " theo quy định tại Phụ lục I ban hành kèm theo Nghị định này."
+        ]
+       ],
        "new": [
         [
+         "=",
+         "1"
+        ],
+        [
          "+",
-         "1. Tiêu chuẩn, định mức cơ bản trang thiết bị làm việc của Ban Chỉ huy quân Sự cơ quan, tổ chức theo quy định tại Phụ lục I ban hành kèm theo Nghị định này."
+         "."
+        ],
+        [
+         "=",
+         " Tiêu chuẩn, định mức cơ bản trang thiết bị làm việc của Ban Chỉ huy quân Sự "
+        ],
+        [
+         "+",
+         "cơ quan, tổ chức"
+        ],
+        [
+         "=",
+         " theo quy định tại Phụ lục I ban hành kèm theo Nghị định này."
         ]
        ],
        "same": false
       },
       {
-       "old": null,
+       "old": [
+        [
+         "=",
+         "2. Căn cứ quy định tại khoản 1 Điều này, người đứng đầu cơ quan, tổ chức quyết định trang "
+        ],
+        [
+         "-",
+         "thiệt"
+        ],
+        [
+         "=",
+         " bị nơi làm việc của Ban chỉ huy quân sự cơ quan, tổ chức cho phù hợp."
+        ],
+        [
+         "-",
+         "\n- Hằng ngày, Ban chỉ huy quân sự cấp xã, Ban chỉ huy quân sự cơ quan, tổ chức, đơn vị dân quân thường trực được cập 01 sô Báo Quân đội nhân dân.\nĐịa phương bảo đảm kinh phí mua báo cho Ban chỉ huy quân sự cấp xã, đơn vị dân quân thường trực; cơ quan, tổ chức bảo đảm kinh phí mua báo cho Ban chỉ huy quân sự cơ quan, tổ chức mình."
+        ]
+       ],
        "new": [
         [
+         "=",
+         "2. Căn cứ quy định tại khoản 1 Điều này, người đứng đầu cơ quan, tổ chức quyết định trang "
+        ],
+        [
          "+",
-         "2. Căn cứ quy định tại khoản 1 Điều này, người đứng đầu cơ quan, tổ chức quyết định trang thiết bị nơi làm việc của Ban Chỉ huy quân sự cơ quan, tổ chức cho phù hợp."
+         "thiết"
+        ],
+        [
+         "=",
+         " bị nơi làm việc của Ban Chỉ huy quân sự cơ quan, tổ chức cho phù hợp."
         ]
        ],
        "same": false
@@ -1093,14 +3935,23 @@
     },
     {
      "num": "6",
-     "heading": "Sửa đổi, bổ sung Điều 6",
-     "status": "chỉ có chữ mới",
+     "heading": "Điều 6. Trang phục, sao mũ, phù hiệu các chức vụ chỉ huy của Ban",
+     "status": "sửa",
      "rows": [
       {
-       "old": null,
+       "old": [
+        [
+         "=",
+         "Điều 6. Trang phục, sao mũ, phù hiệu các chức vụ chỉ huy của Ban"
+        ],
+        [
+         "-",
+         " chỉ huy quân sự cấp xã, Ban chí huy quân sự cơ quan, tổ chức, Dân quân tự vệ"
+        ]
+       ],
        "new": [
         [
-         "+",
+         "=",
          "Điều 6. Trang phục, sao mũ, phù hiệu các chức vụ chỉ huy của Ban"
         ]
        ],
@@ -1117,32 +3968,72 @@
        "same": false
       },
       {
-       "old": null,
-       "new": [
+       "old": [
         [
-         "+",
+         "=",
          "1. Kiểu dáng, màu sắc, mẫu, tiêu chuẩn cấp phát, niên hạn trang phục, sao mũ, phù hiệu quy định tại Phụ lục II ban hành kèm theo Nghị định này."
         ]
        ],
-       "same": false
-      },
-      {
-       "old": null,
        "new": [
         [
-         "+",
+         "=",
+         "1. Kiểu dáng, màu sắc, mẫu, tiêu chuẩn cấp phát, niên hạn trang phục, sao mũ, phù hiệu quy định tại Phụ lục II ban hành kèm theo Nghị định này."
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
          "2. Dân quân tự vệ được sử dụng trang phục khi làm nhiệm vụ."
         ]
        ],
-       "same": false
+       "new": [
+        [
+         "=",
+         "2. Dân quân tự vệ được sử dụng trang phục khi làm nhiệm vụ."
+        ]
+       ],
+       "same": true
       }
      ]
     },
     {
      "num": "7",
-     "heading": "Sửa đổi, bổ sung điểm a khoản 1 như sau:",
-     "status": "chỉ có chữ mới",
+     "heading": "Điều 7. Chế độ phụ cấp chức vụ chỉ huy Dân quân tự vệ",
+     "status": "sửa",
      "rows": [
+      {
+       "old": [
+        [
+         "=",
+         "Điều 7. Chế độ phụ cấp chức vụ chỉ huy Dân quân tự vệ"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "Điều 7. Chế độ phụ cấp chức vụ chỉ huy Dân quân tự vệ"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "1, Phụ cấp chức vụ chỉ huy Dân quân tự vệ được chi trả theo tháng, mức hưởng như sau:"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "1, Phụ cấp chức vụ chỉ huy Dân quân tự vệ được chi trả theo tháng, mức hưởng như sau:"
+        ]
+       ],
+       "same": true
+      },
       {
        "old": null,
        "new": [
@@ -1152,14 +4043,7 @@
         ]
        ],
        "same": false
-      }
-     ]
-    },
-    {
-     "num": "7",
-     "heading": "Sửa đổi, bổ sung điểm b khoản 1 như sau:",
-     "status": "chỉ có chữ mới",
-     "rows": [
+      },
       {
        "old": null,
        "new": [
@@ -1169,22 +4053,223 @@
         ]
        ],
        "same": false
-      }
-     ]
-    },
-    {
-     "num": "8",
-     "heading": "Sửa đổi, bổ sung Điều 8",
-     "status": "chỉ có chữ mới",
-     "rows": [
+      },
       {
        "old": null,
        "new": [
         [
          "+",
-         "Điều 8. Chế độ phụ cấp hằng tháng của thôn đội trưởng"
+         "e) Ủy viễn Ban Chỉ đạo\nMột lãnh đạo thuộc các Sở: Nội vụ, Tài chính, Giáo dục và Đào tạo, Y tế, Xây dựng, Khoa học và Công nghệ, Văn hóa, Thê thao và Du lịch, Công Thương và Chánh Văn phòng Ủy ban nhân dân cập tỉnh;\nMột lãnh đạo: Ủy ban Mặt trận Tổ quốc Việt Nam, Ban Tuyên Giáo tỉnh ủy, Hội Cựu chiên Binh tỉnh, Hội Liên hiệp phụ nữ tỉnh, Đoàn Thanh niên Cộng sản Hồ Chí Minh tỉnh;\nPhó Tư lệnh kiêm Tham mưu trưởng: Bộ Tư lệnh Thủ đô Hà Nội, Bộ Tư lệnh Thành phố Hồ Chí Minh; Phó Chỉ huy trưởng kiêm Tham mưu trưởng Bộ Chỉ huy quân sự cấp tỉnh; Chỉ huy trưởng Bộ đội Biên phòng thuộc Bộ Chỉ huy quân sự cấp tỉnh."
         ]
        ],
+       "same": false
+      },
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "e) Ủy viên Ban Chỉ đạo là một số cán bộ chủ chốt theo cơ cấu tổ chức của Ủy ban nhân dân, Chính trị viên, Phó Chỉ huy trưởng Ban Chỉ huy quân sự cấp xã và một số Trưởng thôn, Tổ trưởng Tổ dân phố thuộc địa bàn trọng điểm phòng không nhân dân."
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "=",
+         "a) Chỉ huy trưởng, Chính trị viên Ban chỉ huy quân sự cấp xã; Chỉ huy trưởng, Chính trị viên, Ban chỉ huy quân sự cơ quan, tổ chức: 357.600 đồng:"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "a) Chỉ huy trưởng, Chính trị viên Ban chỉ huy quân sự cấp xã; Chỉ huy trưởng, Chính trị viên, Ban chỉ huy quân sự cơ quan, tổ chức: 357.600 đồng:"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "b) Phó Chỉ huy trưởng, Chính trị viên phó Ban chỉ huy quân sự cấp xã;\nPhó Chỉ huy trưởng, Chính trị viên phó Ban chỉ huy quân sự cơ quan, tổ chức;\nTiểu đoàn trưởng, Chính trị viên tiểu đoàn; Hải đoàn trưởng, Chính trị viên hải đoàn; Hải đội trưởng, Chính trị viên hải đội đân quân thường trực; Đại đội trưởng, Chính trị viên đại đội Dân quân tự vệ cơ động: 327.800 đồng;"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "b) Phó Chỉ huy trưởng, Chính trị viên phó Ban chỉ huy quân sự cấp xã;\nPhó Chỉ huy trưởng, Chính trị viên phó Ban chỉ huy quân sự cơ quan, tổ chức;\nTiểu đoàn trưởng, Chính trị viên tiểu đoàn; Hải đoàn trưởng, Chính trị viên hải đoàn; Hải đội trưởng, Chính trị viên hải đội đân quân thường trực; Đại đội trưởng, Chính trị viên đại đội Dân quân tự vệ cơ động: 327.800 đồng;"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "e) Phó Tiểu đoàn trưởng, Chính trị viên phó tiêu đoàn; Phó Hải đoàn trưởng, Chính trị viên phó hải đoàn; Phó Hải đội trưởng, Chính trị viên phó hải đội dân quân thường trực; Phó Đại đội trưởng, Chính trị viên phó đại đội Dân quân tự vệ cơ động: 312.900 đồng:"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "e) Phó Tiểu đoàn trưởng, Chính trị viên phó tiêu đoàn; Phó Hải đoàn trưởng, Chính trị viên phó hải đoàn; Phó Hải đội trưởng, Chính trị viên phó hải đội dân quân thường trực; Phó Đại đội trưởng, Chính trị viên phó đại đội Dân quân tự vệ cơ động: 312.900 đồng:"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "đ) Đại đội trưởng, Chính trị viên đại đội; Hải đội trưởng, Chính trị viên hải đội; Trung đội trưởng dân quân cơ động, Trung đội trưởng dân quân thường trực: 298.000 đồng:"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "đ) Đại đội trưởng, Chính trị viên đại đội; Hải đội trưởng, Chính trị viên hải đội; Trung đội trưởng dân quân cơ động, Trung đội trưởng dân quân thường trực: 298.000 đồng:"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "đ) Thôn đội trưởng: 178.800 đồng và hưởng thêm 29.800 đồng khi kiêm nhiệm chức vụ tiểu đội trưởng, hoặc 35.760 đồng khi kiêm nhiệm chức vụ trung đội trưởng dân quân tại chỗ. Trường hợp thôn chỉ tổ chức tổ dân quân tại chỗ thì được hưởng thêm 29.800 đồng:"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "đ) Thôn đội trưởng: 178.800 đồng và hưởng thêm 29.800 đồng khi kiêm nhiệm chức vụ tiểu đội trưởng, hoặc 35.760 đồng khi kiêm nhiệm chức vụ trung đội trưởng dân quân tại chỗ. Trường hợp thôn chỉ tổ chức tổ dân quân tại chỗ thì được hưởng thêm 29.800 đồng:"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "e) Phó Đại đội trưởng, Chính trị viên phó đại đội; Phó Hải đội trưởng, Chính trị viên phó hải đội: 223.500 đồng;\nø) Trung đội trưởng; Tiểu đội trưởng dân quân thường trực: 178.800 đồng:"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "e) Phó Đại đội trưởng, Chính trị viên phó đại đội; Phó Hải đội trưởng, Chính trị viên phó hải đội: 223.500 đồng;\nø) Trung đội trưởng; Tiểu đội trưởng dân quân thường trực: 178.800 đồng:"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "h) Tiểu đội trưởng, Thuyền trưởng, Khẩu đội trưởng: 149.000 đồng."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "h) Tiểu đội trưởng, Thuyền trưởng, Khẩu đội trưởng: 149.000 đồng."
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "2. Thời gian được hưởng phụ cấp chức vụ tính từ ngày có quyết định bổ nhiệm và thực hiện cho đến ngày có quyết định thôi giữ chức vụ đó; trường hợp giữ chức vụ từ 15 ngày trở lên trong tháng thì được hưởng phụ cấp cả\ntháng, giữ chức vụ dưới 15 ngày trong tháng thì được hưởng 50% phụ cấp chức vụ của tháng đó."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "2. Thời gian được hưởng phụ cấp chức vụ tính từ ngày có quyết định bổ nhiệm và thực hiện cho đến ngày có quyết định thôi giữ chức vụ đó; trường hợp giữ chức vụ từ 15 ngày trở lên trong tháng thì được hưởng phụ cấp cả\ntháng, giữ chức vụ dưới 15 ngày trong tháng thì được hưởng 50% phụ cấp chức vụ của tháng đó."
+        ]
+       ],
+       "same": true
+      }
+     ]
+    },
+    {
+     "num": "8",
+     "heading": "Điều 8. Chế độ phụ cấp hằng tháng của thôn đội trưởng",
+     "status": "sửa",
+     "rows": [
+      {
+       "old": [
+        [
+         "=",
+         "Điều 8. Chế độ phụ cấp hằng tháng"
+        ],
+        [
+         "-",
+         ", trợ cấp một lần của Phó Chỉ huy trưởng Ban chỉ huy quân sự cấp xã,"
+        ],
+        [
+         "=",
+         " thôn đội trưởng"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "Điều 8. Chế độ phụ cấp hằng tháng"
+        ],
+        [
+         "+",
+         " của"
+        ],
+        [
+         "=",
+         " thôn đội trưởng"
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "-",
+         "1. Đối với Phó Chỉ huy trưởng Ban chỉ huy quân sự cấp xã"
+        ]
+       ],
+       "new": null,
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "-",
+         "a) Mức phụ cấp hằng tháng thực hiện theo quy định của người hoạt động không chuyên trách ở cấp xã;"
+        ]
+       ],
+       "new": null,
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "-",
+         "b) Trường hợp chưa tham gia bảo hiểm xã hội, có thời gian công tác liên tục từ đủ 60 tháng trở lên, khi nghỉ việc được hưởng trợ cấp một lần, cứ mỗi năm công tác được tính bằng 1,5 tháng mức phụ cấp bình quân của 60 tháng cuối cùng. Trường hợp có tháng lẻ được tính như sau: Dưới 01 tháng không được trợ cấp; từ 01 tháng đến 06 tháng được hưởng trợ cấp bằng 0,8 tháng mức phụ cấp bình quân của 60 tháng cuối cùng; từ 07 tháng đến 11 tháng được hưởng trợ cấp bằng 1,5 tháng mức phụ cấp bình quân của 60 tháng cuỗi cùng."
+        ]
+       ],
+       "new": null,
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "-",
+         "2. Đối, với Thôn đội trưởng: Mức hưởng phụ cấp hằng tháng do Ủy ban nhân dân cấp tỉnh trình Hội đồng nhân dân cùng cập quyết định nhưng không thấp hơn 745.000 đồng."
+        ]
+       ],
+       "new": null,
        "same": false
       },
       {
@@ -1200,56 +4285,270 @@
      ]
     },
     {
-     "num": "12",
-     "heading": "Sửa đổi, bổ sung Điều 12",
-     "status": "chỉ có chữ mới",
+     "num": "10",
+     "heading": "Điều 10. Chế độ phụ cấp thâm niên của các chức vụ chỉ huy Ban chỉ huy quân sự cấp xã",
+     "status": "bãi bỏ",
      "rows": [
       {
-       "old": null,
-       "new": [
+       "old": [
         [
-         "+",
+         "-",
+         "Điều 10. Chế độ phụ cấp thâm niên của các chức vụ chỉ huy Ban chỉ huy quân sự cấp xã"
+        ]
+       ],
+       "new": null,
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "-",
+         "1. Chỉ huy trưởng, Chính trị viên, Phó Chỉ huy trưởng, Chính trị viên phó Ban chỉ huy quân sự cấp xã có thời gian công tác từ đủ 60 tháng trở lên được hưởng phụ cấp thâm niên. Mức phụ cập được hướng như sau: Sau 05 năm (đủ 60 tháng) công tác thì được hưởng phụ cấp thâm niên bằng 5% mức lương hiện hưởng và phụ cấp chức vụ, phụ cấp thâm niên vượt khung (nếu có) hoặc phụ cấp hằng tháng hiện hưởng; từ năm thứ sáu trở đi mỗi năm (đủ 12 tháng) được tính thêm 1%."
+        ]
+       ],
+       "new": null,
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "-",
+         "2. Chỉ huy trưởng, Chính trị viên, Phó Chỉ huy trưởng, Chính trị viên phó Ban chỉ huy quân sự cấp xã có thời gian công tác ở các ngành nghề khác nếu được hưởng phụ cấp thâm niên thì được cộng nối thời gian đó với thời gian giữ các chức vụ chỉ huy Ban chỉ huy quân sự 'cấp xã đề tính hưởng phụ cấp thâm niên. Thời gian tính hưởng phụ cấp thâm niên quy định tại khoản 1 Điều này nếu có đứt quãng thì được cộng dồn."
+        ]
+       ],
+       "new": null,
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "-",
+         "3. Chế độ phụ cấp thâm niên được tính trả cùng kỳ lương, phụ cấp hằng tháng và được tính đóng, hưởng bảo hiểm xã hội, bảo hiểm y tế."
+        ]
+       ],
+       "new": null,
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "-",
+         "4. Thời gian không được tính hưởng phụ cấp thâm niên"
+        ]
+       ],
+       "new": null,
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "-",
+         "a) Thời gian bị đình chỉ công tác hoặc bị tạm giữ, tạm giam để phục vụ công tác điều tra, truy tô, xét xử; thời gian châp hành hình phạt tù giam; thời gian tự ý nghỉ việc;"
+        ]
+       ],
+       "new": null,
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "-",
+         "b) Thời gian nghỉ việc riêng không hưởng lương hoặc phụ cấp liên tục từ 01 tháng trở lên;\n©) Thời gian nghỉ ốm đau, thai sản vượt quá thời hạn quy định của pháp luật về bảo hiểm xã hội."
+        ]
+       ],
+       "new": null,
+       "same": false
+      }
+     ]
+    },
+    {
+     "num": "12",
+     "heading": "Điều 12. Định mức bảo đảm trợ cấp, tiền ăn đối với dân quân thường trực",
+     "status": "sửa",
+     "rows": [
+      {
+       "old": [
+        [
+         "=",
          "Điều 12. Định mức bảo đảm trợ cấp, tiền ăn đối với dân quân thường trực"
         ]
        ],
-       "same": false
-      },
-      {
-       "old": null,
        "new": [
         [
+         "=",
+         "Điều 12. Định mức bảo đảm trợ cấp, tiền ăn đối với dân quân thường trực"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "1. Mức trợ cấp ngày công lao động, trợ cấp ngày công lao động tăng thêm, tiền ăn theo quy định tại điểm a, b khoản 1 Điều 11 Nghị định này; đối với dân quân thuộc hải đội dân quân thường trực thực hiện theo quy định tại khoản 2 Điều 11 Nghị định này; được bảo đảm nơi ăn, nghỉ."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "1. Mức trợ cấp ngày công lao động, trợ cấp ngày công lao động tăng thêm, tiền ăn theo quy định tại điểm a,"
+        ],
+        [
          "+",
-         "1. Mức trợ cấp ngày công lao động, trợ cấp ngày công lao động tăng thêm, tiền ăn theo quy định tại điểm a, điểm b khoản 1 Điều 11 Nghị định này; đối với dân quân thuộc hải đội dân quân thường trực thực hiện theo quy định tại khoản 2 Điều 11 Nghị định này; được bảo đảm nơi ăn, nghỉ."
+         " điểm"
+        ],
+        [
+         "=",
+         " b khoản 1 Điều 11 Nghị định này; đối với dân quân thuộc hải đội dân quân thường trực thực hiện theo quy định tại khoản 2 Điều 11 Nghị định này; được bảo đảm nơi ăn, nghỉ."
         ]
        ],
        "same": false
       },
       {
-       "old": null,
+       "old": [
+        [
+         "=",
+         "2. Mức trợ cấp một lần cho dân quân thường trực khi được công nhận hoàn thành nghĩa vụ quân sự tại ngũ trong thời bình, cứ mỗi năm phục vụ trong đơn vị dân quân thường trực được trợ cấp bằng "
+        ],
+        [
+         "-",
+         "2.980"
+        ],
+        [
+         "=",
+         ".000 đồng. Trường hợp có tháng lẻ được tính như sau: Dưới 01 tháng không được trợ cấp; từ 01 tháng đến 06 tháng được hưởng trợ cấp bằng "
+        ],
+        [
+         "-",
+         "1.490.000 đồng:"
+        ],
+        [
+         "=",
+         " từ 07 tháng đến "
+        ],
+        [
+         "-",
+         "11"
+        ],
+        [
+         "=",
+         " tháng được hưởng trợ cấp bằng "
+        ],
+        [
+         "-",
+         "2.980.000 đồng."
+        ]
+       ],
        "new": [
         [
+         "=",
+         "2. Mức trợ cấp một lần cho dân quân thường trực khi được công nhận hoàn thành"
+        ],
+        [
          "+",
-         "2. Mức trợ cấp một lần cho dân quân thường trực khi được công nhận hoàn thành thực hiện nghĩa vụ quân sự tại ngũ trong thời bình, cứ mỗi năm phục vụ trong đơn vị dân quân thường trực được trợ cấp bằng 4.680.000 đồng. Trường hợp có tháng lẻ được tính như sau: Dưới 01 tháng không được trợ cấp; từ 01 tháng đến 06 tháng được hưởng trợ cấp bằng 50% mức trợ cấp một năm phục vụ; từ 07 tháng đến I1 tháng được hưởng trợ cấp bằng một năm phục vụ."
+         " thực hiện"
+        ],
+        [
+         "=",
+         " nghĩa vụ quân sự tại ngũ trong thời bình, cứ mỗi năm phục vụ trong đơn vị dân quân thường trực được trợ cấp bằng "
+        ],
+        [
+         "+",
+         "4.680"
+        ],
+        [
+         "=",
+         ".000 đồng. Trường hợp có tháng lẻ được tính như sau: Dưới 01 tháng không được trợ cấp; từ 01 tháng đến 06 tháng được hưởng trợ cấp bằng "
+        ],
+        [
+         "+",
+         "50% mức trợ cấp một năm phục vụ;"
+        ],
+        [
+         "=",
+         " từ 07 tháng đến "
+        ],
+        [
+         "+",
+         "I1"
+        ],
+        [
+         "=",
+         " tháng được hưởng trợ cấp bằng "
+        ],
+        [
+         "+",
+         "một năm phục vụ."
         ]
        ],
        "same": false
       },
       {
-       "old": null,
+       "old": [
+        [
+         "=",
+         "3. Mức trợ cấp đặc "
+        ],
+        [
+         "-",
+         "thủ"
+        ],
+        [
+         "=",
+         " đi biển theo quy định tại khoản 3 Điều 11 Nghị định này."
+        ]
+       ],
        "new": [
         [
+         "=",
+         "3. Mức trợ cấp đặc "
+        ],
+        [
          "+",
-         "3. Mức trợ cấp đặc thù đi biển theo quy định tại khoản 3 Điều 11 Nghị định này."
+         "thù"
+        ],
+        [
+         "=",
+         " đi biển theo quy định tại khoản 3 Điều 11 Nghị định này."
         ]
        ],
        "same": false
       },
       {
-       "old": null,
+       "old": [
+        [
+         "=",
+         "4."
+        ],
+        [
+         "-",
+         " Mức hưởng các"
+        ],
+        [
+         "=",
+         " chế độ"
+        ],
+        [
+         "-",
+         ", chính sách về"
+        ],
+        [
+         "=",
+         " bảo hiểm xã hội"
+        ],
+        [
+         "-",
+         ", bảo hiểm y tế như hạ sĩ quan, binh sĩ Quân đội nhân dân Việt Nam đang tại ngũ theo quy định của pháp luật về bảo hiểm xã hội, bảo hiểm y tế."
+        ]
+       ],
        "new": [
         [
+         "=",
+         "4. Chế độ bảo hiểm xã hội"
+        ],
+        [
          "+",
-         "4. Chế độ bảo hiểm xã hội cho dân quân thường trực"
+         " cho dân quân thường trực"
         ]
        ],
        "same": false
@@ -1285,11 +4584,32 @@
        "same": false
       },
       {
-       "old": null,
+       "old": [
+        [
+         "=",
+         "5. "
+        ],
+        [
+         "-",
+         "Tiêu chuẩn vật chất hậu cần như hạ sĩ quan, binh sĩ Quân đội nhân dân Việt Nam đang tại ngũ"
+        ],
+        [
+         "=",
+         "."
+        ]
+       ],
        "new": [
         [
+         "=",
+         "5. "
+        ],
+        [
          "+",
-         "5. Dân quân thường trực khi làm nhiệm vụ mà bị thương hoặc hy sinh, được các cơ quan có thẩm quyền xác nhận là thương binh hoặc người hưởng chính sách như thương binh hoặc liệt sỹ thì ngoài việc được hưởng chính sách ưu đãi người có công do ngân sách nhà nước bảo đảm, vẫn được thực hiện chế độ tai nạn lao động, tử tuất thực hiện theo pháp luật về bảo hiểm xã hội và pháp luật về an toàn, vệ sinh lao động."
+         "Dân quân thường trực khi làm nhiệm vụ mà bị thương hoặc hy sinh, được các cơ quan có thẩm quyền xác nhận là thương binh hoặc người hưởng chính sách như thương binh hoặc liệt sỹ thì ngoài việc được hưởng chính sách ưu đãi người có công do ngân sách nhà nước bảo đảm, vẫn được thực hiện chế độ tai nạn lao động, tử tuất thực hiện theo pháp luật về bảo hiểm xã hội và pháp luật về an toàn, vệ sinh lao động"
+        ],
+        [
+         "=",
+         "."
         ]
        ],
        "same": false
@@ -1315,86 +4635,52 @@
        "same": false
       }
      ]
-    },
-    {
-     "num": "7",
-     "heading": "Sửa đổi, bổ sung điểm e khoản 3 Điều 7",
-     "status": "chỉ có chữ mới",
-     "rows": [
-      {
-       "old": null,
-       "new": [
-        [
-         "+",
-         "e) Ủy viễn Ban Chỉ đạo\nMột lãnh đạo thuộc các Sở: Nội vụ, Tài chính, Giáo dục và Đào tạo, Y tế, Xây dựng, Khoa học và Công nghệ, Văn hóa, Thê thao và Du lịch, Công Thương và Chánh Văn phòng Ủy ban nhân dân cập tỉnh;\nMột lãnh đạo: Ủy ban Mặt trận Tổ quốc Việt Nam, Ban Tuyên Giáo tỉnh ủy, Hội Cựu chiên Binh tỉnh, Hội Liên hiệp phụ nữ tỉnh, Đoàn Thanh niên Cộng sản Hồ Chí Minh tỉnh;\nPhó Tư lệnh kiêm Tham mưu trưởng: Bộ Tư lệnh Thủ đô Hà Nội, Bộ Tư lệnh Thành phố Hồ Chí Minh; Phó Chỉ huy trưởng kiêm Tham mưu trưởng Bộ Chỉ huy quân sự cấp tỉnh; Chỉ huy trưởng Bộ đội Biên phòng thuộc Bộ Chỉ huy quân sự cấp tỉnh."
-        ]
-       ],
-       "same": false
-      }
-     ]
-    },
-    {
-     "num": "7",
-     "heading": "Sửa đổi, bổ sung điểm e khoản 4 Điều 7",
-     "status": "chỉ có chữ mới",
-     "rows": [
-      {
-       "old": null,
-       "new": [
-        [
-         "+",
-         "e) Ủy viên Ban Chỉ đạo là một số cán bộ chủ chốt theo cơ cấu tổ chức của Ủy ban nhân dân, Chính trị viên, Phó Chỉ huy trưởng Ban Chỉ huy quân sự cấp xã và một số Trưởng thôn, Tổ trưởng Tổ dân phố thuộc địa bàn trọng điểm phòng không nhân dân."
-        ]
-       ],
-       "same": false
-      }
-     ]
     }
    ],
    "instructions": [
     {
      "text": "Sửa đổi, bổ sung Điều 1",
-     "result": "chưa có văn bản cũ"
+     "result": "ok"
     },
     {
      "text": "Sửa đổi, bổ sung Điều 4",
-     "result": "chưa có văn bản cũ"
+     "result": "ok"
     },
     {
      "text": "Sửa đổi, bổ sung Điều 5",
-     "result": "chưa có văn bản cũ"
+     "result": "ok"
     },
     {
      "text": "Sửa đổi, bổ sung Điều 6",
-     "result": "chưa có văn bản cũ"
+     "result": "ok"
     },
     {
      "text": "Sửa đổi, bổ sung điểm a khoản 1 như sau:",
-     "result": "chưa có văn bản cũ"
+     "result": "ok (khoản mới)"
     },
     {
      "text": "Sửa đổi, bổ sung điểm b khoản 1 như sau:",
-     "result": "chưa có văn bản cũ"
+     "result": "ok (khoản mới)"
     },
     {
      "text": "Sửa đổi, bổ sung Điều 8",
-     "result": "chưa có văn bản cũ"
+     "result": "ok"
     },
     {
      "text": "Sửa đổi, bổ sung Điều 12",
-     "result": "chưa có văn bản cũ"
+     "result": "ok"
     },
     {
      "text": "Bãi bỏ Điều 10, Điều 15a.",
-     "result": "chưa có văn bản cũ"
+     "result": "không thấy Điều 15a"
     },
     {
      "text": "Sửa đổi, bổ sung điểm e khoản 3 Điều 7",
-     "result": "chưa có văn bản cũ"
+     "result": "ok (khoản mới)"
     },
     {
      "text": "Sửa đổi, bổ sung điểm e khoản 4 Điều 7",
-     "result": "chưa có văn bản cũ"
+     "result": "ok (khoản mới)"
     }
    ]
   }

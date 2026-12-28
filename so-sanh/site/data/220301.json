@@ -1915,6 +1915,40 @@
        "same": false
       }
      ]
+    },
+    {
+     "num": "5",
+     "heading": "Thay thế cụm từ “Ủy ban nhân dân tỉnh, thành phố trực thuộc trung ương (sau đây gọi là Ủy ban nhân dân cấp tỉnh)” bằng cụm từ “Ủy ban nhân dân cấp tỉnh” tại khoản 1 Điều 5;",
+     "status": "chỉ có chữ mới",
+     "rows": [
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "tỉnh, thành phố” tại khoản 1 Điều 36;"
+        ]
+       ],
+       "same": false
+      }
+     ]
+    },
+    {
+     "num": "19",
+     "heading": "Thay thế cụm từ “bản chính hoặc bản sao có chứng thực hoặc bản sao điện tử” bằng cụm từ “bản chính hoặc bản điện tử hoặc bản sao (không bắt buộc là bản sao có chứng thực) hoặc bản sao điện tử được chứng thực từ bản chính” tại khoản 1 Điều 19, khoản 1 Điều 20, khoản 1 Điều 21, khoản 1 Điều 23, khoản 1 Điều 24, khoản 1 Điều 25, khoản 1 Điều 26;",
+     "status": "chỉ có chữ mới",
+     "rows": [
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "trực tuyến trên Cổng dịch vụ công quốc gia” tại khoản 2 Điều 19, khoản 2 Điều 20, khoản 2 và khoản 4 Điều 21, khoản 2 và khoản 4 Điều 23, khoản 2 và khoản 4 Điều 24, khoản 2 và khoản 4 Điều 25, khoản 2 và khoản 4 Điều 26, khoản 3 Điều 42, khoản 1 Điều 66."
+        ]
+       ],
+       "same": false
+      }
+     ]
     }
    ],
    "instructions": [
@@ -2097,54 +2131,7 @@
     {
      "text": "Sửa đổi, bổ sung điểm I như sau:",
      "result": "chưa có văn bản cũ"
-    }
-   ]
-  },
-  {
-   "heading": "Điều 29. Thay thế một số cụm từ trong Nghị định số 104/2025/NĐ-CP",
-   "target": {
-    "number": "104/2025/NĐ-CP",
-    "title": null,
-    "pdf": null,
-    "url": null
-   },
-   "articles": [
-    {
-     "num": "5",
-     "heading": "Thay thế cụm từ “Ủy ban nhân dân tỉnh, thành phố trực thuộc trung ương (sau đây gọi là Ủy ban nhân dân cấp tỉnh)” bằng cụm từ “Ủy ban nhân dân cấp tỉnh” tại khoản 1 Điều 5;",
-     "status": "chỉ có chữ mới",
-     "rows": [
-      {
-       "old": null,
-       "new": [
-        [
-         "+",
-         "tỉnh, thành phố” tại khoản 1 Điều 36;"
-        ]
-       ],
-       "same": false
-      }
-     ]
     },
-    {
-     "num": "19",
-     "heading": "Thay thế cụm từ “bản chính hoặc bản sao có chứng thực hoặc bản sao điện tử” bằng cụm từ “bản chính hoặc bản điện tử hoặc bản sao (không bắt buộc là bản sao có chứng thực) hoặc bản sao điện tử được chứng thực từ bản chính” tại khoản 1 Điều 19, khoản 1 Điều 20, khoản 1 Điều 21, khoản 1 Điều 23, khoản 1 Điều 24, khoản 1 Điều 25, khoản 1 Điều 26;",
-     "status": "chỉ có chữ mới",
-     "rows": [
-      {
-       "old": null,
-       "new": [
-        [
-         "+",
-         "trực tuyến trên Cổng dịch vụ công quốc gia” tại khoản 2 Điều 19, khoản 2 Điều 20, khoản 2 và khoản 4 Điều 21, khoản 2 và khoản 4 Điều 23, khoản 2 và khoản 4 Điều 24, khoản 2 và khoản 4 Điều 25, khoản 2 và khoản 4 Điều 26, khoản 3 Điều 42, khoản 1 Điều 66."
-        ]
-       ],
-       "same": false
-      }
-     ]
-    }
-   ],
-   "instructions": [
     {
      "text": "Thay thế cụm từ “Ủy ban nhân dân tỉnh, thành phố trực thuộc trung ương (sau đây gọi là Ủy ban nhân dân cấp tỉnh)” bằng cụm từ “Ủy ban nhân dân cấp tỉnh” tại khoản 1 Điều 5;",
      "result": "chưa có văn bản cũ"

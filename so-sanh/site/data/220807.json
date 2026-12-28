@@ -39,23 +39,7 @@
         ],
         [
          "-",
-         "Cơ"
-        ],
-        [
-         "=",
-         " "
-        ],
-        [
-         "-",
-         "quan"
-        ],
-        [
-         "=",
-         " "
-        ],
-        [
-         "-",
-         "Thanh tra"
+         "Cơ quan Thanh tra"
         ],
         [
          "=",
@@ -63,15 +47,7 @@
         ],
         [
          "-",
-         "ngân"
-        ],
-        [
-         "=",
-         " "
-        ],
-        [
-         "-",
-         "hàng"
+         "ngân hàng"
         ]
        ],
        "new": [
@@ -81,23 +57,7 @@
         ],
         [
          "+",
-         "Cục"
-        ],
-        [
-         "=",
-         " "
-        ],
-        [
-         "+",
-         "Quản"
-        ],
-        [
-         "=",
-         " "
-        ],
-        [
-         "+",
-         "lý"
+         "Cục Quản lý"
         ],
         [
          "=",
@@ -105,15 +65,7 @@
         ],
         [
          "+",
-         "tổ"
-        ],
-        [
-         "=",
-         " "
-        ],
-        [
-         "+",
-         "chức tín dụng"
+         "tổ chức tín dụng"
         ]
        ],
        "same": false
@@ -169,11 +121,11 @@
         ],
         [
          "=",
-         "theo quy định tại Điều"
+         "theo quy định tại "
         ],
         [
          "-",
-         " 1"
+         "Điều 1"
         ],
         [
          "=",
@@ -195,11 +147,11 @@
         ],
         [
          "+",
-         "khoản 5 "
+         "khoản 5 Điều"
         ],
         [
          "=",
-         "Điều 6 Thông tư này"
+         " 6 Thông tư này"
         ],
         [
          "+",
@@ -220,39 +172,7 @@
         ],
         [
          "-",
-         "Phối"
-        ],
-        [
-         "=",
-         " "
-        ],
-        [
-         "-",
-         "hợp"
-        ],
-        [
-         "=",
-         " "
-        ],
-        [
-         "-",
-         "với"
-        ],
-        [
-         "=",
-         " "
-        ],
-        [
-         "-",
-         "Vụ"
-        ],
-        [
-         "=",
-         " "
-        ],
-        [
-         "-",
-         "Dự báo, thống kê xây dựng các biểu mẫu báo cáo tý"
+         "Phối hợp với Vụ Dự báo, thống kê xây dựng các biểu mẫu báo cáo tý"
         ],
         [
          "=",
@@ -276,39 +196,7 @@
         ],
         [
          "-",
-         "Nhà "
-        ],
-        [
-         "=",
-         "nước "
-        ],
-        [
-         "-",
-         "về"
-        ],
-        [
-         "=",
-         " "
-        ],
-        [
-         "-",
-         "chế"
-        ],
-        [
-         "=",
-         " "
-        ],
-        [
-         "-",
-         "độ"
-        ],
-        [
-         "=",
-         " "
-        ],
-        [
-         "-",
-         "báo cáo thống kê"
+         "Nhà nước về chế độ báo cáo thống kê"
         ],
         [
          "=",
@@ -322,39 +210,7 @@
         ],
         [
          "+",
-         "Quyết"
-        ],
-        [
-         "=",
-         " "
-        ],
-        [
-         "+",
-         "định"
-        ],
-        [
-         "=",
-         " "
-        ],
-        [
-         "+",
-         "áp"
-        ],
-        [
-         "=",
-         " "
-        ],
-        [
-         "+",
-         "dụng"
-        ],
-        [
-         "=",
-         " "
-        ],
-        [
-         "+",
-         "tỷ"
+         "Quyết định áp dụng tỷ"
         ],
         [
          "=",
@@ -366,35 +222,11 @@
         ],
         [
          "=",
-         " ngân hàng nước "
+         " ngân hàng "
         ],
         [
          "+",
-         "ngoài"
-        ],
-        [
-         "=",
-         " "
-        ],
-        [
-         "+",
-         "theo"
-        ],
-        [
-         "=",
-         " "
-        ],
-        [
-         "+",
-         "phân"
-        ],
-        [
-         "=",
-         " "
-        ],
-        [
-         "+",
-         "công"
+         "nước ngoài theo phân công"
         ],
         [
          "=",
@@ -801,15 +633,15 @@
    "heading": "Chương IX SỬA ĐỔI, BỔ SUNG MỘT SÓ ĐIỀU CỦA THÔNG TƯ SÓ 31/2025/TT- NHNN QUY ĐỊNH VẺ HOẠT ĐỘNG CỦA CÔNG TY CON, CÔNG TY",
    "target": {
     "number": "31/2025/TT-NHNN",
-    "title": null,
-    "pdf": null,
-    "url": null
+    "title": "Quy định về hoạt động của công ty con, công ty liên kết của tổ chức tín dụng trong lĩnh vực quản lý nợ và khai thác tài sản",
+    "pdf": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/10/31-nhnn.pdf",
+    "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=215527"
    },
    "articles": [],
    "instructions": [
     {
      "text": "Sửa đổi, bổ sung khoản 4 Điều 13",
-     "result": "chưa có văn bản cũ"
+     "result": "không đọc được nội dung mới"
     }
    ]
   },
@@ -888,15 +720,15 @@
    "heading": "Chương XH SỬA ĐỔI, BỔ SUNG MỘT SÓ ĐIÊU CỦA THÔNG TƯ SÓ 01/2026/TT- NHNN QUY ĐỊNH VIỆC CUNG CÁP THÔNG TIN GIỮA NGÂN HÀNG NHÀ NƯỚC VIỆT NAM VÀ BẢO HIỂM TIỀN GỬI VIỆT NAM",
    "target": {
     "number": "01/2026/TT-NHNN",
-    "title": null,
-    "pdf": null,
-    "url": null
+    "title": "Quy định việc cung cấp thông tin giữa Ngân hàng Nhà nước Việt Nam và Bảo hiểm tiền gửi Việt Nam",
+    "pdf": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/3/01-nhnn.pdf",
+    "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=217220"
    },
    "articles": [],
    "instructions": [
     {
      "text": "Sửa đổi, bổ sung điểm đ khoản 2 Điều 10",
-     "result": "chưa có văn bản cũ"
+     "result": "không đọc được nội dung mới"
     }
    ]
   }

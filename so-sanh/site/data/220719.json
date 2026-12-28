@@ -10,16 +10,46 @@
    "heading": "Điều 1. Sửa đổi, bổ sung khoản 1 Điều 2 như sau:",
    "target": {
     "number": "105/2020/NĐ-CP",
-    "title": null,
-    "pdf": null,
-    "url": null
+    "title": "Quy định chính sách phát triển giáo dục mầm non",
+    "pdf": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2020/09/105.signed.pdf",
+    "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=200971"
    },
    "articles": [
     {
      "num": "2",
-     "heading": "Sửa đổi, bổ sung khoản 1 Điều 2 như sau:",
-     "status": "chỉ có chữ mới",
+     "heading": "Điều 2. Giải thích từ ngữ",
+     "status": "sửa",
      "rows": [
+      {
+       "old": [
+        [
+         "=",
+         "Điều 2. Giải thích từ ngữ"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "Điều 2. Giải thích từ ngữ"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "Trong Nghị định này, các từ ngữ dưới đây được hiểu như sau:\n1, Cơ sở giáo dục mầm non ở địa bàn có khu công nghiệp: là cơ sở giáo dục mâm non thuộc địa bàn cấp huyện, nơi có khu công nghiệp đã được cơ quan có thẩm quyền cập phép thành lập theo quy định của pháp luật về khu\ncông nghiệp, có chăm sóc, giáo dục trẻ em là con.công nhân, người lao động làm việc tại khu công nghiệp. :"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "Trong Nghị định này, các từ ngữ dưới đây được hiểu như sau:\n1, Cơ sở giáo dục mầm non ở địa bàn có khu công nghiệp: là cơ sở giáo dục mâm non thuộc địa bàn cấp huyện, nơi có khu công nghiệp đã được cơ quan có thẩm quyền cập phép thành lập theo quy định của pháp luật về khu\ncông nghiệp, có chăm sóc, giáo dục trẻ em là con.công nhân, người lao động làm việc tại khu công nghiệp. :"
+        ]
+       ],
+       "same": true
+      },
       {
        "old": null,
        "new": [
@@ -39,40 +69,486 @@
         ]
        ],
        "same": false
+      },
+      {
+       "old": [
+        [
+         "=",
+         "2. Cơ sở giáo dục mầm non độc lập là cơ sở giáo dục khác trong hệ thống giáo dục quốc dân, bao gồm: nhóm trẻ độc lập, lớp mẫu giáo độc lập, lớp mầm non độc lập đã được cấp phép thành lập theo quy định của pháp luật."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "2. Cơ sở giáo dục mầm non độc lập là cơ sở giáo dục khác trong hệ thống giáo dục quốc dân, bao gồm: nhóm trẻ độc lập, lớp mẫu giáo độc lập, lớp mầm non độc lập đã được cấp phép thành lập theo quy định của pháp luật."
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "3. Dịch vụ bán trú là các dịch vụ phục vụ trực tiếp cho trẻ em ăn, ngủ trưa tại cơ sở giáo dục mâm non."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "3. Dịch vụ bán trú là các dịch vụ phục vụ trực tiếp cho trẻ em ăn, ngủ trưa tại cơ sở giáo dục mâm non."
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "4. Dịch vụ giáo dục mầm non ngoài giờ là các dịch vụ chăm sóc, nuôi dưỡng, giáo dục trẻ em mầm non ngoài giờ chính khóa theo quy định của pháp luật."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "4. Dịch vụ giáo dục mầm non ngoài giờ là các dịch vụ chăm sóc, nuôi dưỡng, giáo dục trẻ em mầm non ngoài giờ chính khóa theo quy định của pháp luật."
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "5. Dịch vụ đưa đón trẻ là các dịch vụ đưa đón trẻ em mâm non từ nơi ở đến cơ sở giáo dục mâm non và ngược lại.\nChương Hi CHÍNH SÁCH ĐẦU TƯ, ƯU TIÊN PHÁT TRIỄN GIÁO DỤC MÀM NON"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "5. Dịch vụ đưa đón trẻ là các dịch vụ đưa đón trẻ em mâm non từ nơi ở đến cơ sở giáo dục mâm non và ngược lại.\nChương Hi CHÍNH SÁCH ĐẦU TƯ, ƯU TIÊN PHÁT TRIỄN GIÁO DỤC MÀM NON"
+        ]
+       ],
+       "same": true
+      }
+     ]
+    },
+    {
+     "num": "3",
+     "heading": "Điều 3. Chính sách đầu tư phát triển mạng lưới trường, lớp giáo dục mầm non",
+     "status": "bãi bỏ",
+     "rows": [
+      {
+       "old": [
+        [
+         "-",
+         "Điều 3. Chính sách đầu tư phát triển mạng lưới trường, lớp giáo dục mầm non"
+        ]
+       ],
+       "new": null,
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "-",
+         "1. Tăng cường nguồn lực từ ngân sách trung ương và ngân sách địa phương đầu tư cơ sở vật chất theo các ;. chương trình, dự án đễ thực hiện mục tiêu kiên cố hóa trường, lớp giáo dục mầm non, bảo đảm yêu cầu đến năm 2025 đạt 01 phòng/nhóm, lớp; đầu tư xây dựng mới, bổ sung các hạng mục công trình theo hướng đạt chuẩn về cơ sở vật chất đối với giáo dục mầm non."
+        ]
+       ],
+       "new": null,
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "-",
+         "2. Khuyến khích thu hút các nguồn lực của xã hội đầu tư phát triển cơ sở vật chất cho giáo dục mầm non dưới mọi hình thức theo quy định của pháp luật."
+        ]
+       ],
+       "new": null,
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "-",
+         "3. Bố trí đành quỹ đất xây dựng cơ sở giáo dục mầm non trong kế hoạch sử dụng đất đai của địa phương; củng cố, phát triển mạng lưới trường, lớp mầm non phù hợp với điều kiện kinh tế - xã hội của địa phương theo hướng chuẩn hóa, hiện đại hóa, xã hội hóa và hội nhập quốc tế; thực hiện phổ cập giáo dục mầm non cho trẻ em năm tuổi."
+        ]
+       ],
+       "new": null,
+       "same": false
       }
      ]
     },
     {
      "num": "4",
-     "heading": "Sửa đổi, bổ sung khoản 3 Điều 4 như sau:",
-     "status": "chỉ có chữ mới",
+     "heading": "Điều 4. Chính sách ưu tiên phát triển giáo dục mầm non ở xã có điều kiện kinh tế - xã hội đặc biệt khó khăn, xã thuộc vùng khó khăn",
+     "status": "sửa",
      "rows": [
       {
-       "old": null,
+       "old": [
+        [
+         "=",
+         "Điều 4. Chính sách ưu tiên phát triển giáo dục mầm non ở xã có điều kiện kinh tế - xã hội đặc biệt khó khăn, xã thuộc vùng khó khăn"
+        ]
+       ],
        "new": [
         [
+         "=",
+         "Điều 4. Chính sách ưu tiên phát triển giáo dục mầm non ở xã có điều kiện kinh tế - xã hội đặc biệt khó khăn, xã thuộc vùng khó khăn"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "-",
+         "1. Ưu tiên đầu tư kinh phí của Trung ương và địa phương từ các. chương. trình, dự án để xây dựng cơ sở giáo dục mâm non công lập ở các xã có điều kiện kinh tế - xã hội đặc biệt khó khăn theo quy định của Thủ tướng Chính phủ, bảo đảm yêu cầu đến năm 2025 đạt 01 phòng/nhóm, lớp và đáp ứng yêu câu kiên cỗ hóa trường lớp học."
+        ]
+       ],
+       "new": null,
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "=",
+         "2. Cơ sở giáo dục mầm non công lập ở xã có điều kiện kinh tế - xã hội đặc biệt khó khăn, xã đặc biệt khó khăn vùng bãi ngang ven biển, hải đảo, xã thuộc vùng khó khăn theo quy định của "
+        ],
+        [
+         "-",
+         "Thủ tướng Chính phủ"
+        ],
+        [
+         "=",
+         " được ngân sách nhà nước hỗ trợ tổ chức nâu ăn cho trẻ em theo quy định tại khoản 3 Điều này."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "2. Cơ sở giáo dục mầm non công lập ở xã có điều kiện kinh tế - xã hội đặc biệt khó khăn, xã đặc biệt khó khăn vùng bãi ngang ven biển, hải đảo, xã thuộc vùng khó khăn theo quy định của "
+        ],
+        [
          "+",
-         "3, Hỗ trợ kinh phí tổ chức nấu ăn cho trẻ em"
+         "cấp có thẩm quyền"
+        ],
+        [
+         "=",
+         " được ngân sách nhà nước hỗ trợ tổ chức nâu ăn cho trẻ em theo quy định tại khoản 3 Điều này."
         ]
        ],
        "same": false
       },
       {
-       "old": null,
+       "old": [
+        [
+         "=",
+         "3"
+        ],
+        [
+         "-",
+         "."
+        ],
+        [
+         "=",
+         " Hỗ trợ kinh phí tổ chức nấu ăn cho trẻ em"
+        ]
+       ],
        "new": [
         [
+         "=",
+         "3"
+        ],
+        [
          "+",
-         "a) Kinh phí hỗ trợ đề chỉ trả cho nhân viên cấp dưỡng được tính theo định mức, tối thiểu bằng 3.900.000 đồng/định mức/tháng và không quá 09 tháng trong một năm học. Cứ 45 trẻ em ăn bán trú được tính 01 định mức hỗ trợ; sô dư từ 20 trẻ em trở lên được tính thêm 01 định mức hỗ trợ.\nMỗi trường chính và mỗi phân hiệu của cơ sở giáo dục mầm non được hưởng không quá 05 định mức hỗ trợ/tháng. Số lượng trẻ em ăn bán trú tại các điểm trường được tính chung với sô lượng trẻ em ở trường chính và phân hiệu để xác định số định mức hỗ trợ.\nTrường hợp số định mức hỗ trợ tại trường chính hoặc phân hiệu chưa sử dụng hết mức tôi đa, Hiệu trưởng quyết định phân bổ số định mức còn lại cho trường chính hoặc phân hiệu khác thuộc cùng cơ sở giáo dục mầm non bảo đảm phù hợp với sô lượng trẻ em ăn bán trú, điều kiện tổ chức nấu ăn tại từng địa điểm và không vượt quá tông số định mức hỗ trợ tối đa của cơ sở giáo dục mầm non."
+         ","
+        ],
+        [
+         "=",
+         " Hỗ trợ kinh phí tổ chức nấu ăn cho trẻ em"
         ]
        ],
        "same": false
       },
       {
-       "old": null,
+       "old": [
+        [
+         "=",
+         "a) Kinh phí hỗ trợ "
+        ],
+        [
+         "-",
+         "tổ chức nấu ăn cho trẻ em mầm non"
+        ],
+        [
+         "=",
+         " được tính "
+        ],
+        [
+         "-",
+         "trêri số lượng trẻ em được ăn bán trú"
+        ],
+        [
+         "=",
+         ", tối thiểu bằng "
+        ],
+        [
+         "-",
+         "2.400"
+        ],
+        [
+         "=",
+         ".000 đồng/"
+        ],
+        [
+         "-",
+         "01 tháng/"
+        ],
+        [
+         "=",
+         "45 trẻ em"
+        ],
+        [
+         "-",
+         "“ số"
+        ],
+        [
+         "=",
+         " dư từ 20 trẻ em trở lên được tính thêm "
+        ],
+        [
+         "-",
+         "một lần"
+        ],
+        [
+         "=",
+         " mức hỗ trợ. Mỗi cơ sở giáo dục mầm non được hưởng không quá 05 "
+        ],
+        [
+         "-",
+         "lần"
+        ],
+        [
+         "=",
+         " mức hỗ trợ "
+        ],
+        [
+         "-",
+         "nêu trên/01 tháng"
+        ],
+        [
+         "=",
+         " và không "
+        ],
+        [
+         "-",
+         "quá 9 tháng/01 năm học"
+        ],
+        [
+         "=",
+         "."
+        ]
+       ],
        "new": [
         [
+         "=",
+         "a) Kinh phí hỗ trợ "
+        ],
+        [
          "+",
-         "b) Phương thức thực hiện\nHằng năm, cùng với thời điểm lập dự toán ngân sách nhà nước, căn cứ vào sô lượng trẻ em ăn bán trú và nhu câu tổ chức nâu ăn, cơ sở giáo dục mầm non lập dự toán gửi Ủy ban nhân dân cấp xã đề tông hợp nhu cầu kinh phí, gửi cơ quan tài chính cấp tỉnh hoặc cơ quan được Ủy ban nhân dân cấp tỉnh phân cấp, ủy quyền đề tổng hợp, tham mưu bố trí trong dự toán ngân sách địa phương theo quy định của Luật Ngân sách nhà nước.\nCăn cứ dự toán kinh phí được cấp có thẩm quyền giao, số lượng trẻ em thực tế ăn bán trú và điều kiện tổ chức nấu ăn tại trường chính, các phân hiệu và điểm trường, Hiệu trưởng quyết định phân bổ định mức hỗ trợ theo quy định tại điểm a khoản này và chịu trách nhiệm về việc phân bổ, sử dụng kinh phí hỗ trợ."
+         "đề chỉ trả cho nhân viên cấp dưỡng"
+        ],
+        [
+         "=",
+         " được tính "
+        ],
+        [
+         "+",
+         "theo định mức"
+        ],
+        [
+         "=",
+         ", tối thiểu bằng "
+        ],
+        [
+         "+",
+         "3.900"
+        ],
+        [
+         "=",
+         ".000 đồng/"
+        ],
+        [
+         "+",
+         "định mức/tháng và không quá 09 tháng trong một năm học. Cứ "
+        ],
+        [
+         "=",
+         "45 trẻ em"
+        ],
+        [
+         "+",
+         " ăn bán trú được tính 01 định mức hỗ trợ; sô"
+        ],
+        [
+         "=",
+         " dư từ 20 trẻ em trở lên được tính thêm "
+        ],
+        [
+         "+",
+         "01 định"
+        ],
+        [
+         "=",
+         " mức hỗ trợ.\nMỗi"
+        ],
+        [
+         "+",
+         " trường chính và mỗi phân hiệu của"
+        ],
+        [
+         "=",
+         " cơ sở giáo dục mầm non được hưởng không quá 05 "
+        ],
+        [
+         "+",
+         "định mức hỗ trợ/tháng. Số lượng trẻ em ăn bán trú tại các điểm trường được tính chung với sô lượng trẻ em ở trường chính và phân hiệu để xác định số định mức hỗ trợ.\nTrường hợp số định"
+        ],
+        [
+         "=",
+         " mức hỗ trợ "
+        ],
+        [
+         "+",
+         "tại trường chính hoặc phân hiệu chưa sử dụng hết mức tôi đa, Hiệu trưởng quyết định phân bổ số định mức còn lại cho trường chính hoặc phân hiệu khác thuộc cùng cơ sở giáo dục mầm non bảo đảm phù hợp với sô lượng trẻ em ăn bán trú, điều kiện tổ chức nấu ăn tại từng địa điểm"
+        ],
+        [
+         "=",
+         " và không "
+        ],
+        [
+         "+",
+         "vượt quá tông số định mức hỗ trợ tối đa của cơ sở giáo dục mầm non"
+        ],
+        [
+         "=",
+         "."
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "=",
+         "b) Phương thức thực hiện\nHằng năm, cùng với thời điểm dự toán ngân sách nhà nước, căn cứ vào "
+        ],
+        [
+         "-",
+         "số"
+        ],
+        [
+         "=",
+         " trẻ em "
+        ],
+        [
+         "-",
+         "hiện có"
+        ],
+        [
+         "=",
+         ", cơ sở giáo dục mầm non "
+        ],
+        [
+         "-",
+         "công lập theo quy định tại khoản 2 Điều này "
+        ],
+        [
+         "=",
+         "lập dự toán "
+        ],
+        [
+         "-",
+         "theo quy định gửi về phòng giáo dục và đào tạo tổng hợp"
+        ],
+        [
+         "=",
+         ", gửi cơ quan tài chính "
+        ],
+        [
+         "-",
+         "cùng cấp thâm định, trình"
+        ],
+        [
+         "=",
+         " cơ quan "
+        ],
+        [
+         "-",
+         "có thẩm quyền phê duyệt kinh phí"
+        ],
+        [
+         "=",
+         " theo quy định của Luật Ngân sách nhà nước."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "b) Phương thức thực hiện\nHằng năm, cùng với thời điểm "
+        ],
+        [
+         "+",
+         "lập "
+        ],
+        [
+         "=",
+         "dự toán ngân sách nhà nước, căn cứ vào "
+        ],
+        [
+         "+",
+         "sô lượng"
+        ],
+        [
+         "=",
+         " trẻ em "
+        ],
+        [
+         "+",
+         "ăn bán trú và nhu câu tổ chức nâu ăn"
+        ],
+        [
+         "=",
+         ", cơ sở giáo dục mầm non lập dự toán "
+        ],
+        [
+         "+",
+         "gửi Ủy ban nhân dân cấp xã đề tông hợp nhu cầu kinh phí"
+        ],
+        [
+         "=",
+         ", gửi cơ quan tài chính "
+        ],
+        [
+         "+",
+         "cấp tỉnh hoặc"
+        ],
+        [
+         "=",
+         " cơ quan "
+        ],
+        [
+         "+",
+         "được Ủy ban nhân dân cấp tỉnh phân cấp, ủy quyền đề tổng hợp, tham mưu bố trí trong dự toán ngân sách địa phương"
+        ],
+        [
+         "=",
+         " theo quy định của Luật Ngân sách nhà nước."
+        ],
+        [
+         "+",
+         "\nCăn cứ dự toán kinh phí được cấp có thẩm quyền giao, số lượng trẻ em thực tế ăn bán trú và điều kiện tổ chức nấu ăn tại trường chính, các phân hiệu và điểm trường, Hiệu trưởng quyết định phân bổ định mức hỗ trợ theo quy định tại điểm a khoản này và chịu trách nhiệm về việc phân bổ, sử dụng kinh phí hỗ trợ."
         ]
        ],
        "same": false
@@ -81,15 +557,249 @@
     },
     {
      "num": "5",
-     "heading": "Sửa đổi, bổ sung khoản 1:",
-     "status": "chỉ có chữ mới",
+     "heading": "Điều 5. Chính sách đối với cơ sở giáo dục mầm non độc lập dân lập, tư thục ở địa bàn có khu công nghiệp, nơi có nhiều lao động",
+     "status": "sửa",
      "rows": [
       {
-       "old": null,
+       "old": [
+        [
+         "=",
+         "Điều 5. Chính sách đối với cơ sở giáo dục mầm non độc lập dân lập, tư thục ở địa bàn có khu công nghiệp, nơi có nhiều lao động"
+        ]
+       ],
        "new": [
         [
+         "=",
+         "Điều 5. Chính sách đối với cơ sở giáo dục mầm non độc lập dân lập, tư thục ở địa bàn có khu công nghiệp, nơi có nhiều lao động"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "1"
+        ],
+        [
+         "-",
+         ". Đối tượng"
+        ],
+        [
+         "=",
+         " hưởng chính sách\nCơ sở giáo dục mầm non độc lập ở địa bàn có khu công nghiệp "
+        ],
+        [
+         "-",
+         "thuộc loại hình dân lập, tư thục"
+        ],
+        [
+         "=",
+         " đã được"
+        ],
+        [
+         "-",
+         " cấp có thẩm quyền"
+        ],
+        [
+         "=",
+         " cấp phép thành lập "
+        ],
+        [
+         "-",
+         "theo đúng"
+        ],
+        [
+         "=",
+         " quy định có từ 30% trẻ em là con"
+        ],
+        [
+         "-",
+         " công nhân,"
+        ],
+        [
+         "=",
+         " người lao động làm việc tại khu công nghiệp."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "1"
+        ],
+        [
          "+",
-         "1, Điều kiện hưởng chính sách\nCơ sở giáo dục mầm non độc lập dân lập, tư thục ở địa bàn có khu công nghiệp hoặc nơi có nhiều lao động đã được cấp phép thành lập và hoạt động theo quy định của pháp luật có từ 30% trẻ em là con người lao động làm việc tại khu công nghiệp hoặc nơi có nhiều lao động."
+         ", Điều kiện"
+        ],
+        [
+         "=",
+         " hưởng chính sách\nCơ sở giáo dục mầm non độc lập "
+        ],
+        [
+         "+",
+         "dân lập, tư thục "
+        ],
+        [
+         "=",
+         "ở địa bàn có khu công nghiệp "
+        ],
+        [
+         "+",
+         "hoặc nơi có nhiều lao động"
+        ],
+        [
+         "=",
+         " đã được cấp phép thành lập "
+        ],
+        [
+         "+",
+         "và hoạt động theo"
+        ],
+        [
+         "=",
+         " quy định"
+        ],
+        [
+         "+",
+         " của pháp luật"
+        ],
+        [
+         "=",
+         " có từ 30% trẻ em là con người lao động làm việc tại khu công nghiệp"
+        ],
+        [
+         "+",
+         " hoặc nơi có nhiều lao động"
+        ],
+        [
+         "=",
+         "."
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "=",
+         "2. Nội dung chính sách\n- Đối tượng quy định tại khoản 1 Điều này được hỗ trợ trang bị cơ sở vật chất 01 lân, bao gôm: trang bị đô dùng, đô chơi, thiệt bị dạy học theo danh mục quy định của Bộ Giáo dục và Đào tạo và hỗ trợ kinh phí sửa chữa cơ sở vật chất để phục vụ trực tiếp cho việc chăm sóc, nuôi dưỡng, giáo dục trẻ em.\nMức hỗ trợ tối thiểu là 20 (hai mươi) triệu đồng/cơ sở giáo dục mầm non độc lập."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "2. Nội dung chính sách\n- Đối tượng quy định tại khoản 1 Điều này được hỗ trợ trang bị cơ sở vật chất 01 lân, bao gôm: trang bị đô dùng, đô chơi, thiệt bị dạy học theo danh mục quy định của Bộ Giáo dục và Đào tạo và hỗ trợ kinh phí sửa chữa cơ sở vật chất để phục vụ trực tiếp cho việc chăm sóc, nuôi dưỡng, giáo dục trẻ em.\nMức hỗ trợ tối thiểu là 20 (hai mươi) triệu đồng/cơ sở giáo dục mầm non độc lập."
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "3"
+        ],
+        [
+         "-",
+         "."
+        ],
+        [
+         "=",
+         " Phương thức thực hiện\nCăn cứ quy định tại khoản 2 Điều này, "
+        ],
+        [
+         "-",
+         "‹ căn cứ khả năng ngân sách địa phương và sô lượng"
+        ],
+        [
+         "=",
+         " cơ sở giáo dục mầm non "
+        ],
+        [
+         "-",
+         "độc lập trên địa bàn thuộc diện được hỗ trợ,"
+        ],
+        [
+         "=",
+         " Ủy ban nhân dân cấp tỉnh xây dựng kế hoạch, phương"
+        ],
+        [
+         "-",
+         " á"
+        ],
+        [
+         "=",
+         " án hỗ trợ, phương án kiểm tra việc hỗ trợ và sử dụng kinh phí "
+        ],
+        [
+         "-",
+         "cho các cơ sở giáo dục mầm non độc lập trình Hội đồng nhân dân cấp tỉnh phê duyệt để tổ chức thực\nhiện, bảo đảm việc hỗ trợ cho các cơ sở giáo dục mầm non độc lập hoàn thành trước ngày 30 tháng 6 hắng năm"
+        ],
+        [
+         "=",
+         "."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "3"
+        ],
+        [
+         "+",
+         ","
+        ],
+        [
+         "=",
+         " Phương thức thực hiện"
+        ],
+        [
+         "+",
+         "\nỦy ban nhân dân cấp tỉnh xác định địa bàn cấp xã nơi có nhiều lao động theo quy định của pháp luật về lao động làm căn cứ thực hiện chính sách phù hợp với điều kiện thực tế của địa phương.\nHằng năm, vào thời điểm xây dựng dự toán ngân sách nhà nước,"
+        ],
+        [
+         "=",
+         " căn cứ quy định tại khoản "
+        ],
+        [
+         "+",
+         "1, khoản "
+        ],
+        [
+         "=",
+         "2 Điều này, "
+        ],
+        [
+         "+",
+         "Ủy ban nhân dân cấp xã lập danh sách"
+        ],
+        [
+         "=",
+         " cơ sở giáo dục mầm non "
+        ],
+        [
+         "+",
+         "được hưởng chính sách, tông hợp nhu cầu kinh phí gửi cơ quan tài chính cấp tỉnh hoặc cơ quan được"
+        ],
+        [
+         "=",
+         " Ủy ban nhân dân cấp tỉnh "
+        ],
+        [
+         "+",
+         "phân cấp, ủy quyền để tổng hợp, tham mưu bố trí trong dự toán ngân sách địa phương theo quy định của Luật Ngân sách nhà nước.\nSau khi được cấp có thẩm quyền phê duyệt kinh phí, Ủy ban nhân dân cấp xã chịu trách nhiệm "
+        ],
+        [
+         "=",
+         "xây dựng kế hoạch, phương án hỗ trợ, phương án kiểm tra việc hỗ trợ và sử dụng kinh phí "
+        ],
+        [
+         "+",
+         "đúng quy định"
+        ],
+        [
+         "=",
+         "."
         ]
        ],
        "same": false
@@ -97,27 +807,263 @@
      ]
     },
     {
-     "num": "5",
-     "heading": "Sửa đổi, bổ sung khoản 3:",
-     "status": "chỉ có chữ mới",
+     "num": "6",
+     "heading": "Điều 6. Chính sách khuyến khích tổ chức, cá nhân đầu tư phát triển giáo dục mầm non",
+     "status": "sửa",
      "rows": [
       {
-       "old": null,
-       "new": [
+       "old": [
         [
-         "+",
-         "3, Phương thức thực hiện\nỦy ban nhân dân cấp tỉnh xác định địa bàn cấp xã nơi có nhiều lao động theo quy định của pháp luật về lao động làm căn cứ thực hiện chính sách phù hợp với điều kiện thực tế của địa phương.\nHằng năm, vào thời điểm xây dựng dự toán ngân sách nhà nước, căn cứ quy định tại khoản 1, khoản 2 Điều này, Ủy ban nhân dân cấp xã lập danh sách cơ sở giáo dục mầm non được hưởng chính sách, tông hợp nhu cầu kinh phí gửi cơ quan tài chính cấp tỉnh hoặc cơ quan được Ủy ban nhân dân cấp tỉnh phân cấp, ủy quyền để tổng hợp, tham mưu bố trí trong dự toán ngân sách địa phương theo quy định của Luật Ngân sách nhà nước.\nSau khi được cấp có thẩm quyền phê duyệt kinh phí, Ủy ban nhân dân cấp xã chịu trách nhiệm xây dựng kế hoạch, phương án hỗ trợ, phương án kiểm tra việc hỗ trợ và sử dụng kinh phí đúng quy định."
+         "=",
+         "Điều 6. Chính sách khuyến khích tổ chức, cá nhân đầu tư phát triển giáo dục mầm non"
         ]
        ],
+       "new": [
+        [
+         "=",
+         "Điều 6. Chính sách khuyến khích tổ chức, cá nhân đầu tư phát triển giáo dục mầm non"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "1. Nhà đầu tư thực hiện hoạt động đầu tư trong lĩnh vực giáo đục mầm non được hưởng các chính sách ưu đãi về đất đai, thuế, tín dụng và các chính sách khuyến khích xã hội hóa theo quy định của pháp luật."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "1. Nhà đầu tư thực hiện hoạt động đầu tư trong lĩnh vực giáo đục mầm non được hưởng các chính sách ưu đãi về đất đai, thuế, tín dụng và các chính sách khuyến khích xã hội hóa theo quy định của pháp luật."
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "2. Nhà đầu tư thực hiện hoạt động đầu tư trong lĩnh vực giáo dục mầm non được hưởng các chính sách đâu tư xây dựng cơ sở giáo. dục mâm non theo hình thức đôi tác công tư theo quy định của pháp luật vê đầu tư."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "2. Nhà đầu tư thực hiện hoạt động đầu tư trong lĩnh vực giáo dục mầm non được hưởng các chính sách đâu tư xây dựng cơ sở giáo. dục mâm non theo hình thức đôi tác công tư theo quy định của pháp luật vê đầu tư."
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "-",
+         "3. Cơ sở giáo dục mầm non công lập được thực hiện một số dịch vụ sự nghiệp công không sử dụng ngân sách nhà nước bao gồm: dịch vụ bán trú, dịch vụ giáo dục mâm non ngoài giờ, dịch vụ đưa đón trẻ.\nỦy ban nhân dân cấp tỉnh căn cứ điều kiện kinh tế - xã hội của địa phương, xây dựng danh mục dịch vụ, định mức kinh tế - kỹ thuật, quy định khung giá và mức giá dịch vụ cụ thê trình Hội đồng nhân dân cấp tỉnh quyết định, làm cơ sở triển khai thực hiện.\n„ „ ChươngIH_ - CHỈNH SÁCH ĐÓI VỚI TRE EM MÁM NON"
+        ]
+       ],
+       "new": null,
        "same": false
       }
      ]
     },
     {
      "num": "7",
-     "heading": "Sửa đổi, bổ sung khoản 2:",
-     "status": "chỉ có chữ mới",
+     "heading": "Điều 7. Chính sách hỗ trợ ăn trưa cho trẻ em mẫu giáo",
+     "status": "sửa",
      "rows": [
+      {
+       "old": [
+        [
+         "=",
+         "Điều 7. Chính sách hỗ trợ ăn trưa cho trẻ em mẫu giáo"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "Điều 7. Chính sách hỗ trợ ăn trưa cho trẻ em mẫu giáo"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "1. Đối tượng hưởng chính sách\nTrẻ em độ tuổi mẫu giáo (không bao gồm trẻ em dân tộc thiểu số rất ít người theo quy định tại Nghị định số 57/2017/NĐ-CP ngày 09 “tháng 5 năm 2017 của Chính phủ quy định chính sách ưu tiên tuyển sinh và hỗ trợ học tập đối với trẻ em mẫu giáo, học sinh, sinh viên dân tộc thiểu số rất ít người) đang học tại lớp mẫu giáo trong các cơ sở giáo dục mầm non bảo đảm một trong những điều kiện sau:"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "1. Đối tượng hưởng chính sách\nTrẻ em độ tuổi mẫu giáo (không bao gồm trẻ em dân tộc thiểu số rất ít người theo quy định tại Nghị định số 57/2017/NĐ-CP ngày 09 “tháng 5 năm 2017 của Chính phủ quy định chính sách ưu tiên tuyển sinh và hỗ trợ học tập đối với trẻ em mẫu giáo, học sinh, sinh viên dân tộc thiểu số rất ít người) đang học tại lớp mẫu giáo trong các cơ sở giáo dục mầm non bảo đảm một trong những điều kiện sau:"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "a) Có cha hoặc có mẹ hoặc có người chăm sóc trẻ em hoặc trẻ em thường trú ở thôn đặc biệt khó khăn, xã có điêu kiện kinh tế - xã hội đặc biệt khó khăn, xã đặc biệt khó khăn vùng bãi ngang ven biển, hải đảo theo quy định của "
+        ],
+        [
+         "-",
+         "Thủ tướng Chính phủ"
+        ],
+        [
+         "=",
+         "."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "a) Có cha hoặc có mẹ hoặc có người chăm sóc trẻ em hoặc trẻ em thường trú ở thôn đặc biệt khó khăn, xã có điêu kiện kinh tế - xã hội đặc biệt khó khăn, xã đặc biệt khó khăn vùng bãi ngang ven biển, hải đảo theo quy định của "
+        ],
+        [
+         "+",
+         "cấp có thẩm quyền"
+        ],
+        [
+         "=",
+         "."
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "=",
+         "b) Không có nguồn nuôi dưỡng được quy định tại khoản 1 Điều 5 Nghị định số 136/2013/NĐ-CP ngày 21 tháng 10 năm 2013 của Chính phủ quy định chính sách trợ giúp xã hội đối với đối tượng bảo trợ xã hội."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "b) Không có nguồn nuôi dưỡng được quy định tại khoản 1 Điều 5 Nghị định số 136/2013/NĐ-CP ngày 21 tháng 10 năm 2013 của Chính phủ quy định chính sách trợ giúp xã hội đối với đối tượng bảo trợ xã hội."
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "c) Là nhân khẩu trong gia đình thuộc điện hộ nghèo, cận nghèo theo quy định của Thủ tướng Chính phủ."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "c) Là nhân khẩu trong gia đình thuộc điện hộ nghèo, cận nghèo theo quy định của Thủ tướng Chính phủ."
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "đ) Trẻ em là con liệt sĩ, con Anh hùng Lực lượng vũ trang nhân dân, con thương binh, con người hưởng chính sách như thương bỉnh, con bệnh binh; con một số đối tượng chính sách khác theo quy định tại Pháp lệnh ưu đãi người có công với cách mạng (nếu có)."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "đ) Trẻ em là con liệt sĩ, con Anh hùng Lực lượng vũ trang nhân dân, con thương binh, con người hưởng chính sách như thương bỉnh, con bệnh binh; con một số đối tượng chính sách khác theo quy định tại Pháp lệnh ưu đãi người có công với cách mạng (nếu có)."
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "đ) Trẻ em khuyết tật học hòa nhập."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "đ) Trẻ em khuyết tật học hòa nhập."
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "-",
+         "2. Nội dung chính sách\nTrẻ em thuộc đối tượng quy định tại khoản 1 Điều này được hỗ trợ tiền ăn trưa là 160.000 đồng/trẻ/tháng. Thời gian hỗ trợ tính theo số tháng học thực tế, nhưng không quá 9 tháng/năm học."
+        ]
+       ],
+       "new": null,
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "-",
+         "3. Hồ sơ"
+        ]
+       ],
+       "new": null,
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "-",
+         "a) Cha mẹ hoặc người chăm sóc, nuôi dưỡng trẻ em thuộc đối tượng quy định tại điểm a khoản 1 Điều này nộp một trong số các loại giấy tờ sau:\n- Bản sao kèm theo bản chính để đối chiếu hoặc bản sao có chứng thực số hộ khẩu hoặc cung cấp thông tin về số định danh cá nhân của trẻ em hoặc của cha hoặc mẹ hoặc người chăm sóc, nuôi dưỡng trẻ em;\n- Giấy xác nhận của cơ quan công an về việc đăng ký thường trú của trẻ em (trường hợp số hộ khẩu bị thất lạc)."
+        ]
+       ],
+       "new": null,
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "-",
+         "b) Cha mẹ hoặc người chăm sóc, nuôi dưỡng trẻ em thuộc đối tượng quy định tại điểm b khoản 1 Điều này nộp một trong sô các loại giây tờ sau:\n- Bản sao kèm bản chính để đối chiếu hoặc bản sao có chứng thực Quyết định về việc trợ cấp xã hội của Chủ tịch Ủy ban nhân dân cấp huyện;\n- Bản sao kèm bản chính để đối chiếu hoặc bản sao có chứng thực Văn bản xác nhận của Ủy ban nhân dân cấp xã hoặc cơ sở bảo trợ xã hội về tình trạng trẻ mồỗ côi, bị bỏ rơi hoặc trẻ thuộc các trường hợp khác quy định tại khoản [?] Điều 5 Nghị định số 136/2013/NĐ-CP ngày 21 tháng 10 năm 2013 của Chính phủ quy định chính sách trợ giúp xã hội đối với đối tượng bảo trợ xã hội;\n- Bản sao kèm theo bản chính để đối chiếu hoặc bản sao có chứng thực Giấy chứng nhận nuôi con nuôi đối với trẻ mồ côi, bị bỏ rơi hoặc trẻ em thuộc các trường hợp khác quy định khoản 1 Điều 5 Nghị định số 136/2013/NĐ-CP ngày 21 tháng 10 năm 2013 của Chính phủ quy định chính sách trợ giúp xã hội đôi với đối tượng bảo trợ xã hội."
+        ]
+       ],
+       "new": null,
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "-",
+         "c) Cha mẹ hoặc người chăm sóc, nuôi dưỡng trẻ em thuộc đối tượng quy định tại điểm e khoản 1 Điều này nộp bản sao và mang bản chính để đối chiếu hoặc bản sao có chứng thực Giấy chứng nhận hoặc Giây xác nhận hộ nghèo, hộ cận nghèo do Ủy ban nhân dân cấp xã cấp."
+        ]
+       ],
+       "new": null,
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "-",
+         "d) Cha mẹ hoặc người chăm sóc, nuôi dưỡng trẻ em thuộc đối tượng quy định tại điểm d khoản 1 Điều này nộp bản sao kèm theo bản chính để đối chiếu hoặc bản sao có chứng thực Giấy xác nhận của cơ quan quản lý đối tượng người có công quy định tại điểm d khoản 1 Điều này và Giấy khai sinh của trẻ em."
+        ]
+       ],
+       "new": null,
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "-",
+         "đ) Cha mẹ hoặc người chăm sóc, nuôi dưỡng trẻ em thuộc đối tượng quy định tại điểm đ khoản 1 Điều này nộp bản sao kèm theo bản chính để đối chiếu hoặc bản sao có chứng thực Giấy xác nhận khuyết tật do Ủy ban nhân dân cấp xã cập hoặc Quyết định về việc trợ cấp xã hội của Chủ tịch Ủy ban nhân dân cấp huyện."
+        ]
+       ],
+       "new": null,
+       "same": false
+      },
       {
        "old": null,
        "new": [
@@ -127,22 +1073,82 @@
         ]
        ],
        "same": false
-      }
-     ]
-    },
-    {
-     "num": "7",
-     "heading": "Sửa đổi, bổ sung khoản 4 như sau:",
-     "status": "chỉ có chữ mới",
-     "rows": [
+      },
       {
-       "old": null,
+       "old": [
+        [
+         "=",
+         "4. Trình tự "
+        ],
+        [
+         "-",
+         "và thời gian "
+        ],
+        [
+         "=",
+         "thực hiện"
+        ],
+        [
+         "-",
+         "\nTháng 8 hằng năm, cơ sở giáo dục mầm non tổ chức phô. biến, thông báo rộng rãi và hướng dẫn cho cha mẹ hoặc người chăm sóc, nuôi dưỡng trẻ em thuộc đối tượng được hưởng chính sách nộp hồ sơ đề nghị hỗ trợ ăn trưa;\nTrong vòng 15 ngày làm việc kể từ ngày cơ sở giáo dục mầm non thông báo, cha mẹ hoặc người chăm sóc, nuôi dưỡng trẻ em nộp trực tiếp hoặc qua bưu điện hoặc ' trực tuyến ( 01 bộ hỗ sơ theo quy định tại khoản 3 Điều này tại cơ sở giáo dục mầm non. Mỗi đối tượng nộp 01 bộ hỗ sơ cho 01 lần đầu đề nghị hỗ trợ trong cả thời gian học tại cơ sở giáo dục mầm non. Riêng đối tượng quy định tại điểm c khoản 1 Điều này, nộp bổ sung Giấy chứng nhận hộ nghèo, hộ cận nghèo theo từng năm học;\nCơ sở giáo dục mầm non tiếp nhận, kiểm tra thành phần hồ sơ, nếu thành phần hồ sơ nộp là bản sao chưa có chứng thực của cấp có thẩm quyền, người nhận hề sơ có trách nhiệm đối chiều với bản chính, ký xác nhận vào bản sao để đưa vào hồ sơ, yêu cầu bổ sung nếu hồ sơ chưa đầy đủ hoặc chưa đúng quy định. Sau khi tiếp nhận hồ sơ hợp lệ, cơ sở giáo dục mầm non gửi giấy tiếp nhận - hổ sơ cho cha mẹ hoặc người chăm sóc trẻ em. Trường hợp hồ sơ gửi qua bưu điện hoặc trực tuyến không báo đâm yêu cầu, trong thời hạn 05 ngày làm việc cơ sở giáo dục mầm non gửi thông báo không tiếp nhận hồ sơ và lý do cho cha mẹ hoặc người chăm sóc, nuôi dưỡng trẻ em;\nTrong vòng 10 ngày làm việc, kế ' từ ngày hết hạn nhận hồ sơ, cơ sở giáo dục mầm non lập danh sách trẻ em mẫu giáo được hỗ trợ ăn trưa (Mẫu số 01 quy định tại Phụ lục kẻm theo Nghị định này) kèm theo hồ sơ quy định tại khoản 3 Điều này gửi về phòng giáo dục và đào tạo đang quản lý trực tiếp đề xem xét, tổng hợp;\nTrong vòng 07 ngày làm việc, kê từ khi nhận được hồ sơ của cơ sở giáo dục mâm non, phòng giáo dục và đào tạo tổ chức thấm định hồ sơ, tổng hợp danh sách trẻ em mẫu giáo được hỗ trợ ăn trưa (Mẫu số 02 quy định tại Phụ lục\nkèm theo Nghị định này) gửi cơ quan tài chính cùng cấp trình Ủy ban nhân dân cấp huyện ra quyết định phê duyệt theo quy định của Luật Ngân sách nhà nước;\nTrong vòng 07 ngày làm việc, kê từ khi nhận được hồ sơ của phòng ; giáo dục và đào tạo, Ủy ban nhân dân cấp huyện phê duyệt danh sách trẻ em mâu giáo được hỗ trợ ăn trưa và thông báo kết quả cho cơ sở giáo dục mầm non;\nSau khi được cấp có thẩm quyền phê duyệt danh sách trẻ em mẫu giáo được hỗ trợ ăn trưa, cơ sở giáo dục mầm non thông báo công khai và tổ chức triển khai thực hiện chỉ hỗ trợ."
+        ]
+       ],
        "new": [
         [
-         "+",
+         "=",
          "4. Trình tự thực hiện"
         ]
        ],
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "-",
+         "5. Phương thức thực hiện"
+        ]
+       ],
+       "new": null,
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "-",
+         "a) Việc chi trả kinh phí hỗ trợ ăn trưa được thực hiện 2 lần trong năm học: lần 1 chỉ trả đủ 4 tháng vào tháng 11 hoặc tháng 12 hằng năm; lần 2 chỉ trả đủ các tháng còn lại vào tháng 3 hoặc tháng 4 hằng năm."
+        ]
+       ],
+       "new": null,
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "-",
+         "b) Căn cứ vào thực tế quản lý và cách tổ chức ăn trưa của nhà trường, lãnh đạo cơ sở giáo dục mẫm non thông nhất với ban đại điện cha mẹ trẻ em đề lựa chọn thực hiện theo một trong hai phương thức sau:\n- Phương thức 1: Cơ sở giáo dục mầm nơn giữ lại kinh phí hỗ trợ để tổ chức bữa ăn trưa cho trẻ em (đối với các cơ sở giáo dục mầm non có tổ chức nấu ăn cho trẻ em);\n- Phương thức 2: Chỉ trả trực tiếp bằng tiền mặt cho cha mẹ hoặc người chăm sóc, nuôi đưỡng trẻ em theo quy định tại điểm a khoản 5 Điều này.\nCơ sở giáo dục mầm non chịu trách nhiệm tiếp nhận kinh phí và thực hiện việc chỉ trả. Căn cứ vào thực tế quản lý và cách tổ chức ăn trưa, lãnh đạo cơ sở giáo dục mầm non thống nhất với ban đại diện cha mẹ trẻ em để quyết định một trong hai phương thức nêu trên.\n©) Trường hợp cha mẹ hoặc người chăm sóc, nuôi dưỡng trẻ em chưa nhận được kinh phí hỗ trợ ăn trưa theo thời hạn quy định tại điểm a khoản 5 Điều này thì được truy lĩnh trong kỳ chỉ trả tiệp theo."
+        ]
+       ],
+       "new": null,
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "-",
+         "d) Trường hợp trẻ em chuyển trường, cơ sở giáo dục mầm non có trách nhiệm trả lại hô sơ đề nghị hỗ trợ ăn trưa cho cha mẹ hoặc người chăm sóc, nuôi dưỡng trẻ em. Cơ sở giáo dục mầm non nơi trẻ em chuyển đến có trách nhiệm báo cáo phòng giáo dục và đào tạo trình Chủ tịch Ủy ban nhân dân cấp huyện ra quyết định chuyển kinh phí hoặc cấp bổ sung kinh phí để cơ sở giáo dục mầm non nơi trẻ em chuyển đến thực hiện chỉ trả hỗ trợ ăn trưa theo quy định tại điểm a khoản 5 Điều này."
+        ]
+       ],
+       "new": null,
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "-",
+         "đ) Trường hợp trẻ em thôi học, cơ sở giáo dục mắm non có trách nhiệm báo cáo phòng giáo dục và đào tạo, phòng giáo dục và đào tạo trình Ủy ban nhân dân cấp huyện dừng thực hiện chỉ trả chính sách.\n$* + + ¬. lì À ` ˆ^ ^"
+        ]
+       ],
+       "new": null,
        "same": false
       },
       {
@@ -184,14 +1190,7 @@
         ]
        ],
        "same": false
-      }
-     ]
-    },
-    {
-     "num": "7",
-     "heading": "Sửa đổi, bổ sung khoản 5 như sau:",
-     "status": "chỉ có chữ mới",
-     "rows": [
+      },
       {
        "old": null,
        "new": [
@@ -246,65 +1245,403 @@
     },
     {
      "num": "8",
-     "heading": "Sửa đổi, bổ sung Điều 8 như sau:",
-     "status": "chỉ có chữ mới",
+     "heading": "Điều 8. Chính sách trợ cấp đối với trẻ em mầm non là con người lao động làm việc tại khu công nghiệp hoặc nơi có nhiều lao động",
+     "status": "sửa",
      "rows": [
       {
-       "old": null,
+       "old": [
+        [
+         "=",
+         "Điều 8. Chính sách trợ cấp đối với trẻ em "
+        ],
+        [
+         "-",
+         "mâm"
+        ],
+        [
+         "=",
+         " non là con"
+        ],
+        [
+         "-",
+         " công nhân,"
+        ],
+        [
+         "=",
+         " người lao động làm việc tại khu công nghiệp"
+        ]
+       ],
        "new": [
         [
+         "=",
+         "Điều 8. Chính sách trợ cấp đối với trẻ em "
+        ],
+        [
          "+",
-         "Điều 8. Chính sách trợ cấp đối với trẻ em mầm non là con người lao động làm việc tại khu công nghiệp hoặc nơi có nhiều lao động"
+         "mầm"
+        ],
+        [
+         "=",
+         " non là con người lao động làm việc tại khu công nghiệp"
+        ],
+        [
+         "+",
+         " hoặc nơi có nhiều lao động"
         ]
        ],
        "same": false
       },
       {
-       "old": null,
+       "old": [
+        [
+         "=",
+         "1. Đối tượng hưởng chính sách\nTrẻ em đang học tại các cơ sở giáo dục mầm non thuộc loại hình dân lập, tư thục đã được cơ quan có thẩm quyền cấp phép thành lập và hoạt động theo "
+        ],
+        [
+         "-",
+         "đúng "
+        ],
+        [
+         "=",
+         "quy định có cha hoặc mẹ hoặc người "
+        ],
+        [
+         "-",
+         "chăm sóc, nuôi dưỡng"
+        ],
+        [
+         "=",
+         " trẻ em"
+        ],
+        [
+         "-",
+         " là công nhân,"
+        ],
+        [
+         "=",
+         " người lao động đang làm việc tại "
+        ],
+        [
+         "-",
+         "các "
+        ],
+        [
+         "=",
+         "khu công nghiệp được doanh nghiệp ký hợp đồng lao động theo quy định."
+        ]
+       ],
        "new": [
         [
+         "=",
+         "1. Đối tượng hưởng chính sách\nTrẻ em đang học tại các cơ sở giáo dục mầm non thuộc loại hình dân lập, tư thục đã được cơ quan có thẩm quyền cấp phép thành lập và hoạt động theo quy định có cha hoặc mẹ hoặc người "
+        ],
+        [
          "+",
-         "1. Đối tượng hưởng chính sách\nTrẻ em đang học tại các cơ sở giáo dục mầm non thuộc loại hình dân lập, tư thục đã được cơ quan có thẩm quyền cấp phép thành lập và hoạt động theo quy định có cha hoặc mẹ hoặc người giám hộ hợp pháp (sau đây gọi tắt là cha mẹ trẻ em) là người lao động đang làm việc tại khu công nghiệp hoặc nơi có nhiều lao động theo quy định của pháp luật về lao động được doanh nghiệp ký hợp đồng lao động theo quy định."
+         "giám hộ hợp pháp (sau đây gọi tắt là cha mẹ"
+        ],
+        [
+         "=",
+         " trẻ em"
+        ],
+        [
+         "+",
+         ") là"
+        ],
+        [
+         "=",
+         " người lao động đang làm việc tại khu công nghiệp"
+        ],
+        [
+         "+",
+         " hoặc nơi có nhiều lao động theo quy định của pháp luật về lao động"
+        ],
+        [
+         "=",
+         " được doanh nghiệp ký hợp đồng lao động theo quy định."
         ]
        ],
        "same": false
       },
       {
-       "old": null,
+       "old": [
+        [
+         "=",
+         "2. Nội dung chính sách\nTrẻ em thuộc đối tượng quy định tại khoản 1 Điều này được hỗ trợ tối "
+        ],
+        [
+         "-",
+         "thiểu"
+        ],
+        [
+         "=",
+         " 160.000 "
+        ],
+        [
+         "-",
+         "đồng"
+        ],
+        [
+         "=",
+         "/trẻ/tháng. Thời gian "
+        ],
+        [
+         "-",
+         "hỗ"
+        ],
+        [
+         "=",
+         " trợ tính theo sô tháng học thực "
+        ],
+        [
+         "-",
+         "tế"
+        ],
+        [
+         "=",
+         ", nhưng không quá "
+        ],
+        [
+         "-",
+         "9"
+        ],
+        [
+         "=",
+         " tháng/năm học.\nMức hỗ trợ do Ủy ban nhân dân cấp tỉnh xây dựng phù hợp với khả năng ngân sách của địa phương, trình Hội đồng nhân dân cùng cấp xem xét, quyết định."
+        ]
+       ],
        "new": [
         [
+         "=",
+         "2. Nội dung chính sách\nTrẻ em thuộc đối tượng quy định tại khoản 1 Điều này được hỗ trợ tối "
+        ],
+        [
          "+",
-         "2. Nội dung chính sách\nTrẻ em thuộc đối tượng quy định tại khoản 1 Điều này được hỗ trợ tối thiêu 160.000 đông/trẻ/tháng. Thời gian hồ trợ tính theo sô tháng học thực tê, nhưng không quá 09 tháng/năm học.\nMức hỗ trợ do Ủy ban nhân dân cấp tỉnh xây dựng phù hợp với khả năng ngân sách của địa phương, trình Hội đồng nhân dân cùng cấp xem xét, quyết định để áp dụng tại địa phương."
+         "thiêu"
+        ],
+        [
+         "=",
+         " 160.000 "
+        ],
+        [
+         "+",
+         "đông"
+        ],
+        [
+         "=",
+         "/trẻ/tháng. Thời gian "
+        ],
+        [
+         "+",
+         "hồ"
+        ],
+        [
+         "=",
+         " trợ tính theo sô tháng học thực "
+        ],
+        [
+         "+",
+         "tê"
+        ],
+        [
+         "=",
+         ", nhưng không quá "
+        ],
+        [
+         "+",
+         "09"
+        ],
+        [
+         "=",
+         " tháng/năm học.\nMức hỗ trợ do Ủy ban nhân dân cấp tỉnh xây dựng phù hợp với khả năng ngân sách của địa phương, trình Hội đồng nhân dân cùng cấp xem xét, quyết định"
+        ],
+        [
+         "+",
+         " để áp dụng tại địa phương"
+        ],
+        [
+         "=",
+         "."
         ]
        ],
        "same": false
       },
       {
-       "old": null,
+       "old": [
+        [
+         "=",
+         "3. "
+        ],
+        [
+         "-",
+         "Hồ sơ"
+        ]
+       ],
        "new": [
         [
+         "=",
+         "3. "
+        ],
+        [
          "+",
-         "3. Trình tự, thủ tục thực hiện"
+         "Trình tự, thủ tục thực hiện"
         ]
        ],
        "same": false
       },
       {
-       "old": null,
+       "old": [
+        [
+         "=",
+         "a) Đơn đề nghị trợ cấp "
+        ],
+        [
+         "-",
+         "đối với trẻ em mầm non là con công nhân, người lao động tại khu công nghiệp ("
+        ],
+        [
+         "=",
+         "Mẫu số "
+        ],
+        [
+         "-",
+         "03 quy định tại"
+        ],
+        [
+         "=",
+         " Phụ lục kèm theo Nghị định này"
+        ],
+        [
+         "-",
+         ") có"
+        ],
+        [
+         "=",
+         " xác nhận của đơn vị sử dụng lao động "
+        ],
+        [
+         "-",
+         "nơi cha hoặc mẹ hoặc người chăm sóc, nuôi dưỡng"
+        ],
+        [
+         "=",
+         " trẻ em đang "
+        ],
+        [
+         "-",
+         "công tác;"
+        ]
+       ],
        "new": [
         [
+         "=",
+         "a)"
+        ],
+        [
          "+",
-         "a) Đầu năm học, cơ sở giáo dục mầm non tổ chức phô biến về chính sách quy định tại khoản 1, khoản 2 Điều này và hướng dẫn cho cha mẹ trẻ em thuộc đối tượng được hưởng chính sách làm hồ sơ đề nghị trợ cấp.\nHồ sơ gồm: Đơn đề nghị trợ cấp theo Mẫu số 02 Phụ lục kèm theo Nghị định này; Giấy xác nhận của đơn vị sử dụng lao động hoặc giấy tờ có giá trị pháp lý tương đương về việc xác nhận cha mẹ trẻ em đang làm việc tại đơn vị bằng hình thức bản giấy hoặc bản điện tử. Trường hợp khai thác được thông tin vê nơi làm việc của cha mẹ trẻ em từ cơ sở dữ liệu quốc gia, cơ sở dữ liệu chuyên ngành được kết nối, chia sẻ theo quy định của pháp luật thì cha mẹ trẻ em không phải cung cấp thông tin, giấy tờ đã khai thác được."
+         " Đầu năm học, cơ sở giáo dục mầm non tổ chức phô biến về chính sách quy định tại khoản 1, khoản 2 Điều này và hướng dẫn cho cha mẹ trẻ em thuộc đối tượng được hưởng chính sách làm hồ sơ đề nghị trợ cấp.\nHồ sơ gồm:"
+        ],
+        [
+         "=",
+         " Đơn đề nghị trợ cấp "
+        ],
+        [
+         "+",
+         "theo "
+        ],
+        [
+         "=",
+         "Mẫu số "
+        ],
+        [
+         "+",
+         "02"
+        ],
+        [
+         "=",
+         " Phụ lục kèm theo Nghị định này"
+        ],
+        [
+         "+",
+         "; Giấy"
+        ],
+        [
+         "=",
+         " xác nhận của đơn vị sử dụng lao động "
+        ],
+        [
+         "+",
+         "hoặc giấy tờ có giá trị pháp lý tương đương về việc xác nhận cha mẹ"
+        ],
+        [
+         "=",
+         " trẻ em đang "
+        ],
+        [
+         "+",
+         "làm việc tại đơn vị bằng hình thức bản giấy hoặc bản điện tử. Trường hợp khai thác được thông tin vê nơi làm việc của cha mẹ trẻ em từ cơ sở dữ liệu quốc gia, cơ sở dữ liệu chuyên ngành được kết nối, chia sẻ theo quy định của pháp luật thì cha mẹ trẻ em không phải cung cấp thông tin, giấy tờ đã khai thác được."
         ]
        ],
        "same": false
       },
       {
-       "old": null,
+       "old": [
+        [
+         "=",
+         "b) "
+        ],
+        [
+         "-",
+         "Giấy khai sinh hoặc số hộ khẩu hoặc giấy xác c nhận tạm trú của"
+        ],
+        [
+         "=",
+         " trẻ em "
+        ],
+        [
+         "-",
+         "(Bản sao"
+        ],
+        [
+         "=",
+         " kèm theo "
+        ],
+        [
+         "-",
+         "bản chính để đối chiếu hoặc bản sao có chứng thực)"
+        ],
+        [
+         "=",
+         "."
+        ]
+       ],
        "new": [
         [
+         "=",
+         "b) "
+        ],
+        [
          "+",
-         "b) Trong vòng 10 ngày làm việc kể từ ngày cơ sở giáo dục mầm non thông báo, cha mẹ trẻ em nộp 01 bộ hồ sơ tại cơ sở giáo đục mầm non bằng hình thức trực tiếp hoặc qua bưu điện hoặc qua Cổng Dịch vụ công quốc gia.\n©) Trong vòng 05 ngày làm việc kế từ khi kết thúc thời hạn nộp hồ SƠ, CƠ sở giáo dục mâm non lập danh sách trẻ em được hưởng chính sách trợ cấp theo Mẫu số 03 Phụ lục kèm theo Nghị định này và hồ sơ theo quy định tại điểm a khoản này gửi Ủy ban nhân dân cấp xã."
+         "Trong vòng 10 ngày làm việc kể từ ngày cơ sở giáo dục mầm non thông báo, cha mẹ"
+        ],
+        [
+         "=",
+         " trẻ em "
+        ],
+        [
+         "+",
+         "nộp 01 bộ hồ sơ tại cơ sở giáo đục mầm non bằng hình thức trực tiếp hoặc qua bưu điện hoặc qua Cổng Dịch vụ công quốc gia.\n©) Trong vòng 05 ngày làm việc kế từ khi kết thúc thời hạn nộp hồ SƠ, CƠ sở giáo dục mâm non lập danh sách trẻ em được hưởng chính sách trợ cấp theo Mẫu số 03 Phụ lục"
+        ],
+        [
+         "=",
+         " kèm theo "
+        ],
+        [
+         "+",
+         "Nghị định này và hồ sơ theo quy định tại điểm a khoản này gửi Ủy ban nhân dân cấp xã"
+        ],
+        [
+         "=",
+         "."
         ]
        ],
        "same": false
@@ -330,31 +1667,178 @@
        "same": false
       },
       {
-       "old": null,
+       "old": [
+        [
+         "=",
+         "4."
+        ],
+        [
+         "-",
+         " Trình tự, thời gian và"
+        ],
+        [
+         "=",
+         " phương thức "
+        ],
+        [
+         "-",
+         "thực hiện"
+        ]
+       ],
        "new": [
         [
+         "=",
+         "4. Phương thức "
+        ],
+        [
          "+",
-         "4. Phương thức chi trả"
+         "chi trả"
         ]
        ],
        "same": false
       },
       {
-       "old": null,
+       "old": [
+        [
+         "=",
+         "a)"
+        ],
+        [
+         "-",
+         " Trình tự và thời gian thực hiện\nTháng 8 hằng năm,"
+        ],
+        [
+         "=",
+         " cơ sở giáo dục mầm non "
+        ],
+        [
+         "-",
+         "tổ chức phê biến, thông báo rộng rãi và hướng dẫn cho cha mẹ hoặc người chăm sóc, nuôi ¡ dưỡng trẻ em thuộc đối tượng được hưởng chính sách nộp hồ sơ đề nghị trợ cấp;\nTrong vòng {5 ngày làm việc kể từ ngày cơ sở giáo. dục mầm non thông\nbáo, cha mẹ hoặc người chăm sóc, nuôi dưỡng trẻ em nộp trực tiếp hoặc qua\nbưu điện hoặc trực tuyến 01 bộ hồ sơ theo quy định tại khoản 3 Điều này tại cơ sở giáo dục mầm non;\nCơ sở giáo dục mầm non tiếp nhận, kiểm tra thành phần hồ sơ, nếu thành phần hồ sơ nộp là bản sao chưa có chứng thực của cấp có thẩm quyền, người - nhận hồ sơ có"
+        ],
+        [
+         "=",
+         " trách nhiệm "
+        ],
+        [
+         "-",
+         "đối chiếu với bản chính, ký xác nhận vào bản sao đề\nđưa vào hồ sơ, yêu cầu bổ sung nếu hồ sơ chưa đầy đủ hoặc chưa"
+        ],
+        [
+         "=",
+         " đúng quy định."
+        ],
+        [
+         "-",
+         " Sau khi tiếp nhận hồ sơ hợp lệ, cơ sở giáo dục mầm non gửi giấy tiếp nhận hồ sơ cho cha mẹ hoặc người chăm sóc, nuôi dưỡng trẻ em. Trường hợp hồ sơ gửi qua bưu điện hoặc trực tuyến không bảo đảm yêu cầu, trong thời hạn 05 ngày làm việc cơ sở giáo dục mầm non gửi thông báo không tiếp nhận hỗ sơ và lý do cho cha mẹ hoặc người chăm sóc, nuôi dưỡng trẻ em;\nTrong vòng 10 ngày làm việc, kể từ ngày hết hạn nhận hồ sơ, cơ sở giáo dục mầm non lập danh sách trẻ em mầm non được hưởng trợ cấp kèm theo hồ sơ quy định tại khoản 3 Điều này gửi về phòng giáo dục và đào tạo đang quản lý trực tiếp để xem xét, tông hợp; người đại diện theo pháp luật của cơ sở giáo - dục mầm non dân lập, tư thục hoàn toàn chịu trách nhiệm về danh sách trẻ em được hưởng trợ cấp;\nTrong vòng 07 ngày làm việc, kế từ khi nhận được hồ sơ của cơ sở giáo dục mâm non, phòng giáo dục và đào tạo tổ chức thâm định hồ sơ, tông hợp danh sách trẻ em mâm non được hưởng trợ cấp gửi cơ quan tài chính cùng cấp trình Ủy ban nhân dân cấp huyện quyết định phê duyệt theo quy định của Luật Ngân sách nhà nước;\nTrong vòng 07 ngày làm việc, kê từ khi nhận được hồ sơ của phòng giáo dục và đào tạo, Ủy ban nhân dân cấp huyện phê duyệt danh sách trẻ em mâm non được hưởng trợ cấp và thông báo kết quả cho cơ sở giáo dục mầm non;\nSau khi được cấp có thẩm quyền phê duyệt, cơ sở giáo đục mầm non thông báo công khai danh sách trẻ em mâm non được trợ cấp."
+        ]
+       ],
        "new": [
         [
+         "=",
+         "a) Cơ sở giáo dục mầm non "
+        ],
+        [
          "+",
-         "a) Cơ sở giáo dục mầm non chịu trách nhiệm tiếp nhận kinh phí và thực hiện việc chi trả đúng quy định."
+         "chịu"
+        ],
+        [
+         "=",
+         " trách nhiệm "
+        ],
+        [
+         "+",
+         "tiếp nhận kinh phí và thực hiện việc chi trả"
+        ],
+        [
+         "=",
+         " đúng quy định."
         ]
        ],
        "same": false
       },
       {
-       "old": null,
+       "old": [
+        [
+         "=",
+         "b) "
+        ],
+        [
+         "-",
+         "Phương thức thực hiện\nCơ sở giáo dục mầm non chịu trách nhiệm tiếp nhận kinh phí và"
+        ],
+        [
+         "=",
+         " chỉ trả kinh phí trợ cấp "
+        ],
+        [
+         "-",
+         "trực tiếp bằng tiền mặt cho cha mẹ hoặc người chăm sóc, nuôi dưỡng trẻ em;\nThời gian chỉ trả"
+        ],
+        [
+         "=",
+         " thực hiện 2 lần trong năm học"
+        ],
+        [
+         "-",
+         ": lần 1 chỉ trả đủ 4 tháng vào tháng 11 hoặc tháng 12 hãng năm; lần 2 chỉ trả đủ các tháng còn lại vào tháng 3 hoặc tháng 4 hăng năm;\nTrường hợp"
+        ],
+        [
+         "=",
+         " cha mẹ "
+        ],
+        [
+         "-",
+         "hoặc người chăm sóc, nuôi dưỡng "
+        ],
+        [
+         "=",
+         "trẻ em"
+        ],
+        [
+         "-",
+         " chưa nhận được kinh phí hỗ trợ học phí theo thời hạn thì được truy lĩnh trong kỳ chỉ trả tiếp theo;\nTrường hợp trẻ em thôi học, cơ sở giáo dục mằm nơn có trách nhiệm báo cáo phòng giáo dục và đào tạo, phòng giáo dục và đào tạo trình Ủy ban nhân dân cấp huyện dừng thực hiện chỉ trả chính sách.\nChương EV CHÍNH SÁCH ĐÓI VỚI GIÁO VIÊN MÀM NON"
+        ]
+       ],
        "new": [
         [
+         "=",
+         "b) "
+        ],
+        [
          "+",
-         "b) Việc chỉ trả kinh phí trợ cấp được thực hiện 2 lần vào cuối mỗi học kỳ\ntrong năm học, thực hiện thông qua hình thức trả tiền mặt hoặc chuyển khoản cho cha mẹ trẻ em."
+         "Việc"
+        ],
+        [
+         "=",
+         " chỉ trả kinh phí trợ cấp "
+        ],
+        [
+         "+",
+         "được"
+        ],
+        [
+         "=",
+         " thực hiện 2 lần "
+        ],
+        [
+         "+",
+         "vào cuối mỗi học kỳ\n"
+        ],
+        [
+         "=",
+         "trong năm học"
+        ],
+        [
+         "+",
+         ", thực hiện thông qua hình thức trả tiền mặt hoặc chuyển khoản cho"
+        ],
+        [
+         "=",
+         " cha mẹ trẻ em"
+        ],
+        [
+         "+",
+         "."
         ]
        ],
        "same": false
@@ -392,9 +1876,212 @@
      ]
     },
     {
+     "num": "9",
+     "heading": "Điều 9. Chính sách đối với giáo viên mầm non dạy lớp ghép, tăng cường tiếng Việt cho trẻ em người dân tộc thiểu số",
+     "status": "sửa",
+     "rows": [
+      {
+       "old": [
+        [
+         "=",
+         "Điều 9. Chính sách đối với giáo viên mầm non dạy lớp ghép, tăng cường tiếng Việt cho trẻ em người dân tộc thiểu số"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "Điều 9. Chính sách đối với giáo viên mầm non dạy lớp ghép, tăng cường tiếng Việt cho trẻ em người dân tộc thiểu số"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "1. Đối tượng hưởng chính sách\nGiáo viên mầm non dạy tại điểm lẻ của cơ sở giáo dục mâm non công lập\nở thôn đặc biệt khó khăn, xã có điều kiện kinh tế - xã hội đặc biệt khó khăn, xã đặc biệt khó khăn vùng bãi ngang ven biển, hải đảo, xã thuộc vùng khó khăn theo quy định của "
+        ],
+        [
+         "-",
+         "Thủ tướng Chính phủ"
+        ],
+        [
+         "=",
+         " bảo đảm một trong những điều kiện Sau:"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "1. Đối tượng hưởng chính sách Giáo viên mầm non dạy tại điểm lẻ của cơ sở giáo dục mâm non công lập ở thôn đặc biệt khó khăn, xã có điều kiện kinh tế - xã hội đặc biệt khó khăn, xã đặc biệt khó khăn vùng bãi ngang ven biển, hải đảo, xã thuộc vùng khó khăn theo quy định của "
+        ],
+        [
+         "+",
+         "cấp có thẩm quyền"
+        ],
+        [
+         "=",
+         " bảo đảm một trong những điều kiện Sau:"
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "=",
+         "a) Trực tiếp dạy 02 buổi/ngày tại các nhóm trẻ, lớp mẫu giáo ghép từ hai độ tuôi trở lên."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "a) Trực tiếp dạy 02 buổi/ngày tại các nhóm trẻ, lớp mẫu giáo ghép từ hai độ tuôi trở lên."
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "b) Trực tiếp dạy tăng cường tiếng Việt tại các nhóm trẻ, lớp mẫu giáo có trẻ em là người đân tộc thiêu sô."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "b) Trực tiếp dạy tăng cường tiếng Việt tại các nhóm trẻ, lớp mẫu giáo có trẻ em là người đân tộc thiêu sô."
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "2. Nội dung chính sách\nGiáo viên mắm non thuộc đối tượng quy định tại khoản 1 Điều này hàng tháng được hễ trợ thêm một khoản bằng tiền là 450.000 đồng/tháng (bốn trăm năm mươi nghìn đồng một tháng). Thời gian hưởng hỗ trợ tính theo số tháng dạy thực tế, nhưng không quá 9 tháng/năm học.\nTiền hỗ trợ được trả cùng với việc chỉ trả tiền lương của tháng và không dùng tính đóng hưởng bảo hiểm xã hội, bảo hiểm y tê và bảo hiểm thất nghiệp."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "2. Nội dung chính sách\nGiáo viên mắm non thuộc đối tượng quy định tại khoản 1 Điều này hàng tháng được hễ trợ thêm một khoản bằng tiền là 450.000 đồng/tháng (bốn trăm năm mươi nghìn đồng một tháng). Thời gian hưởng hỗ trợ tính theo số tháng dạy thực tế, nhưng không quá 9 tháng/năm học.\nTiền hỗ trợ được trả cùng với việc chỉ trả tiền lương của tháng và không dùng tính đóng hưởng bảo hiểm xã hội, bảo hiểm y tê và bảo hiểm thất nghiệp."
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "3. Phương thức thực hiện\nHằng năm, cùng với thời điểm lập dự toán ngân sách nhà nước, cơ sở giáo dục mầm non lập danh sách giáo viên được hưởng chính sách (Mẫu số 04 quy định tại Phụ lục kèm theo Nghị định này) gửi về phòng giáo dục và đào tạo tổng hợp gửi cơ quan tài chính cùng cấp thâm định, trình cấp có thẩm quyền phê duyệt kinh phí thực hiện theo quy định của Luật Ngân sách nhà nước.\nTrường hợp cơ sở giáo dục mầm non trực thuộc sở giáo dục và đào tạo hoặc cơ quan khác, hiệu trưởng cơ sở giáo dục mầm non nộp danh sách giáo viên được hưởng chính sách về cơ quan quản lý cấp trên trực tiếp, đồng thời gửi phòng giáo dục và đào tạo nơi cơ sở giáo dục mầm non đóng trụ sở trên địa bàn để theo đõi, tổng hợp.\n. Điều 10. Chính sách đối với giáo viên mầm non làm việc tại cơ sở giáo dục mầm non dân lập, tư thục ở địa bàn có khu công nghiệp"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "3. Phương thức thực hiện\nHằng năm, cùng với thời điểm lập dự toán ngân sách nhà nước, cơ sở giáo dục mầm non lập danh sách giáo viên được hưởng chính sách (Mẫu số 04 quy định tại Phụ lục kèm theo Nghị định này) gửi về phòng giáo dục và đào tạo tổng hợp gửi cơ quan tài chính cùng cấp thâm định, trình cấp có thẩm quyền phê duyệt kinh phí thực hiện theo quy định của Luật Ngân sách nhà nước.\nTrường hợp cơ sở giáo dục mầm non trực thuộc sở giáo dục và đào tạo hoặc cơ quan khác, hiệu trưởng cơ sở giáo dục mầm non nộp danh sách giáo viên được hưởng chính sách về cơ quan quản lý cấp trên trực tiếp, đồng thời gửi phòng giáo dục và đào tạo nơi cơ sở giáo dục mầm non đóng trụ sở trên địa bàn để theo đõi, tổng hợp.\n. Điều 10. Chính sách đối với giáo viên mầm non làm việc tại cơ sở giáo dục mầm non dân lập, tư thục ở địa bàn có khu công nghiệp"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "1. Đối tượng hưởng chính sách\nlãi\nGiáo viên mầm non đang làm việc tại cơ sở giáo dục mầm non thuộc loại hình dân lập, tư thục đã được cơ quan có thẩm quyền cập phép thành lập và hoạt động theo quy định ở địa bàn có khu công nghiệp bảo đảm những điêu kiện sau:\n- Có trình độ chuẩn đào tạo chức danh giáo viên mầm non theo quy định;\n- Có hợp đồng lao động với người đại diện theo pháp luật của cơ sở giáo dục mầm non dân lập, tư thục;\n- Trực tiếp chăm sóc, giáo dục trẻ tại nhóm trẻ/lớp mẫu giáo có từ 30% trẻ em là con công nhân, người lao động làm việc tại khu công nghiệp."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "1. Đối tượng hưởng chính sách\nlãi\nGiáo viên mầm non đang làm việc tại cơ sở giáo dục mầm non thuộc loại hình dân lập, tư thục đã được cơ quan có thẩm quyền cập phép thành lập và hoạt động theo quy định ở địa bàn có khu công nghiệp bảo đảm những điêu kiện sau:\n- Có trình độ chuẩn đào tạo chức danh giáo viên mầm non theo quy định;\n- Có hợp đồng lao động với người đại diện theo pháp luật của cơ sở giáo dục mầm non dân lập, tư thục;\n- Trực tiếp chăm sóc, giáo dục trẻ tại nhóm trẻ/lớp mẫu giáo có từ 30% trẻ em là con công nhân, người lao động làm việc tại khu công nghiệp."
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "2. Nội dung chính sách -\nGiáo viên mầm non bảo đảm các điều kiện quy định tại khoản 1 Điều này được hỗ trợ tối thiểu 800.000 đồng/tháng (tám trăm ngàn đồng một tháng).\nSố lượng giáo viên trong cơ sở giáo dục mầm non dân lập, tư thục được hưởng hỗ trợ được tính theo định mức quy định đối với Các cơ sở giáo dục mâm non công lập hiện hành.\nThời gian hưởng hỗ trợ tính theo số tháng dạy thực tế trong năm học. Mức hỗ trợ này nằm ngoài mức lương thỏa thuận giữa chủ cơ sở giáo dục mầm non dân lập, tư thục với giáo viên và không đùng tính đóng hưởng bảo hiểm xã hội, bảo hiểm y tế và bảo hiểm thất nghiệp.\nMức hỗ trợ do Ủy ban nhân đân cấp tỉnh xây dựng phù hợp với khả năng ngân sách của địa phương, trình Hội đồng nhân dân cùng cấp xem xét, quyết định."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "2. Nội dung chính sách -\nGiáo viên mầm non bảo đảm các điều kiện quy định tại khoản 1 Điều này được hỗ trợ tối thiểu 800.000 đồng/tháng (tám trăm ngàn đồng một tháng).\nSố lượng giáo viên trong cơ sở giáo dục mầm non dân lập, tư thục được hưởng hỗ trợ được tính theo định mức quy định đối với Các cơ sở giáo dục mâm non công lập hiện hành.\nThời gian hưởng hỗ trợ tính theo số tháng dạy thực tế trong năm học. Mức hỗ trợ này nằm ngoài mức lương thỏa thuận giữa chủ cơ sở giáo dục mầm non dân lập, tư thục với giáo viên và không đùng tính đóng hưởng bảo hiểm xã hội, bảo hiểm y tế và bảo hiểm thất nghiệp.\nMức hỗ trợ do Ủy ban nhân đân cấp tỉnh xây dựng phù hợp với khả năng ngân sách của địa phương, trình Hội đồng nhân dân cùng cấp xem xét, quyết định."
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "3. Hồ sơ, trình tự thực hiện"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "3. Hồ sơ, trình tự thực hiện"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "a) Hồ sơ\n- Danh sách giáo viên được hưởng chính sách (Mẫu số 05 quy định tại Phụ lục kèm theo Nghị định này);\n- Bản sao kèm bản chính để đổi chiếu hoặc bản sao có chứng thực Hợp đồng lao động của giáo viên được hưởng chính sách."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "a) Hồ sơ\n- Danh sách giáo viên được hưởng chính sách (Mẫu số 05 quy định tại Phụ lục kèm theo Nghị định này);\n- Bản sao kèm bản chính để đổi chiếu hoặc bản sao có chứng thực Hợp đồng lao động của giáo viên được hưởng chính sách."
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "b) Trình tự thực hiện\nTháng 8 hằng năm, người đại diện theo pháp luật của cơ sở giáo dục mầm non dân lập, tư thục gửi 01 bộ hỗ sơ theo quy ‹ định tại điểm. a khoản 3 Điều này trực tiếp hoặc qua bưu điện hoặc trực tuyến đến phòng. giáo dục và đào tạo;\nTrong vòng 10 ngày làm việc, kể từ khi nhận được hồ sơ của cơ sở giáo dục mâm non, phòng giáo dục và đào tạo tổ chức thâm định hồ sơ, tông hợp danh sách giáo viên được hưởng chính sách gửi cơ quan tài chính cùng cấp\nthâm định, báo cáo cơ quan có thẩm quyền phê duyệt theo quy định của Luật Ngân sách nhà nước;\nTrong vòng 07 ngày làm việc, kê từ khi nhận được hồ sơ của phòng giáo dục và đào tạo, Ủy ban nhân dân cấp huyện phê duyệt danh sách giáo viên được hưởng chính sách và thông báo kết quả cho cơ sở giáo đục mầm non;\nSau khi được cấp có thẩm quyền phê duyệt, cơ sở giáo dục mầm non thông báo công khai danh sách giáo viên được hưởng chính sách."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "b) Trình tự thực hiện\nTháng 8 hằng năm, người đại diện theo pháp luật của cơ sở giáo dục mầm non dân lập, tư thục gửi 01 bộ hỗ sơ theo quy ‹ định tại điểm. a khoản 3 Điều này trực tiếp hoặc qua bưu điện hoặc trực tuyến đến phòng. giáo dục và đào tạo;\nTrong vòng 10 ngày làm việc, kể từ khi nhận được hồ sơ của cơ sở giáo dục mâm non, phòng giáo dục và đào tạo tổ chức thâm định hồ sơ, tông hợp danh sách giáo viên được hưởng chính sách gửi cơ quan tài chính cùng cấp\nthâm định, báo cáo cơ quan có thẩm quyền phê duyệt theo quy định của Luật Ngân sách nhà nước;\nTrong vòng 07 ngày làm việc, kê từ khi nhận được hồ sơ của phòng giáo dục và đào tạo, Ủy ban nhân dân cấp huyện phê duyệt danh sách giáo viên được hưởng chính sách và thông báo kết quả cho cơ sở giáo đục mầm non;\nSau khi được cấp có thẩm quyền phê duyệt, cơ sở giáo dục mầm non thông báo công khai danh sách giáo viên được hưởng chính sách."
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "c) Phương thức thực hiện\nCơ sở giáo dục mầm non chịu trách nhiệm tiếp nhận kinh phí và chỉ trả kinh phí hỗ trợ trực tiếp băng tiền mặt hoặc chuyển khoản cho giáo viên;\n. Thời gian chỉ trả thực hiện 2 lần trong năm học: lần 1 chỉ trả vào tháng 12 hãng năm; lân 2 chỉ trả đủ các tháng còn lại vào tháng [?] hắng năm;\nTrường hợp giáo viên chưa nhận được kinh phí hỗ trợ theo thời hạn quy định thì được truy lĩnh trong kỳ chi trả tiệp theo;\nTrường hợp giáo viên nghỉ việc, cơ sở giáo dục mầm non có trách nhiệm báo cáo phòng giáo dục và đào tạo, phòng giáo dục và đào tạo trình Ủy ban nhân dân cấp huyện dừng thực hiện chỉ trả chính sách."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "c) Phương thức thực hiện\nCơ sở giáo dục mầm non chịu trách nhiệm tiếp nhận kinh phí và chỉ trả kinh phí hỗ trợ trực tiếp băng tiền mặt hoặc chuyển khoản cho giáo viên;\n. Thời gian chỉ trả thực hiện 2 lần trong năm học: lần 1 chỉ trả vào tháng 12 hãng năm; lân 2 chỉ trả đủ các tháng còn lại vào tháng [?] hắng năm;\nTrường hợp giáo viên chưa nhận được kinh phí hỗ trợ theo thời hạn quy định thì được truy lĩnh trong kỳ chi trả tiệp theo;\nTrường hợp giáo viên nghỉ việc, cơ sở giáo dục mầm non có trách nhiệm báo cáo phòng giáo dục và đào tạo, phòng giáo dục và đào tạo trình Ủy ban nhân dân cấp huyện dừng thực hiện chỉ trả chính sách."
+        ]
+       ],
+       "same": true
+      }
+     ]
+    },
+    {
      "num": "10",
-     "heading": "Sửa đổi, bổ sung Điều 10 như sau:",
-     "status": "chỉ có chữ mới",
+     "heading": "Điều 10. Chính sách đối với giáo viên mầm non làm việc tại cơ sở giáo dục mầm non dân lập, tư thục",
+     "status": "mới",
      "rows": [
       {
        "old": null,
@@ -499,44 +2186,387 @@
      ]
     },
     {
+     "num": "11",
+     "heading": "Điều 11. Chính sách hỗ trợ tài liệu và chỉ phí tập huấn đối với giáo viên mầm non dân lập, tư thục",
+     "status": "sửa",
+     "rows": [
+      {
+       "old": [
+        [
+         "=",
+         "Điều 11. Chính sách hỗ trợ tài liệu và chỉ phí tập huấn đối với giáo viên mầm non dân lập, tư thục"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "Điều 11. Chính sách hỗ trợ tài liệu và chỉ phí tập huấn đối với giáo viên mầm non dân lập, tư thục"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "1. Đối tượng hưởng chính sách\nGiáo viên mầm non (bao gồm cả hiệu trưởng, phó hiệu trưởng, chủ nhóm, tổ trưởng chuyên môn) đang làm việc tại các cơ sở giáo dục mâm non dân lập, tư thục đã được cơ quan có thẩm quyền cấp phép thành lập và hoạt động theo quy định."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "1. Đối tượng hưởng chính sách\nGiáo viên mầm non (bao gồm cả hiệu trưởng, phó hiệu trưởng, chủ nhóm, tổ trưởng chuyên môn) đang làm việc tại các cơ sở giáo dục mâm non dân lập, tư thục đã được cơ quan có thẩm quyền cấp phép thành lập và hoạt động theo quy định."
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "2. Nội dung chính sách\nGiáo viên mầm non theo quy định tại khoản 1 Điều này được Nhà nước hỗ trợ tài liệu và chỉ phí tập huấn khi tham gia các lớp tập huấn, bồi dưỡng nâng cao chuyên môn nghiệp vụ. Mức hỗ trợ của ngân sách thực hiện theo mức hỗ trợ đối với giáo viên công lập có cùng trình độ tham gia tập huấn, bồi dưỡng chuyên môn, nghiệp vụ theo quy định.\nHằng năm, căn cứ kế hoạch tập huấn, bồi dưỡng của phòng giáo dục và đào tạo, cơ sở giáo dục mâm non dân lập, tư thục lập danh sách giáo viên tham gia tập huấn, bồi dưỡng gửi phòng giáo dục và đào tạo. "
+        ],
+        [
+         "-",
+         "Phòng"
+        ],
+        [
+         "=",
+         " giáo dục"
+        ],
+        [
+         "-",
+         " và đào tạo"
+        ],
+        [
+         "=",
+         " có trách nhiệm tổng hợp, xây dựng dự toán, trình cấp có thẩm quyền phê duyệt và thực hiện theo quy định.\n- Chương V - TỔ CHỨC THỰC HIỆN"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "2. Nội dung chính sách Giáo viên mầm non theo quy định tại khoản 1 Điều này được Nhà nước hỗ trợ tài liệu và chỉ phí tập huấn khi tham gia các lớp tập huấn, bồi dưỡng nâng cao chuyên môn nghiệp vụ. Mức hỗ trợ của ngân sách thực hiện theo mức hỗ trợ đối với giáo viên công lập có cùng trình độ tham gia tập huấn, bồi dưỡng chuyên môn, nghiệp vụ theo quy định. Hằng năm, căn cứ kế hoạch tập huấn, bồi dưỡng của phòng giáo dục và đào tạo, cơ sở giáo dục mâm non dân lập, tư thục lập danh sách giáo viên tham gia tập huấn, bồi dưỡng gửi phòng giáo dục và đào tạo. "
+        ],
+        [
+         "+",
+         "Cơ quan chuyên môn được Ủy ban nhân dân cập xã giao thực hiện nhiệm vụ quản lý nhà nước về"
+        ],
+        [
+         "=",
+         " giáo dục có trách nhiệm tổng hợp, xây dựng dự toán, trình cấp có thẩm quyền phê duyệt và thực hiện theo quy định. - Chương V - TỔ CHỨC THỰC HIỆN"
+        ]
+       ],
+       "same": false
+      }
+     ]
+    },
+    {
      "num": "12",
-     "heading": "Sửa đổi, bổ sung điểm a khoản 1 Điều 12 như sau:",
-     "status": "chỉ có chữ mới",
+     "heading": "Điều 12. Nguồn kinh phí và quản lý kinh phí",
+     "status": "sửa",
      "rows": [
       {
-       "old": null,
+       "old": [
+        [
+         "=",
+         "Điều 12. Nguồn kinh phí và quản lý kinh phí"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "Điều 12. Nguồn kinh phí và quản lý kinh phí"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "1. Kinh phí thực hiện các chính sách quy định tại Nghị định này bao gồm:"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "1. Kinh phí thực hiện các chính sách quy định tại Nghị định này bao gồm:"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "a) "
+        ],
+        [
+         "-",
+         "Ngân sách nhà nước bao gồm: ngân sách địa phương; ngân sách Trung ương hỗ trợ cho các địa phương theo quy định của Luật Ngân sách nhà nước, Luật Đầu tư công và các văn bản hướng dẫn hiện hành.\n- Ngân sách địa phương"
+        ],
+        [
+         "=",
+         " thực hiện các chính sách quy định tại "
+        ],
+        [
+         "-",
+         "các điều 5, 8, 10 và 11 "
+        ],
+        [
+         "=",
+         "Nghị định này"
+        ],
+        [
+         "-",
+         ".\n-"
+        ],
+        [
+         "=",
+         " Ngân sách trung ương hỗ trợ ngân sách địa phương "
+        ],
+        [
+         "-",
+         "để "
+        ],
+        [
+         "=",
+         "thực hiện "
+        ],
+        [
+         "-",
+         "các "
+        ],
+        [
+         "=",
+         "chính sách"
+        ],
+        [
+         "-",
+         " quy định"
+        ],
+        [
+         "=",
+         " tại các điều 4, 7 và 9 Nghị định này."
+        ]
+       ],
        "new": [
         [
          "+",
-         "*a) Kinh phí thực hiện các chính sách quy định tại Nghị định này do ngân sách địa phương bảo đảm theo phân cấp ngân sách hiện hành; ngân sách trung ương hỗ trợ ngân sách địa phương thực hiện chính sách tại các Điều 4, 7 và 9 Nghị định này theo nguyên tắc hỗ trợ có mục tiêu từ ngân sách trung ương cho ngân sách địa phương thực hiện các chính sách an sinh xã hội được cấp có thẩm quyền ban hành áp dụng cho từng thời kỳ."
+         "*"
+        ],
+        [
+         "=",
+         "a) "
+        ],
+        [
+         "+",
+         "Kinh phí"
+        ],
+        [
+         "=",
+         " thực hiện các chính sách quy định tại Nghị định này"
+        ],
+        [
+         "+",
+         " do ngân sách địa phương bảo đảm theo phân cấp ngân sách hiện hành;"
+        ],
+        [
+         "=",
+         " ngân sách trung ương hỗ trợ ngân sách địa phương thực hiện chính sách tại các Điều 4, 7 và 9 Nghị định này"
+        ],
+        [
+         "+",
+         " theo nguyên tắc hỗ trợ có mục tiêu từ ngân sách trung ương cho ngân sách địa phương thực hiện các chính sách an sinh xã hội được cấp có thẩm quyền ban hành áp dụng cho từng thời kỳ"
+        ],
+        [
+         "=",
+         "."
         ]
        ],
        "same": false
+      },
+      {
+       "old": [
+        [
+         "=",
+         "b) Nguồn vốn xã hội hóa giáo dục và các nguồn vốn huy động hợp pháp khác. :"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "b) Nguồn vốn xã hội hóa giáo dục và các nguồn vốn huy động hợp pháp khác. :"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "2. Việc lập dự toán, quản lý, sử đụng và quyết toán kinh phí thực hiện theo quy định hiện hành của Luật Ngân sách nhà nước, Luật Kê toán, Luật Đâu tư công và các văn bản hướng dân hiện hành. :"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "2. Việc lập dự toán, quản lý, sử đụng và quyết toán kinh phí thực hiện theo quy định hiện hành của Luật Ngân sách nhà nước, Luật Kê toán, Luật Đâu tư công và các văn bản hướng dân hiện hành. :"
+        ]
+       ],
+       "same": true
       }
      ]
     },
     {
      "num": "13",
-     "heading": "Sửa đổi, bổ sung khoản 2:",
-     "status": "chỉ có chữ mới",
+     "heading": "Điều 13. Trách nhiệm của các bộ, ngành",
+     "status": "sửa",
      "rows": [
       {
-       "old": null,
+       "old": [
+        [
+         "=",
+         "Điều 13. Trách nhiệm của các bộ, ngành"
+        ]
+       ],
        "new": [
         [
+         "=",
+         "Điều 13. Trách nhiệm của các bộ, ngành"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "1. Bộ Giáo dục và Đào tạo"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "1. Bộ Giáo dục và Đào tạo"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "a) Chủ trì, phối hợp với các bộ ngành liên quan chỉ đạo các địa phương triển khai thực hiện các nội dung quy định tại Nghị định này;"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "a) Chủ trì, phối hợp với các bộ ngành liên quan chỉ đạo các địa phương triển khai thực hiện các nội dung quy định tại Nghị định này;"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "b) Tổ chức kiểm tra, đánh giá việc thực hiện Nghị định này theo quy định."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "b) Tổ chức kiểm tra, đánh giá việc thực hiện Nghị định này theo quy định."
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "2. Bộ Tài chính: "
+        ],
+        [
+         "-",
+         "Bảo đám"
+        ],
+        [
+         "=",
+         " kinh phí thực hiện chính sách quy định tại Nghị định này theo quy định về phân cấp ngân sách "
+        ],
+        [
+         "-",
+         "hiện hành"
+        ],
+        [
+         "=",
+         "."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "2. Bộ Tài chính: "
+        ],
+        [
          "+",
-         "2. Bộ Tài chính: Tổng hợp, trình cấp có thẩm quyền bố trí kinh phí thực hiện các chính sách quy định tại Nghị định này theo quy định của pháp luật về phân cấp ngân sách nhà nước và pháp luật liên quan."
+         "Tổng hợp, trình cấp có thẩm quyền bố trí"
+        ],
+        [
+         "=",
+         " kinh phí thực hiện"
+        ],
+        [
+         "+",
+         " các"
+        ],
+        [
+         "=",
+         " chính sách quy định tại Nghị định này theo quy định "
+        ],
+        [
+         "+",
+         "của pháp luật "
+        ],
+        [
+         "=",
+         "về phân cấp ngân sách "
+        ],
+        [
+         "+",
+         "nhà nước và pháp luật liên quan"
+        ],
+        [
+         "=",
+         "."
         ]
        ],
        "same": false
-      }
-     ]
-    },
-    {
-     "num": "13",
-     "heading": "Sửa đổi, bổ sung khoản 4:",
-     "status": "chỉ có chữ mới",
-     "rows": [
+      },
+      {
+       "old": [
+        [
+         "-",
+         "3. Bộ Kế hoạch và Đầu tư: Chủ trì tổng hợp, trình Chính phú, Thủ tướng Chính phủ kế hoạch đầu tư công trung hạn và hằng năm để thực hiện các chương trình, dự án tăng cường cơ sở vật chất cho các cơ sở giáo dục mầm non được cơ quan có thẩm quyền phê duyệt theo quy định của Luật Đầu tư công và các văn bản hướng dẫn thi hành."
+        ]
+       ],
+       "new": null,
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "-",
+         "4. Các bộ, ngành liên quan: trong phạm vi chức năng, nhiệm vụ được giao phối hợp với Bộ Giáo dục và Đào tạo chỉ đạo các địa phương triển khai thực hiện các nội dung quy định tại Nghị định này."
+        ]
+       ],
+       "new": null,
+       "same": false
+      },
       {
        "old": null,
        "new": [
@@ -546,6 +2576,21 @@
         ]
        ],
        "same": false
+      },
+      {
+       "old": [
+        [
+         "=",
+         "5. Đề nghị Ủy ban Trung ương mặt trận Tổ quốc Việt Nam và các tổ chức thành viên phối hợp trong công tác tuyên truyền, vận động, đôn đốc, giám sát, kiến nghị việc thực hiện chính sách theo quy định tại Nghị định này trên cơ sở chức năng, nhiệm vụ được giao."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "5. Đề nghị Ủy ban Trung ương mặt trận Tổ quốc Việt Nam và các tổ chức thành viên phối hợp trong công tác tuyên truyền, vận động, đôn đốc, giám sát, kiến nghị việc thực hiện chính sách theo quy định tại Nghị định này trên cơ sở chức năng, nhiệm vụ được giao."
+        ]
+       ],
+       "same": true
       }
      ]
     }
@@ -553,95 +2598,83 @@
    "instructions": [
     {
      "text": "Sửa đổi, bổ sung khoản 1 Điều 2 như sau:",
-     "result": "chưa có văn bản cũ"
+     "result": "ok (khoản mới)"
     },
     {
      "text": "Sửa đổi, bổ sung khoản 3 Điều 4 như sau:",
-     "result": "chưa có văn bản cũ"
+     "result": "ok"
     },
     {
      "text": "Sửa đổi, bổ sung khoản 1:",
-     "result": "chưa có văn bản cũ"
+     "result": "ok"
     },
     {
      "text": "Sửa đổi, bổ sung khoản 3:",
-     "result": "chưa có văn bản cũ"
+     "result": "ok"
     },
     {
      "text": "Sửa đổi, bổ sung khoản 2:",
-     "result": "chưa có văn bản cũ"
+     "result": "ok"
     },
     {
      "text": "Sửa đổi, bổ sung khoản 4 như sau:",
-     "result": "chưa có văn bản cũ"
+     "result": "ok"
     },
     {
      "text": "Sửa đổi, bổ sung khoản 5 như sau:",
-     "result": "chưa có văn bản cũ"
+     "result": "ok"
     },
     {
      "text": "Sửa đổi, bổ sung Điều 8 như sau:",
-     "result": "chưa có văn bản cũ"
+     "result": "ok"
     },
     {
      "text": "Sửa đổi, bổ sung Điều 10 như sau:",
-     "result": "chưa có văn bản cũ"
+     "result": "ok"
     },
     {
      "text": "Sửa đổi, bổ sung điểm a khoản 1 Điều 12 như sau:",
-     "result": "chưa có văn bản cũ"
+     "result": "ok"
     },
     {
      "text": "Sửa đổi, bổ sung khoản 2:",
-     "result": "chưa có văn bản cũ"
+     "result": "ok"
     },
     {
      "text": "Sửa đổi, bổ sung khoản 4:",
-     "result": "chưa có văn bản cũ"
-    }
-   ]
-  },
-  {
-   "heading": "Điều 9. Thay thế, bổ sung, bãi bỏ một số từ, cụm từ của Nghị định số 105/2020/NĐ-CP",
-   "target": {
-    "number": "105/2020/NĐ-CP",
-    "title": null,
-    "pdf": null,
-    "url": null
-   },
-   "articles": [],
-   "instructions": [
+     "result": "ok"
+    },
     {
      "text": "Thay thế cụm từ “Phòng giáo dục và đào tạo” bằng cụm từ “Cơ quan chuyên môn được Ủy ban nhân dân cập xã giao thực hiện nhiệm vụ quản lý nhà nước về giáo dục” tại Điều 9 và Điều 11.",
-     "result": "chưa có văn bản cũ"
+     "result": "không thấy “Phòng giáo dục và đào tạo” ở Điều 9"
     },
     {
      "text": "Thay thế cụm từ “Thủ tướng Chính phủ” bằng cụm từ “cấp có thẩm quyền” tại khoản 2 Điều 4, điểm a, điểm e khoản 1 Điều 7 và khoản 1 Điều 9.",
-     "result": "chưa có văn bản cũ"
+     "result": "không thấy “Thủ tướng Chính phủ” ở Điều 7"
     },
     {
      "text": "Bổ sung cụm từ “cơ Sở giáo dục mầm non thuộc Bộ Quốc phòng” sau cụm từ “cơ Sở giáo dục mầm non công lập” tại khoản 2 Điều 4, khoản 1 Điều 9.",
-     "result": "chưa có văn bản cũ"
+     "result": "không đọc được nội dung mới"
     },
     {
      "text": "Bãi bỏ Điều 3.",
-     "result": "chưa có văn bản cũ"
+     "result": "ok"
     },
     {
      "text": "Bãi bỏ khoản 1 Điều 4.",
-     "result": "chưa có văn bản cũ"
+     "result": "ok"
     },
     {
      "text": "Bãi bỏ khoản 3 Điều 6.",
-     "result": "chưa có văn bản cũ"
+     "result": "ok"
     },
     {
      "text": "Bãi bỏ khoản 3 Điều 7.",
-     "result": "chưa có văn bản cũ"
+     "result": "ok"
     },
     {
      "text": "Bãi bỏ khoản 3 Điều 13.",
-     "result": "chưa có văn bản cũ"
+     "result": "ok"
     }
    ]
   }

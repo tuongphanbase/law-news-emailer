@@ -10,73 +10,429 @@
    "heading": "Điều 3. Sửa đổi, bổ sung tên Điều 6",
    "target": {
     "number": "49/2024/NĐ-CP",
-    "title": null,
-    "pdf": null,
-    "url": null
+    "title": "Quy định về hoạt động thông tin cơ sở",
+    "pdf": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2024/5/49-cp.signed.pdf",
+    "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=210214"
    },
    "articles": [
     {
+     "num": "2",
+     "heading": "Điều 2. Đối tượng áp dụng |",
+     "status": "sửa",
+     "rows": [
+      {
+       "old": [
+        [
+         "=",
+         "Điều 2. Đối tượng áp dụng |"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "Điều 2. Đối tượng áp dụng |"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "Nghị định này áp dụng đối. với các bộ, cơ quan ngang bộ, kơ quan thuộc Chính phủ, Ủy ban nhân dân cấp tỉnh, "
+        ],
+        [
+         "-",
+         "Ủy ban nhân dân cấp huyện"
+        ],
+        [
+         "=",
+         ", Ủy ban nhân dân cấp xã, cơ quan, tổ chức, cá nhân tham gia hoạt động tông tin cơ sở."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "Nghị định này áp dụng đối. với các bộ, cơ quan ngang bộ, kơ quan thuộc Chính phủ, Ủy ban nhân dân cấp tỉnh, , Ủy ban nhân dân cấp xã, cơ quan, tổ chức, cá nhân tham gia hoạt động tông tin cơ sở."
+        ]
+       ],
+       "same": false
+      }
+     ]
+    },
+    {
      "num": "6",
-     "heading": "Sửa đổi, bổ sung tên Điều 6",
-     "status": "chỉ có chữ mới",
+     "heading": "Điều 6. Nội dung thông tin thiết yếu của thông tin cơ sở",
+     "status": "sửa",
      "rows": [
       {
-       "old": null,
-       "new": [
+       "old": [
         [
-         "+",
-         "Điều 6. Nội dung thông tin thiết yếu của thông tin cơ sở"
+         "=",
+         "Điều 6. Thông tin thiết yếu của thông tin cơ sở"
         ]
        ],
+       "new": [
+        [
+         "=",
+         "Điều 6."
+        ],
+        [
+         "+",
+         " Nội dung"
+        ],
+        [
+         "=",
+         " thông tin thiết yếu của thông tin cơ sở"
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "-",
+         "1. Thông tin về đường lối, chủ trương của Đảng, chính sách, pháp luật của Nhà nước, các quy định của cấp ủy, chính quyền địa phương, những sự kiện quan trọng liên quan đến người dân ở địa phương."
+        ]
+       ],
+       "new": null,
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "-",
+         "2. Những thông tin liên quan đến người dân ở địa phương:"
+        ]
+       ],
+       "new": null,
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "-",
+         "a) Thông tin về dự án, chương trình phát triển kinh tế, văn hóa, an sinh xã hội ở địa phương;"
+        ]
+       ],
+       "new": null,
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "-",
+         "b) Thông tin liên quan đến chính trị, kinh tế, văn hóa, xã hội và kiến thức khoa học, kỹ thuật, công nghệ phục vụ phát triên kinh tê - xã hội của địa phương;"
+        ]
+       ],
+       "new": null,
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "-",
+         "c) Thông tin liên quan đến an ninh, trật tự, an toàn xã hội và công tác quân sự ở địa phương;"
+        ]
+       ],
+       "new": null,
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "-",
+         "d) Thông tin về phòng, chống thiên tai, tìm kiếm, cứu nạn; hỏa hoạn; cấp cứu, địch bệnh; thảm họa xảy ra ở địa phương hoặc có ảnh hưởng đến địa phương:"
+        ]
+       ],
+       "new": null,
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "-",
+         "đ) Thông tin về gương người tốt, việc tốt, nhân tố mới, điển hình tiên tiến trong các lĩnh vực;"
+        ]
+       ],
+       "new": null,
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "-",
+         "e) Thông tin các biện pháp đấu tranh phòng, chống các hành vi vi phạm pháp luật và các hiện tượng tiêu cực trong xã hội;"
+        ]
+       ],
+       "new": null,
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "-",
+         "g) Thông tin sản phẩm, dịch vụ cần thiết phục vụ sản xuất và đời sống của người dân ở địa phương."
+        ]
+       ],
+       "new": null,
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "-",
+         "3. Những thông tin khác theo quy định của pháp luật về tiếp cận thông tin và quy định của pháp luật về thực hiện dân chủ ở cơ sở."
+        ]
+       ],
+       "new": null,
        "same": false
       }
      ]
     },
     {
      "num": "7",
-     "heading": "Sửa đổi, bổ sung khoản 1",
-     "status": "chỉ có chữ mới",
+     "heading": "Điều 7. Trách nhiệm của Ủy ban nhân dân cấp xã đối với đài truyền thanh cấp xã",
+     "status": "sửa",
      "rows": [
       {
-       "old": null,
+       "old": [
+        [
+         "=",
+         "Điều 7. Trách nhiệm của Ủy ban nhân dân cấp xã đối với đài truyền thanh cấp xã"
+        ]
+       ],
        "new": [
         [
+         "=",
+         "Điều 7. Trách nhiệm của Ủy ban nhân dân cấp xã đối với đài truyền thanh cấp xã"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "1"
+        ],
+        [
+         "-",
+         "."
+        ],
+        [
+         "=",
+         " Đài truyền thanh cấp xã là phương tiện thông tin, tuyên truyền được thiết lập theo đơn vị hành chính xã, phường, "
+        ],
+        [
+         "-",
+         "thị trấn đề"
+        ],
+        [
+         "=",
+         " thực hiện công tác thông "
+        ],
+        [
+         "-",
+         "tin"
+        ],
+        [
+         "=",
+         ", tuyên truyền và phục vụ công tác chỉ đạo, điều hành của cấp ủy, chính quyền "
+        ],
+        [
+         "-",
+         "đo"
+        ],
+        [
+         "=",
+         " Ủy ban nhân dân cấp xã "
+        ],
+        [
+         "-",
+         "trực tiếp "
+        ],
+        [
+         "=",
+         "quản lý."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "1"
+        ],
+        [
          "+",
-         "1, Đài truyền thanh cấp xã là phương tiện thông tin, tuyên truyền được thiết lập theo đơn vị hành chính xã, phường, đặc khu để thực hiện công tác thông tỉn, tuyên truyền và phục vụ công tác chỉ đạo, điều hành của cấp ủy, chính quyền do Ủy ban nhân dân cấp xã quản lý."
+         ","
+        ],
+        [
+         "=",
+         " Đài truyền thanh cấp xã là phương tiện thông tin, tuyên truyền được thiết lập theo đơn vị hành chính xã, phường, "
+        ],
+        [
+         "+",
+         "đặc khu để"
+        ],
+        [
+         "=",
+         " thực hiện công tác thông "
+        ],
+        [
+         "+",
+         "tỉn"
+        ],
+        [
+         "=",
+         ", tuyên truyền và phục vụ công tác chỉ đạo, điều hành của cấp ủy, chính quyền "
+        ],
+        [
+         "+",
+         "do"
+        ],
+        [
+         "=",
+         " Ủy ban nhân dân cấp xã quản lý."
         ]
        ],
        "same": false
-      }
-     ]
-    },
-    {
-     "num": "7",
-     "heading": "Sửa đổi, bổ sung điểm b khoản 2",
-     "status": "chỉ có chữ mới",
-     "rows": [
+      },
       {
-       "old": null,
+       "old": [
+        [
+         "=",
+         "2. Ủy ban nhân dân cấp xã có trách nhiệm:"
+        ]
+       ],
        "new": [
         [
+         "=",
+         "2. Ủy ban nhân dân cấp xã có trách nhiệm:"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "a) Ban hành Quy chế hoạt động của đài truyền thanh cấp xã phù hợp với đặc điểm sinh hoạt của người dân ở địa phương:"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "a) Ban hành Quy chế hoạt động của đài truyền thanh cấp xã phù hợp với đặc điểm sinh hoạt của người dân ở địa phương:"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "b) Bố trí nhân sự vận hành hoạt động đài truyền thanh là công chức văn hóa - xã hội hoặc "
+        ],
+        [
+         "-",
+         "người"
+        ],
+        [
+         "=",
+         " hoạt động "
+        ],
+        [
+         "-",
+         "không chuyên trách cấp xã"
+        ],
+        [
+         "=",
+         "; tổ chức tập huấn, bồi dưỡng chuyên môn, nghiệp vụ tuyên truyền, kỹ năng sử dụng thiết bị kỹ thuật, công nghệ truyền thanh đối với nhân sự vận hành hoạt động đài truyền thanh;"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "b) Bố trí nhân sự vận hành hoạt động đài truyền thanh "
+        ],
+        [
          "+",
-         "b) Bố trí nhân sự vận hành hoạt động đài truyền thanh cấp xã là công chức thuộc Phòng Văn hóa - Xã hội hoặc giao đơn vị sự nghiệp công lập cấp xã có bộ phận chuyên biệt làm công tác thông tin cơ sở phân công nhân sự bảo đảm không phát sinh thêm biên chế; đối với các đơn vị hành chính cấp xã không thành lập Phòng Văn hóa - Xã hội thì bố trí các công chức chuyên môn để tham mưu hoạt động thông tin cơ sở; tổ chức tập huấn, bồi dưỡng chuyên môn, nghiệp vụ tuyên truyền, kỹ năng sử dụng thiết bị kỹ thuật, công nghệ truyền thanh đối với nhân sự vận hành hoạt động đài truyền thanh;"
+         "cấp xã "
+        ],
+        [
+         "=",
+         "là công chức"
+        ],
+        [
+         "+",
+         " thuộc Phòng"
+        ],
+        [
+         "=",
+         " Văn hóa - Xã hội hoặc "
+        ],
+        [
+         "+",
+         "giao đơn vị sự nghiệp công lập cấp xã có bộ phận chuyên biệt làm công tác thông tin cơ sở phân công nhân sự bảo đảm không phát sinh thêm biên chế; đối với các đơn vị hành chính cấp xã không thành lập Phòng Văn hóa - Xã hội thì bố trí các công chức chuyên môn để tham mưu"
+        ],
+        [
+         "=",
+         " hoạt động "
+        ],
+        [
+         "+",
+         "thông tin cơ sở"
+        ],
+        [
+         "=",
+         "; tổ chức tập huấn, bồi dưỡng chuyên môn, nghiệp vụ tuyên truyền, kỹ năng sử dụng thiết bị kỹ thuật, công nghệ truyền thanh đối với nhân sự vận hành hoạt động đài truyền thanh;"
         ]
        ],
        "same": false
-      }
-     ]
-    },
-    {
-     "num": "7",
-     "heading": "Sửa đổi điểm c khoản 2",
-     "status": "chỉ có chữ mới",
-     "rows": [
+      },
       {
-       "old": null,
+       "old": [
+        [
+         "-",
+         "c) Bố"
+        ],
+        [
+         "=",
+         " trí cơ sở vật "
+        ],
+        [
+         "-",
+         "chất"
+        ],
+        [
+         "=",
+         ", thiết bị kỹ thuật, công nghệ và các điều kiện cần thiết đáp ứng hoạt động của đài truyền thanh; kinh phí duy trì hoạt động thường xuyên của đài truyền thanh"
+        ],
+        [
+         "-",
+         "; chỉ trả nhuận bút, thù lao đối với sản phẩm truyền thông nêu tại khoản 1 Điều 9 Nghị định này theo quy định về nhuận bút, thù lao do Hội đồng nhân dân cấp tỉnh ban hành"
+        ],
+        [
+         "=",
+         "."
+        ]
+       ],
        "new": [
         [
          "+",
-         "e) Bồ trí cơ sở vật chát, thiết bị kỹ thuật, công nghệ và các điều kiện cần thiết đáp ứng hoạt động của đài truyền thanh; kinh phí duy trì hoạt động thường xuyên của đài truyền thanh."
+         "e) Bồ"
+        ],
+        [
+         "=",
+         " trí cơ sở vật "
+        ],
+        [
+         "+",
+         "chát"
+        ],
+        [
+         "=",
+         ", thiết bị kỹ thuật, công nghệ và các điều kiện cần thiết đáp ứng hoạt động của đài truyền thanh; kinh phí duy trì hoạt động thường xuyên của đài truyền thanh."
         ]
        ],
        "same": false
@@ -85,15 +441,234 @@
     },
     {
      "num": "9",
-     "heading": "Sửa đổi, bổ sung khoản 4 Điều 9",
-     "status": "chỉ có chữ mới",
+     "heading": "Điều 9. Cách thức và nguyên tắc hoạt động của đài truyền thanh cấp xã",
+     "status": "sửa",
      "rows": [
       {
-       "old": null,
+       "old": [
+        [
+         "=",
+         "Điều 9. Cách thức và nguyên tắc hoạt động của đài truyền thanh cấp xã"
+        ]
+       ],
        "new": [
         [
+         "=",
+         "Điều 9. Cách thức và nguyên tắc hoạt động của đài truyền thanh cấp xã"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "1. Sản xuất và phát các chương trình phát thanh do đài truyền thanh tự sản xuất; phát các thông báo của cấp ủy, chính quyền địa phương."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "1. Sản xuất và phát các chương trình phát thanh do đài truyền thanh tự sản xuất; phát các thông báo của cấp ủy, chính quyền địa phương."
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "-",
+         "2. Phát các chương trình phát thanh của cấp huyện sản xuất theo khung giờ, lịch phát sóng định kỳ hoặc trong trường hợp khẩn cấp do Ủy ban nhân dân cấp huyện quyết định."
+        ]
+       ],
+       "new": null,
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "=",
+         "3. Phát các chương trình phát thanh tiếp nhận từ hệ thống thông tin nguồn thông tin cơ sở trung ương và hệ thống thông tin nguồn thông tin cơ sở cấp tỉnh, các chương trình phát thanh phục vụ nhiệm vụ chính trị, thông tin, tuyên truyền thiết yếu của quốc gia và của cập tỉnh theo yêu cầu của cơ quan quản lý nhà nước có thẩm quyền."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "3. Phát các chương trình phát thanh tiếp nhận từ hệ thống thông tin nguồn thông tin cơ sở trung ương và hệ thống thông tin nguồn thông tin cơ sở cấp tỉnh, các chương trình phát thanh phục vụ nhiệm vụ chính trị, thông tin, tuyên truyền thiết yếu của quốc gia và của cập tỉnh theo yêu cầu của cơ quan quản lý nhà nước có thẩm quyền."
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "4. Căn cứ điều kiện thực tế, đài truyền thanh cấp xã tiếp sóng, phát lại chương trình thời sự và các chương trình phát thanh khác của Đài Tiếng nói Việt Nam, "
+        ],
+        [
+         "-",
+         "đài"
+        ],
+        [
+         "=",
+         " phát thanh"
+        ],
+        [
+         "-",
+         " và"
+        ],
+        [
+         "=",
+         " truyền hình cấp tỉnh để phục vụ nhu cầu thông tin thiết yếu của người dân."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "4. Căn cứ điều kiện thực tế, đài truyền thanh cấp xã tiếp sóng, phát lại chương trình thời sự và các chương trình phát thanh khác của Đài Tiếng nói Việt Nam, "
+        ],
+        [
          "+",
-         "4. Căn cứ điều kiện thực tế, đài truyền thanh cấp xã tiếp sóng, phát lại chương trình thời sự và các chương trình phát thanh khác của Đài Tiếng nói Việt Nam, báo và phát thanh truyền hình cấp tỉnh để phục vụ nhu cầu thông tin thiết yếu của người dân."
+         "báo và"
+        ],
+        [
+         "=",
+         " phát thanh truyền hình cấp tỉnh để phục vụ nhu cầu thông tin thiết yếu của người dân."
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "=",
+         "5. Hoạt động phát thanh thực hiện theo quy định của pháp luật về truyền dẫn, phát sóng phát thanh, quy định của pháp luật về viễn thông, công nghệ thông tin."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "5. Hoạt động phát thanh thực hiện theo quy định của pháp luật về truyền dẫn, phát sóng phát thanh, quy định của pháp luật về viễn thông, công nghệ thông tin."
+        ]
+       ],
+       "same": true
+      }
+     ]
+    },
+    {
+     "num": "11",
+     "heading": "Điều 11. Đối tượng thiết lập và quản lý báng tin công cộng",
+     "status": "sửa",
+     "rows": [
+      {
+       "old": [
+        [
+         "=",
+         "Điều 11. Đối tượng thiết lập và quản lý báng tin công cộng"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "Điều 11. Đối tượng thiết lập và quản lý báng tin công cộng"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "1. Bảng tin công cộng bao gồm bảng tin điện tử và bảng tin làm bằng chất liệu khác được cố định tại một địa điểm."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "1. Bảng tin công cộng bao gồm bảng tin điện tử và bảng tin làm bằng chất liệu khác được cố định tại một địa điểm."
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "2. Đối tượng thiết lập bảng tin công cộng là cơ quan Đảng, cơ quan nhà nước, Mặt trận Tổ quốc Việt Nam, các tổ chức chính trị - xã hội ở trung ương, cấp tỉnh, "
+        ],
+        [
+         "-",
+         "cấp huyện"
+        ],
+        [
+         "=",
+         ", cấp xã và thôn, tổ dân phố."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "2. Đối tượng thiết lập bảng tin công cộng là cơ quan Đảng, cơ quan nhà nước, Mặt trận Tổ quốc Việt Nam, các tổ chức chính trị - xã hội ở trung ương, cấp tỉnh, , cấp xã và thôn, tổ dân phố."
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "=",
+         "3. Cơ quan Đảng, cơ quan nhà nước, Mặt trận Tổ quốc Việt Nam, các tổ chức chính trị - xã hội ở trung ương, cấp tỉnh, cấp huyện, cấp xã và thôn, tổ dân phố thiết lập bảng tin công cộng chịu trách nhiệm quản lý, duy trì hoạt động và nội dung thông tin đăng, phát trên bảng tin công cộng."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "3. Cơ quan Đảng, cơ quan nhà nước, Mặt trận Tổ quốc Việt Nam, các tổ chức chính trị - xã hội ở trung ương, cấp tỉnh, cấp huyện, cấp xã và thôn, tổ dân phố thiết lập bảng tin công cộng chịu trách nhiệm quản lý, duy trì hoạt động và nội dung thông tin đăng, phát trên bảng tin công cộng."
+        ]
+       ],
+       "same": true
+      }
+     ]
+    },
+    {
+     "num": "15",
+     "heading": "Điều 15. Đối tượng xuất bán bản tin thông tin cơ sở",
+     "status": "sửa",
+     "rows": [
+      {
+       "old": [
+        [
+         "=",
+         "Điều 15. Đối tượng xuất bán bản tin thông tin cơ sở"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "Điều 15. Đối tượng xuất bán bản tin thông tin cơ sở"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "Đối tượng xuất bản bản tin thông tin cơ sở là cơ quan Đảng, cơ quan nhà nước, Mặt trận Tô quốc Việt Nam và các tổ chức chính trị - xã hội ở trung ương, cấp tỉnh, "
+        ],
+        [
+         "-",
+         "cấp huyện"
+        ],
+        [
+         "=",
+         ", cấp xã."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "Đối tượng xuất bản bản tin thông tin cơ sở là cơ quan Đảng, cơ quan nhà nước, Mặt trận Tô quốc Việt Nam và các tổ chức chính trị - xã hội ở trung ương, cấp tỉnh, , cấp xã."
         ]
        ],
        "same": false
@@ -102,15 +677,89 @@
     },
     {
      "num": "24",
-     "heading": "Sửa đổi khoản 3 Điều 24",
-     "status": "chỉ có chữ mới",
+     "heading": "Điều 24. Trách nhiệm của Chủ tịch Ủy ban nhân dân cấp xã",
+     "status": "sửa",
      "rows": [
       {
-       "old": null,
+       "old": [
+        [
+         "=",
+         "Điều 24. Trách nhiệm của Chủ tịch Ủy ban nhân dân cấp xã"
+        ]
+       ],
        "new": [
         [
+         "=",
+         "Điều 24. Trách nhiệm của Chủ tịch Ủy ban nhân dân cấp xã"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "1. Lựa chọn vả công nhận tuyên truyền viên cơ sở đáp ứng những yêu cầu cơ bản theo quy định tại khoản 2 Điều 21 Nghị định này."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "1. Lựa chọn vả công nhận tuyên truyền viên cơ sở đáp ứng những yêu cầu cơ bản theo quy định tại khoản 2 Điều 21 Nghị định này."
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "2. Cung cấp thông tỉn, tài liệu tuyên truyền; tổ chức tập huấn, bồi dưỡng chuyên môn, nghiệp vụ tuyên truyền đối với đội ngũ tuyên truyền viên cơ sở."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "2. Cung cấp thông tỉn, tài liệu tuyên truyền; tổ chức tập huấn, bồi dưỡng chuyên môn, nghiệp vụ tuyên truyền đối với đội ngũ tuyên truyền viên cơ sở."
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "3"
+        ],
+        [
+         "-",
+         "."
+        ],
+        [
+         "=",
+         " Bố trí"
+        ],
+        [
+         "-",
+         " kinh phí chi trả thù lao theo quy định về nhuận bút, thù lao do Hội đồng nhân dân cấp tỉnh ban hành và"
+        ],
+        [
+         "=",
+         " các điều kiện cần thiết để tuyên truyền viên cơ sở hoạt động."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "3"
+        ],
+        [
          "+",
-         "3, Bố trí các điều kiện cần thiết để tuyên truyền viên cơ sở hoạt động."
+         ","
+        ],
+        [
+         "=",
+         " Bố trí các điều kiện cần thiết để tuyên truyền viên cơ sở hoạt động."
         ]
        ],
        "same": false
@@ -119,9 +768,114 @@
     },
     {
      "num": "35",
-     "heading": "Sửa đổi, bổ sung điểm d khoản 1",
-     "status": "chỉ có chữ mới",
+     "heading": "Điều 35. Trách nhiệm Bộ Thông tin và Truyền thông",
+     "status": "sửa",
      "rows": [
+      {
+       "old": [
+        [
+         "=",
+         "Điều 35. Trách nhiệm Bộ Thông tin và Truyền thông"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "Điều 35. Trách nhiệm Bộ Thông tin và Truyền thông"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "1. Chủ trì, phối hợp với các bộ, ngành có liên quan:"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "1. Chủ trì, phối hợp với các bộ, ngành có liên quan:"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "a) Xây dựng, ban hành hoặc trình cấp có thẩm quyền ban hành, hướng dẫn tổ chức thực hiện chiến lược, chương trình, kế hoạch phát triển và các văn bản quy phạm pháp luật về thông tin cơ sở;"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "a) Xây dựng, ban hành hoặc trình cấp có thẩm quyền ban hành, hướng dẫn tổ chức thực hiện chiến lược, chương trình, kế hoạch phát triển và các văn bản quy phạm pháp luật về thông tin cơ sở;"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "b) Cung cấp thông tin phục vụ hoạt động thông tin cơ sở trên phạm vi cả nước;"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "b) Cung cấp thông tin phục vụ hoạt động thông tin cơ sở trên phạm vi cả nước;"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "c) Phổ biến, giáo dục pháp luật về thông tin cơ sở;"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "c) Phổ biến, giáo dục pháp luật về thông tin cơ sở;"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "đ) Tổ chức hoạt động nghiên cứu, ứng dụng khoa học và công nghệ về thông tin cơ sở; quản lý hệ thống thông tin nguồn thông tin cơ sở trung ương;"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "đ) Tổ chức hoạt động nghiên cứu, ứng dụng khoa học và công nghệ về thông tin cơ sở; quản lý hệ thống thông tin nguồn thông tin cơ sở trung ương;"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "đ) Thực hiện hợp tác quốc tế về thông tin cơ sở."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "đ) Thực hiện hợp tác quốc tế về thông tin cơ sở."
+        ]
+       ],
+       "same": true
+      },
       {
        "old": null,
        "new": [
@@ -131,20 +885,134 @@
         ]
        ],
        "same": false
-      }
-     ]
-    },
-    {
-     "num": "35",
-     "heading": "Sửa đổi khoản 3",
-     "status": "chỉ có chữ mới",
-     "rows": [
+      },
       {
-       "old": null,
+       "old": [
+        [
+         "=",
+         "2. Chủ trì, phối hợp với các bộ, ngành có liên quan và Ủy ban nhân dân cấp tỉnh:"
+        ]
+       ],
        "new": [
         [
+         "=",
+         "2. Chủ trì, phối hợp với các bộ, ngành có liên quan và Ủy ban nhân dân cấp tỉnh:"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "a) Tổ chức tập huấn, bồi đưỡng đội ngũ nhân lực tham gia hoạt động thông tỉn cơ sở;"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "a) Tổ chức tập huấn, bồi đưỡng đội ngũ nhân lực tham gia hoạt động thông tỉn cơ sở;"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "b) Thực hiện chế độ thông tin, báo cáo, thống kê hoạt động thông tin cơ sở;"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "b) Thực hiện chế độ thông tin, báo cáo, thống kê hoạt động thông tin cơ sở;"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "c) Tổ chức công tác thi đua, khen thưởng; ban hành quy định, quy chế và tổ chức hội thi, liên hoan, giải thưởng thuộc lĩnh vực thông tin cơ sở."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "c) Tổ chức công tác thi đua, khen thưởng; ban hành quy định, quy chế và tổ chức hội thi, liên hoan, giải thưởng thuộc lĩnh vực thông tin cơ sở."
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "3"
+        ],
+        [
+         "-",
+         ". Thanh tra"
+        ],
+        [
+         "=",
+         ", kiểm tra, giải quyết khiếu nại, "
+        ],
+        [
+         "-",
+         "tế"
+        ],
+        [
+         "=",
+         " cáo và xử lý "
+        ],
+        [
+         "-",
+         "ví"
+        ],
+        [
+         "=",
+         " phạm trong hoạt động thông "
+        ],
+        [
+         "-",
+         "tỉn"
+        ],
+        [
+         "=",
+         " cơ sở theo chức năng quản lý nhà nước của bộ."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "3, Kiểm tra, giải quyết khiếu nại, "
+        ],
+        [
          "+",
-         "3, Kiểm tra, giải quyết khiếu nại, tố cáo và xử lý vi phạm trong hoạt động thông tin cơ sở theo chức năng quản lý nhà nước của bộ."
+         "tố"
+        ],
+        [
+         "=",
+         " cáo và xử lý "
+        ],
+        [
+         "+",
+         "vi"
+        ],
+        [
+         "=",
+         " phạm trong hoạt động thông "
+        ],
+        [
+         "+",
+         "tin"
+        ],
+        [
+         "=",
+         " cơ sở theo chức năng quản lý nhà nước của bộ."
         ]
        ],
        "same": false
@@ -153,9 +1021,69 @@
     },
     {
      "num": "36",
-     "heading": "Bổ sung khoản 3 Điều 36",
-     "status": "chỉ có chữ mới",
+     "heading": "Điều 36. Trách nhiệm của các bộ, cơ quan ngang bộ, cơ quan thuộc",
+     "status": "sửa",
      "rows": [
+      {
+       "old": [
+        [
+         "=",
+         "Điều 36. Trách nhiệm của các bộ, cơ quan ngang bộ, cơ quan thuộc"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "Điều 36. Trách nhiệm của các bộ, cơ quan ngang bộ, cơ quan thuộc"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "Chính phủ, cơ quan Đảng, Mặt trận Tổ quốc Việt Nam và các tổ chức chính trị - xã hội"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "Chính phủ, cơ quan Đảng, Mặt trận Tổ quốc Việt Nam và các tổ chức chính trị - xã hội"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "1. Cung cấp thông tin thuộc lĩnh vực phụ trách phục vụ hoạt động thông tin cơ sở."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "1. Cung cấp thông tin thuộc lĩnh vực phụ trách phục vụ hoạt động thông tin cơ sở."
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "2. Quản lý nội dung thông tin trên các loại hình thông tin cơ sở do bộ, ngành, cơ quan, tổ chức thiết lập, sử dụng."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "2. Quản lý nội dung thông tin trên các loại hình thông tin cơ sở do bộ, ngành, cơ quan, tổ chức thiết lập, sử dụng."
+        ]
+       ],
+       "same": true
+      },
       {
        "old": null,
        "new": [
@@ -170,60 +1098,539 @@
     },
     {
      "num": "37",
-     "heading": "Sửa đổi, bổ sung khoản 4",
-     "status": "chỉ có chữ mới",
+     "heading": "Điều 37. Trách nhiệm của Ủy ban nhân dân cấp tỉnh",
+     "status": "sửa",
      "rows": [
       {
-       "old": null,
+       "old": [
+        [
+         "=",
+         "Điều 37. Trách nhiệm của Ủy ban nhân dân cấp tỉnh"
+        ]
+       ],
        "new": [
         [
+         "=",
+         "Điều 37. Trách nhiệm của Ủy ban nhân dân cấp tỉnh"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "1. Xây dựng và tổ chức thực hiện chương trình, kế hoạch phát triển thông tin cơ sở của địa phương theo quy định của pháp luật và hướng dân của Bộ Thông tin và Truyên thông."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "1. Xây dựng và tổ chức thực hiện chương trình, kế hoạch phát triển thông tin cơ sở của địa phương theo quy định của pháp luật và hướng dân của Bộ Thông tin và Truyên thông."
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "2. Hướng dẫn, kiểm tra việc thực hiện các văn bản quy phạm pháp luật, chính sách, quy định, quy chế về hoạt động thông tin cơ sở; phố biến, giáo dục pháp luật về thông tin cơ sở [?] địa phương."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "2. Hướng dẫn, kiểm tra việc thực hiện các văn bản quy phạm pháp luật, chính sách, quy định, quy chế về hoạt động thông tin cơ sở; phố biến, giáo dục pháp luật về thông tin cơ sở [?] địa phương."
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "3. Chủ trì, phối hợp với các cơ quan, tổ chức liên quan cung cấp thông tin của cập tỉnh phục vụ hoạt động thông tin cơ sở [?] địa phương."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "3. Chủ trì, phối hợp với các cơ quan, tổ chức liên quan cung cấp thông tin của cập tỉnh phục vụ hoạt động thông tin cơ sở [?] địa phương."
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "4"
+        ],
+        [
+         "-",
+         "."
+        ],
+        [
+         "=",
+         " Trình Hội đồng nhân dân "
+        ],
+        [
+         "-",
+         "cấp tỉnh"
+        ],
+        [
+         "=",
+         " ban hành "
+        ],
+        [
+         "-",
+         "quy định cụ thể về chế độ nhuận bút, thù lao"
+        ],
+        [
+         "=",
+         " đối với các sản phẩm truyền thông của cấp "
+        ],
+        [
+         "-",
+         "huyện, cấp xã theo quy định của pháp luật và nguồn kinh phí của"
+        ],
+        [
+         "=",
+         " địa phương."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "4"
+        ],
+        [
          "+",
-         "4, Trình Hội đồng nhân dân cùng cấp ban hành chế độ, tiêu chuẩn, định mức đối với các sản phẩm truyền thông của cấp xã phù hợp với khả năng cân đối ngân sách địa phương."
+         ","
+        ],
+        [
+         "=",
+         " Trình Hội đồng nhân dân "
+        ],
+        [
+         "+",
+         "cùng cấp"
+        ],
+        [
+         "=",
+         " ban hành "
+        ],
+        [
+         "+",
+         "chế độ, tiêu chuẩn, định mức"
+        ],
+        [
+         "=",
+         " đối với các sản phẩm truyền thông của cấp "
+        ],
+        [
+         "+",
+         "xã phù hợp với khả năng cân đối ngân sách"
+        ],
+        [
+         "=",
+         " địa phương."
         ]
        ],
        "same": false
+      },
+      {
+       "old": [
+        [
+         "=",
+         "5"
+        ],
+        [
+         "-",
+         "."
+        ],
+        [
+         "=",
+         " Phối hợp với Bộ "
+        ],
+        [
+         "-",
+         "Thông tin và Truyền thông"
+        ],
+        [
+         "=",
+         " và các cơ quan, tổ chức có liên quan tổ chức "
+        ],
+        [
+         "-",
+         "nghiên cứu, ứng dụng"
+        ],
+        [
+         "=",
+         " khoa học, công nghệ "
+        ],
+        [
+         "-",
+         "vê"
+        ],
+        [
+         "=",
+         " thông tin cơ sở; quản lý hệ thống thông tin nguồn thông "
+        ],
+        [
+         "-",
+         "tin"
+        ],
+        [
+         "=",
+         " cơ sở cấp tỉnh và kết nối với hệ thống thông tin "
+        ],
+        [
+         "-",
+         "nguôn thông tín"
+        ],
+        [
+         "=",
+         " cơ sở trung ương theo hướng dẫn của Bộ "
+        ],
+        [
+         "-",
+         "Thông tin và Truyễn thông"
+        ],
+        [
+         "=",
+         "."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "5"
+        ],
+        [
+         "+",
+         ","
+        ],
+        [
+         "=",
+         " Phối hợp với Bộ "
+        ],
+        [
+         "+",
+         "Văn hóa, Thể thao và Du lịch"
+        ],
+        [
+         "=",
+         " và các cơ quan, tổ chức có liên quan tổ chức "
+        ],
+        [
+         "+",
+         "hoạt động"
+        ],
+        [
+         "=",
+         " khoa học, công nghệ "
+        ],
+        [
+         "+",
+         "và đổi mới sáng tạo; ứng dụng tiễn bộ khoa học, công nghệ; chuyền đổi số về"
+        ],
+        [
+         "=",
+         " thông tin cơ sở; quản lý hệ thống thông tin nguồn thông "
+        ],
+        [
+         "+",
+         "tỉn"
+        ],
+        [
+         "=",
+         " cơ sở cấp tỉnh và kết nối với hệ thống thông tin "
+        ],
+        [
+         "+",
+         "nguồn thông tin"
+        ],
+        [
+         "=",
+         " cơ sở trung ương"
+        ],
+        [
+         "+",
+         "; quản lý, kết nối, chia sẻ dữ liệu thông tin cơ Sở trên địa bàn cấp tỉnh"
+        ],
+        [
+         "=",
+         " theo hướng dẫn của Bộ "
+        ],
+        [
+         "+",
+         "Văn hóa, Thể thao và Du lịch và theo quy định của pháp luật chuyên ngành"
+        ],
+        [
+         "=",
+         "."
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "=",
+         "6. Chủ trì, phối hợp với Bộ Thông tin và Truyền thông và các cơ quan, tổ chức có liên quan tổ chức tập huấn, bồi đưỡng đội ngũ nhân lực tham gia hoạt động thông tin cơ sở [?] địa phương."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "6. Chủ trì, phối hợp với Bộ Thông tin và Truyền thông và các cơ quan, tổ chức có liên quan tổ chức tập huấn, bồi đưỡng đội ngũ nhân lực tham gia hoạt động thông tin cơ sở [?] địa phương."
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "7. Thực hiện chế độ thông tin, báo cáo, thống kê hoạt động thông tin cơ sở [?] địa phương theo quy định của pháp luật và hướng dân của Bộ Thông tin và Truyền thông.\n§. Chủ trì, phối hợp với Bộ Thông tin và Truyền thông và các Cơ quan, tổ chức có liên quan tổ chức thực hiện công tác thi đua, khen thưởng; tổ chức hội thị, liên hoan, giải thưởng thuộc lĩnh vực thông tin cơ sở [?] địa phương."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "7. Thực hiện chế độ thông tin, báo cáo, thống kê hoạt động thông tin cơ sở [?] địa phương theo quy định của pháp luật và hướng dân của Bộ Thông tin và Truyền thông.\n§. Chủ trì, phối hợp với Bộ Thông tin và Truyền thông và các Cơ quan, tổ chức có liên quan tổ chức thực hiện công tác thi đua, khen thưởng; tổ chức hội thị, liên hoan, giải thưởng thuộc lĩnh vực thông tin cơ sở [?] địa phương."
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "9. Thanh tra, kiểm tra, giải quyết khiếu nại, tố cáo và xử lý vi phạm trong hoạt động thông tin cơ sở theo chức năng quản lý nhà nước của Ủy ban nhân . dân cấp tỉnh."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "9. Thanh tra, kiểm tra, giải quyết khiếu nại, tố cáo và xử lý vi phạm trong hoạt động thông tin cơ sở theo chức năng quản lý nhà nước của Ủy ban nhân . dân cấp tỉnh."
+        ]
+       ],
+       "same": true
       }
      ]
     },
     {
-     "num": "37",
-     "heading": "Sửa đổi, bổ sung khoản 5",
-     "status": "chỉ có chữ mới",
+     "num": "38",
+     "heading": "Điều 38. Trách nhiệm của Ủy ban nhân dân cấp huyện",
+     "status": "bãi bỏ",
      "rows": [
       {
-       "old": null,
-       "new": [
+       "old": [
         [
-         "+",
-         "5, Phối hợp với Bộ Văn hóa, Thể thao và Du lịch và các cơ quan, tổ chức có liên quan tổ chức hoạt động khoa học, công nghệ và đổi mới sáng tạo; ứng dụng tiễn bộ khoa học, công nghệ; chuyền đổi số về thông tin cơ sở; quản lý hệ thống thông tin nguồn thông tỉn cơ sở cấp tỉnh và kết nối với hệ thống thông tin nguồn thông tin cơ sở trung ương; quản lý, kết nối, chia sẻ dữ liệu thông tin cơ Sở trên địa bàn cấp tỉnh theo hướng dẫn của Bộ Văn hóa, Thể thao và Du lịch và theo quy định của pháp luật chuyên ngành."
+         "-",
+         "Điều 38. Trách nhiệm của Ủy ban nhân dân cấp huyện"
         ]
        ],
+       "new": null,
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "-",
+         "1. Tổ chức thực hiện chiến lược, chương trình, kế hoạch phát triển thông tin cơ sở [?] địa phương theo hướng dân của Ủy ban nhân dân cấp tỉnh.\n1§"
+        ]
+       ],
+       "new": null,
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "-",
+         "2. Tổ chức thực hiện và kiểm tra việc thực hiện các văn bản quy phạm pháp luật, chính sách, quy định, quy chế về hoạt động thông tin cơ sở; phổ biến, giáo dục pháp luật vê thông tin cơ sở [?] địa phương."
+        ]
+       ],
+       "new": null,
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "-",
+         "3. Chủ trì, phối hợp với các cơ quan, tổ chức liên quan cung cấp thông tin của cập huyện phục vụ hoạt động thông tin cơ sở [?] địa phương."
+        ]
+       ],
+       "new": null,
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "-",
+         "4. Quản lý và tổ chức hoạt động các loại hình thông tin cơ sở [?] cấp huyện."
+        ]
+       ],
+       "new": null,
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "-",
+         "5. Thực hiện chế độ thông tin, báo cáo, thống kê hoạt động thông tin cơ sở của địa phương theo quy định của pháp luật và hướng dẫn của Ủy ban nhân dân cấp tỉnh."
+        ]
+       ],
+       "new": null,
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "-",
+         "6. Tổ chức thực hiện công tác thi đua, khen thưởng; tổ chức hội thi, liên hoan, giải thưởng thuộc lĩnh vực thông tin cơ sở [?] địa phương."
+        ]
+       ],
+       "new": null,
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "-",
+         "7. Thanh tra, kiểm tra, giải quyết khiếu nại, tố cáo và xử lý vi phạm trong hoạt động thông tin cơ sở theo chức năng quản lý nhà nước của Uy ban nhân dân cấp huyện."
+        ]
+       ],
+       "new": null,
        "same": false
       }
      ]
     },
     {
      "num": "39",
-     "heading": "Sửa đổi, bổ sung khoản 1",
-     "status": "chỉ có chữ mới",
+     "heading": "Điều 39. Trách nhiệm của Ủy ban nhân dân cấp xã",
+     "status": "sửa",
      "rows": [
       {
-       "old": null,
+       "old": [
+        [
+         "=",
+         "Điều 39. Trách nhiệm của Ủy ban nhân dân cấp xã"
+        ]
+       ],
        "new": [
         [
+         "=",
+         "Điều 39. Trách nhiệm của Ủy ban nhân dân cấp xã"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "1"
+        ],
+        [
+         "-",
+         "."
+        ],
+        [
+         "=",
+         " Tổ chức thực hiện chiến lược, chương trình, kế hoạch phát triển thông tin cơ sở [?] địa phương theo hướng dẫn của Ủy ban nhân "
+        ],
+        [
+         "-",
+         "đân cấp huyện"
+        ],
+        [
+         "=",
+         "."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "1"
+        ],
+        [
          "+",
-         "1, Tổ chức thực hiện chiến lược, chương trình, kế hoạch phát triển thông tin cơ sở [?] địa phương theo hướng dẫn của Ủy ban nhân dân cấp tỉnh."
+         ","
+        ],
+        [
+         "=",
+         " Tổ chức thực hiện chiến lược, chương trình, kế hoạch phát triển thông tin cơ sở [?] địa phương theo hướng dẫn của Ủy ban nhân "
+        ],
+        [
+         "+",
+         "dân cấp tỉnh"
+        ],
+        [
+         "=",
+         "."
         ]
        ],
        "same": false
-      }
-     ]
-    },
-    {
-     "num": "39",
-     "heading": "Sửa đổi, bổ sung khoản 5",
-     "status": "chỉ có chữ mới",
-     "rows": [
+      },
+      {
+       "old": [
+        [
+         "=",
+         "2. Tổ chức thực hiện và kiểm tra việc thực hiện các văn bản quy phạm pháp luật, chính sách, quy định, quy chê về hoạt động thông tin cơ sở; phô biên, giáo dục pháp luật về thông tin cơ sở [?] địa phương."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "2. Tổ chức thực hiện và kiểm tra việc thực hiện các văn bản quy phạm pháp luật, chính sách, quy định, quy chê về hoạt động thông tin cơ sở; phô biên, giáo dục pháp luật về thông tin cơ sở [?] địa phương."
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "3. Chủ trì, phối hợp với các cơ quan, tổ chức có liên quan cung cấp thông tin của cập xã phục vụ hoạt động thông tin cơ sở [?] địa phương."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "3. Chủ trì, phối hợp với các cơ quan, tổ chức có liên quan cung cấp thông tin của cập xã phục vụ hoạt động thông tin cơ sở [?] địa phương."
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "4. Quản lý và tổ chức hoạt động các loại hình thông tin cơ sở; ban hành Quy chê hoạt động các loại hình thông tin cơ sở của cấp xã."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "4. Quản lý và tổ chức hoạt động các loại hình thông tin cơ sở; ban hành Quy chê hoạt động các loại hình thông tin cơ sở của cấp xã."
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "-",
+         "5. Thực hiện chế độ thông tin, báo cáo, thống kê hoạt động thông tin cơ sở của địa phương theo quy định của pháp luật và hướng dân của Ủy ban nhân dân cấp huyện."
+        ]
+       ],
+       "new": null,
+       "same": false
+      },
       {
        "old": null,
        "new": [
@@ -233,14 +1640,7 @@
         ]
        ],
        "same": false
-      }
-     ]
-    },
-    {
-     "num": "39",
-     "heading": "Bổ sung khoản 5a sau khoản 5",
-     "status": "chỉ có chữ mới",
-     "rows": [
+      },
       {
        "old": null,
        "new": [
@@ -250,60 +1650,340 @@
         ]
        ],
        "same": false
+      },
+      {
+       "old": [
+        [
+         "=",
+         "6. Tiếp nhận, xử lý thông tin, ý kiến phản ánh của người dân ở cơ sở."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "6. Tiếp nhận, xử lý thông tin, ý kiến phản ánh của người dân ở cơ sở."
+        ]
+       ],
+       "same": true
       }
      ]
     },
     {
      "num": "40",
-     "heading": "Sửa đổi, bổ sung Điều 40",
-     "status": "chỉ có chữ mới",
+     "heading": "Điều 40. Hoạt động thông tin cơ sở của cấp xã",
+     "status": "sửa",
      "rows": [
       {
-       "old": null,
+       "old": [
+        [
+         "=",
+         "Điều 40. Hoạt động thông tin cơ sở của cấp "
+        ],
+        [
+         "-",
+         "huyện"
+        ]
+       ],
        "new": [
         [
+         "=",
+         "Điều 40. Hoạt động thông tin cơ sở của cấp "
+        ],
+        [
          "+",
-         "Điều 40. Hoạt động thông tin cơ sở của cấp xã"
+         "xã"
         ]
        ],
        "same": false
       },
       {
-       "old": null,
+       "old": [
+        [
+         "=",
+         "1. "
+        ],
+        [
+         "-",
+         "Sản xuất"
+        ],
+        [
+         "=",
+         " chương trình phát thanh bằng tiếng Việt, tiếng dân tộc thiểu số tại địa phương"
+        ],
+        [
+         "-",
+         " để phát"
+        ],
+        [
+         "=",
+         " trên đài truyền thanh cấp xã"
+        ],
+        [
+         "-",
+         ".\nl6"
+        ]
+       ],
        "new": [
         [
+         "=",
+         "1. "
+        ],
+        [
          "+",
-         "1. Các sản phẩm truyền thông của cấp xã bao gồm chương trình phát thanh tự sản xuất bằng tiếng Việt, tiếng dân tộc thiểu số tại địa phương, thông báo của cấp ủy, chính quyền địa phương trên đài truyền thanh cấp xã; tin, bài, ảnh, âm thanh, video clip, đồ họa thông tin trên bảng tin công cộng, bản tin thông tin cơ sở, tài liệu không kinh doanh phục vụ hoạt động thông tin cơ sở, công hoặc trang thông tin điện tử, nền tảng số phục vụ hoạt động thông tin cơ sở, mạng xã hội, ứng dụng nhắn tin trên Internet và các hình thức phù hợp khác theo quy định của pháp luật."
+         "Các sản phẩm truyền thông của cấp xã bao gồm"
+        ],
+        [
+         "=",
+         " chương trình phát thanh"
+        ],
+        [
+         "+",
+         " tự sản xuất"
+        ],
+        [
+         "=",
+         " bằng tiếng Việt, tiếng dân tộc thiểu số tại địa phương"
+        ],
+        [
+         "+",
+         ", thông báo của cấp ủy, chính quyền địa phương"
+        ],
+        [
+         "=",
+         " trên đài truyền thanh cấp xã"
+        ],
+        [
+         "+",
+         "; tin, bài, ảnh, âm thanh, video clip, đồ họa thông tin trên bảng tin công cộng, bản tin thông tin cơ sở, tài liệu không kinh doanh phục vụ hoạt động thông tin cơ sở, công hoặc trang thông tin điện tử, nền tảng số phục vụ hoạt động thông tin cơ sở, mạng xã hội, ứng dụng nhắn tin trên Internet và các hình thức phù hợp khác theo quy định của pháp luật."
         ]
        ],
        "same": false
       },
       {
-       "old": null,
+       "old": [
+        [
+         "=",
+         "2. Sản xuất "
+        ],
+        [
+         "-",
+         "tin, bài, ảnh, video clip, đồ họa thông tin và các hình thức phù hợp khác để"
+        ],
+        [
+         "=",
+         " cung cấp, "
+        ],
+        [
+         "-",
+         "phổ"
+        ],
+        [
+         "=",
+         " biến thông tin thiết yếu đến người dân trên đa phương tiện, đa nền tảng"
+        ],
+        [
+         "-",
+         " theo quy định của pháp luật"
+        ],
+        [
+         "=",
+         "."
+        ]
+       ],
        "new": [
         [
+         "=",
+         "2. Sản xuất "
+        ],
+        [
          "+",
-         "2. Sản xuất các sản phẩm truyền thông nêu tại khoản 1 Điều này đề cung cấp, phô biến thông tin thiết yếu đến người dân trên đa phương tiện, đa nền tảng."
+         "các sản phẩm truyền thông nêu tại khoản 1 Điều này đề"
+        ],
+        [
+         "=",
+         " cung cấp, "
+        ],
+        [
+         "+",
+         "phô"
+        ],
+        [
+         "=",
+         " biến thông tin thiết yếu đến người dân trên đa phương tiện, đa nền tảng."
         ]
        ],
        "same": false
       },
       {
-       "old": null,
+       "old": [
+        [
+         "=",
+         "3. Cộng tác, phối hợp sản xuất tin, bài, ảnh, video clip, chương trình phát thanh, chương trình truyền hình để đăng, phát trên báo"
+        ],
+        [
+         "-",
+         ", đài"
+        ],
+        [
+         "=",
+         " cấp tỉnh"
+        ],
+        [
+         "-",
+         " và"
+        ],
+        [
+         "=",
+         " trung ương theo quy định của pháp luật."
+        ]
+       ],
        "new": [
         [
+         "=",
+         "3. Cộng tác, phối hợp sản xuất tin, bài, ảnh, video clip, chương trình phát thanh, chương trình truyền hình để đăng, phát trên báo"
+        ],
+        [
          "+",
-         "3. Cộng tác, phối hợp sản xuất tin, bài, ảnh, video clip, chương trình phát thanh, chương trình truyền hình để đăng, phát trên báo và phát thanh truyền hình cấp tỉnh, cơ quan báo chí cấp trung ương theo quy định của pháp luật."
+         " và phát thanh truyền hình"
+        ],
+        [
+         "=",
+         " cấp tỉnh"
+        ],
+        [
+         "+",
+         ", cơ quan báo chí cấp"
+        ],
+        [
+         "=",
+         " trung ương theo quy định của pháp luật."
         ]
        ],
        "same": false
       },
       {
-       "old": null,
+       "old": [
+        [
+         "=",
+         "4. "
+        ],
+        [
+         "-",
+         "Vận hành hoạt động bảng tin công cộng của cấp huyện"
+        ],
+        [
+         "=",
+         " theo quy định của pháp luật và hướng dẫn của "
+        ],
+        [
+         "-",
+         "Ủy ban nhân dân cấp huyện"
+        ],
+        [
+         "=",
+         "."
+        ]
+       ],
        "new": [
         [
+         "=",
+         "4. "
+        ],
+        [
          "+",
-         "4. Thực hiện việc đăng, phát các sản phẩm truyền thông tại khoản 1 Điều này trên hệ thống thông tin nguôn thông tin cơ sở cấp tỉnh theo quy định của pháp luật và hướng dẫn của Bộ Văn hóa, Thể thao và Du lịch."
+         "Thực hiện việc đăng, phát các sản phẩm truyền thông tại khoản 1 Điều này trên hệ thống thông tin nguôn thông tin cơ sở cấp tỉnh"
+        ],
+        [
+         "=",
+         " theo quy định của pháp luật và hướng dẫn của "
+        ],
+        [
+         "+",
+         "Bộ Văn hóa, Thể thao và Du lịch"
+        ],
+        [
+         "=",
+         "."
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "-",
+         "5. Thực hiện cung cấp thông tin trên hệ thống thông tin nguồn thông tin cơ sở cấp tỉnh theo quy định của pháp luật và hướng dẫn của Bộ Thông tin và Truyền thông."
+        ]
+       ],
+       "new": null,
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "-",
+         "6. Thực hiện chế độ báo cáo định kỳ và đột xuất theo yêu cầu của cơ quan quản lý nhà nước có thẩm quyền.\n- Chương IV ` ĐIỀU KHOẢN THI HÀNH"
+        ]
+       ],
+       "new": null,
+       "same": false
+      }
+     ]
+    },
+    {
+     "num": "43",
+     "heading": "Điều 43. Trách nhiệm hướng dẫn và thi hành",
+     "status": "sửa",
+     "rows": [
+      {
+       "old": [
+        [
+         "=",
+         "Điều 43. Trách nhiệm hướng dẫn và thi hành"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "Điều 43. Trách nhiệm hướng dẫn và thi hành"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "1. Bộ trưởng Bộ Thông tin và Truyền thông chịu trách nhiệm hướng dẫn, tổ chức thực hiện và kiêm tra việc thực hiện Nghị định này."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "1. Bộ trưởng Bộ Thông tin và Truyền thông chịu trách nhiệm hướng dẫn, tổ chức thực hiện và kiêm tra việc thực hiện Nghị định này."
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "2. Bộ trưởng, Thủ trưởng cơ quan ngang bộ, "
+        ],
+        [
+         "-",
+         "Thủ trưởng cơ quan thuộc Chính phủ"
+        ],
+        [
+         "=",
+         ", Chủ tịch Ủy ban nhân dân tỉnh, thành phô trực thuộc trung ương và cơ quan, tổ chức, cá nhân có liên quan chịu trách nhiệm thi hành Nghị định này."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "2. Bộ trưởng, Thủ trưởng cơ quan ngang bộ, , Chủ tịch Ủy ban nhân dân tỉnh, thành phô trực thuộc trung ương và cơ quan, tổ chức, cá nhân có liên quan chịu trách nhiệm thi hành Nghị định này."
         ]
        ],
        "same": false
@@ -314,95 +1994,95 @@
    "instructions": [
     {
      "text": "Sửa đổi, bổ sung tên Điều 6",
-     "result": "chưa có văn bản cũ"
+     "result": "ok"
     },
     {
      "text": "Sửa đổi, bổ sung khoản 1",
-     "result": "chưa có văn bản cũ"
+     "result": "ok"
     },
     {
      "text": "Sửa đổi, bổ sung điểm b khoản 2",
-     "result": "chưa có văn bản cũ"
+     "result": "ok"
     },
     {
      "text": "Sửa đổi điểm c khoản 2",
-     "result": "chưa có văn bản cũ"
+     "result": "ok"
     },
     {
      "text": "Sửa đổi, bổ sung khoản 4 Điều 9",
-     "result": "chưa có văn bản cũ"
+     "result": "ok"
     },
     {
      "text": "Sửa đổi, bổ sung khoản 1 Điều 12",
-     "result": "chưa có văn bản cũ"
+     "result": "không đọc được nội dung mới"
     },
     {
      "text": "Sửa đổi khoản 3 Điều 24",
-     "result": "chưa có văn bản cũ"
+     "result": "ok"
     },
     {
      "text": "Sửa đổi, bổ sung khoản 2 Điều 27",
-     "result": "chưa có văn bản cũ"
+     "result": "không đọc được nội dung mới"
     },
     {
      "text": "Sửa đổi, bổ sung điểm d khoản 1",
-     "result": "chưa có văn bản cũ"
+     "result": "ok (khoản mới)"
     },
     {
      "text": "Sửa đổi khoản 3",
-     "result": "chưa có văn bản cũ"
+     "result": "ok"
     },
     {
      "text": "Bổ sung khoản 3 Điều 36",
-     "result": "chưa có văn bản cũ"
+     "result": "ok"
     },
     {
      "text": "Sửa đổi, bổ sung khoản 4",
-     "result": "chưa có văn bản cũ"
+     "result": "ok"
     },
     {
      "text": "Sửa đổi, bổ sung khoản 5",
-     "result": "chưa có văn bản cũ"
+     "result": "ok"
     },
     {
      "text": "Sửa đổi, bổ sung khoản 1",
-     "result": "chưa có văn bản cũ"
+     "result": "ok"
     },
     {
      "text": "Sửa đổi, bổ sung khoản 5",
-     "result": "chưa có văn bản cũ"
+     "result": "ok"
     },
     {
      "text": "Bổ sung khoản 5a sau khoản 5",
-     "result": "chưa có văn bản cũ"
+     "result": "ok"
     },
     {
      "text": "Sửa đổi, bổ sung Điều 40",
-     "result": "chưa có văn bản cũ"
+     "result": "ok"
     },
     {
      "text": "Bỏ cụm từ “Ủy ban nhân dân cấp huyện” tại Điều 2.",
-     "result": "chưa có văn bản cũ"
+     "result": "ok"
     },
     {
      "text": "Bỏ cụm từ “cơ quan thuộc Chính phủ” tại Điều 2, tên gọi Điều 3ó.",
-     "result": "chưa có văn bản cũ"
+     "result": "không thấy “cơ quan thuộc Chính phủ” ở Điều 2, Điều 3o"
     },
     {
      "text": "Bỏ cụm từ “Thủ trưởng cơ quan thuộc Chính phủ” tại khoản 2 Điều 43.",
-     "result": "chưa có văn bản cũ"
+     "result": "ok"
     },
     {
      "text": "Bỏ cụm từ “cấp huyện” tại các khoản 2 và 3 Điều 11; khoản 2 Điều 15;",
-     "result": "chưa có văn bản cũ"
+     "result": "ok"
     },
     {
      "text": "Bổ sung cụm từ “nền tảng số phục vụ hoạt động thông tin cơ sở” sau cụm từ “công hoặc trang thông tin điện tử” tại tên mục 6 Chương II; Điều 25; tên gọi Điều 26; tên gọi và khoản 1 Điều 27.",
-     "result": "chưa có văn bản cũ"
+     "result": "không đọc được nội dung mới"
     },
     {
      "text": "Bãi bỏ khoản 2 Điều 9; Điều 38.",
-     "result": "chưa có văn bản cũ"
+     "result": "ok"
     }
    ]
   }

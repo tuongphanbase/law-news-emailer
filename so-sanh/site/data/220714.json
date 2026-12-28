@@ -10,22 +10,112 @@
    "heading": "Điều 1. Sửa đổi, bổ sung, bãi bỏ một số quy định của Thông tư số 21/2015/TT-BNNPTNT ngày 08 tháng 6 năm 2015 của Bộ trưởng Bộ Nông nghiệp và Phát triển nông thôn về quản lý thuốc bảo vệ thực vật, được sửa đổi, bổ sung bởi Thông tư số 12/2025/TT-BNNMT và Thông tư số 07/2026/TT-BNNMT",
    "target": {
     "number": "21/2015/TT-BNNPTNT",
-    "title": null,
-    "pdf": null,
-    "url": null
+    "title": "Về Quản lý thuốc bảo vệ thực vật",
+    "pdf": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2015/06/21-tt-bnnptnt.signed.pdf",
+    "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=180383"
    },
    "articles": [
     {
-     "num": "43",
-     "heading": "Sửa đổi, bổ sung khoản 2 Điều 43 như sau:",
-     "status": "chỉ có chữ mới",
+     "num": "8",
+     "heading": "Điều 8. Hình thức đăng ký",
+     "status": "sửa",
      "rows": [
+      {
+       "old": [
+        [
+         "=",
+         "Điều 8. Hình thức đăng ký"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "Điều 8. Hình thức đăng ký"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "1. Đăng ký chính thức, gồm:"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "1. Đăng ký chính thức, gồm:"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "a) Thuốc bảo vệ thực vật chứa hoạt chất chưa có trong Danh mục hoặc thuốc bảo vệ thực vật có sự kết hợp mới về tỷ lệ, thành phần của các hoạt chất đã có trong Danh mục đo tổ chức, cá nhân sáng chế ở nước ngoài và đã được đăng ký sử dụng ở nước ngoài;"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "a) Thuốc bảo vệ thực vật chứa hoạt chất chưa có trong Danh mục hoặc thuốc bảo vệ thực vật có sự kết hợp mới về tỷ lệ, thành phần của các hoạt chất đã có trong Danh mục đo tổ chức, cá nhân sáng chế ở nước ngoài và đã được đăng ký sử dụng ở nước ngoài;"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "b) Thuốc bảo vệ thực vật chứa hoạt chất chưa có trong Danh mục hoặc thuốc bảo vệ thực vật có sự kết hợp mới về tỷ lệ, thành phần của các hoạt chất đã có trong\nDanh mục đo tổ chức, cá nhân sáng chế trong nước và được Hội đồng khoa học đo Cục Bảo vệ thực vật thành lập để xuất Cục Bảo vệ thực vật công nhận là một loại\nthuốc bảo vệ thực vật.\n2, Đăng ký bổ sung, gồm:"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "b) Thuốc bảo vệ thực vật chứa hoạt chất chưa có trong Danh mục hoặc thuốc bảo vệ thực vật có sự kết hợp mới về tỷ lệ, thành phần của các hoạt chất đã có trong\nDanh mục đo tổ chức, cá nhân sáng chế trong nước và được Hội đồng khoa học đo Cục Bảo vệ thực vật thành lập để xuất Cục Bảo vệ thực vật công nhận là một loại\nthuốc bảo vệ thực vật.\n2, Đăng ký bổ sung, gồm:"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "a) Thuốc báo vệ thực vật đã có tên thương phẩm trong Danh mục nhưng. bổ sung phạm vi sử dụng, thay đổi liều lượng sử dụng, cách sử dụng, dạng thành phẩm, thay đổi hàm lượng hoạt chất;"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "a) Thuốc báo vệ thực vật đã có tên thương phẩm trong Danh mục nhưng. bổ sung phạm vi sử dụng, thay đổi liều lượng sử dụng, cách sử dụng, dạng thành phẩm, thay đổi hàm lượng hoạt chất;"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "b) Thuốc bảo vệ thực vật chứa hoạt chất đã có trong Danh mục nhưng đăng ký tên thương phâm khác."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "b) Thuốc bảo vệ thực vật chứa hoạt chất đã có trong Danh mục nhưng đăng ký tên thương phâm khác."
+        ]
+       ],
+       "same": true
+      },
       {
        "old": null,
        "new": [
         [
          "+",
-         "2. Việc kiểm tra nhà nước chất lượng thuốc bảo vệ thực vật nhập khẩu do Chủ tịch Ủy ban nhân dân cấp tỉnh tổ chức thực hiện theo quy định của pháp luật về chất lượng sản phẩm, hàng hóa."
+         "2. Đăng ký kiểm dịch thực vật Chủ vật thể nộp 01 bộ hồ sơ đăng ký cho cơ quan kiểm dịch thực vật nơi gần nhất bằng hình thức trực tiếp hoặc qua môi trường mạng hoặc qua dịch vụ bưu chính."
         ]
        ],
        "same": false
@@ -33,18 +123,287 @@
      ]
     },
     {
-     "num": "44",
-     "heading": "Sửa đổi, bổ sung Điều 44 như sau:",
-     "status": "chỉ có chữ mới",
+     "num": "43",
+     "heading": "Điều 43. Kiểm tra nhà nước về chất lượng thuốc báo vệ thực vật nhập khẩu",
+     "status": "sửa",
      "rows": [
       {
-       "old": null,
+       "old": [
+        [
+         "=",
+         "Điều 43. Kiểm tra nhà nước về chất lượng thuốc báo vệ thực vật nhập khẩu"
+        ]
+       ],
        "new": [
         [
+         "=",
+         "Điều 43. Kiểm tra nhà nước về chất lượng thuốc báo vệ thực vật nhập khẩu"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "1. Thuốc bảo vệ thực vật phải được kiểm tra nhà nước về chất lượng bao gồm thuốc kỹ thuật và thuốc thành phẩm nhập khẩu trừ các trường hợp: thuốc bảo vệ thực vật mẫu: thuốc bảo vệ thực vật triển lãm hội chợ; thuốc bảo vệ thực vật tạm nhập tái xuất, gia công xuất khẩu; thuốc bảo vệ thực vật quá cảnh chuyên khẩu; thuốc bảo vệ thực vật gửi kho ngoại quan; thuốc bảo vệ thực vật sử dụng với mục đích nghiên cứu, thử nghiệm, khảo nghiệm; thuốc bảo vệ thực vật nhập khẩu theo giấy phép nhập khẩu để sử dụng trong các dự án đầu tư nước ngoài và các loại thuốc khác nhập khẩu theo giấy phép không nhằm mục đích kinh doanh."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "1. Thuốc bảo vệ thực vật phải được kiểm tra nhà nước về chất lượng bao gồm thuốc kỹ thuật và thuốc thành phẩm nhập khẩu trừ các trường hợp: thuốc bảo vệ thực vật mẫu: thuốc bảo vệ thực vật triển lãm hội chợ; thuốc bảo vệ thực vật tạm nhập tái xuất, gia công xuất khẩu; thuốc bảo vệ thực vật quá cảnh chuyên khẩu; thuốc bảo vệ thực vật gửi kho ngoại quan; thuốc bảo vệ thực vật sử dụng với mục đích nghiên cứu, thử nghiệm, khảo nghiệm; thuốc bảo vệ thực vật nhập khẩu theo giấy phép nhập khẩu để sử dụng trong các dự án đầu tư nước ngoài và các loại thuốc khác nhập khẩu theo giấy phép không nhằm mục đích kinh doanh."
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "2. "
+        ],
+        [
+         "-",
+         "Cơ quan"
+        ],
+        [
+         "=",
+         " kiểm tra nhà nước "
+        ],
+        [
+         "-",
+         "về "
+        ],
+        [
+         "=",
+         "chất lượng thuốc "
+        ],
+        [
+         "-",
+         "báo"
+        ],
+        [
+         "=",
+         " vệ thực vật nhập khẩu "
+        ],
+        [
+         "-",
+         "là Cục. Bảo vệ thực vật hoặc"
+        ],
+        [
+         "=",
+         " tổ chức "
+        ],
+        [
+         "-",
+         "đánh giá sự phù hợp được Cục Bảo vệ thực vật ủy quyền"
+        ],
+        [
+         "=",
+         "."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "2. "
+        ],
+        [
          "+",
+         "Việc"
+        ],
+        [
+         "=",
+         " kiểm tra nhà nước chất lượng thuốc "
+        ],
+        [
+         "+",
+         "bảo"
+        ],
+        [
+         "=",
+         " vệ thực vật nhập khẩu "
+        ],
+        [
+         "+",
+         "do Chủ tịch Ủy ban nhân dân cấp tỉnh"
+        ],
+        [
+         "=",
+         " tổ chức "
+        ],
+        [
+         "+",
+         "thực hiện theo quy định của pháp luật về chất lượng sản phẩm, hàng hóa"
+        ],
+        [
+         "=",
+         "."
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "-",
+         "3. Kiểm định chất lượng thuốc bảo vệ thực vật nhập khẩu do các tổ chức đánh giá sự phù hợp được Bộ nông nghiệp và Phát triển nông thôn hoặc Cục Bảo vệ thực vật chỉ định thực hiện kiểm tra, được công bố trên website cúa Cục Bảo vệ thực vật."
+        ]
+       ],
+       "new": null,
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "-",
+         "4. Lô hàng thuốc bảo vệ thực vật nhập khẩu chỉ được thông quan khi có Thông báo của cơ quan hoặc tổ chức quy định tại khoản 2 Điều này về kết quả kiểm tra nhà nước về chất lượng thuốc bảo vệ thực vật nhập khẩu đáp ứng yêu cầu theo mẫu quy định tại Phụ lục XXVI ban hành kèm theo Thông tư này."
+        ]
+       ],
+       "new": null,
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "-",
+         "5. Thuốc bảo vệ thực vật được phép đưa về kho bảo quản trước khi có kết quả kiểm tra được thực biện theo quy định tại Điều 32 Thông tư 38/2015/TT-BTC ngày 25/3/2015 của Bộ Tài chính quy định về thủ tục hải quan; kiêm tra, giám sát hải quan;\nthuế xuất khẩu, thuế nhập khẩu và quản lý thuế đối với hàng hoá xuất khẩu, nhập khẩu."
+        ]
+       ],
+       "new": null,
+       "same": false
+      }
+     ]
+    },
+    {
+     "num": "44",
+     "heading": "Điều 44. Hồ sơ, trình tự kiểm tra nhà nước về chất lượng thuốc bảo vệ thực vật nhập khẩu",
+     "status": "sửa",
+     "rows": [
+      {
+       "old": [
+        [
+         "=",
          "Điều 44. Hồ sơ, trình tự kiểm tra nhà nước về chất lượng thuốc bảo vệ thực vật nhập khẩu"
         ]
        ],
+       "new": [
+        [
+         "=",
+         "Điều 44. Hồ sơ, trình tự kiểm tra nhà nước về chất lượng thuốc bảo vệ thực vật nhập khẩu"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "-",
+         "1. Nộp hỗ sơ"
+        ]
+       ],
+       "new": null,
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "-",
+         "a) Tổ chức, cá nhân nộp hỗ sơ trực tiếp hoặc gửi qua đường bưu điện hoặc nộp\ntrực tuyến đến Cơ quan kiểm tra nhà nước về chất lượng thuốc bảo vệ thực vật nhập khẩu quy định tại khoản 2 Điều 43 của Thông tư này;"
+        ]
+       ],
+       "new": null,
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "-",
+         "b) Số lượng hỏ sơ: 01 bản giấy hoặc bản điện tử;"
+        ]
+       ],
+       "new": null,
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "-",
+         "c) Kiểm tra tính hợp lệ của hỗ sơ đăng ký kiểm tra trong 01 ngày làm việc.\nTrường hợp hồ sơ đẩy đủ và hợp lệ: Tiếp nhận hỗ sơ đăng ký kiểm tra chất lượng và xác nhận vào Giấy đăng ký kiêm tra nhà nước về chất lượng thuốc bảo vệ thực vật nhập khẩu.\nTrường hợp hỗ sơ không đầy dủ: Trả lại hỗ sơ cho tổ chức, cá nhân nhập khẩu và yêu cầu bổ sung, hoàn thiện hỗ sơ."
+        ]
+       ],
+       "new": null,
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "-",
+         "2. Hồ sơ đăng ký kiểm tra chất lượng thuốc bảo vệ thực vật nhập khẩu gồm:"
+        ]
+       ],
+       "new": null,
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "-",
+         "a) Giây đăng ký kiểm tra nhà nước chất lượng thuốc bảo vệ thục vật nhập khẩu theo mẫu quy định tại Phụ lục XXIV ban hành kèm theo Thông tư này. Số lượng 02 bản."
+        ]
+       ],
+       "new": null,
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "-",
+         "b) Bản sao chụp các giấy tờ sau:\nHợp đồng mua bán;\nGiấy phép nhập khẩu (đối với thuốc bảo vệ thực vật quy định tại khoản 2 Điều 67 Luật Bảo vệ và kiêm dịch thực vật):\nDanh mục hảng hoá kèm theo (packinp is): Ghi rõ số lượng đăng ký, mã hiệu của từng lô hàng (batch No.);\nHoá đơn hàng hoá;\nVận đơn (đối với trường hợp hàng hoá nhập (heo đường không, dường biển hoặc đường sắt);\nGiấy chứng nhận chất lượng dối với trường hợp nhập khẩu thuốc xông hơi khử trùng."
+        ]
+       ],
+       "new": null,
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "-",
+         "3. Thực hiện kiểm tra"
+        ]
+       ],
+       "new": null,
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "-",
+         "a) Kiểm tra và lấy mẫu kiểm tra\nTrong thời hạn 02 ngày làm việc xổ từ khí tổ chức, cá nhân nhập khẩu xuất trình tờ khai hàng hoá nhập khẩu, thông báo địa điểm và thời gian lây mẫu;\nTrường hợp lô thuốc bảo vệ thực vật còn nguyên trạng và phù hợp với hồ sơ đã đăng ký kiêm tra nhà nước về chất lượng thuốc bảo vệ thực vật và tờ khai hàng hóa nhập khẩu thì tổ chức đánh giá sự phù bợp tiến hành lấy mẫu, lập Diên bản lấy mẫu kiểm tra chất lượng thuốc bảo vệ thực vật nhập khẩu theo mẫu quy định tại Phụ lục XXV ban hành kèm theo Thông tư nảy và lưu hỗ sơ lồ hàng, Thuốc xông hơi khử trùng chí kiểm tra hỗ sơ, hiện trạng cua lô hàng.\nTrường hợp lô thuốc bảo vệ thực vật không còn nguyên trạng và không phù hợp với hồ sơ đã đăng ký kiểm tra, tổ chức đánh giá sự phù hợp không lấy mẫu kiểm tra và lập biên bản về việc vi phạm qui định kiểm tra nhà nước chất lượng thuốc bảo vệ thực vật nhập khẩu theo mẫu quy định tại Phụ lục XXVIH của Thông tư này."
+        ]
+       ],
+       "new": null,
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "-",
+         "b) Thông báo kết quả kiểm tra\nTrong thời hạn 03 ngày làm việc kế từ khi lấy mẫu kiểm tra, tổ chức đánh giá sự phù hợp thông báo kết quả kiểm tra nhà nước chất lượng thuốc bảo vệ thực vật nhập khẩu theo mẫu quy định tại Phụ lục XXvI ban hành kèm theo Thông tư này.\nTrường hợp phải kéo đài thời gian kiểm tra thì tổ chức đánh giá sự phù hợp phải thông báo ngay cho tổ chức, cá nhân nhập khẩu để thống nhất giải quyết.\nTrường hợp lô hàng thuốc bảo vệ thực vật nhập khẩu không đạt chất lượng tổ chức đánh giá sự phù hợp phải thông báo ngay cho tổ chức, cá nhân nhập khẩu biết đồng thời báo cáo với Cục Bảo vệ thực vật để ra quyết định xử lý.\nTrường hợp lô hàng thuốc bảo vệ thực vật nhập khẩu buộc phải tái xuất, tổ chức, cá nhân nhập khẩu phải tái xuất trong thời hạn quy định tại quyết định xử lý của Cục Bảo vệ thực vật và gửi văn bản xác nhận của cơ quan hải quan (bản sao chụp) về cơ quan kiểm tra để lưu hồ sơ."
+        ]
+       ],
+       "new": null,
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "-",
+         "e) Lưu hồ sơ\nHồ sơ kiểm tra nhà nước về thuốc bảo vệ thực vật phải được lưu trữ trong thời hạn 03 năm kể từ ngày ban hành thông báo kết quả kiểm tra."
+        ]
+       ],
+       "new": null,
        "same": false
       },
       {
@@ -60,9 +419,173 @@
      ]
     },
     {
+     "num": "45",
+     "heading": "Điều 45. Giải quyết khiếu nại và xử lý vi phạm trong kiểm tra nhà nước về chất lượng thuắc bảo vệ thực vật nhập khẩu",
+     "status": "bãi bỏ",
+     "rows": [
+      {
+       "old": [
+        [
+         "-",
+         "Điều 45. Giải quyết khiếu nại và xử lý vi phạm trong kiểm tra nhà nước về chất lượng thuắc bảo vệ thực vật nhập khẩu"
+        ]
+       ],
+       "new": null,
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "-",
+         "1. Khiếu nại và giải quyết khiếu nại\n8) Tổ chức, cá nhân nhập khẩu thuốc bảo vệ thực vật có quyền khiếu nại về kết quả kiểm tra hoặc yêu cầu tổ chức đánh giá sự phù hợp xem xét lại kết quả kiếm tra;"
+        ]
+       ],
+       "new": null,
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "-",
+         "b) Cơ quan kiểm tra tiếp nhận, giải quyết khiếu nại, tổ cáo của tổ chức, cá nhân nhập khẩu thuốc bảo vệ thực vật theo quy định của Luật Khiếu nại và Luật Tô cáo."
+        ]
+       ],
+       "new": null,
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "-",
+         "2. Quy định về tái kiểm tra\n4) Trong thời hạn 07 ngày làm việc kế từ khi nhận được thông báo lô hàng không đạt chất lượng nhập khẩu, tổ chức, cá nhân nhập khẩu thuốc bảo vệ thực vật có quyền đề nghị Tổ chức đánh giá sự phù hợp đã tiến hành kiểm định chất lượng lô hàng của mình xem xét lại kết quả kiểm tra hoặc tái kiểm tra với điều kiện lô hàng vẫn giữ nguyên trạng ban đầu;"
+        ]
+       ],
+       "new": null,
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "-",
+         "b) Nếu kết quả tái kiểm tra trái với kết quả ban đầu thì tổ chức, cá nhân nhập khẩu không phải trả chỉ phí cho việc tái kiểm tra, nếu phù hợp với kết quả kiêm tra ban đầu thì tổ chức, cá nhân nhập khẩu phải trả chỉ phí cho việc tái kiểm tra;"
+        ]
+       ],
+       "new": null,
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "-",
+         "c) Trường hợp do lỗi của Tổ chức đánh giá sự phù hợp trong việc kiểm tra chất lượng lô hàng nhập khẩu gây thiệt hại cho tổ chức, cá nhân nhập khẩu thì Tổ chức\nđánh giá sự phù hợp phải hoàn trả toàn bộ chỉ phí kiểm tra, đồng thời còn phải bồi thường thiệt hại cho tổ chức, cá nhân nhập khẩu theo quy định của pháp luật."
+        ]
+       ],
+       "new": null,
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "-",
+         "3. Xử lý vi phạm\nTổ chức, cá nhân nhập khẩu thuốc bảo vệ thực vật vi phạm các quy, định của Thông tư này và các văn bản liên quan khác thì bị xử phạt theo quy định về xử lý vi phạm trong lĩnh vực đo lường và chất lượng hàng hoá và các quy định về xử phạt vỉ phạm hành chính trong lĩnh vực bảo vệ và kiểm dịch thực vật."
+        ]
+       ],
+       "new": null,
+       "same": false
+      }
+     ]
+    },
+    {
+     "num": "46",
+     "heading": "Điều 46. Trách nhiệm của tổ chức đánh giá sự phù hợp",
+     "status": "bãi bỏ",
+     "rows": [
+      {
+       "old": [
+        [
+         "-",
+         "Điều 46. Trách nhiệm của tổ chức đánh giá sự phù hợp"
+        ]
+       ],
+       "new": null,
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "-",
+         "1. Chi được đánh giá sự phù hợp đối với các phép thử được chỉ định."
+        ]
+       ],
+       "new": null,
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "-",
+         "2. Tiếp nhận, kiểm tra hồ sơ, thông báo kết quả đăng ký kiểm tra chất lượng của tổ chức, cá nhân nhập khẩu trong thời gian quy định."
+        ]
+       ],
+       "new": null,
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "-",
+         "3. Chịu trách nhiệm về kết quả kiểm tra chất lượng thuốc bảo vệ thực vật nhập khẩu."
+        ]
+       ],
+       "new": null,
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "-",
+         "4. Báo cáo định kỳ 6 tháng và hàng năm cho Cục Bảo vệ thực vật về tình hình và kết quả kiểm tra chất lượng thuốc bảo vệ thực vật nhập khẩu theo mẫu quy định tại Phụ lục XXVH ban hành kèm theo Thông tư này. Thời gian nộp báo cáo trước ngày 25 tháng 6 và ngày 25 tháng 12 hàng năm."
+        ]
+       ],
+       "new": null,
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "-",
+         "5. Chịu sự kiểm tra, giám sát của Cục Bảo vệ thực vật."
+        ]
+       ],
+       "new": null,
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "-",
+         "6. Thu phí kiểm định chất lượng thuốc bảo vệ thực vật theo quy định."
+        ]
+       ],
+       "new": null,
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "-",
+         "7. Bảo quản mẫu kiểm tra chất lượng thuốc bảo vệ thực vật trong thời gian 06 tháng kể từ ngày nhận mẫu.\n§. Lưu trữ kết quả kiểm tra chất lượng thuốc bảo vệ thực vật trong thời hạn 03 năm kể từ ngày ban hành kết quả."
+        ]
+       ],
+       "new": null,
+       "same": false
+      }
+     ]
+    },
+    {
      "num": "49",
-     "heading": "Sửa đổi, bổ sung Điều 49 như sau:",
-     "status": "chỉ có chữ mới",
+     "heading": "Điều 49. Yêu cầu chứng nhận hợp quy và công bố hợp quy",
+     "status": "mới",
      "rows": [
       {
        "old": null,
@@ -95,49 +618,32 @@
        "same": false
       }
      ]
-    },
-    {
-     "num": "8",
-     "heading": "Sửa đổi, bổ sung khoản 2 Điều 8 của Thông tư số 35/2015/TT-",
-     "status": "chỉ có chữ mới",
-     "rows": [
-      {
-       "old": null,
-       "new": [
-        [
-         "+",
-         "2. Đăng ký kiểm dịch thực vật Chủ vật thể nộp 01 bộ hồ sơ đăng ký cho cơ quan kiểm dịch thực vật nơi gần nhất bằng hình thức trực tiếp hoặc qua môi trường mạng hoặc qua dịch vụ bưu chính."
-        ]
-       ],
-       "same": false
-      }
-     ]
     }
    ],
    "instructions": [
     {
      "text": "Sửa đổi, bổ sung khoản 2 Điều 43 như sau:",
-     "result": "chưa có văn bản cũ"
+     "result": "ok"
     },
     {
      "text": "Sửa đổi, bổ sung Điều 44 như sau:",
-     "result": "chưa có văn bản cũ"
+     "result": "ok"
     },
     {
      "text": "Sửa đổi, bổ sung Điều 49 như sau:",
-     "result": "chưa có văn bản cũ"
+     "result": "ok"
     },
     {
      "text": "Bãi bỏ Điều 42; khoản 3, khoản 4 và khoản 5 Điều 43; Điều 45; Điều 46;",
-     "result": "chưa có văn bản cũ"
+     "result": "không thấy Điều 42"
     },
     {
      "text": "Thay thế cụm từ “Cục Trồng trọt và Bảo vệ thực vật” bằng cụm từ “cơ quan có thẩm quyền” tại khoản 3 Điều 47.",
-     "result": "chưa có văn bản cũ"
+     "result": "không thấy “Cục Trồng trọt và Bảo vệ thực vật” ở Điều 47"
     },
     {
      "text": "Sửa đổi, bổ sung khoản 2 Điều 8 của Thông tư số 35/2015/TT-",
-     "result": "chưa có văn bản cũ"
+     "result": "ok (khoản mới)"
     }
    ]
   },
@@ -145,22 +651,91 @@
    "heading": "Điều 3. Sửa đổi, bổ sung Điều 3 của Thông tư số 12/2018/TT-BNNPTNT ngày 05 tháng 10 năm 2018 của Bộ trưởng Bộ Nông nghiệp và Phát triển nông thôn ban hành Quy chuẩn kỹ thuật quốc gia về chất lượng thuốc bảo vệ thực",
    "target": {
     "number": "12/2018/TT-BNNPTNT",
-    "title": null,
-    "pdf": null,
-    "url": null
+    "title": "Ban hành Quy chuẩn kỹ thuật quốc gia về chất lượng thuốc bảo vệ thực vật",
+    "pdf": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2018/11/12nn.signed.pdf",
+    "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=195306"
    },
    "articles": [
     {
      "num": "3",
-     "heading": "Sửa đổi, bổ sung Điều 3 của Thông tư số 12/2018/TT-BNNPTNT ngày 05 tháng 10 năm 2018 của Bộ trưởng Bộ Nông nghiệp và Phát triển nông thôn ban hành Quy chuẩn kỹ thuật quốc gia về chất lượng thuốc bảo vệ thực",
-     "status": "chỉ có chữ mới",
+     "heading": "Điều 3. Cơ quan kiểm tra nhà nước về chất lượng thuốc bảo vệ thực vật nhập khẩu là cơ quan được Chủ tịch Ủy ban nhân dân cấp tỉnh giao thực hiện thủ tục hành chính theo quy định của pháp luật về chất lượng sản phẩm, hàng hóa.",
+     "status": "sửa",
      "rows": [
       {
-       "old": null,
+       "old": [
+        [
+         "=",
+         "Điều 3."
+        ],
+        [
+         "-",
+         ":"
+        ],
+        [
+         "=",
+         "Cơ quan kiểm tra nhà nước về chất lượng thuốc bảo vệ thực vật nhập khẩu là "
+        ],
+        [
+         "-",
+         "Cục Bảo vệ thực vật hoặc tổ chức đánh giá sự phù hợp được Cục . Bảo Vệ thực vật ủy quyền"
+        ],
+        [
+         "=",
+         " thực hiện "
+        ],
+        [
+         "-",
+         "một số công đoạn trong hoạt động kiểm tra theo phạm vi"
+        ],
+        [
+         "=",
+         " quy định "
+        ],
+        [
+         "-",
+         "tại quyết định ủy quyền"
+        ],
+        [
+         "=",
+         "."
+        ]
+       ],
        "new": [
         [
+         "=",
+         "Điều 3."
+        ],
+        [
+         "=",
+         " "
+        ],
+        [
+         "=",
+         "Cơ quan kiểm tra nhà nước về chất lượng thuốc bảo vệ thực vật nhập khẩu là "
+        ],
+        [
          "+",
-         "Điều 3. Cơ quan kiểm tra nhà nước về chất lượng thuốc bảo vệ thực vật nhập khẩu là cơ quan được Chủ tịch Ủy ban nhân dân cấp tỉnh giao thực hiện thủ tục hành chính theo quy định của pháp luật về chất lượng sản phẩm, hàng hóa."
+         "cơ quan được Chủ tịch Ủy ban nhân dân cấp tỉnh giao"
+        ],
+        [
+         "=",
+         " thực hiện "
+        ],
+        [
+         "+",
+         "thủ tục hành chính theo"
+        ],
+        [
+         "=",
+         " quy định "
+        ],
+        [
+         "+",
+         "của pháp luật về chất lượng sản phẩm, hàng hóa"
+        ],
+        [
+         "=",
+         "."
         ]
        ],
        "same": false
@@ -171,7 +746,7 @@
    "instructions": [
     {
      "text": "Sửa đổi, bổ sung Điều 3 của Thông tư số 12/2018/TT-BNNPTNT ngày 05 tháng 10 năm 2018 của Bộ trưởng Bộ Nông nghiệp và Phát triển nông thôn ban hành Quy chuẩn kỹ thuật quốc gia về chất lượng thuốc bảo vệ thực",
-     "result": "chưa có văn bản cũ"
+     "result": "ok"
     }
    ]
   },

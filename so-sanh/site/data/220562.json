@@ -10,15 +10,15 @@
    "heading": "Điều 1. Sửa đổi, bổ sung Điều 2",
    "target": {
     "number": "26/2013/TT-NHNN",
-    "title": null,
-    "pdf": null,
-    "url": null
+    "title": "Ban hành Biểu phí dịch vụ thanh toán qua Ngân hàng Nhà nước Việt Nam",
+    "pdf": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2013/12/26-2013-nhnn.pdf",
+    "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=171674"
    },
    "articles": [
     {
      "num": "2",
-     "heading": "Sửa đổi, bổ sung Điều 2",
-     "status": "chỉ có chữ mới",
+     "heading": "Điều 2. Định kỳ hằng tháng, Ngân hàng Nhà nước chỉ nhánh Khu vực, Sở",
+     "status": "mới",
      "rows": [
       {
        "old": null,
@@ -44,17 +44,88 @@
     },
     {
      "num": "4",
-     "heading": "Sửa đổi, bổ sung Điều 4",
-     "status": "chỉ có chữ mới",
+     "heading": "Điều 4. Thủ trưởng các đơn vị thuộc Ngân hàng Nhà nước, tổ chức tín dụng, chỉ nhánh ngân hàng nước ngoài, Kho bạc Nhà nước và các tổ chức khác sử dụng dịch vụ thanh toán qua Ngân hàng Nhà nước chịu trách nhiệm tổ chức thực hiện Thông tư này.",
+     "status": "sửa",
      "rows": [
       {
-       "old": null,
-       "new": [
+       "old": [
         [
-         "+",
-         "Điều 4. Thủ trưởng các đơn vị thuộc Ngân hàng Nhà nước, tổ chức tín dụng, chỉ nhánh ngân hàng nước ngoài, Kho bạc Nhà nước và các tổ chức khác sử dụng dịch vụ thanh toán qua Ngân hàng Nhà nước chịu trách nhiệm tổ chức thực hiện Thông tư này."
+         "=",
+         "Điều 4."
+        ],
+        [
+         "-",
+         " Chánh Văn phòng, Vụ trưởng, Vụ Thanh toán và"
+        ],
+        [
+         "=",
+         " Thủ trưởng các đơn vị thuộc Ngân hàng Nhà nước"
+        ],
+        [
+         "-",
+         "; Giám đốc Ngân hàng Nhà nước chỉ nhánh tỉnh, thành phố trực thuộc Trung ương; Chủ tịch Hội đồng quản trị, Chủ tịch Hội đồng thành viên, Tổng Giám đốc (Giám đốc) các"
+        ],
+        [
+         "=",
+         " tổ chức tín dụng, "
+        ],
+        [
+         "-",
+         "chi"
+        ],
+        [
+         "=",
+         " nhánh ngân hàng nước ngoài, Kho bạc Nhà nước và các tổ chức khác sử dụng dịch vụ thanh toán qua Ngân hàng Nhà nước chịu trách nhiệm "
+        ],
+        [
+         "-",
+         "về "
+        ],
+        [
+         "=",
+         "tổ chức "
+        ],
+        [
+         "-",
+         "thi hành"
         ]
        ],
+       "new": [
+        [
+         "=",
+         "Điều 4. Thủ trưởng các đơn vị thuộc Ngân hàng Nhà nước"
+        ],
+        [
+         "+",
+         ","
+        ],
+        [
+         "=",
+         " tổ chức tín dụng, "
+        ],
+        [
+         "+",
+         "chỉ"
+        ],
+        [
+         "=",
+         " nhánh ngân hàng nước ngoài, Kho bạc Nhà nước và các tổ chức khác sử dụng dịch vụ thanh toán qua Ngân hàng Nhà nước chịu trách nhiệm tổ chức "
+        ],
+        [
+         "+",
+         "thực hiện Thông tư này."
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "-",
+         "Thông tư này./. :\nkK†._ THÓNG ĐÓC"
+        ]
+       ],
+       "new": null,
        "same": false
       }
      ]
@@ -63,31 +134,15 @@
    "instructions": [
     {
      "text": "Sửa đổi, bổ sung Điều 2",
-     "result": "chưa có văn bản cũ"
+     "result": "ok"
     },
     {
      "text": "Sửa đổi, bổ sung Điều 4",
-     "result": "chưa có văn bản cũ"
-    }
-   ]
-  },
-  {
-   "heading": "Điều 3. Bổ sung, thay thế một số cụm từ tại Điều 1b, Biểu phí dịch vụ thanh toán qua Ngân hàng Nhà nước Việt Nam và một số Phụ lục ban hành kèm theo Thông tư số 26/2013/TT-NHNN",
-   "target": {
-    "number": "26/2013/TT-NHNN",
-    "title": null,
-    "pdf": null,
-    "url": null
-   },
-   "articles": [],
-   "instructions": [
-    {
-     "text": "Bổ sung, thay thế một số cụm từ tại Điều 1b, Biểu phí dịch vụ thanh toán qua Ngân hàng Nhà nước Việt Nam và một số Phụ lục ban hành kèm theo Thông tư số 26/2013/TT-NHNN",
-     "result": "chưa có văn bản cũ"
+     "result": "ok"
     },
     {
      "text": "Thay thế cụm từ “Sở Giao địch Ngân hàng Nhà nước” bằng cụm từ “Sở Giao dịch” tại Điều 1b, Biểu phí dịch vụ thanh toán qua Ngân hàng Nhà nước Việt Nam ban hành kèm theo Thông tư số 26/2013/TT-NHNN.",
-     "result": "chưa có văn bản cũ"
+     "result": "không thấy Điều 1b"
     }
    ]
   }

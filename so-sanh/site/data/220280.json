@@ -212,7 +212,7 @@
     },
     {
      "num": "15",
-     "heading": "Sửa đổi, bổ sung khoản 2 và khoản 3 của Điều 15",
+     "heading": "Sửa đổi, bổ sung khoản 2 như sau:",
      "status": "chỉ có chữ mới",
      "rows": [
       {
@@ -264,7 +264,14 @@
         ]
        ],
        "same": false
-      },
+      }
+     ]
+    },
+    {
+     "num": "15",
+     "heading": "Sửa đổi, bổ sung khoản 3 như sau:",
+     "status": "chỉ có chữ mới",
+     "rows": [
       {
        "old": null,
        "new": [
@@ -622,7 +629,11 @@
      "result": "chưa có văn bản cũ"
     },
     {
-     "text": "Sửa đổi, bổ sung khoản 2 và khoản 3 của Điều 15",
+     "text": "Sửa đổi, bổ sung khoản 2 như sau:",
+     "result": "chưa có văn bản cũ"
+    },
+    {
+     "text": "Sửa đổi, bổ sung khoản 3 như sau:",
      "result": "chưa có văn bản cũ"
     },
     {
@@ -648,19 +659,7 @@
     {
      "text": "Sửa đổi, bổ sung khoản 1 Điều 36",
      "result": "chưa có văn bản cũ"
-    }
-   ]
-  },
-  {
-   "heading": "Điều 11. Bổ sung, thay thế, bãi bỏ một số từ, cụm từ của Nghị định",
-   "target": {
-    "number": "113/2013/NĐ-CP",
-    "title": null,
-    "pdf": null,
-    "url": null
-   },
-   "articles": [],
-   "instructions": [
+    },
     {
      "text": "Thay thế cụm từ “Sở Văn hóa, Thẻ thao và Du lịch” bằng cụm từ “Ủy ban nhân dân cấp tỉnh” tại khoản 2 Điều 16, điểm a khoản 2, khoản 3, khoản 4",
      "result": "chưa có văn bản cũ"

@@ -10,9 +10,9 @@
    "heading": "Điều 1. Sửa đổi, bổ sung khoản 1 Điều 9 như sau:",
    "target": {
     "number": "40/2012/NĐ-CP",
-    "title": null,
+    "title": "Về nghiệp vụ phát hành tiền; bảo quản, vận chuyển tài sản quý và giấy tờ có giá trong hệ thống Ngân hàng Nhà nước, tổ chức tín dụng và chi nhánh ngân hàng nước ngoài",
     "pdf": null,
-    "url": null
+    "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=158453"
    },
    "articles": [
     {
@@ -71,7 +71,7 @@
     },
     {
      "num": "16",
-     "heading": "Sửa đổi, bổ sung khoản 1 Điều 16 như sau:",
+     "heading": "Sửa đổi, bổ sung điểm c như sau:",
      "status": "chỉ có chữ mới",
      "rows": [
       {
@@ -83,7 +83,14 @@
         ]
        ],
        "same": false
-      },
+      }
+     ]
+    },
+    {
+     "num": "16",
+     "heading": "Bổ sung điểm đ, điểm e như sau:",
+     "status": "chỉ có chữ mới",
+     "rows": [
       {
        "old": null,
        "new": [
@@ -117,7 +124,11 @@
      "result": "chưa có văn bản cũ"
     },
     {
-     "text": "Sửa đổi, bổ sung khoản 1 Điều 16 như sau:",
+     "text": "Sửa đổi, bổ sung điểm c như sau:",
+     "result": "chưa có văn bản cũ"
+    },
+    {
+     "text": "Bổ sung điểm đ, điểm e như sau:",
      "result": "chưa có văn bản cũ"
     },
     {

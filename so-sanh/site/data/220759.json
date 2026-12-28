@@ -179,16 +179,310 @@
    "heading": "Chương IV SỬA ĐỔI, BỔ SUNG MỘT SÓ ĐIỀU CỦA THÔNG TƯ SÓ 105/2023/TT-BQP NGÀY 06 THÁNG 12 NĂM 2023 CỦA BỘ TRƯỞNG BỘ QUỐC PHÒNG QUY ĐỊNH TIỂU CHUẢN SỨC KHỎE, KHÁM SỨC KHỎE CHO CÁC ĐÓI TƯỢNG THUỘC PHẠM VI QUẢN LÝ CỦA BỘ QUỐC PHÒNG, ĐƯỢC SỬA ĐỔI, BỔ SUNG BỞI THÔNG TƯ SÓ 106/2025/TT-BQP",
    "target": {
     "number": "105/2023/TT-BQP",
-    "title": null,
-    "pdf": null,
-    "url": null
+    "title": "Quy định tiêu chuẩn sức khỏe, khám sức khỏe cho các đối tượng thuộc phạm vi quản lý của Bộ Quốc phòng",
+    "pdf": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2023/12/105-bqp-.signed.pdf",
+    "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=209184"
    },
    "articles": [
     {
-     "num": "13",
-     "heading": "Sửa đổi, bổ sung điểm b khoản 4 Điều 13",
-     "status": "chỉ có chữ mới",
+     "num": "7",
+     "heading": "Điều 7. Sơ tuyển sức khỏe nghĩa vụ quân sự",
+     "status": "sửa",
      "rows": [
+      {
+       "old": [
+        [
+         "=",
+         "Điều 7. Sơ tuyển sức khỏe nghĩa vụ quân sự"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "Điều 7. Sơ tuyển sức khỏe nghĩa vụ quân sự"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "-",
+         "1. Trạm y tế cấp xã thực hiện sơ tuyển sức khỏe nghĩa vụ quân sự dưới sự\nchỉ đạo, hướng dẫn về chuyên môn, nghiệp vụ của Trụng tâm y tế cấp huyện hoặc Bệnh viện đa khoa cập huyện; giám sát của Ban Chỉ huy quân sự cấp huyện."
+        ]
+       ],
+       "new": null,
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "=",
+         "2. Nội dung sơ tuyển sức khỏe"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "2. Nội dung sơ tuyển sức khỏe"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "a) Khai thác tiền sử bệnh tật bản thân và gia đình;"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "a) Khai thác tiền sử bệnh tật bản thân và gia đình;"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "b) Phát hiện những trường hợp không đủ sức khỏe về thể lực, dị tật, dị đạng quy định tại Mục I, Mục II Phụ lục I ban hành kèm theo Thông tư này;\nnhững bệnh thuộc diện miễn đăng ký nghĩa vụ quân sự quy định tại Mục HII Phụ lục I ban hành kèm theo Thông tư này."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "b) Phát hiện những trường hợp không đủ sức khỏe về thể lực, dị tật, dị đạng quy định tại Mục I, Mục II Phụ lục I ban hành kèm theo Thông tư này;\nnhững bệnh thuộc diện miễn đăng ký nghĩa vụ quân sự quy định tại Mục HII Phụ lục I ban hành kèm theo Thông tư này."
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "3. Quy trình sơ tuyển sức khỏe"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "3. Quy trình sơ tuyển sức khỏe"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "a) Căn cứ kế. hoạch tuyển chọn Và gội công dân nhập ngũ của Hội đồng nghĩa vụ quân sự cấp huyện, Bán Chỉ huy quân sự cấp xã lập danh sách và gọi khám sơ tuyển đối với công dân thuộc diện khám sức khỏe thực hiện nghĩa v vụ quân sự trên' địa bàn quản lý:."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "a) Căn cứ kế. hoạch tuyển chọn Và gội công dân nhập ngũ của Hội đồng nghĩa vụ quân sự cấp huyện, Bán Chỉ huy quân sự cấp xã lập danh sách và gọi khám sơ tuyển đối với công dân thuộc diện khám sức khỏe thực hiện nghĩa v vụ quân sự trên' địa bàn quản lý:."
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "b) Tổ chức sơ tuyển sức khỏe theo quy y định tại khoản 2 Điền: này;"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "b) Tổ chức sơ tuyển sức khỏe theo quy y định tại khoản 2 Điền: này;"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "c) Hoàn chỉnh: thông tin Sức khỏe của công dân. được gọi khám sơ tuyển sức khỏe thực hiện nghĩa vụ quân sự r theo Mẫu 2 Phụ lục V ban hành kèm theo ` Thông tư này; :"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "c) Hoàn chỉnh: thông tin Sức khỏe của công dân. được gọi khám sơ tuyển sức khỏe thực hiện nghĩa vụ quân sự r theo Mẫu 2 Phụ lục V ban hành kèm theo ` Thông tư này; :"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "d) Lập danh sách công dân mắc các bệnh thuộc danh mục bệnh miễn đăng ký nghĩa vụ quân sự theo Mục II Phụ lục I ban hành kèm theo ° Thông tư này, . báo cáo Hội đồng nghĩa vụ quân: sự cấp xã;:\n: đ): Tổng hợp, thống kê, báo cáo kết, quả., SƠ [?] tuyển s sức khỏe theo Mẫu 2 Mẫu 2kPhụ lục M' ban hành kèm theo Thông tư này. :"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "d) Lập danh sách công dân mắc các bệnh thuộc danh mục bệnh miễn đăng ký nghĩa vụ quân sự theo Mục II Phụ lục I ban hành kèm theo ° Thông tư này, . báo cáo Hội đồng nghĩa vụ quân: sự cấp xã;:\n: đ): Tổng hợp, thống kê, báo cáo kết, quả., SƠ [?] tuyển s sức khỏe theo Mẫu 2 Mẫu 2kPhụ lục M' ban hành kèm theo Thông tư này. :"
+        ]
+       ],
+       "same": true
+      }
+     ]
+    },
+    {
+     "num": "10",
+     "heading": "Điều 10. Giám định sức khỏe nghĩa vụ quân sự",
+     "status": "sửa",
+     "rows": [
+      {
+       "old": [
+        [
+         "=",
+         "Điều 10. Giám định sức khỏe nghĩa vụ quân sự"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "Điều 10. Giám định sức khỏe nghĩa vụ quân sự"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "-",
+         "1. Hội đồng giám định y khoa cấp tỉnh giám định sức khỏe nghĩa vụ quân sự khi có khiếu nại liên quan đến sức khỏe của công dân được gọi thực hiện nghĩa vụ quân sự, quân nhân dự bị do Hội đồng nghĩa vụ quân sự cấp huyện đề nghị."
+        ]
+       ],
+       "new": null,
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "=",
+         "2. Yêu cầu giám định: Kết luận giám định phải xác định rõ tình trạng . bệnh tật, phân loại sức khỏe theo Mục I, Mục II: Phụ lục I ban hành kèm theo- Thông tư này. ˆ"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "2. Yêu cầu giám định: Kết luận giám định phải xác định rõ tình trạng . bệnh tật, phân loại sức khỏe theo Mục I, Mục II: Phụ lục I ban hành kèm theo- Thông tư này. ˆ"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "3. Hồ sơ đề riphj giám định, gồm:"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "3. Hồ sơ đề riphj giám định, gồm:"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "a) Đơn đề nghị giám định cá nhân (theo Mẫu 8 Phụ lục.V ban hành kèm - theo Thông tư này); - -"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "a) Đơn đề nghị giám định cá nhân (theo Mẫu 8 Phụ lục.V ban hành kèm - theo Thông tư này); - -"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "-",
+         "b) Văn bản đề nghị của Hội đồng nghĩa vụ. quân sự cấp huyện;"
+        ]
+       ],
+       "new": null,
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "=",
+         "c) Bản sao hợp lệ Phiếu sức khỏe: nghĩa vụ quân sự, Phiếu' kiểm tra sức\nkhỏe quân nhân dự bị hoặc Phiếu phúc tra sức khỏe nghĩa vụ quân sự (tùy theo nội dung đề nghị giám định)."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "c) Bản sao hợp lệ Phiếu sức khỏe: nghĩa vụ quân sự, Phiếu' kiểm tra sức\nkhỏe quân nhân dự bị hoặc Phiếu phúc tra sức khỏe nghĩa vụ quân sự (tùy theo nội dung đề nghị giám định)."
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "-",
+         "4. Trong thời gian 15 ngày, kể từ ngày nhận đủ hồ sơ hợp lệ, Hội đồng giám định y khoa cấp tỉnh phải có kết luận giám định sức khỏe công dận thực hiện nghĩa vụ quân sự và gửi hồ sơ, kết quả giám định cho. Hội đồng nghĩa vụ quân sự cập huyện. : :\nS: Quyết định: của › Hội đồng giám định. y Khoa cấp tỉnh là. kết hiện cuối : cùng về Khiếu đại Sức. khóc của công dân thực hiện nghĩa vụ, quân sự.. :"
+        ]
+       ],
+       "new": null,
+       "same": false
+      }
+     ]
+    },
+    {
+     "num": "13",
+     "heading": "Điều 13. Phiếu sức khỏe nghĩa vụ quân sự",
+     "status": "sửa",
+     "rows": [
+      {
+       "old": [
+        [
+         "=",
+         "Điều 13. Phiếu sức khỏe nghĩa vụ quân sự"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "Điều 13. Phiếu sức khỏe nghĩa vụ quân sự"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "L1, Nội dung Phiếu sức khỏe nghĩa vụ quân sự"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "L1, Nội dung Phiếu sức khỏe nghĩa vụ quân sự"
+        ]
+       ],
+       "same": true
+      },
       {
        "old": null,
        "new": [
@@ -198,14 +492,224 @@
         ]
        ],
        "same": false
+      },
+      {
+       "old": [
+        [
+         "=",
+         "a) Phần SƠ yếu lý lịch và tiền sử bệnh tật: Phân. sơ yếu lý lịch do Ban Chỉ\nhuy quân sự cấp xã ghi và chịu trách nhiệm; tiền sử bệnh tật do Trạm y tế cấp xã ghi và chịu trách nhiệm;"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "a) Phần SƠ yếu lý lịch và tiền sử bệnh tật: Phân. sơ yếu lý lịch do Ban Chỉ\nhuy quân sự cấp xã ghi và chịu trách nhiệm; tiền sử bệnh tật do Trạm y tế cấp xã ghi và chịu trách nhiệm;"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "b) Phần khám sức khỏe do Hội đồng khám sức khỏe nghĩa vụ quân sự cấp huyện ghi và chịu trách nhiệm."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "b) Phần khám sức khỏe do Hội đồng khám sức khỏe nghĩa vụ quân sự cấp huyện ghi và chịu trách nhiệm."
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "2. Quản lý phiếu sức khỏe nghĩa vụ quân sự"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "2. Quản lý phiếu sức khỏe nghĩa vụ quân sự"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "a) Khi chưa nhập ngũ, phiếu sức khỏe nghĩa vụ quân sự do Ban Chỉ huy quân sự cấp huyện quản lý;"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "a) Khi chưa nhập ngũ, phiếu sức khỏe nghĩa vụ quân sự do Ban Chỉ huy quân sự cấp huyện quản lý;"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "b) Khi công dân nhập ngõ, phiếu SsứC khỏe nghĩa vụ quân sự được giao cho đơn vị nhận quân, quản lý tại quân y tuyến trung đoàn và tương đương:\n-- @) Khi xuất ngũ, phiếu sức khỏe nghĩa v vụ quân sự bàn giao lại Ban Chỉ huy quân sự cấp huyện quản lý."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "b) Khi công dân nhập ngõ, phiếu SsứC khỏe nghĩa vụ quân sự được giao cho đơn vị nhận quân, quản lý tại quân y tuyến trung đoàn và tương đương:\n-- @) Khi xuất ngũ, phiếu sức khỏe nghĩa v vụ quân sự bàn giao lại Ban Chỉ huy quân sự cấp huyện quản lý."
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "3. Phiếu sức khỏe nghĩa vụ quân sự chỉ có giá trị khi:"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "3. Phiếu sức khỏe nghĩa vụ quân sự chỉ có giá trị khi:"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "a) Đúng mẫu quy định;"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "a) Đúng mẫu quy định;"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "b) Viết bằng bút mực hoặc bút bi mực xanh, không được viết bằng bút chì;"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "b) Viết bằng bút mực hoặc bút bi mực xanh, không được viết bằng bút chì;"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "c) Chữ viết rõ ràng, không tây: xóa, không viết tắt; \""
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "c) Chữ viết rõ ràng, không tây: xóa, không viết tắt; \""
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "đ) Ghi đầy đủ các nội dung trong phiếu sức khỏe nghĩa Vụ quân sự;,\n&@ Không quá 06 tháng kể từ ngày Hội đồng khám sức khỏẻ nghĩa vụ\n. quân sự kết luận về tình trạng sức khỏe, trừ trường hợp có điễn biến đặc biệt về sức khỏe.\n- 4. Giao, nhận Phiêu sức khỏe nghĩa vụ quân sự của công dân nhập ngữ"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "đ) Ghi đầy đủ các nội dung trong phiếu sức khỏe nghĩa Vụ quân sự;,\n&@ Không quá 06 tháng kể từ ngày Hội đồng khám sức khỏẻ nghĩa vụ\n. quân sự kết luận về tình trạng sức khỏe, trừ trường hợp có điễn biến đặc biệt về sức khỏe.\n- 4. Giao, nhận Phiêu sức khỏe nghĩa vụ quân sự của công dân nhập ngữ"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "a) Trong thời gian không quá 15 ngày, kể từ ngày kết thúc khám sức khỏe nghĩa vụ quân sự, cơ quan y tế cấp huyện phải hoàn thành danh sách những - công dân đủ sức khỏe theo quy định tại Thông tư này,. hoàn chỉnh phiếu sức -_ khỏe nghĩa vụ quân sự và bàn giao cho Ban Chỉ huy quân sự cấp huyện; ˆ"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "a) Trong thời gian không quá 15 ngày, kể từ ngày kết thúc khám sức khỏe nghĩa vụ quân sự, cơ quan y tế cấp huyện phải hoàn thành danh sách những - công dân đủ sức khỏe theo quy định tại Thông tư này,. hoàn chỉnh phiếu sức -_ khỏe nghĩa vụ quân sự và bàn giao cho Ban Chỉ huy quân sự cấp huyện; ˆ"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "b) Căn cứ kế hoạch hiệp đồng giữa. đơn vị nhận quân và địa phương, Ban:\nChỉ huy quân sự cấp. huyện bàn giao Phiếu sức khỏe nghĩa vụ quân : Sự của các công dân đủ tiêu chuẩn sức.khỏe cho đơn vị nhận quân;\n©) Công dân không đủ tiêu. chuẩn sức khỏe sau khi khám phúc tra sức khỏe nghĩa vụ quân sự được trả về địa phương theo quy định của Bộ Quốc phòng. Hồ sơ sức khỏe của công dân không đủ tiêu chuẩn sức khỏe trả về địa phương phải có đủ phiếu sức khỏe nghĩa vụ quân sự của Hội đồng khám sức\nkhỏe nghĩa vụ quân sự địa phương và phiếu phúc tra sức khỏe của Hội đồng khám phúc tra sức khỏe đơn vị."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "b) Căn cứ kế hoạch hiệp đồng giữa. đơn vị nhận quân và địa phương, Ban:\nChỉ huy quân sự cấp. huyện bàn giao Phiếu sức khỏe nghĩa vụ quân : Sự của các công dân đủ tiêu chuẩn sức.khỏe cho đơn vị nhận quân;\n©) Công dân không đủ tiêu. chuẩn sức khỏe sau khi khám phúc tra sức khỏe nghĩa vụ quân sự được trả về địa phương theo quy định của Bộ Quốc phòng. Hồ sơ sức khỏe của công dân không đủ tiêu chuẩn sức khỏe trả về địa phương phải có đủ phiếu sức khỏe nghĩa vụ quân sự của Hội đồng khám sức\nkhỏe nghĩa vụ quân sự địa phương và phiếu phúc tra sức khỏe của Hội đồng khám phúc tra sức khỏe đơn vị."
+        ]
+       ],
+       "same": true
       }
      ]
     },
     {
      "num": "26",
-     "heading": "Sửa đổi, bổ sung điểm b khoản 2 Điều 26",
-     "status": "chỉ có chữ mới",
+     "heading": "Điều 26. Các Quân khu và Bộ Tư lệnh Thủ đô Hà Nội",
+     "status": "sửa",
      "rows": [
+      {
+       "old": [
+        [
+         "=",
+         "Điều 26. Các Quân khu và Bộ Tư lệnh Thủ đô Hà Nội"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "Điều 26. Các Quân khu và Bộ Tư lệnh Thủ đô Hà Nội"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "\"1. Chỉ đạo Bộ Chỉ huy quân sự cấp tỉnh tham mưu cho 'Ủy ban nhân dân cắp tỉnh chỉ đạo Sở [?] tế và Ủy ban nhân dân cấp huyện, Ủy ban nhân dân cấp xã tổ chức khám sức khỏe thực hiện nghĩa vụ quân sự, khám sơ tuyển sức khỏe\ntuyển sinh quân sự, kiểm tra sức khỏe quân nhân dự bị theo quy định tại các- Điều . 7, 8,9, 13, 14, 15 và 16 Thông tư này và hướng dân của Cục Quân y/TCHC. : 2. Giao Bộ Chỉ huy quân sự cấp tỉnh phối hợp với Sở [?] tế"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "\"1. Chỉ đạo Bộ Chỉ huy quân sự cấp tỉnh tham mưu cho 'Ủy ban nhân dân cắp tỉnh chỉ đạo Sở [?] tế và Ủy ban nhân dân cấp huyện, Ủy ban nhân dân cấp xã tổ chức khám sức khỏe thực hiện nghĩa vụ quân sự, khám sơ tuyển sức khỏe\ntuyển sinh quân sự, kiểm tra sức khỏe quân nhân dự bị theo quy định tại các- Điều . 7, 8,9, 13, 14, 15 và 16 Thông tư này và hướng dân của Cục Quân y/TCHC. : 2. Giao Bộ Chỉ huy quân sự cấp tỉnh phối hợp với Sở [?] tế"
+        ]
+       ],
+       "same": true
+      },
       {
        "old": null,
        "new": [
@@ -215,6 +719,81 @@
         ]
        ],
        "same": false
+      },
+      {
+       "old": [
+        [
+         "=",
+         "a) Phối hợp Hội đồng giám định y khoa cấp tỉnh tổ chức giám định sức\nkhỏe nghĩa vụ quân sự, tuyến sinh quân sự theo quy định tại Điều 10, Điều 18 Thông tư này;"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "a) Phối hợp Hội đồng giám định y khoa cấp tỉnh tổ chức giám định sức\nkhỏe nghĩa vụ quân sự, tuyến sinh quân sự theo quy định tại Điều 10, Điều 18 Thông tư này;"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "b) Chỉ đạo Ban Chỉ huy quân sự cấp huyện phối hợp cơ quan y tế cùng cấp triển khai khám sức khỏe thực hiện nghĩa vụ quân sự, khám sơ tuyển sức . khỏe tuyên sinh quân sự theo quy định tại các Điều 7, 8, 9, 13 và 16 Thông tư › này và hướng dẫn của Cục Quân y/TCHC; quản lý, kiểm tra sức khỏe quân nhân dự bị theo quy định tại Điều 14, Điều 15 Thông tư này;"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "b) Chỉ đạo Ban Chỉ huy quân sự cấp huyện phối hợp cơ quan y tế cùng cấp triển khai khám sức khỏe thực hiện nghĩa vụ quân sự, khám sơ tuyển sức . khỏe tuyên sinh quân sự theo quy định tại các Điều 7, 8, 9, 13 và 16 Thông tư › này và hướng dẫn của Cục Quân y/TCHC; quản lý, kiểm tra sức khỏe quân nhân dự bị theo quy định tại Điều 14, Điều 15 Thông tư này;"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "c) Chỉ đạo Ban Chỉ huy quân sự cấp xã phối hợp với cơ quan y tế cùng cấp tổ chức sơ tuyển sức khỏe thực hiện nghĩa vụ quân sự theo quy định tại Điều 7, Điều 13 Thông tư này; quản lý, kiểm tra sức khỏe quân nhân dự bị theo quy định tại Điều 14, Điều 15 Thông tư này."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "c) Chỉ đạo Ban Chỉ huy quân sự cấp xã phối hợp với cơ quan y tế cùng cấp tổ chức sơ tuyển sức khỏe thực hiện nghĩa vụ quân sự theo quy định tại Điều 7, Điều 13 Thông tư này; quản lý, kiểm tra sức khỏe quân nhân dự bị theo quy định tại Điều 14, Điều 15 Thông tư này."
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "3. Chỉ đạo đơn vị nhận quân tổ chức khám phúc tra sức khỏe, giám định sầu khám phúc tra sức khỏe thực hiện nghĩa. vụ quân sự theo quy định tại Điều 11, Điều 12 Thông tư này. ˆ"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "3. Chỉ đạo đơn vị nhận quân tổ chức khám phúc tra sức khỏe, giám định sầu khám phúc tra sức khỏe thực hiện nghĩa. vụ quân sự theo quy định tại Điều 11, Điều 12 Thông tư này. ˆ"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "4. Chỉ đạo Bộ Tham mưu, Cục Chính trị phối hợp Cục Hậu ‹ cần - Kỹ thuật tổ chức khám phúc tra sức khỏe, giám định sức khỏe tuyển. dụng vào đội ngũ cán bộ; đào tạo sĩ quan dự bị gọi vào phục vụ tại ngũ; tuyển đụng quân nhân chuyên nghiệp, công nhân và viên chức quốc phòng theo quy định tại Điều 19, Điều 20 Thông tư này. ."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "4. Chỉ đạo Bộ Tham mưu, Cục Chính trị phối hợp Cục Hậu ‹ cần - Kỹ thuật tổ chức khám phúc tra sức khỏe, giám định sức khỏe tuyển. dụng vào đội ngũ cán bộ; đào tạo sĩ quan dự bị gọi vào phục vụ tại ngũ; tuyển đụng quân nhân chuyên nghiệp, công nhân và viên chức quốc phòng theo quy định tại Điều 19, Điều 20 Thông tư này. ."
+        ]
+       ],
+       "same": true
       }
      ]
     }
@@ -222,23 +801,23 @@
    "instructions": [
     {
      "text": "Sửa đổi, bổ sung điểm b khoản 4 Điều 13",
-     "result": "chưa có văn bản cũ"
+     "result": "ok (khoản mới)"
     },
     {
      "text": "Sửa đổi, bổ sung điểm b khoản 2 Điều 26",
-     "result": "chưa có văn bản cũ"
+     "result": "ok (khoản mới)"
     },
     {
      "text": "Thay thế cụm từ “Ban chỉ huy phòng thủ khu vực” bằng cụm từ “Ban chỉ huy quân sự cấp xã” tại điểm d khoản 1 Điều 8; điểm a, điểm c khoản 2 và điểm b khoản 4 Điều 13; khoản 1, điểm b khoản 2 và khoản 4 Điều 14; khoản 1 Điều 15.",
-     "result": "chưa có văn bản cũ"
+     "result": "không thấy “Ban chỉ huy phòng thủ khu vực” ở Điều 8, “Ban chỉ huy phòng thủ khu vực” ở Điều 13, “Ban chỉ huy phòng thủ khu vực” ở Điều 13, “Ban chỉ huy phòng thủ khu vực” ở Điều 13, “Ban chỉ huy phòng thủ khu vực” ở Điều 14, “Ban chỉ huy phòng thủ khu vực” ở Điều 14, “Ban chỉ huy phòng thủ khu vực” ở Điều 14, “Ban chỉ huy phòng thủ khu vực” ở Điều 15"
     },
     {
      "text": "Bãi bỏ cụm từ “Ban chỉ huy phòng thủ khu vực” tại khoản 1 Điều 7.",
-     "result": "chưa có văn bản cũ"
+     "result": "ok"
     },
     {
      "text": "Bãi bỏ cụm từ “hoặc Ban chỉ huy phòng thủ khu vực” tại khoản 1, điểm b khoản 3 và khoản 4 Điều 10.",
-     "result": "chưa có văn bản cũ"
+     "result": "ok"
     }
    ]
   },
@@ -280,32 +859,1163 @@
    "heading": "Chương VI SỬA ĐỔI, BỔ SUNG MỘT SÓ ĐIỀU CỦA THÔNG TƯ SÓ 30/2025/TT-BQP NGÀY 15 THÁNG 5 NĂM 2025 CỦA BỘ TRƯỞNG BỘ QUỐC PHÒNG QUY ĐỊNH VẺ TRỌNG ĐIỂM PHÒNG KHÔNG NHÂN DÂN; THÀNH",
    "target": {
     "number": "30/2025/TT-BQP",
-    "title": null,
-    "pdf": null,
-    "url": null
+    "title": "Quy định về trọng điểm phòng không nhân dân; thành phần, nhiệm vụ cơ quan tham mưu, giúp việc chỉ huy phòng không nhân dân các cấp; tổ chức lực lượng phòng không nhân dân; bề mặt giới hạn chướng ngại vật trong khu vực trận địa phòng không; tiêu chí bảo đảm an toàn phòng không đối với từng loại vũ khí, khí tài, trang bị kỹ thuật của trận địa phòng không và danh mục trang bị cho lực lượng phòng không nhân dân",
+    "pdf": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/6/30-tt-bqp.signed.pdf",
+    "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=214032"
    },
    "articles": [
     {
-     "num": "15",
-     "heading": "Sửa đổi, bổ sung điểm a khoản 3 và khoản 4 Điều 15",
-     "status": "chỉ có chữ mới",
+     "num": "8",
+     "heading": "Điều 8. Cơ quan tham mưu, giúp việc cho chỉ huy phòng không nhân dân",
+     "status": "sửa",
      "rows": [
       {
-       "old": null,
+       "old": [
+        [
+         "=",
+         "Điều 8. Cơ quan tham mưu, giúp việc cho chỉ huy phòng không nhân dân"
+        ]
+       ],
        "new": [
         [
+         "=",
+         "Điều 8. Cơ quan tham mưu, giúp việc cho chỉ huy phòng không nhân dân"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "1. Cục Phòng không lục quân thuộc Quân chủng Phòng không-Không quân là cơ quan tham mưu, giúp việc cho Bộ Quốc phòng, Bộ Tổng Tham mưu và Tư lệnh Phòng không - Không quân, Chủ nhiệm phòng không toàn quân về công tác _ phòng không nhân dân."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "1. Cục Phòng không lục quân thuộc Quân chủng Phòng không-Không quân là cơ quan tham mưu, giúp việc cho Bộ Quốc phòng, Bộ Tổng Tham mưu và Tư lệnh Phòng không - Không quân, Chủ nhiệm phòng không toàn quân về công tác _ phòng không nhân dân."
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "2. Phòng Phòng không quân khu là cơ quan tham mưu, giúp việc cho Bộ Tư lệnh, Bộ Tham mưu quân khu về phòng không nhân dân."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "2. Phòng Phòng không quân khu là cơ quan tham mưu, giúp việc cho Bộ Tư lệnh, Bộ Tham mưu quân khu về phòng không nhân dân."
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "3. Phòng Phòng không Bộ Tư lệnh Thủ đô Hà Nội, Ban Phòng không Bộ Tư lệnh Thành phố Hồ Chí Minh, Ban Phòng không thuộc Bộ chỉ huy quân sự cấp tỉnh là cơ quan tham mưu, giúp việc cho chỉ huy phòng không nhân dân cùng cấp."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "3. Phòng Phòng không Bộ Tư lệnh Thủ đô Hà Nội, Ban Phòng không Bộ Tư lệnh Thành phố Hồ Chí Minh, Ban Phòng không thuộc Bộ chỉ huy quân sự cấp tỉnh là cơ quan tham mưu, giúp việc cho chỉ huy phòng không nhân dân cùng cấp."
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "-",
+         "4. Ban tham mưu thuộc Ban chỉ huy phòng thủ khu vực là cơ quan tham mưu, giúp việc cho chỉ huy phòng không nhân dân cùng cấp."
+        ]
+       ],
+       "new": null,
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "=",
+         "5. Ban chỉ huy quân sự cấp xã là cơ quan tham mưu, g1Úp việc cho chỉ huy phòng không nhân dân cùng cấp."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "5. Ban chỉ huy quân sự cấp xã là cơ quan tham mưu, g1Úp việc cho chỉ huy phòng không nhân dân cùng cấp."
+        ]
+       ],
+       "same": true
+      }
+     ]
+    },
+    {
+     "num": "9",
+     "heading": "Điều 9. Thành phần ‹ cơ quan tham mưu, giúp việc cho chỉ huy phòng không nhân dân",
+     "status": "sửa",
+     "rows": [
+      {
+       "old": [
+        [
+         "=",
+         "Điều 9. Thành phần ‹ cơ quan tham mưu, giúp việc cho chỉ huy phòng không nhân dân"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "Điều 9. Thành phần ‹ cơ quan tham mưu, giúp việc cho chỉ huy phòng không nhân dân"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "1. Cấp Bộ Quốc phòng, Bộ Tổng Tham mưu"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "1. Cấp Bộ Quốc phòng, Bộ Tổng Tham mưu"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "a) Trưởng cơ quan tham mưu, giúp việc là Tư lệnh Phòng không - Không quân, Chủ nhiệm phòng không toàn quân;"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "a) Trưởng cơ quan tham mưu, giúp việc là Tư lệnh Phòng không - Không quân, Chủ nhiệm phòng không toàn quân;"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "b) Phó Trưởng cơ quan tham mưu, giúp việc là Cục trưởng Cục Phòng không lục quân;"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "b) Phó Trưởng cơ quan tham mưu, giúp việc là Cục trưởng Cục Phòng không lục quân;"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "c) Thành viên cơ quan tham mưu, giúp việc là cán bộ cơ quan Cục Phòng không lục quân."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "c) Thành viên cơ quan tham mưu, giúp việc là cán bộ cơ quan Cục Phòng không lục quân."
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "2. Cấp quân khu, Bộ Tư lệnh Thủ đô Hà nội"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "2. Cấp quân khu, Bộ Tư lệnh Thủ đô Hà nội"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "a) Trưởng cơ quan tham mưu, giúp việc là Phó Tham mưu trướng phụ trách phòng không nhân dân;"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "a) Trưởng cơ quan tham mưu, giúp việc là Phó Tham mưu trướng phụ trách phòng không nhân dân;"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "b) Phó Trưởng cơ quan tham mưu, giúp việc là Trưởng phòng Phòng không:"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "b) Phó Trưởng cơ quan tham mưu, giúp việc là Trưởng phòng Phòng không:"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "c) Thành viên cơ quan tham mưu, giúp việc là cán bộ Phòng phòng không."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "c) Thành viên cơ quan tham mưu, giúp việc là cán bộ Phòng phòng không."
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "3. Cấp tỉnh"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "3. Cấp tỉnh"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "a) Trưởng cơ quan tham mưu, giúp việc là Phó Tham mưu trưởng phụ trách phòng không nhân dân thuộc Bộ Tư lệnh Thành phô Hồ Chí Minh, Bộ chỉ huy quân sự cập tỉnh;"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "a) Trưởng cơ quan tham mưu, giúp việc là Phó Tham mưu trưởng phụ trách phòng không nhân dân thuộc Bộ Tư lệnh Thành phô Hồ Chí Minh, Bộ chỉ huy quân sự cập tỉnh;"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "b) Phó Trưởng cơ quan tham mưu giúp việc là Trưởng ban phòng không;"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "b) Phó Trưởng cơ quan tham mưu giúp việc là Trưởng ban phòng không;"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "c) Thành viên cơ quan tham mưu, giúp việc là cán bộ Ban phòng không."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "c) Thành viên cơ quan tham mưu, giúp việc là cán bộ Ban phòng không."
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "-",
+         "4. Ban chỉ huy phòng thủ khu vực"
+        ]
+       ],
+       "new": null,
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "-",
+         "a) Trưởng cơ quan tham mưu giúp việc là Phó chỉ huy trưởng-Tham mưu trưởng;"
+        ]
+       ],
+       "new": null,
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "-",
+         "b) Phó Trưởng cơ quan tham mưu giúp việc là Phó Trưởng ban tham mưu;"
+        ]
+       ],
+       "new": null,
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "-",
+         "c) Thành viên cơ quan tham mưu giúp việc là cán bộ Ban tham mưu."
+        ]
+       ],
+       "new": null,
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "=",
+         "5. Cấp xã do cán bộ Ban chỉ huy quân sự cùng cấp đảm nhiệm."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "5. Cấp xã do cán bộ Ban chỉ huy quân sự cùng cấp đảm nhiệm."
+        ]
+       ],
+       "same": true
+      }
+     ]
+    },
+    {
+     "num": "10",
+     "heading": "Điều 10. Nhiệm vụ của cơ quan tham mưu, giúp việc chỉ huy phòng không nhân dân",
+     "status": "sửa",
+     "rows": [
+      {
+       "old": [
+        [
+         "=",
+         "Điều 10. Nhiệm vụ của cơ quan tham mưu, giúp việc chỉ huy phòng không nhân dân"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "Điều 10. Nhiệm vụ của cơ quan tham mưu, giúp việc chỉ huy phòng không nhân dân"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "1. Nhiệm vụ cơ quan tham mưu, giúp việc cho Bộ Quốc phòng, Bộ Tổng Tham mưu"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "1. Nhiệm vụ cơ quan tham mưu, giúp việc cho Bộ Quốc phòng, Bộ Tổng Tham mưu"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "a) Tham mưu hiệp đồng với các Bộ, ngành, địa phương về tổ chức, hoạt động phòng không nhân dân;"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "a) Tham mưu hiệp đồng với các Bộ, ngành, địa phương về tổ chức, hoạt động phòng không nhân dân;"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "b) Tham mưu, đề xuất với Bộ Quốc phòng, Bộ Tổng Tham mưu nghiên cứu, xem xét, quyết định về phương hướng, nhiệm vụ và những vấn đề quan trọng liên quan.đên phòng không nhân dân;"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "b) Tham mưu, đề xuất với Bộ Quốc phòng, Bộ Tổng Tham mưu nghiên cứu, xem xét, quyết định về phương hướng, nhiệm vụ và những vấn đề quan trọng liên quan.đên phòng không nhân dân;"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "c) Tham mưu chỉ đạo xây dựng lực lượng, hoàn thiện cơ chế chính sách, chương trình, kê hoạch, để án và triển khai thực hiện nhiệm vụ phòng không nhân dân;"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "c) Tham mưu chỉ đạo xây dựng lực lượng, hoàn thiện cơ chế chính sách, chương trình, kê hoạch, để án và triển khai thực hiện nhiệm vụ phòng không nhân dân;"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "d) Hướng dẫn, đôn đốc, kiểm tra việc tổ chức triển khai thực hiện nhiệm vụ, hoạt động phòng không nhân dân ở đơn-vị, địa phương, cơ quan, tổ chức theo ` quy định của Luật Phòng không nhân dân;"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "d) Hướng dẫn, đôn đốc, kiểm tra việc tổ chức triển khai thực hiện nhiệm vụ, hoạt động phòng không nhân dân ở đơn-vị, địa phương, cơ quan, tổ chức theo ` quy định của Luật Phòng không nhân dân;"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "đ) Tham mưu tổ chức sơ kết, tổng kết, thi đua khen thưởng, kiểm tra, thanh tra việc thực hiện nhiệm vụ phòng không nhân dân ở Trung ương;"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "đ) Tham mưu tổ chức sơ kết, tổng kết, thi đua khen thưởng, kiểm tra, thanh tra việc thực hiện nhiệm vụ phòng không nhân dân ở Trung ương;"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "e) Tổng hợp, báo cáo Ban chỉ đạo phòng không nhân dân Trung ương về kết quả thực hiện nhiệm vụ, hoạt động phòng không nhân dân;\nø) Thực hiện các nhiệm vụ khác khi cấp có thẩm quyền giao."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "e) Tổng hợp, báo cáo Ban chỉ đạo phòng không nhân dân Trung ương về kết quả thực hiện nhiệm vụ, hoạt động phòng không nhân dân;\nø) Thực hiện các nhiệm vụ khác khi cấp có thẩm quyền giao."
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "2. Nhiệm vụ cơ quan tham mưu, giúp việc chỉ huy phòng không nhân dân quân khu, Bộ Tư lệnh Thủ đô Hà Nội"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "2. Nhiệm vụ cơ quan tham mưu, giúp việc chỉ huy phòng không nhân dân quân khu, Bộ Tư lệnh Thủ đô Hà Nội"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "a) Quán triệt, triển khai thực hiện chỉ đạo của trên về phòng không nhân dân; xây dựng kế hoạch phòng không nhân dân cấp mình và triển khai thực hiện;"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "a) Quán triệt, triển khai thực hiện chỉ đạo của trên về phòng không nhân dân; xây dựng kế hoạch phòng không nhân dân cấp mình và triển khai thực hiện;"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "b) Tham mưu chỉ đạo xây dựng lực lượng, nghiên cứu hoàn thiện cơ chế chính sách, chương trình, kê hoạch, chủ trương, biện pháp, nhiệm vụ, giải pháp để tổ chức, triển khai phòng không nhân dân trên địa bàn;"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "b) Tham mưu chỉ đạo xây dựng lực lượng, nghiên cứu hoàn thiện cơ chế chính sách, chương trình, kê hoạch, chủ trương, biện pháp, nhiệm vụ, giải pháp để tổ chức, triển khai phòng không nhân dân trên địa bàn;"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "c) Chỉ đạo, hướng dẫn, đôn đốc, kiểm tra việc tổ chức triển khai thực hiện nhiệm vụ, hoạt động phòng không nhân dân của quân khu và Ban chỉ đạo phòng không nhân dân trên địa bàn quản lý; chủ trì, phối hợp với các cơ quan liên quan thực hiện quản lý tàu bay không người lái, phương tiện bay khác theo quy định của pháp luật;"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "c) Chỉ đạo, hướng dẫn, đôn đốc, kiểm tra việc tổ chức triển khai thực hiện nhiệm vụ, hoạt động phòng không nhân dân của quân khu và Ban chỉ đạo phòng không nhân dân trên địa bàn quản lý; chủ trì, phối hợp với các cơ quan liên quan thực hiện quản lý tàu bay không người lái, phương tiện bay khác theo quy định của pháp luật;"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "đ) Tham mưu chỉ đạo tổ chức tuyên truyền, vận động quần chúng tham gia thực hiện nhiệm vụ, hoạt động phòng không nhân dân;"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "đ) Tham mưu chỉ đạo tổ chức tuyên truyền, vận động quần chúng tham gia thực hiện nhiệm vụ, hoạt động phòng không nhân dân;"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "đ) Tham mưu chỉ đạo, tổ chức sơ kết, tổng kết, thi đua khen thưởng, kiểm tra, thanh tra và giải quyết các vấn đề có liên quan đến xây dựng lực lượng, hoạt động phòng không nhân dân trên địa bàn;"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "đ) Tham mưu chỉ đạo, tổ chức sơ kết, tổng kết, thi đua khen thưởng, kiểm tra, thanh tra và giải quyết các vấn đề có liên quan đến xây dựng lực lượng, hoạt động phòng không nhân dân trên địa bàn;"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "e) Tổng hợp báo cáo Ban chỉ đạo phòng không nhân dân cấp mình kết quả thực hiện nhiệm vụ, hoạt động phòng không nhân dân theo quy định;\nø) Thực hiện các nhiệm vụ khác khi cấp có thẩm quyền giao."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "e) Tổng hợp báo cáo Ban chỉ đạo phòng không nhân dân cấp mình kết quả thực hiện nhiệm vụ, hoạt động phòng không nhân dân theo quy định;\nø) Thực hiện các nhiệm vụ khác khi cấp có thẩm quyền giao."
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "-",
+         "3. Nhiệm vụ cơ quan tham mưu, giúp việc chỉ huy phòng không nhân dân cấp tỉnh, Ban chỉ huy phòng thủ khu vực và cấp xã"
+        ]
+       ],
+       "new": null,
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "-",
+         "a) Tham mưu ban hành các văn bản chỉ đạo, xây dựng các đề án, dự án và xây dựng điểm về phòng không nhân dân; xem xét, quyết định về ° phương hướng, nhiệm vụ phòng không nhân dân của địa phương; Í"
+        ]
+       ],
+       "new": null,
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "-",
+         "b) Giúp chỉ huy phòng không nhân dân xây dựng kế hoạch phòng không nhân dân của cấp mình, triển khai thực hiện nhiệm vụ phòng không nhân dân của địa phương; :"
+        ]
+       ],
+       "new": null,
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "-",
+         "c) Tham mưu chỉ đạo việc xây dựng, huy động lực lượng phòng không nhân dân; tổ chức tập huấn, bồi dưỡng, huấn luyện, diễn tập phòng không nhân dân cho lực lượng tham gia thực hiện nhiệm vụ phòng không nhân dân;"
+        ]
+       ],
+       "new": null,
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "-",
+         "đ) Tham mưu hướng dẫn, theo dõi, đôn đốc, kiểm tra đối với các cơ quan, tổ chức, cá nhân và địa phương về việc tổ chức thực hiện nhiệm vụ, hoạt động phòng không nhân dân, quản lý tàu bay không người lái, phương tiện bay khác;"
+        ]
+       ],
+       "new": null,
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "-",
+         "đ) Tổ chức tuyên truyền, vận động quần chúng nhân dân tham gia các hoạt động phòng không nhân dân, các quy định về quản lý tàu bay không người lái, phương tiện bay khác theo quy định của pháp luật;"
+        ]
+       ],
+       "new": null,
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "-",
+         "e) Tham mưu tổ chức sơ kết, tổng kết, khen thưởng: kiến nghị giải quyết khiếu nại, tố cáo, xử lý vi phạm pháp luật về phòng không nhân dân;\nø) Tổng hợp báo cáo kết quả hoạt động phòng không nhân dân lên Ban chỉ đạo phòng không nhân dân cấp trên theo quy định và thực hiện các nhiệm vụ khác khi được cấp có thẩm quyền giao.\nTỔ CHỨC LỰC LƯỢNG PHÒNG KHÔNG NHÂN DÂN : Mục 1 QUY MÔ TỔ CHỨC LỰC LƯỢNG PHÒNG KHÔNG NHÂN DÂN"
+        ]
+       ],
+       "new": null,
+       "same": false
+      }
+     ]
+    },
+    {
+     "num": "11",
+     "heading": "Điều 11. Quy mô tổ chức lực lượng phòng không nhân dân tại địa phương",
+     "status": "sửa",
+     "rows": [
+      {
+       "old": [
+        [
+         "=",
+         "Điều 11. Quy mô tổ chức lực lượng phòng không nhân dân tại địa phương"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "Điều 11. Quy mô tổ chức lực lượng phòng không nhân dân tại địa phương"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "1. Trong thời bình lực lượng phòng không nhân dân tại địa phương được tổ chức như sau:"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "1. Trong thời bình lực lượng phòng không nhân dân tại địa phương được tổ chức như sau:"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "a) Cấp tỉnh:\n- Tổ chức ít nhất 01 đài hoặc vọng quan sát phòng không, 01 khẩu đội súng máy phòng không kiêm nhiệm, 01 tổ chế áp tàu bay không người lái, phương tiện bay khác tại Bộ chỉ huy quân sự tỉnh;\n- Đại đội phòng không bộ đội địa phương hoặc tiểu đoàn dự bị động viên phòng không thuộc Bộ chỉ huy quân sự tỉnh kiêm nhiệm thực hiện;\n- Đại đội dân quân tự vệ pháo phòng không, vọng quan sát phòng không thuộc Bộ chỉ huy quân sự tỉnh; _\n- Đối với cấp tỉnh trọng điểm phòng không nhân dân được tăng cường ít nhất 02 vọng quan sát phòng không trên hướng chủ yếu và ít nhất 01 tô chế áp tàu bay không người lái, phương tiện bay khác."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "a) Cấp tỉnh:\n- Tổ chức ít nhất 01 đài hoặc vọng quan sát phòng không, 01 khẩu đội súng máy phòng không kiêm nhiệm, 01 tổ chế áp tàu bay không người lái, phương tiện bay khác tại Bộ chỉ huy quân sự tỉnh;\n- Đại đội phòng không bộ đội địa phương hoặc tiểu đoàn dự bị động viên phòng không thuộc Bộ chỉ huy quân sự tỉnh kiêm nhiệm thực hiện;\n- Đại đội dân quân tự vệ pháo phòng không, vọng quan sát phòng không thuộc Bộ chỉ huy quân sự tỉnh; _\n- Đối với cấp tỉnh trọng điểm phòng không nhân dân được tăng cường ít nhất 02 vọng quan sát phòng không trên hướng chủ yếu và ít nhất 01 tô chế áp tàu bay không người lái, phương tiện bay khác."
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "b) Cấp xã\n- Tổ chức ít nhất 01 trung đội dân quân phòng không do lực lượng dân quân thường trực hoặc dân quân cơ động kiêm nhiệm thực hiện và tổ chức ở mỗi thôn hoặc tương đương thôn 01 tổ phòng không nhân dân đo lực lượng dân quân tại chỗ thực hiện;\n- Căn cứ yêu cầu nhiệm vụ cấp xã trọng điểm phòng không nhân dân được - tăng cường 01 tổ chế áp tàu bay không người lái, phương tiện bay khác."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "b) Cấp xã\n- Tổ chức ít nhất 01 trung đội dân quân phòng không do lực lượng dân quân thường trực hoặc dân quân cơ động kiêm nhiệm thực hiện và tổ chức ở mỗi thôn hoặc tương đương thôn 01 tổ phòng không nhân dân đo lực lượng dân quân tại chỗ thực hiện;\n- Căn cứ yêu cầu nhiệm vụ cấp xã trọng điểm phòng không nhân dân được - tăng cường 01 tổ chế áp tàu bay không người lái, phương tiện bay khác."
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "c) Lực lượng phòng không nhân dân rộng rãi được đăng ký, quản lý ít nhất 02 tổ đối với cấp xã và ít nhất 02 đội đối.với cấp tỉnh để sẵn sàng thực hiện nhiệm vụ phòng không nhân dân."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "c) Lực lượng phòng không nhân dân rộng rãi được đăng ký, quản lý ít nhất 02 tổ đối với cấp xã và ít nhất 02 đội đối.với cấp tỉnh để sẵn sàng thực hiện nhiệm vụ phòng không nhân dân."
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "2. Trong tình trạng khẩn cấp về quốc phòng hoặc tình trạng chiến tranh; ngoài lực lượng phòng không nhân dân nòng cốt quy định tại khoản 1 Điều này thì lực lượng phòng không nhân dân được tổ chức như sau:"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "2. Trong tình trạng khẩn cấp về quốc phòng hoặc tình trạng chiến tranh; ngoài lực lượng phòng không nhân dân nòng cốt quy định tại khoản 1 Điều này thì lực lượng phòng không nhân dân được tổ chức như sau:"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "a) Cấp tỉnh tổ chức ít nhất 02 đại đội dân quân tự vệ phòng không, 01 đại đội dự bị động viên phòng không và tổ chức 03 đài quan sát phòng không trên các hướng quan trọng;"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "a) Cấp tỉnh tổ chức ít nhất 02 đại đội dân quân tự vệ phòng không, 01 đại đội dự bị động viên phòng không và tổ chức 03 đài quan sát phòng không trên các hướng quan trọng;"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "b) Cấp xã tổ chức ít nhất 03 vọng quan sát thông báo, báo động phòng không do lực lượng dân quân Thường trực hoặc dân quân cơ động kiêm nhiệm\n§\nthực hiện và huy động Ít nhất 02 đội phòng không nhân dân rộng rãi phục vụ chiến đấu, khắc phục hậu quả địch đột nhập, tiến công đường không."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "b) Cấp xã tổ chức ít nhất 03 vọng quan sát thông báo, báo động phòng không do lực lượng dân quân Thường trực hoặc dân quân cơ động kiêm nhiệm\n§\nthực hiện và huy động Ít nhất 02 đội phòng không nhân dân rộng rãi phục vụ chiến đấu, khắc phục hậu quả địch đột nhập, tiến công đường không."
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "-",
+         "3. Lực lượng phòng không nhân dân thuộc Ban chỉ huy phòng thủ khu vực được tổ chức theo quy định của Bộ chỉ huy quân sự cấp tỉnh."
+        ]
+       ],
+       "new": null,
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "=",
+         "4. Quân số một tổ tối thiếu là 05 người, một đội tối thiểu là 03 tổ."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "4. Quân số một tổ tối thiếu là 05 người, một đội tối thiểu là 03 tổ."
+        ]
+       ],
+       "same": true
+      }
+     ]
+    },
+    {
+     "num": "14",
+     "heading": "Điều 14. Cơ quan quản lý phòng không nhân dân các cấp",
+     "status": "sửa",
+     "rows": [
+      {
+       "old": [
+        [
+         "=",
+         "Điều 14. Cơ quan quản lý phòng không nhân dân các cấp"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "Điều 14. Cơ quan quản lý phòng không nhân dân các cấp"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "1. Cơ quan quản lý phòng không nhân dân được tổ chức thống nhất trong Bộ Quốc phòng đưới sự chỉ đạo trực tiếp, toàn diện của Bộ trưởng Bộ Quốc phòng."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "1. Cơ quan quản lý phòng không nhân dân được tổ chức thống nhất trong Bộ Quốc phòng đưới sự chỉ đạo trực tiếp, toàn diện của Bộ trưởng Bộ Quốc phòng."
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "2. Cục Phòng không lục quân là cơ quan tham mưu giúp Bộ Quốc phòng chỉ đạo công tác quản lý phòng không nhân dân ở đơn vị, địa phương."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "2. Cục Phòng không lục quân là cơ quan tham mưu giúp Bộ Quốc phòng chỉ đạo công tác quản lý phòng không nhân dân ở đơn vị, địa phương."
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "-",
+         "3. Cơ quan quản lý phòng không nhân dân ở địa phương do quân khu, Bộ Tư lệnh Thủ đô Hà Nội, Bộ Tư lệnh Thành phô Hô Chí Minh, Bộ chỉ huy quân sự cấp tỉnh, Ban chỉ huy phòng thủ khu vực, Ban chỉ huy quân sự cấp xã."
+        ]
+       ],
+       "new": null,
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "=",
+         "4. Cơ quan quản lý phòng không nhân dân ở cơ quan, tổ chức, doanh nghiệp đo Ban chỉ huy quân sự cơ quan, tổ chức, doanh nghiệp hoặc chỉ huy tự vệ đối với những nơi không có Ban chỉ huy quân sự thực hiện."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "4. Cơ quan quản lý phòng không nhân dân ở cơ quan, tổ chức, doanh nghiệp đo Ban chỉ huy quân sự cơ quan, tổ chức, doanh nghiệp hoặc chỉ huy tự vệ đối với những nơi không có Ban chỉ huy quân sự thực hiện."
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "5. Đối với lực lượng phòng không nhân dân rộng rãi cấp nào huy động thì cấp đó có trách nhiệm quản lý."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "5. Đối với lực lượng phòng không nhân dân rộng rãi cấp nào huy động thì cấp đó có trách nhiệm quản lý."
+        ]
+       ],
+       "same": true
+      }
+     ]
+    },
+    {
+     "num": "15",
+     "heading": "Điều 15. Phân cấp quản lý lực lượng phòng không nhân dân",
+     "status": "sửa",
+     "rows": [
+      {
+       "old": [
+        [
+         "=",
+         "Điều 15. Phân cấp quản lý lực lượng phòng không nhân dân"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "Điều 15. Phân cấp quản lý lực lượng phòng không nhân dân"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "1. Bộ Tư lệnh Thủ đô Hà Nội, Bộ Tư lệnh Thành phố Hồ Chí Minh, Bộ chỉ huy quân sự cấp tỉnh quản lý:"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "1. Bộ Tư lệnh Thủ đô Hà Nội, Bộ Tư lệnh Thành phố Hồ Chí Minh, Bộ chỉ huy quân sự cấp tỉnh quản lý:"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "a) Lực lượng phòng không nhân dân nòng cốt thuộc các đại đội pháo phòng không, súng máy phòng không dân quân tự vệ trong thời gian huấn luyện, hoạt động;"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "a) Lực lượng phòng không nhân dân nòng cốt thuộc các đại đội pháo phòng không, súng máy phòng không dân quân tự vệ trong thời gian huấn luyện, hoạt động;"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "b) Lực lượng phòng không nhân dân nòng cốt do bộ đội địa phương và lực lượng dự bị động viên chuyên ngành phòng không kiêm nhiệm thực hiện;"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "b) Lực lượng phòng không nhân dân nòng cốt do bộ đội địa phương và lực lượng dự bị động viên chuyên ngành phòng không kiêm nhiệm thực hiện;"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "c) Lực lượng phòng không nhân dân huy động thuộc các doanh nghiệp có tổ chức lực lượng tự vệ và lực lượng phòng không nhân dân huy động từ cơ quan, tổ chức thuộc sở, ban, ngành và tương đương."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "c) Lực lượng phòng không nhân dân huy động thuộc các doanh nghiệp có tổ chức lực lượng tự vệ và lực lượng phòng không nhân dân huy động từ cơ quan, tổ chức thuộc sở, ban, ngành và tương đương."
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "-",
+         "2. Ban chỉ huy phòng thủ khu vực quản lý lực lượng phòng không nhân dân\nnòng cốt thuộc quyền."
+        ]
+       ],
+       "new": null,
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "=",
+         "3. Ban chỉ huy quân sự cấp xã quản lý"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "3. Ban chỉ huy quân sự cấp xã quản lý"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "a) Lực lượng phòng không nhân dân nòng cốt theo quy định tại điểm b khoản 1"
+        ],
+        [
+         "-",
+         ","
+        ],
+        [
+         "=",
+         " điểm b khoản 2 Điều "
+        ],
+        [
+         "-",
+         "12"
+        ],
+        [
+         "=",
+         " Thông tư này;"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "a) Lực lượng phòng không nhân dân nòng cốt theo quy định tại điểm b khoản 1"
+        ],
+        [
          "+",
-         "a) Lực lượng phòng không nhân dân nòng cốt theo quy định tại điểm b khoản 1 và điểm b khoản 2 Điều 11 Thông tư này;"
+         " và"
+        ],
+        [
+         "=",
+         " điểm b khoản 2 Điều "
+        ],
+        [
+         "+",
+         "11"
+        ],
+        [
+         "=",
+         " Thông tư này;"
         ]
        ],
        "same": false
       },
       {
-       "old": null,
+       "old": [
+        [
+         "=",
+         "b) Lực lượng phòng không nhân dân rộng rãi khi được huy động thực hiện nhiệm vụ do cấp mình tổ chức;"
+        ]
+       ],
        "new": [
         [
+         "=",
+         "b) Lực lượng phòng không nhân dân rộng rãi khi được huy động thực hiện nhiệm vụ do cấp mình tổ chức;"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "e) Lực lượng dân quân tự vệ do cấp trên ở chức trừ thời gian huấn luyện, hoạt động."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "e) Lực lượng dân quân tự vệ do cấp trên ở chức trừ thời gian huấn luyện, hoạt động."
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "4. Ban chỉ huy quân sự cơ quan, tổ chức, doanh nghiệp, chỉ huy tự vệ nơi "
+        ],
+        [
+         "-",
+         ":\n"
+        ],
+        [
+         "=",
+         "không có Ban chỉ huy quân sự quản"
+        ],
+        [
+         "-",
+         "."
+        ],
+        [
+         "=",
+         " lý lực lượng phòng "
+        ],
+        [
+         "-",
+         "không"
+        ],
+        [
+         "=",
+         " nhân dân nòng cốt thuộc quyền theo quy định tại Điều "
+        ],
+        [
+         "-",
+         "13"
+        ],
+        [
+         "=",
+         " và Điều "
+        ],
+        [
+         "-",
+         "14"
+        ],
+        [
+         "=",
+         " Thông tư này."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "4. Ban chỉ huy quân sự cơ quan, tổ chức, doanh nghiệp, chỉ huy tự vệ nơi không có Ban chỉ huy quân sự quản lý lực lượng phòng "
+        ],
+        [
          "+",
-         "4. Ban chỉ huy quân sự cơ quan, tổ chức, doanh nghiệp, chỉ huy tự vệ nơi không có Ban chỉ huy quân sự quản lý lực lượng phòng nen nhân dân nòng cốt thuộc quyền theo quy định tại Điều 12 và Điều 13 Thông tư này."
+         "nen"
+        ],
+        [
+         "=",
+         " nhân dân nòng cốt thuộc quyền theo quy định tại Điều "
+        ],
+        [
+         "+",
+         "12"
+        ],
+        [
+         "=",
+         " và Điều "
+        ],
+        [
+         "+",
+         "13"
+        ],
+        [
+         "=",
+         " Thông tư này."
         ]
        ],
        "same": false
@@ -314,15 +2024,236 @@
     },
     {
      "num": "16",
-     "heading": "Sửa đổi, bổ sung khoản 5 Điều 16",
-     "status": "chỉ có chữ mới",
+     "heading": "Điều 16. Quy định bề mặt giới hạn chướng ngại vật trong khu vực trận địa phòng không 1.Bề mặt giới hạn chướng ngại vật trong khu vực trận địa phòng không là",
+     "status": "sửa",
      "rows": [
       {
-       "old": null,
+       "old": [
+        [
+         "=",
+         "Điều 16. Quy định bề mặt giới hạn chướng ngại vật trong khu vực trận địa phòng không 1.Bề mặt giới hạn chướng ngại vật trong khu vực trận địa phòng không là"
+        ]
+       ],
        "new": [
         [
+         "=",
+         "Điều 16. Quy định bề mặt giới hạn chướng ngại vật trong khu vực trận địa phòng không 1.Bề mặt giới hạn chướng ngại vật trong khu vực trận địa phòng không là"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "kích thước tếi đa bề mặt của các vật thể theo độ cao nhằm bảo đảm an toàn cho hoạt động bình thường của các trận địa phòng không quy định."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "kích thước tếi đa bề mặt của các vật thể theo độ cao nhằm bảo đảm an toàn cho hoạt động bình thường của các trận địa phòng không quy định."
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "2. Khu vực giới hạn bảo đảm hoạt động bình thường của đài, vọng quan sắt phòng không là giới hạn độ cao tối đa của các vật thể không làm ảnh hưởng đến khả năng quan sát của đài, vọng quan sát phòng không."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "2. Khu vực giới hạn bảo đảm hoạt động bình thường của đài, vọng quan sắt phòng không là giới hạn độ cao tối đa của các vật thể không làm ảnh hưởng đến khả năng quan sát của đài, vọng quan sát phòng không."
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "3. Chướng ngại vật trong khu vực trận địa phòng không được xác định là khoảng cách tối thiểu từ trung tâm trận địa phòng không đến chướng ngại vật và độ cao lớn nhất của chướng ngại vật so với mặt phẳng ngang.\n4, Ủy ban nhân dân cấp tỉnh, các cơ quan, đơn vị khi quy hoạch không gian đô thị, khu nhà ở cao tầng, khu hạ tầng kỹ thuật công nghiệp bảo đảm thực hiện đúng quy định của Chính phủ về quản lý phạm vi và độ cao chướng ngại vật phòng không của trận địa phòng không."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "3. Chướng ngại vật trong khu vực trận địa phòng không được xác định là khoảng cách tối thiểu từ trung tâm trận địa phòng không đến chướng ngại vật và độ cao lớn nhất của chướng ngại vật so với mặt phẳng ngang.\n4, Ủy ban nhân dân cấp tỉnh, các cơ quan, đơn vị khi quy hoạch không gian đô thị, khu nhà ở cao tầng, khu hạ tầng kỹ thuật công nghiệp bảo đảm thực hiện đúng quy định của Chính phủ về quản lý phạm vi và độ cao chướng ngại vật phòng không của trận địa phòng không."
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "5"
+        ],
+        [
+         "-",
+         "."
+        ],
+        [
+         "=",
+         " Công trình nằm trong phạm "
+        ],
+        [
+         "-",
+         "vi"
+        ],
+        [
+         "=",
+         " ảnh hưởng và tiếp giáp với các khu vực "
+        ],
+        [
+         "-",
+         "bế"
+        ],
+        [
+         "=",
+         " trí trận địa phòng không trước khi phê duyệt, cấp phép xây dựng phải có văn bản "
+        ],
+        [
+         "-",
+         "đồng"
+        ],
+        [
+         "=",
+         " ý của Cục Tác "
+        ],
+        [
+         "-",
+         "chiến"
+        ],
+        [
+         "=",
+         "/Bộ "
+        ],
+        [
+         "-",
+         "Tổng"
+        ],
+        [
+         "=",
+         " Tham mưu Quân đội nhân dân Việt Nam; những công trình "
+        ],
+        [
+         "-",
+         "nằm"
+        ],
+        [
+         "=",
+         " ngoài phạm vi ảnh hưởng, "
+        ],
+        [
+         "-",
+         "tiếp"
+        ],
+        [
+         "=",
+         " giáp khu vực trận địa phòng không phải có ý kiến của Bộ chỉ huy quân sự cấp tỉnh, Ban chỉ huy "
+        ],
+        [
+         "-",
+         "phòng thủ khu vực"
+        ],
+        [
+         "=",
+         " và chỉ huy các đơn vị phòng không trên địa bàn để thống nhất về bề mặt giới hạn chướng ngại vật phòng không."
+        ],
+        [
+         "-",
+         " -\nl1"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "5"
+        ],
+        [
          "+",
-         "5, Công trình nằm trong phạm vỉ ảnh hưởng và tiếp giáp với các khu vực bố trí trận địa phòng không trước khi phê duyệt, cấp phép xây dựng phải có văn bản đông ý của Cục Tác chiên/Bộ Tông Tham mưu Quân đội nhân dân Việt Nam; những công trình năm ngoài phạm vi ảnh hưởng, tiêp giáp khu vực trận địa phòng không phải có ý kiến của Bộ chỉ huy quân sự cấp tỉnh, Ban chỉ huy quân sự cập xã và chỉ huy các đơn vị phòng không nhân dân trên địa bàn để thống nhất về bề mặt giới hạn chướng ngại vật phòng không."
+         ","
+        ],
+        [
+         "=",
+         " Công trình nằm trong phạm "
+        ],
+        [
+         "+",
+         "vỉ"
+        ],
+        [
+         "=",
+         " ảnh hưởng và tiếp giáp với các khu vực "
+        ],
+        [
+         "+",
+         "bố"
+        ],
+        [
+         "=",
+         " trí trận địa phòng không trước khi phê duyệt, cấp phép xây dựng phải có văn bản "
+        ],
+        [
+         "+",
+         "đông"
+        ],
+        [
+         "=",
+         " ý của Cục Tác "
+        ],
+        [
+         "+",
+         "chiên"
+        ],
+        [
+         "=",
+         "/Bộ "
+        ],
+        [
+         "+",
+         "Tông"
+        ],
+        [
+         "=",
+         " Tham mưu Quân đội nhân dân Việt Nam; những công trình "
+        ],
+        [
+         "+",
+         "năm"
+        ],
+        [
+         "=",
+         " ngoài phạm vi ảnh hưởng, "
+        ],
+        [
+         "+",
+         "tiêp"
+        ],
+        [
+         "=",
+         " giáp khu vực trận địa phòng không phải có ý kiến của Bộ chỉ huy quân sự cấp tỉnh, Ban chỉ huy "
+        ],
+        [
+         "+",
+         "quân sự cập xã"
+        ],
+        [
+         "=",
+         " và chỉ huy các đơn vị phòng không"
+        ],
+        [
+         "+",
+         " nhân dân"
+        ],
+        [
+         "=",
+         " trên địa bàn để thống nhất về bề mặt giới hạn chướng ngại vật phòng không."
         ]
        ],
        "same": false
@@ -331,17 +2262,295 @@
     },
     {
      "num": "21",
-     "heading": "Sửa đổi, bổ sung khoản 1 Điều 21",
-     "status": "chỉ có chữ mới",
+     "heading": "Điều 21. Trách nhiệm Bộ Tư lệnh quân khu, Bộ Tư lệnh Thủ đô Hà Nội",
+     "status": "sửa",
      "rows": [
       {
-       "old": null,
-       "new": [
+       "old": [
         [
-         "+",
-         "1. Tham mưu với Bộ trưởng Bộ Quốc phòng giúp Chính phủ thực hiện chức năng quản lý nhà nước về phòng không nhân dân trên địa bàn; tham mưu, chỉ đạo xây dựng thế trận phòng không nhân dân trong tác chiến phòng thủ quân khu và khu vực phòng thủ cấp tỉnh, cập xã."
+         "=",
+         "Điều 21. Trách nhiệm Bộ Tư lệnh quân khu, Bộ Tư lệnh Thủ đô Hà Nội"
         ]
        ],
+       "new": [
+        [
+         "=",
+         "Điều 21. Trách nhiệm Bộ Tư lệnh quân khu, Bộ Tư lệnh Thủ đô Hà Nội"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "1. Tham mưu với Bộ trưởng Bộ Quốc phòng giúp Chính phủ thực hiện chức năng quản lý nhà nước về phòng không nhân dân trên địa bàn; tham mưu, chỉ đạo xây dựng thế trận phòng không nhân dân trong tác chiến phòng thủ quân khu và khu vực phòng thủ cấp tỉnh, "
+        ],
+        [
+         "-",
+         "phòng thủ khu vực và chiến đấu phòng thủ cấp"
+        ],
+        [
+         "=",
+         " xã."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "1. Tham mưu với Bộ trưởng Bộ Quốc phòng giúp Chính phủ thực hiện chức năng quản lý nhà nước về phòng không nhân dân trên địa bàn; tham mưu, chỉ đạo xây dựng thế trận phòng không nhân dân trong tác chiến phòng thủ quân khu và khu vực phòng thủ cấp tỉnh, "
+        ],
+        [
+         "+",
+         "cập"
+        ],
+        [
+         "=",
+         " xã."
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "=",
+         "2. Chịu trách nhiệm trước Bộ trưởng Bộ Quốc phòng về kết quả triển khai thực hiện nhiệm vụ phòng không nhân dân của các đơn vị, địa phương trên địa bản quân khu, Thành phố Hà Nội theo quy định của Luật Phòng không nhân dân."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "2. Chịu trách nhiệm trước Bộ trưởng Bộ Quốc phòng về kết quả triển khai thực hiện nhiệm vụ phòng không nhân dân của các đơn vị, địa phương trên địa bản quân khu, Thành phố Hà Nội theo quy định của Luật Phòng không nhân dân."
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "3. Tham mưu với Bộ trưởng Bộ Quốc phòng về việc quy định các tỉnh, thành phố trực thuộc Trung ương trọng điểm phòng không nhân dân; hướng dẫn Ủy ban nhân đân cấp tỉnh xác định cấp xã trọng điểm phòng không nhân đân theo quy định của pháp luật."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "3. Tham mưu với Bộ trưởng Bộ Quốc phòng về việc quy định các tỉnh, thành phố trực thuộc Trung ương trọng điểm phòng không nhân dân; hướng dẫn Ủy ban nhân đân cấp tỉnh xác định cấp xã trọng điểm phòng không nhân đân theo quy định của pháp luật."
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "4. Tham mưu với Trưởng Ban chỉ đạo phòng không nhân dân Trung ương xem xét, quyết định các nhiệm vụ về lĩnh vực phòng không nhân dân trên địa bàn quân khu, Thành phố Hà Nội."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "4. Tham mưu với Trưởng Ban chỉ đạo phòng không nhân dân Trung ương xem xét, quyết định các nhiệm vụ về lĩnh vực phòng không nhân dân trên địa bàn quân khu, Thành phố Hà Nội."
+        ]
+       ],
+       "same": true
+      }
+     ]
+    },
+    {
+     "num": "24",
+     "heading": "Điều 24. Trách nhiệm của cơ quan quân sự địa phương, Ban chỉ huy phòng thủ khu vực và cơ quan, (ỗ chức, doanh nghiệp",
+     "status": "bãi bỏ",
+     "rows": [
+      {
+       "old": [
+        [
+         "-",
+         "Điều 24. Trách nhiệm của cơ quan quân sự địa phương, Ban chỉ huy phòng thủ khu vực và cơ quan, (ỗ chức, doanh nghiệp"
+        ]
+       ],
+       "new": null,
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "-",
+         "1. Trách nhiệm của cơ quan quân sự địa phương cấp tỉnh"
+        ]
+       ],
+       "new": null,
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "-",
+         "a) Là cơ quan Thường trực Ban chỉ đạo phòng không nhân dân cùng cấp, có trách nhiệm tham mưu cho Uỷ ban nhân dân cùng cấp bảo đảm các điều kiện hoạt động và sử dụng cơ quan, đơn vị thuộc quyền để thực hiện nhiệm vụ do Ban chỉ đạo phòng không nhân dân giao;"
+        ]
+       ],
+       "new": null,
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "-",
+         "b) Thám mưu, báo cáo cấp ủy, Ủy ban nhân dân cùng cấp ban hành các văn\nbản chỉ đạo và xem xét, quyết định về phương hướng, nhiệm vụ phòng không nhân-dân của địa phương; ."
+        ]
+       ],
+       "new": null,
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "-",
+         "c) Tham mưu cho Ban chỉ đạo phòng không nhân dân cấp mình xây dựng kế hoạch phòng không nhân dân trình Ủy ban nhân dân và Chủ tịch Ủy ban nhân dân cùng cấp phê duyệt và triển khai thực hiện;"
+        ]
+       ],
+       "new": null,
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "-",
+         "đ) Xây dựng lực lượng phòng không nhân dân nòng cốt, tổ chức huấn luyện chuyên môn phòng không nhân dân cho các đối tượng; phối hợp với các cơ quan chức năng của địa phương tổ chức tuyên truyền, vận động quần chúng nhân dân tham gia các hoạt động phòng không nhân dân;"
+        ]
+       ],
+       "new": null,
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "-",
+         "đ) Chủ trì phối hợp, hiệp đồng với các cơ quan, tổ chức giải quyết các vấn đê có liên quan đến tổ chức, hoạt động phòng không nhân dân của địa phương;"
+        ]
+       ],
+       "new": null,
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "-",
+         "e) Sẵn sàng thực hiện các nhiệm vụ khác khi Ban chỉ đạo giao."
+        ]
+       ],
+       "new": null,
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "-",
+         "2. Trách nhiệm của Ban chỉ huy phòng thủ khu vực"
+        ]
+       ],
+       "new": null,
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "-",
+         "a) Tham mưu, đề xuất với Bộ Tư lệnh Thủ đô Hà Nội, Bộ Tư lệnh Thành\nphố Hồ Chí Minh, Bộ chỉ huy quân sự cấp tỉnh về xây dựng, tổ chức thực hiện nhiệm vụ, hoạt động phòng không nhân dân trên địa bàn quản lý;"
+        ]
+       ],
+       "new": null,
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "-",
+         "b) Xây dựng lực lượng phòng không nhân dân nòng cốt ở cấp mình theo quy định trên; chỉ đạo Ban chỉ huy quân sự cấp xã, Ban chỉ huy quân sự tổ chức, doanh nghiệp trên địa bàn quản lý triển khai thực hiện nhiệm vụ, hoạt động phòng không nhân dân theo quy định của pháp luật;"
+        ]
+       ],
+       "new": null,
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "-",
+         "c) Tuyên truyền, vận động Nhân dân chấp hành quy định của pháp luật về phòng không nhân dân và quản lý tàu bay không người lái, phương tiện bay khác."
+        ]
+       ],
+       "new": null,
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "-",
+         "3. Trách nhiệm của Ban chỉ huy quân sự cấp xã"
+        ]
+       ],
+       "new": null,
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "-",
+         "a) Giúp Ban chỉ đạo phòng không nhân dân cấp mình tổ chức các hoạt động phòng không nhân dân của địa phương theo quy định của pháp luật;"
+        ]
+       ],
+       "new": null,
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "-",
+         "b) Triển khai thực hiện nhiệm vụ, hoạt động phòng không nhân dân theo chỉ đạo hướng dân của Ban chỉ đạo phòng không nhân dân cấp trên;"
+        ]
+       ],
+       "new": null,
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "-",
+         "e) Tổ chức tuyên truyền, vận động toàn dân tham gia các hoạt động phòng không nhân dân;"
+        ]
+       ],
+       "new": null,
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "-",
+         "đ) Xây dựng các tổ, đội phòng không nhân dân nòng cốt theo quy định của Thông tư này; tham gia bồi dưỡng, tập huấn, huấn luyện phòng không theo quy định của Luật Dân quân tự vệ;"
+        ]
+       ],
+       "new": null,
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "-",
+         "đ) Sẵn sàng thực hiện các nhiệm vụ khác khi được giao."
+        ]
+       ],
+       "new": null,
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "-",
+         "4. Trách nhiệm của Ban chỉ huy quân sự cơ quan, tổ chức, doanh nghiệp; chỉ huy đơn vị tự vệ nơi không có Ban chỉ huy quân sự cơ quan, tổ chức, doanh nghiệp có trách nhiệm giúp người đứng đầu cơ quan, tổ chức, doanh nghiệp triển khai thực hiện nhiệm vụ, hoạt động phòng không nhân dân theo hướng dẫn của cơ quan quân sự địa phương cấp tỉnh."
+        ]
+       ],
+       "new": null,
        "same": false
       }
      ]
@@ -349,24 +2558,28 @@
    ],
    "instructions": [
     {
-     "text": "Sửa đổi, bổ sung điểm a khoản 3 và khoản 4 Điều 15",
-     "result": "chưa có văn bản cũ"
+     "text": "Sửa đổi, bổ sung điểm a khoản 3 như sau:",
+     "result": "ok"
+    },
+    {
+     "text": "Sửa đổi, bổ sung khoản 4 như sau:",
+     "result": "ok"
     },
     {
      "text": "Sửa đổi, bổ sung khoản 5 Điều 16",
-     "result": "chưa có văn bản cũ"
+     "result": "ok"
     },
     {
      "text": "Sửa đổi, bổ sung khoản 1 Điều 21",
-     "result": "chưa có văn bản cũ"
+     "result": "ok"
     },
     {
      "text": "Bãi bỏ khoản 4 Điều 8, khoản 4 Điều 9, khoản 3 Điều 11, khoản 2 Điều 15 và khoản 2 Điều 24.",
-     "result": "chưa có văn bản cũ"
+     "result": "ok"
     },
     {
      "text": "Bãi bỏ cụm từ “Ban chỉ huy phòng thủ khu vực” tại khoản 3 Điều 10, khoản 3 Điều 14 và tại tên Điều 24.",
-     "result": "chưa có văn bản cũ"
+     "result": "ok"
     }
    ]
   },
@@ -818,7 +3031,7 @@
     },
     {
      "num": "12",
-     "heading": "Sửa đổi, bổ sung khoản 1, khoản 2, khoản 4 Điều 12",
+     "heading": "Sửa đổi, bổ sung khoản 1 như sau:",
      "status": "chỉ có chữ mới",
      "rows": [
       {
@@ -830,7 +3043,14 @@
         ]
        ],
        "same": false
-      },
+      }
+     ]
+    },
+    {
+     "num": "12",
+     "heading": "Sửa đổi, bổ sung khoản 2 như sau:",
+     "status": "chỉ có chữ mới",
+     "rows": [
       {
        "old": null,
        "new": [
@@ -840,7 +3060,14 @@
         ]
        ],
        "same": false
-      },
+      }
+     ]
+    },
+    {
+     "num": "12",
+     "heading": "Sửa đổi, bổ sung khoản 4 như sau:",
+     "status": "chỉ có chữ mới",
+     "rows": [
       {
        "old": null,
        "new": [
@@ -855,7 +3082,7 @@
     },
     {
      "num": "13",
-     "heading": "Sửa đổi, bổ sung khoản 2, khoản 5 Điều 13",
+     "heading": "Sửa đổi, bổ sung khoản 2 như sau:",
      "status": "chỉ có chữ mới",
      "rows": [
       {
@@ -867,7 +3094,14 @@
         ]
        ],
        "same": false
-      },
+      }
+     ]
+    },
+    {
+     "num": "13",
+     "heading": "Sửa đổi, bổ sung khoản 5 như sau:",
+     "status": "chỉ có chữ mới",
+     "rows": [
       {
        "old": null,
        "new": [
@@ -1005,11 +3239,23 @@
      "result": "chưa có văn bản cũ"
     },
     {
-     "text": "Sửa đổi, bổ sung khoản 1, khoản 2, khoản 4 Điều 12",
+     "text": "Sửa đổi, bổ sung khoản 1 như sau:",
      "result": "chưa có văn bản cũ"
     },
     {
-     "text": "Sửa đổi, bổ sung khoản 2, khoản 5 Điều 13",
+     "text": "Sửa đổi, bổ sung khoản 2 như sau:",
+     "result": "chưa có văn bản cũ"
+    },
+    {
+     "text": "Sửa đổi, bổ sung khoản 4 như sau:",
+     "result": "chưa có văn bản cũ"
+    },
+    {
+     "text": "Sửa đổi, bổ sung khoản 2 như sau:",
+     "result": "chưa có văn bản cũ"
+    },
+    {
+     "text": "Sửa đổi, bổ sung khoản 5 như sau:",
      "result": "chưa có văn bản cũ"
     },
     {

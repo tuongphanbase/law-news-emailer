@@ -17,15 +17,277 @@
    "articles": [
     {
      "num": "5",
-     "heading": "Sửa đổi, bổ sung khoản 3 Điều 5 như sau:",
-     "status": "chỉ có chữ mới",
+     "heading": "Điều 5. Trách nhiệm của cơ quan đại diện chủ sở hữu",
+     "status": "sửa",
      "rows": [
       {
-       "old": null,
+       "old": [
+        [
+         "=",
+         "Điều 5. Trách nhiệm của cơ quan đại diện chủ sở hữu"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "Điều 5. Trách nhiệm của cơ quan đại diện chủ sở hữu"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "1. Trong thời hạn 30 ngày làm việc kể từ ngày Quyết định này có hiệu lực thi hành, cơ quan đại diện chủ sở hữu đề xuất kế hoạch 05 năm cơ cấu lại vốn nhà nước tại doanh nghiệp đối với doanh nghiệp quy định tại Phụ lục II kèm theo Nghị định số 57/2026/NĐ-CP (trừ Tập đoàn Công nghiệp - Viễn thông Quân đội) và 03 Ngân hàng Thương mại cổ phần: Đầu tư và Phát triển Việt Nam, Công Thương Việt Nam, Ngoại thương Việt Nam và gửi Bộ Tài chính đề tổng hợp, báo cáo Thủ tướng Chính phủ xem xét, quyết định.\nĐối với Kế hoạch 05 năm cơ cấu vốn nhà nước tại Ngân hàng Thương mại cổ phần Công Thương Việt Nam, Ngân hàng Nhà nước Việt Nam chỉ đạo người đại diện phần vốn nhà nước tại Ngân hàng Thương mại cổ phần Công Thương Việt Nam xây dựng phương án nâng tỷ lệ vốn nhà nước nắm giữ đảm bảo tối thiểu 65% vốn điều lệ."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "1. Trong thời hạn 30 ngày làm việc kể từ ngày Quyết định này có hiệu lực thi hành, cơ quan đại diện chủ sở hữu đề xuất kế hoạch 05 năm cơ cấu lại vốn nhà nước tại doanh nghiệp đối với doanh nghiệp quy định tại Phụ lục II kèm theo Nghị định số 57/2026/NĐ-CP (trừ Tập đoàn Công nghiệp - Viễn thông Quân đội) và 03 Ngân hàng Thương mại cổ phần: Đầu tư và Phát triển Việt Nam, Công Thương Việt Nam, Ngoại thương Việt Nam và gửi Bộ Tài chính đề tổng hợp, báo cáo Thủ tướng Chính phủ xem xét, quyết định.\nĐối với Kế hoạch 05 năm cơ cấu vốn nhà nước tại Ngân hàng Thương mại cổ phần Công Thương Việt Nam, Ngân hàng Nhà nước Việt Nam chỉ đạo người đại diện phần vốn nhà nước tại Ngân hàng Thương mại cổ phần Công Thương Việt Nam xây dựng phương án nâng tỷ lệ vốn nhà nước nắm giữ đảm bảo tối thiểu 65% vốn điều lệ."
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "2. Trong thời hạn 30 ngày làm việc kể từ ngày Quyết định này có hiệu lực thi hành cơ quan đại diện chủ sở hữu phê duyệt kế hoạch 05 năm cơ cấu lại vốn nhà nước tại doanh nghiệp thuộc phạm vi quản lý và không thuộc khoản 1 Điều này để thực hiện sắp xếp, cơ cấu lại vốn nhà nước tại doanh nghiệp, gửi về Bộ Tài chính để tổng hợp, theo dõi."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "2. Trong thời hạn 30 ngày làm việc kể từ ngày Quyết định này có hiệu lực thi hành cơ quan đại diện chủ sở hữu phê duyệt kế hoạch 05 năm cơ cấu lại vốn nhà nước tại doanh nghiệp thuộc phạm vi quản lý và không thuộc khoản 1 Điều này để thực hiện sắp xếp, cơ cấu lại vốn nhà nước tại doanh nghiệp, gửi về Bộ Tài chính để tổng hợp, theo dõi."
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "-",
+         "3."
+        ],
+        [
+         "=",
+         " Trường hợp sắp xếp, cơ "
+        ],
+        [
+         "-",
+         "cấu"
+        ],
+        [
+         "=",
+         " lại vốn nhà nước tại doanh nghiệp theo quy định tại điểm "
+        ],
+        [
+         "-",
+         "d"
+        ],
+        [
+         "=",
+         " khoản 2 Điều 4 Quyết định này, cơ quan đại diện chủ sở hữu lấy ý kiến "
+        ],
+        [
+         "-",
+         "của "
+        ],
+        [
+         "=",
+         "Bộ Tài chính"
+        ],
+        [
+         "-",
+         ","
+        ],
+        [
+         "=",
+         " Bộ quản lý ngành trước khi báo cáo Thủ tướng Chính phủ xem xét, quyết định.\n"
+        ],
+        [
+         "-",
+         "Phương án báo cáo Thủ tướng Chính phủ của"
+        ],
+        [
+         "=",
+         " cơ quan đại diện chủ sở hữu "
+        ],
+        [
+         "-",
+         "gôm các nội dung chủ yếu sau: nội dung đề xuất,"
+        ],
+        [
+         "=",
+         " cơ sở chính trị, cơ sở pháp lý, cơ sở thực tiễn"
+        ],
+        [
+         "-",
+         ","
+        ],
+        [
+         "=",
+         " dự kiến hiệu quả kinh tế, xã hội"
+        ],
+        [
+         "-",
+         ",..."
+        ],
+        [
+         "=",
+         " bảo đảm phù hợp với chủ trương của Đảng, pháp luật nhà nước"
+        ],
+        [
+         "-",
+         " và bám Sắt"
+        ],
+        [
+         "=",
+         " thực tiễn hoạt động của doanh nghiệp; tài liệu thông tin về doanh nghiệp, báo cáo đánh giá thực trạng tài chính và kết quả hoạt động sản xuất, kinh doanh của doanh nghiệp 02 năm liền kề trước năm đề xuất.\nBộ Tài chính"
+        ],
+        [
+         "-",
+         ","
+        ],
+        [
+         "=",
+         " Bộ quản lý ngành có ý kiến "
+        ],
+        [
+         "-",
+         "cụ thể,"
+        ],
+        [
+         "=",
+         " nêu rõ quan điểm đối với nội dung đề xuất của cơ quan đại diện chủ sở hữu, trường hợp không thống nhất thì phải nêu rõ lý do."
+        ],
+        [
+         "-",
+         "\nÖÒ_. Đôn đốc, kiểm tra, giám sát việc thực hiện kế hoạch 05 năm cơ cấu lại vôn nhà nước tại doanh nghiệp quy định tại khoản 1, khoản 2 Điều này."
+        ]
+       ],
        "new": [
         [
          "+",
-         "ca Trường hợp sắp xếp, cơ cầu lại vốn nhà nước tại doanh nghiệp theo quy định tại điểm đ khoản 2 Điều 4 và sắp xếp, cơ cấu lại vốn của doanh nghiệp do Nhà nước nắm giữ 100% vốn điều lệ đầu tư tại doanh nghiệp khác quy định tại khoản 5 Điều 6 Quyết định này, trong thời hạn 10 ngày kể từ ngày nhận được đề xuất của Hội đồng thành viên hoặc Chủ tịch công ty, cơ quan đại diện chủ sở hữu lấy ý kiến Bộ Tài chính và bộ, cơ quan ngang bộ quản lý ngành trước khi báo cáo Thủ tướng Chính phủ xem xét, quyết định.\nNội dung cơ quan đại diện chủ sở hữu báo cáo Thủ tướng Chính phủ gồm: cơ sở chính trị, cơ sở pháp lý, cơ sở thực tiễn; nội dung đề xuất; dự kiến hiệu quả kinh tế, xã hội và bảo đảm phù hợp với chủ trương của Đảng, pháp luật của Nhà nước, bám sát thực tiễn hoạt động của doanh nghiệp; tài liệu thông tin về doanh nghiệp, báo cáo đánh giá thực trạng tài chính và kết quả hoạt động sản xuất, kinh doanh của doanh nghiệp 02 năm liền kề trước năm đề xuất.\nTrong thời hạn 05 ngày kể từ ngày nhận được văn bản lấy ý kiến của cơ quan đại diện chủ sở hữu, Bộ Tài chính và bộ, cơ quan ngang bộ quản lý ngành có ý kiến gửi cơ quan đại diện chủ sở hữu, trong đó nêu rõ quan điểm đối với nội dung đề xuất của cơ quan đại diện chủ sở hữu, trường hợp không thống nhất thì phải nêu rõ lý do."
+         "ca"
+        ],
+        [
+         "=",
+         " Trường hợp sắp xếp, cơ "
+        ],
+        [
+         "+",
+         "cầu"
+        ],
+        [
+         "=",
+         " lại vốn nhà nước tại doanh nghiệp theo quy định tại điểm "
+        ],
+        [
+         "+",
+         "đ"
+        ],
+        [
+         "=",
+         " khoản 2 Điều 4 "
+        ],
+        [
+         "+",
+         "và sắp xếp, cơ cấu lại vốn của doanh nghiệp do Nhà nước nắm giữ 100% vốn điều lệ đầu tư tại doanh nghiệp khác quy định tại khoản 5 Điều 6 "
+        ],
+        [
+         "=",
+         "Quyết định này"
+        ],
+        [
+         "+",
+         ", trong thời hạn 10 ngày kể từ ngày nhận được đề xuất của Hội đồng thành viên hoặc Chủ tịch công ty"
+        ],
+        [
+         "=",
+         ", cơ quan đại diện chủ sở hữu lấy ý kiến Bộ Tài chính"
+        ],
+        [
+         "+",
+         " và bộ, cơ quan ngang"
+        ],
+        [
+         "=",
+         " bộ quản lý ngành trước khi báo cáo Thủ tướng Chính phủ xem xét, quyết định.\n"
+        ],
+        [
+         "+",
+         "Nội dung"
+        ],
+        [
+         "=",
+         " cơ quan đại diện chủ sở hữu "
+        ],
+        [
+         "+",
+         "báo cáo Thủ tướng Chính phủ gồm:"
+        ],
+        [
+         "=",
+         " cơ sở chính trị, cơ sở pháp lý, cơ sở thực tiễn"
+        ],
+        [
+         "+",
+         "; nội dung đề xuất;"
+        ],
+        [
+         "=",
+         " dự kiến hiệu quả kinh tế, xã hội"
+        ],
+        [
+         "+",
+         " và"
+        ],
+        [
+         "=",
+         " bảo đảm phù hợp với chủ trương của Đảng, pháp luật "
+        ],
+        [
+         "+",
+         "của "
+        ],
+        [
+         "=",
+         "Nhà nước"
+        ],
+        [
+         "+",
+         ", bám sát"
+        ],
+        [
+         "=",
+         " thực tiễn hoạt động của doanh nghiệp; tài liệu thông tin về doanh nghiệp, báo cáo đánh giá thực trạng tài chính và kết quả hoạt động sản xuất, kinh doanh của doanh nghiệp 02 năm liền kề trước năm đề xuất.\n"
+        ],
+        [
+         "+",
+         "Trong thời hạn 05 ngày kể từ ngày nhận được văn bản lấy ý kiến của cơ quan đại diện chủ sở hữu, "
+        ],
+        [
+         "=",
+         "Bộ Tài chính"
+        ],
+        [
+         "+",
+         " và bộ, cơ quan ngang"
+        ],
+        [
+         "=",
+         " bộ quản lý ngành có ý kiến "
+        ],
+        [
+         "+",
+         "gửi cơ quan đại diện chủ sở hữu, trong đó"
+        ],
+        [
+         "=",
+         " nêu rõ quan điểm đối với nội dung đề xuất của cơ quan đại diện chủ sở hữu, trường hợp không thống nhất thì phải nêu rõ lý do."
         ]
        ],
        "same": false
@@ -34,26 +296,218 @@
     },
     {
      "num": "6",
-     "heading": "Sửa đổi, bổ sung khoản 2 Điều 6 như sau:",
-     "status": "chỉ có chữ mới",
+     "heading": "Điều 6. Trách nhiệm của Hội đồng thành viên hoặc Chủ tịch công ty của doanh nghiệp do Nhà nước năm giữ 100% vồn điều lệ",
+     "status": "sửa",
      "rows": [
       {
-       "old": null,
+       "old": [
+        [
+         "=",
+         "Điều 6. Trách nhiệm của Hội đồng thành viên hoặc Chủ tịch công ty của doanh nghiệp do Nhà nước năm giữ 100% vồn điều lệ"
+        ]
+       ],
        "new": [
         [
+         "=",
+         "Điều 6. Trách nhiệm của Hội đồng thành viên hoặc Chủ tịch công ty của doanh nghiệp do Nhà nước năm giữ 100% vồn điều lệ"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "1. Hội đồng thành viên hoặc Chủ tịch công ty của doanh nghiệp do Nhà nước nắm giữ 100% vốn điều lệ đề xuất cơ quan đại diện chủ sở hữu phê duyệt kế hoạch 05 năm cơ cấu lại vốn nhà nước tại doanh nghiệp theo quy định tại khoản 2 Điều 5 Quyết định này."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "1. Hội đồng thành viên hoặc Chủ tịch công ty của doanh nghiệp do Nhà nước nắm giữ 100% vốn điều lệ đề xuất cơ quan đại diện chủ sở hữu phê duyệt kế hoạch 05 năm cơ cấu lại vốn nhà nước tại doanh nghiệp theo quy định tại khoản 2 Điều 5 Quyết định này."
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "2"
+        ],
+        [
+         "-",
+         "."
+        ],
+        [
+         "=",
+         " Hội đồng thành viên hoặc Chủ tịch công ty ("
+        ],
+        [
+         "-",
+         "trừ"
+        ],
+        [
+         "=",
+         " công ty nông, lâm nghiệp) căn cứ Tiêu chí phân loại quy định tại khoản "
+        ],
+        [
+         "-",
+         "1"
+        ],
+        [
+         "=",
+         " Điều 3 Quyết định này và mục tiêu, nhiệm vụ phát triển"
+        ],
+        [
+         "-",
+         "."
+        ],
+        [
+         "=",
+         " kinh tế - xã hội trong từng thời kỳ để phê duyệt kế hoạch 05 năm cơ cấu lại vốn của doanh nghiệp do Nhà nước nắm giữ 100% vốn điều lệ đầu tư vào doanh nghiệp khác theo quy định tại khoản 1, khoản 3 và khoản 4 Điều 4 Quyết định này, bảo đảm tỷ lệ vốn của doanh nghiệp đầu tư tại doanh nghiệp khác thuộc khung tỷ lệ tương ứng quy định tại Phụ lục kèm theo Quyết định này.\nĐối với doanh nghiệp có vốn góp của doanh nghiệp do Nhà nước nắm giữ 100% vốn điều lệ không thuộc Tiêu chí phân loại quy định tại khoản 1 Điều 3 Quyết định này, Hội đồng thành viên hoặc Chủ tịch công ty căn cứ tiêu chí quy định tại khoản 2 Điều 3 để xem "
+        ],
+        [
+         "-",
+         "xét,"
+        ],
+        [
+         "=",
+         " quyết định tỷ lệ vốn nắm giữ hoặc không nắm "
+        ],
+        [
+         "-",
+         "g1ữ"
+        ],
+        [
+         "=",
+         " tại các doanh nghiệp này."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "2"
+        ],
+        [
          "+",
-         "2, Hội đồng thành viên hoặc Chủ tịch công ty (rừ công ty nông, lâm nghiệp) căn cứ Tiêu chí phân loại quy định tại khoản [?] Điều 3 Quyết định này và mục tiêu, nhiệm vụ phát triển kinh tế - xã hội trong từng thời kỳ, để phê duyệt kế hoạch 05 năm cơ cấu lại vốn của doanh nghiệp do Nhà nước nắm giữ 100% vốn điều lệ đầu tư vào doanh nghiệp khác theo quy định tại khoản 1, khoản 3 và khoản 4 Điều 4 Quyết định này, bảo đảm tỷ lệ vốn của doanh nghiệp đầu tư tại doanh nghiệp khác thuộc khung tỷ lệ tương ứng quy định tại Phụ lục kèm theo Quyết định này (trừ trường hợp thực hiện theo pháp luật chuyên ngành).\nĐối với doanh nghiệp có vốn góp của doanh nghiệp do Nhà nước nắm giữ 100% vốn điều lệ không thuộc Tiêu chí phân loại quy định tại khoản 1 Điều 3 Quyết định này, Hội đồng thành viên hoặc Chủ tịch công ty căn cứ tiêu chí quy định tại khoản 2 Điều 3 để xem xếp quyết định tỷ lệ vốn nắm giữ hoặc không nắm giữ tại các doanh nghiệp này."
+         ","
+        ],
+        [
+         "=",
+         " Hội đồng thành viên hoặc Chủ tịch công ty ("
+        ],
+        [
+         "+",
+         "rừ"
+        ],
+        [
+         "=",
+         " công ty nông, lâm nghiệp) căn cứ Tiêu chí phân loại quy định tại khoản "
+        ],
+        [
+         "+",
+         "[?]"
+        ],
+        [
+         "=",
+         " Điều 3 Quyết định này và mục tiêu, nhiệm vụ phát triển kinh tế - xã hội trong từng thời kỳ"
+        ],
+        [
+         "+",
+         ","
+        ],
+        [
+         "=",
+         " để phê duyệt kế hoạch 05 năm cơ cấu lại vốn của doanh nghiệp do Nhà nước nắm giữ 100% vốn điều lệ đầu tư vào doanh nghiệp khác theo quy định tại khoản 1, khoản 3 và khoản 4 Điều 4 Quyết định này, bảo đảm tỷ lệ vốn của doanh nghiệp đầu tư tại doanh nghiệp khác thuộc khung tỷ lệ tương ứng quy định tại Phụ lục kèm theo Quyết định này"
+        ],
+        [
+         "+",
+         " (trừ trường hợp thực hiện theo pháp luật chuyên ngành)"
+        ],
+        [
+         "=",
+         ".\nĐối với doanh nghiệp có vốn góp của doanh nghiệp do Nhà nước nắm giữ 100% vốn điều lệ không thuộc Tiêu chí phân loại quy định tại khoản 1 Điều 3 Quyết định này, Hội đồng thành viên hoặc Chủ tịch công ty căn cứ tiêu chí quy định tại khoản 2 Điều 3 để xem "
+        ],
+        [
+         "+",
+         "xếp"
+        ],
+        [
+         "=",
+         " quyết định tỷ lệ vốn nắm giữ hoặc không nắm "
+        ],
+        [
+         "+",
+         "giữ"
+        ],
+        [
+         "=",
+         " tại các doanh nghiệp này."
         ]
        ],
        "same": false
-      }
-     ]
-    },
-    {
-     "num": "6",
-     "heading": "Bổ sung khoản 5 và khoản 6 vào sau khoản 4 Điều 6 như sau:",
-     "status": "chỉ có chữ mới",
-     "rows": [
+      },
+      {
+       "old": [
+        [
+         "=",
+         "3. Hội đồng thành viên hoặc Chủ tịch công ty xem xét, quyết định tỷ lệ năm giữ hoặc không nắm giữ vốn của doanh nghiệp do Nhà nước năm giữ 100% vốn điều lệ đầu tư tại doanh nghiệp khác có ngành, lĩnh vực không thuộc Tiêu chí phân loại quy định tại Điều 3 Quyết định này theo một trong các nguyên tắc sau:"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "3. Hội đồng thành viên hoặc Chủ tịch công ty xem xét, quyết định tỷ lệ năm giữ hoặc không nắm giữ vốn của doanh nghiệp do Nhà nước năm giữ 100% vốn điều lệ đầu tư tại doanh nghiệp khác có ngành, lĩnh vực không thuộc Tiêu chí phân loại quy định tại Điều 3 Quyết định này theo một trong các nguyên tắc sau:"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "a) Phục vụ trực tiếp ngành, lĩnh vực kinh doanh hoặc trong chuỗi giá trị thuộc lĩnh vực kinh doanh của doanh nghiệp do Nhà nước năm giữ 100% vôn điêu lệ;"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "a) Phục vụ trực tiếp ngành, lĩnh vực kinh doanh hoặc trong chuỗi giá trị thuộc lĩnh vực kinh doanh của doanh nghiệp do Nhà nước năm giữ 100% vôn điêu lệ;"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "b) Hoạt động kinh doanh hiệu quả, có vai trò quan trọng hoặc cần thiết cho sự phát triên của các doanh nghiệp trong mô hình công ty mẹ - công ty con."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "b) Hoạt động kinh doanh hiệu quả, có vai trò quan trọng hoặc cần thiết cho sự phát triên của các doanh nghiệp trong mô hình công ty mẹ - công ty con."
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "4. Đối với doanh nghiệp có vốn góp của doanh nghiệp do Nhà nước nắm giữ 100% vốn điều lệ có ngành, lĩnh vực không thuộc Tiêu chí phân loại quy định tại Điều 3 và khoản 3 Điều này, Hội đồng thành viên hoặc Chủ tịch công ty quyết định thực hiện các hình thức cơ cấu lại vốn tại các doanh nghiệp này theo hướng không nắm giữ cổ phần, vốn góp tại thời điểm phù hợp, đảm bảo lợi ích hợp pháp, tôi đa của doanh nghiệp do Nhà nước nắm giữ 100% vốn điều lệ."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "4. Đối với doanh nghiệp có vốn góp của doanh nghiệp do Nhà nước nắm giữ 100% vốn điều lệ có ngành, lĩnh vực không thuộc Tiêu chí phân loại quy định tại Điều 3 và khoản 3 Điều này, Hội đồng thành viên hoặc Chủ tịch công ty quyết định thực hiện các hình thức cơ cấu lại vốn tại các doanh nghiệp này theo hướng không nắm giữ cổ phần, vốn góp tại thời điểm phù hợp, đảm bảo lợi ích hợp pháp, tôi đa của doanh nghiệp do Nhà nước nắm giữ 100% vốn điều lệ."
+        ]
+       ],
+       "same": true
+      },
       {
        "old": null,
        "new": [
@@ -98,15 +552,154 @@
     },
     {
      "num": "7",
-     "heading": "Sửa đổi, bổ sung điểm b2 khoản 2 Điều 7 như sau:",
-     "status": "chỉ có chữ mới",
+     "heading": "Điều 7. Trách nhiệm của người đại diện phần vốn nhà nước tại doanh nghiệp",
+     "status": "sửa",
      "rows": [
       {
-       "old": null,
+       "old": [
+        [
+         "=",
+         "Điều 7. Trách nhiệm của người đại diện phần vốn nhà nước tại doanh nghiệp"
+        ]
+       ],
        "new": [
         [
+         "=",
+         "Điều 7. Trách nhiệm của người đại diện phần vốn nhà nước tại doanh nghiệp"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "1. Đối với doanh nghiệp do Nhà nước nắm giữ từ 50% vốn điều lệ trở xuống, người đại diện phần vốn nhà nước tại doanh nghiệp đề xuất cơ quan đại diện chủ sở hữu phê duyệt kế hoạch 05 năm cơ cấu lại vốn nhà nước tại doanh nghiệp theo quy định tại khoản 2 Điều 5 Quyết định này."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "1. Đối với doanh nghiệp do Nhà nước nắm giữ từ 50% vốn điều lệ trở xuống, người đại diện phần vốn nhà nước tại doanh nghiệp đề xuất cơ quan đại diện chủ sở hữu phê duyệt kế hoạch 05 năm cơ cấu lại vốn nhà nước tại doanh nghiệp theo quy định tại khoản 2 Điều 5 Quyết định này."
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "2. Đối với doanh nghiệp do Nhà nước nắm giữ trên 50% vốn điều lệ:"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "2. Đối với doanh nghiệp do Nhà nước nắm giữ trên 50% vốn điều lệ:"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "a) Người đại diện phần vốn nhà nước tại doanh nghiệp đề xuất cơ quan đại diện chủ sở hữu phê duyệt kế hoạch 05 năm cơ cấu lại vốn nhà nước tại doanh nghiệp theo quy định tại khoản 2 Điều 5 Quyết định này;"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "a) Người đại diện phần vốn nhà nước tại doanh nghiệp đề xuất cơ quan đại diện chủ sở hữu phê duyệt kế hoạch 05 năm cơ cấu lại vốn nhà nước tại doanh nghiệp theo quy định tại khoản 2 Điều 5 Quyết định này;"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "b) Người đại diện phần vốn nhà nước tại doanh nghiệp báo cáo xin ý kiến của cơ quan đại diện chủ sở hữu trước khi tham gia ý kiến, biểu quyết tại Đại hội đồng cổ đông, cuộc họp Hội đồng quản trị, cuộc họp Hội đồng thành viên về kế hoạch 05 năm cơ câu lại vôn của doanh nghiệp do Nhà nước nắm giữ trên 50% vốn điều lệ đầu tư tại doanh nghiệp khác trong đó:"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "b) Người đại diện phần vốn nhà nước tại doanh nghiệp báo cáo xin ý kiến của cơ quan đại diện chủ sở hữu trước khi tham gia ý kiến, biểu quyết tại Đại hội đồng cổ đông, cuộc họp Hội đồng quản trị, cuộc họp Hội đồng thành viên về kế hoạch 05 năm cơ câu lại vôn của doanh nghiệp do Nhà nước nắm giữ trên 50% vốn điều lệ đầu tư tại doanh nghiệp khác trong đó:"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "bl) Hình thức sắp xếp, cơ cấu lại vốn, nội dung kế hoạch 05 năm cơ câu lại vôn thực hiện theo quy định tại khoản 1, khoản 3 và khoản 4 Điều 4 Quyết định này;"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "bl) Hình thức sắp xếp, cơ cấu lại vốn, nội dung kế hoạch 05 năm cơ câu lại vôn thực hiện theo quy định tại khoản 1, khoản 3 và khoản 4 Điều 4 Quyết định này;"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "b2) Việc xác định tỷ lệ nắm giữ vốn tại doanh nghiệp có vốn góp của doanh nghiệp do Nhà nước "
+        ],
+        [
+         "-",
+         "năm"
+        ],
+        [
+         "=",
+         " giữ trên 50% vốn điều lệ thực hiện theo nguyên tắc quy định tại khoản 2, khoản 3 và khoản "
+        ],
+        [
+         "-",
+         "4"
+        ],
+        [
+         "=",
+         " Điều 6 Quyết định này."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "b2) Việc xác định tỷ lệ nắm giữ vốn tại doanh nghiệp có vốn góp của doanh nghiệp do Nhà nước "
+        ],
+        [
          "+",
-         "b2) Việc xác định tỷ lệ nắm giữ vốn tại doanh nghiệp có vốn góp của doanh nghiệp do Nhà nước nắm giữ trên 50% vốn điều lệ thực hiện theo nguyên tắc quy định tại khoản 2, khoản 3, khoản 4 và khoản 5 Điều 6 Quyết định này.\nTrường hợp doanh nghiệp do Nhà nước nắm giữ trên 50% vốn điều lệ thực hiện sắp xếp, cơ cấu lại vốn đầu tư tại doanh nghiệp khác mà khác với khung tỷ lệ tương ứng quy định tại Phụ lục kèm theo Quyết định này theo các : trường hợp quy định tại khoản [?] Điều 6 Quyết định này, Người đại diện phần vốn nhà nước tại doanh nghiệp đề xuất cơ quan đại diện chủ sở hữu để báo cáo Thủ tướng Chính phủ theo quy định tại khoản 3 Điều 5 Quyết định này.\nSau khi Thủ tướng Chính phủ quyết định cho thực hiện sắp xếp, cơ cầu lại vốn đầu tư tại doanh nghiệp khác khác với khung tỷ lệ tương ứng quy định tại Phụ lục kèm theo Quyết định này, Người đại diện phần vốn nhà nước tại doanh nghiệp báo cáo xin Ỹ kiến cơ quan đại diện chủ sở hữu để tham gia ý kiến, biểu quyết. tại Đại \"hội đồng cổ đông, cuộc họp Hội đồng quản trị về việc thực hiện sắp xếp, cơ cấu lại vốn của doanh nghiệp đầu tư tại doanh nghiệp khác khác với khung tỷ lệ tương ứng quy định tại Phụ lục kèm theo Quyết định này (bao gồm cả trường hợp không tiếp tục nắm giữ vốn)."
+         "nắm"
+        ],
+        [
+         "=",
+         " giữ trên 50% vốn điều lệ thực hiện theo nguyên tắc quy định tại khoản 2, khoản 3"
+        ],
+        [
+         "+",
+         ", khoản 4"
+        ],
+        [
+         "=",
+         " và khoản "
+        ],
+        [
+         "+",
+         "5"
+        ],
+        [
+         "=",
+         " Điều 6 Quyết định này."
+        ],
+        [
+         "+",
+         "\nTrường hợp doanh nghiệp do Nhà nước nắm giữ trên 50% vốn điều lệ thực hiện sắp xếp, cơ cấu lại vốn đầu tư tại doanh nghiệp khác mà khác với khung tỷ lệ tương ứng quy định tại Phụ lục kèm theo Quyết định này theo các : trường hợp quy định tại khoản [?] Điều 6 Quyết định này, Người đại diện phần vốn nhà nước tại doanh nghiệp đề xuất cơ quan đại diện chủ sở hữu để báo cáo Thủ tướng Chính phủ theo quy định tại khoản 3 Điều 5 Quyết định này.\nSau khi Thủ tướng Chính phủ quyết định cho thực hiện sắp xếp, cơ cầu lại vốn đầu tư tại doanh nghiệp khác khác với khung tỷ lệ tương ứng quy định tại Phụ lục kèm theo Quyết định này, Người đại diện phần vốn nhà nước tại doanh nghiệp báo cáo xin Ỹ kiến cơ quan đại diện chủ sở hữu để tham gia ý kiến, biểu quyết. tại Đại \"hội đồng cổ đông, cuộc họp Hội đồng quản trị về việc thực hiện sắp xếp, cơ cấu lại vốn của doanh nghiệp đầu tư tại doanh nghiệp khác khác với khung tỷ lệ tương ứng quy định tại Phụ lục kèm theo Quyết định này (bao gồm cả trường hợp không tiếp tục nắm giữ vốn)."
         ]
        ],
        "same": false
@@ -117,23 +710,23 @@
    "instructions": [
     {
      "text": "Sửa đổi, bổ sung khoản 3 Điều 5 như sau:",
-     "result": "chưa có văn bản cũ"
+     "result": "ok"
     },
     {
      "text": "Sửa đổi, bổ sung khoản 2 Điều 6 như sau:",
-     "result": "chưa có văn bản cũ"
+     "result": "ok"
     },
     {
      "text": "Bổ sung khoản 5 và khoản 6 vào sau khoản 4 Điều 6 như sau:",
-     "result": "chưa có văn bản cũ"
+     "result": "ok"
     },
     {
      "text": "Sửa đổi, bổ sung điểm b2 khoản 2 Điều 7 như sau:",
-     "result": "chưa có văn bản cũ"
+     "result": "ok"
     },
     {
      "text": "Sửa đổi cụm từ “các Bộ: Nội vụ, Tư pháp và Bộ quản lý ngành” tại điểm a, điểm b khoản 1 Điều 8 thành cụm từ “Bộ Nội vụ, Bộ Tư pháp và bộ, cơ quan ngang bộ quản lý ngành”.",
-     "result": "chưa có văn bản cũ"
+     "result": "không đọc được nội dung mới"
     }
    ]
   }

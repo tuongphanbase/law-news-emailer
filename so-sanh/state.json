@@ -126,9 +126,9 @@
    "issued": "2026-11-13",
    "title": "Luật sửa đổi, bổ sung một số điều của Luật Thương mại, Luật Cạnh tranh, Luật Quản lý ngoại thương và Luật Bảo vệ quyền lợi người tiêu dùng",
    "pdf": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/luat27_0001.signed.pdf",
-   "status": "lỗi",
-   "tries": 1,
-   "error": "Không kết nối được datafiles.chinhphu.vn khi đọc tệp PDF của 27/2026/QH16 (ChunkedEncodingError). Có thể cổng chặn máy ở nước ngoài."
+   "status": "xong",
+   "tries": 2,
+   "targets": []
   },
   "220638": {
    "id": "220638",
@@ -2076,12 +2076,210 @@
    "title": "Quy định về phân loại tài sản có trong hoạt động của ngân hàng thương mại, tổ chức tín dụng phi ngân hàng, chi nhánh ngân hàng nước ngoài",
    "issued": "2024-06-30",
    "pdf": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2024/7/31-nhnn.pdf"
+  },
+  "31/2025/TT-NHNN": {
+   "id": "215527",
+   "title": "Quy định về hoạt động của công ty con, công ty liên kết của tổ chức tín dụng trong lĩnh vực quản lý nợ và khai thác tài sản",
+   "issued": "2025-09-30",
+   "pdf": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/10/31-nhnn.pdf"
+  },
+  "01/2026/TT-NHNN": {
+   "id": "217220",
+   "title": "Quy định việc cung cấp thông tin giữa Ngân hàng Nhà nước Việt Nam và Bảo hiểm tiền gửi Việt Nam",
+   "issued": "2026-03-16",
+   "pdf": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/3/01-nhnn.pdf"
+  },
+  "124/2020/NĐ-CP": {
+   "id": "201363",
+   "title": "Quy định chi tiết một số điều và biện pháp thi hành Luật Khiếu nại",
+   "issued": "2020-10-19",
+   "pdf": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2020/10/124.signed.pdf"
+  },
+  "24/2020/NĐ-CP": {
+   "id": "199236",
+   "title": "Quy định chi tiết một số điều của Luật Phòng, chống tác hại của rượu, bia",
+   "issued": "2020-02-24",
+   "pdf": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2020/02/24.signed.pdf"
+  },
+  "105/2023/TT-BQP": {
+   "id": "209184",
+   "title": "Quy định tiêu chuẩn sức khỏe, khám sức khỏe cho các đối tượng thuộc phạm vi quản lý của Bộ Quốc phòng",
+   "issued": "2023-12-06",
+   "pdf": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2023/12/105-bqp-.signed.pdf"
+  },
+  "130/2025/TT-BQP": {
+   "id": "216042",
+   "title": "Sửa đổi, bổ sung một số điều của Thông tư số 67/2024/TT-BQP ngày 14 tháng 10 năm 2024 của Bộ trưởng Bộ Quốc phòng quy định trình tự, thủ tục chứng nhận chất lượng an toàn kỹ thuật và bảo vệ môi trường xe cơ giới nhập khẩu, sản xuất, lắp ráp thuộc phạm vi quản lý của Bộ Quốc phòng",
+   "issued": "2025-11-25",
+   "pdf": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/11/130-bqp.signed.pdf"
+  },
+  "30/2025/TT-BQP": {
+   "id": "214032",
+   "title": "Quy định về trọng điểm phòng không nhân dân; thành phần, nhiệm vụ cơ quan tham mưu, giúp việc chỉ huy phòng không nhân dân các cấp; tổ chức lực lượng phòng không nhân dân; bề mặt giới hạn chướng ngại vật trong khu vực trận địa phòng không; tiêu chí bảo đảm an toàn phòng không đối với từng loại vũ khí, khí tài, trang bị kỹ thuật của trận địa phòng không và danh mục trang bị cho lực lượng phòng không nhân dân",
+   "issued": "2025-05-15",
+   "pdf": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/6/30-tt-bqp.signed.pdf"
+  },
+  "105/2020/NĐ-CP": {
+   "id": "200971",
+   "title": "Quy định chính sách phát triển giáo dục mầm non",
+   "issued": "2020-09-08",
+   "pdf": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2020/09/105.signed.pdf"
+  },
+  "320/2025/NĐ-CP": {
+   "id": "216219",
+   "title": "Quy định chi tiết một số điều và biện pháp để tổ chức, hướng dẫn thi hành Luật Thuế thu nhập doanh nghiệp",
+   "issued": "2025-12-15",
+   "pdf": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/12/320-ndcp.signed.pdf"
+  },
+  "34/2025/QĐ-TTg": {
+   "id": "215367",
+   "title": "Về Quỹ Hỗ trợ việc làm ngoài nước",
+   "issued": "2025-09-15",
+   "pdf": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/9/34-ttg.signed.pdf"
+  },
+  "26/2013/TT-NHNN": {
+   "id": "171674",
+   "title": "Ban hành Biểu phí dịch vụ thanh toán qua Ngân hàng Nhà nước Việt Nam",
+   "issued": "2013-12-05",
+   "pdf": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2013/12/26-2013-nhnn.pdf"
+  },
+  "146/2020/NĐ-CP": {
+   "id": "202031",
+   "title": "Sửa đổi, bổ sung Điều 5 Nghị định số 20/2011/NĐ-CP ngày 23 tháng 3 năm 2021 của Chính phủ quy định chi tiết và hướng dẫn thi hành Nghị quyết số 55/2010/QH12 ngày 24 tháng 11 năm 2010 của Quốc hội về miễn, giảm thuế sử dụng đất nông nghiệp",
+   "issued": "2020-12-18",
+   "pdf": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2020/12/146.signed.pdf"
+  },
+  "46/2020/NĐ-CP": {
+   "id": "199721",
+   "title": "Quy định thủ tục hải quan, kiểm tra, giám sát hải quan đối với hàng hóa quá cảnh thông qua Hệ thống quá cảnh Hải quan ASEAN để thực hiện Nghị định thư 7 về Hệ thống quá cảnh Hải quan",
+   "issued": "2020-04-09",
+   "pdf": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2020/04/46.signed.pdf"
+  },
+  "21/2015/TT-BNNPTNT": {
+   "id": "180383",
+   "title": "Về Quản lý thuốc bảo vệ thực vật",
+   "issued": "2015-06-08",
+   "pdf": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2015/06/21-tt-bnnptnt.signed.pdf"
+  },
+  "12/2018/TT-BNNPTNT": {
+   "id": "195306",
+   "title": "Ban hành Quy chuẩn kỹ thuật quốc gia về chất lượng thuốc bảo vệ thực vật",
+   "issued": "2018-10-05",
+   "pdf": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2018/11/12nn.signed.pdf"
+  },
+  "152/2024/NĐ-CP": {
+   "id": "211739",
+   "title": "Sửa đổi, bổ sung một số điều của Nghị định số 62/2015/NĐ-CP ngày 18 tháng 7 năm 2015 quy định chi tiết và hướng dẫn thi hành một số điều của Luật Thi hành án dân sự được sửa đổi, bổ sung một số điều theo Nghị định số 33/2020/NĐ-CP ngày 17 tháng 3 năm 2020 của Chính phủ",
+   "issued": "2024-11-15",
+   "pdf": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2024/11/152-cp.signed.pdf"
+  },
+  "52/2024/NĐ-CP": {
+   "id": "210262",
+   "title": "Quy định về thanh toán không dùng tiền mặt",
+   "issued": "2024-05-15",
+   "pdf": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2024/5/52-nd-cp.signed.pdf"
+  },
+  "130/2024/NĐ-CP": {
+   "id": "211434",
+   "title": "Quy định về thu phí sử dụng đường bộ cao tốc đối với phương tiện lưu thông trên tuyến đường bộ cao tốc thuộc sở hữu toàn dân do Nhà nước đại diện chủ sở hữu và trực tiếp quản lý, khai thác",
+   "issued": "2024-10-10",
+   "pdf": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2024/9/130-cp.signed.pdf"
+  },
+  "13/2016/NĐ-CP": {
+   "id": "183512",
+   "title": "Quy định trình tự, thủ tục đăng ký và chế độ, chính sách của công dân trong thời gian đăng ký, khám, kiểm tra sức khỏe nghĩa vụ quân sự",
+   "issued": "2016-02-19",
+   "pdf": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2016/02/13.signed.pdf"
+  },
+  "114/2016/NĐ-CP": {
+   "id": "185624",
+   "title": "Quy định lệ phí đăng ký nuôi con nuôi, lệ phí cấp giấy phép hoạt động của tổ chức con nuôi nước ngoài",
+   "issued": "2016-07-08",
+   "pdf": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2016/07/114.signed.pdf"
+  },
+  "14/2016/NĐ-CP": {
+   "id": "183847",
+   "title": "Quy định ngành, nghề chuyên môn phù hợp yêu cầu của Quân đội nhân dân đối với công dân nữ trong độ tuổi thực hiện nghĩa vụ quân sự; công dân thuộc diện miễn gọi nhập ngũ trong thời chiến và việc huấn luyện binh sĩ dự bị hạng hai",
+   "issued": "2016-03-15",
+   "pdf": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2016/03/14.signed.pdf"
+  },
+  "168/2018/NĐ-CP": {
+   "id": "195712",
+   "title": "Về công tác quốc phòng ở Bộ, ngành trung ương, địa phương",
+   "issued": "2018-12-28",
+   "pdf": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2019/01/168.signed.pdf"
+  },
+  "72/2020/NĐ-CP": {
+   "id": "200359",
+   "title": "Quy định chi tiết một số điều của Luật Dân quân tự vệ về tổ chức xây dựng lực lượng và chế độ, chính sách đối với Dân quân tự vệ",
+   "issued": "2020-06-30",
+   "pdf": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2020/07/72.signed.pdf"
+  },
+  "40/2012/NĐ-CP": {
+   "id": "158453",
+   "title": "Về nghiệp vụ phát hành tiền; bảo quản, vận chuyển tài sản quý và giấy tờ có giá trong hệ thống Ngân hàng Nhà nước, tổ chức tín dụng và chi nhánh ngân hàng nước ngoài",
+   "issued": "2012-05-02",
+   "pdf": null
+  },
+  "149/2024/NĐ-CP": {
+   "id": "211748",
+   "title": "Quy định chi tiết một số điều và biện pháp thi hành Luật Quản lý, sử dụng vũ khí, vật liệu nổ và công cụ hỗ trợ",
+   "issued": "2024-11-15",
+   "pdf": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2024/11/149-nd.signed.pdf"
+  },
+  "49/2024/NĐ-CP": {
+   "id": "210214",
+   "title": "Quy định về hoạt động thông tin cơ sở",
+   "issued": "2024-05-10",
+   "pdf": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2024/5/49-cp.signed.pdf"
+  },
+  "333/2025/NĐ-CP": {
+   "id": "216347",
+   "title": "Quy định chi tiết một số biện pháp xử lý chuyển hướng tại cộng đồng; trách nhiệm, trình tự, thủ tục xử lý chuyển hướng tại cộng đồng; áp dụng biện pháp giám sát điện tử và tái hòa nhập cộng đồng đối với người chưa thành niên phạm tội",
+   "issued": "2025-12-18",
+   "pdf": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/12/333-cp.signed.pdf"
+  },
+  "233/2025/NĐ-CP": {
+   "id": "215073",
+   "title": "Quy định cơ chế tài chính về bảo hiểm xã hội, bảo hiểm thất nghiệp, bảo hiểm y tế; chi tổ chức và hoạt động bảo hiểm xã hội, bảo hiểm thất nghiệp, bảo hiểm y tế",
+   "issued": "2025-08-26",
+   "pdf": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/8/233-cp.signed.pdf"
+  },
+  "133/2025/NĐ-CP": {
+   "id": "213933",
+   "title": "Quy định về phân quyền, phân cấp trong lĩnh vực quản lý nhà nước của Bộ Khoa học và Công nghệ",
+   "issued": "2025-06-12",
+   "pdf": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/6/133-ndcp.signed.pdf"
+  },
+  "33/2025/NĐ-CP": {
+   "id": "212955",
+   "title": "Quy định chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức của Bộ Xây dựng",
+   "issued": "2025-02-25",
+   "pdf": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/3/33-11cp.signed.pdf"
+  },
+  "19/2023/NĐ-CP": {
+   "id": "207830",
+   "title": "Quy định chi tiết một số điều của Luật Phòng, chống rửa tiền",
+   "issued": "2023-04-28",
+   "pdf": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2023/4/19-nd.signed.pdf"
+  },
+  "49/2019/NĐ-CP": {
+   "id": "197173",
+   "title": "Quy định chi tiết và biện pháp thi hành một số điều của Luật Công an nhân dân",
+   "issued": "2019-06-06",
+   "pdf": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2019/06/49.signed.pdf"
+  },
+  "61/2023/NĐ-CP": {
+   "id": "208494",
+   "title": "Về xây dựng và thực hiện hương ước, quy ước của cộng đồng dân cư",
+   "issued": "2023-08-16",
+   "pdf": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2023/8/61-cp.signed.pdf"
   }
  },
  "old_tries": {
-  "16/2020/TT-BYT": 1,
-  "50/2010/QĐ-TTg": 1,
-  "161/2024/NĐ-CP": 1,
+  "16/2020/TT-BYT": 2,
+  "50/2010/QĐ-TTg": 2,
+  "161/2024/NĐ-CP": 2,
   "151/2024/NĐ-CP": 1,
   "332/2025/NĐ-CP": 1,
   "101/2026/NĐ-CP": 1,
@@ -2091,8 +2289,42 @@
   "32/2021/TT-BGDĐT": 1,
   "41/2016/TT-NHNN": 1,
   "27/2018/TT-NHNN": 1,
-  "23/2020/TT-NHNN": 1,
-  "16/2024/TT-NHNN": 1,
-  "31/2024/TT-NHNN": 1
+  "23/2020/TT-NHNN": 2,
+  "16/2024/TT-NHNN": 2,
+  "31/2024/TT-NHNN": 1,
+  "31/2025/TT-NHNN": 1,
+  "55/2025/TT-NHNN": 1,
+  "68/2025/TT-NHNN": 1,
+  "01/2026/TT-NHNN": 1,
+  "26/2023/NĐ-CP": 1,
+  "24/2020/NĐ-CP": 1,
+  "24/2014/TT-BQP": 1,
+  "105/2023/TT-BQP": 1,
+  "24/2026/TT-BQP": 1,
+  "30/2025/TT-BQP": 1,
+  "41/2020/TT-BQP": 1,
+  "143/2023/TT-BQP": 1,
+  "26/2026/TT-BNNMT": 1,
+  "105/2020/NĐ-CP": 1,
+  "40/2026/QĐ-TTg": 1,
+  "320/2025/NĐ-CP": 1,
+  "34/2025/QĐ-TTg": 1,
+  "26/2013/TT-NHNN": 1,
+  "46/2020/NĐ-CP": 1,
+  "21/2015/TT-BNNPTNT": 1,
+  "12/2018/TT-BNNPTNT": 1,
+  "52/2024/NĐ-CP": 1,
+  "130/2024/NĐ-CP": 1,
+  "13/2016/NĐ-CP": 1,
+  "14/2016/NĐ-CP": 1,
+  "168/2018/NĐ-CP": 1,
+  "21/2019/NĐ-CP": 1,
+  "72/2020/NĐ-CP": 1,
+  "40/2012/NĐ-CP": 1,
+  "49/2024/NĐ-CP": 1,
+  "33/2025/NĐ-CP": 1,
+  "19/2023/NĐ-CP": 1,
+  "49/2019/NĐ-CP": 1,
+  "61/2023/NĐ-CP": 1
  }
 }

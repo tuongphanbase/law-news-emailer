@@ -10,72 +10,345 @@
    "heading": "Điều 1. Sửa đổi, bổ sung Điều 3",
    "target": {
     "number": "130/2024/NĐ-CP",
-    "title": null,
-    "pdf": null,
-    "url": null
+    "title": "Quy định về thu phí sử dụng đường bộ cao tốc đối với phương tiện lưu thông trên tuyến đường bộ cao tốc thuộc sở hữu toàn dân do Nhà nước đại diện chủ sở hữu và trực tiếp quản lý, khai thác",
+    "pdf": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2024/9/130-cp.signed.pdf",
+    "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=211434"
    },
    "articles": [
     {
-     "num": "3",
-     "heading": "Sửa đổi, bổ sung Điều 3",
-     "status": "chỉ có chữ mới",
+     "num": "1",
+     "heading": "Điều 1. Phạm vi điều chỉnh",
+     "status": "sửa",
      "rows": [
       {
-       "old": null,
+       "old": [
+        [
+         "=",
+         "Điều 1. Phạm vi điều chỉnh"
+        ]
+       ],
        "new": [
         [
+         "=",
+         "Điều 1. Phạm vi điều chỉnh"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "Nghị định này quy định về thu phí sử dụng đường bộ cao tốc đối với phương tiện lưu thông trên tuyến đường bộ cao tốc thuộc sở hữu toàn dân do Nhà nước đại diện chủ sở hữu và trực tiếp quản lý, khai thác (sau đây gọi tắt là thu phí sử dụng đường bộ cao tốc), gồm:"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "Nghị định này quy định về thu phí sử dụng đường bộ cao tốc đối với phương tiện lưu thông trên tuyến đường bộ cao tốc thuộc sở hữu toàn dân do Nhà nước đại diện chủ sở hữu và trực tiếp quản lý, khai thác (sau đây gọi tắt là thu phí sử dụng đường bộ cao tốc), gồm:"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "1. Điều kiện, thời điểm thực hiện việc thu phí sử dụng đường bộ cao tốc."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "1. Điều kiện, thời điểm thực hiện việc thu phí sử dụng đường bộ cao tốc."
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "2. Mức thu, chế độ thu, nộp, miễn, quản lý và sử dụng phí sử dụng đường bộ cao tốc thuộc phạm vi quản lý của Bộ "
+        ],
+        [
+         "-",
+         "Giao thông vận tải"
+        ],
+        [
+         "=",
+         "."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "2. Mức thu, chế độ thu, nộp, miễn, quản lý và sử dụng phí sử dụng đường bộ cao tốc thuộc phạm vi quản lý của Bộ "
+        ],
+        [
          "+",
+         "Xây dựng"
+        ],
+        [
+         "=",
+         "."
+        ]
+       ],
+       "same": false
+      }
+     ]
+    },
+    {
+     "num": "3",
+     "heading": "Điều 3. Điều kiện thực hiện việc thu phí sử dụng đường bộ cao tốc",
+     "status": "sửa",
+     "rows": [
+      {
+       "old": [
+        [
+         "=",
          "Điều 3. Điều kiện thực hiện việc thu phí sử dụng đường bộ cao tốc"
         ]
        ],
-       "same": false
-      },
-      {
-       "old": null,
        "new": [
         [
+         "=",
+         "Điều 3. Điều kiện thực hiện việc thu phí sử dụng đường bộ cao tốc"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "Đường bộ cao tốc thuộc sở hữu toàn dân do Nhà nước đại diện chủ sở hữu và trực "
+        ],
+        [
+         "-",
+         "tiệp"
+        ],
+        [
+         "=",
+         " quản lý, khai thác được triển khai thu phí "
+        ],
+        [
+         "-",
+         "gôm"
+        ],
+        [
+         "=",
+         ":"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "Đường bộ cao tốc thuộc sở hữu toàn dân do Nhà nước đại diện chủ sở hữu và trực "
+        ],
+        [
          "+",
-         "Đường bộ cao tốc thuộc sở hữu toàn dân do Nhà nước đại diện chủ sở hữu và trực tiếp quản lý, khai thác được triển khai thu phí gồm:"
+         "tiếp"
+        ],
+        [
+         "=",
+         " quản lý, khai thác được triển khai thu phí "
+        ],
+        [
+         "+",
+         "gồm"
+        ],
+        [
+         "=",
+         ":"
         ]
        ],
        "same": false
       },
       {
-       "old": null,
+       "old": [
+        [
+         "=",
+         "1. Đường bộ cao tốc đáp ứng các điều kiện sau"
+        ],
+        [
+         "-",
+         " đây"
+        ],
+        [
+         "=",
+         ":"
+        ]
+       ],
        "new": [
         [
-         "+",
+         "=",
          "1. Đường bộ cao tốc đáp ứng các điều kiện sau:"
         ]
        ],
        "same": false
       },
       {
-       "old": null,
+       "old": [
+        [
+         "=",
+         "a) Được thiết kế, đầu tư xây dựng theo quy chuẩn, tiêu chuẩn kỹ thuật về đường cao tốc và các quy "
+        ],
+        [
+         "-",
+         "chuân"
+        ],
+        [
+         "=",
+         ", tiêu "
+        ],
+        [
+         "-",
+         "chuân"
+        ],
+        [
+         "=",
+         " kỹ thuật khác có liên quan;"
+        ]
+       ],
        "new": [
         [
+         "=",
+         "a) Được thiết kế, đầu tư xây dựng theo quy chuẩn, tiêu chuẩn kỹ thuật về đường cao tốc và các quy "
+        ],
+        [
          "+",
-         "a) Được thiết kế, đầu tư xây dựng theo quy chuẩn, tiêu chuẩn kỹ thuật về đường cao tốc và các quy chuẩn, tiêu chuẩn kỹ thuật khác có liên quan;"
+         "chuẩn"
+        ],
+        [
+         "=",
+         ", tiêu "
+        ],
+        [
+         "+",
+         "chuẩn"
+        ],
+        [
+         "=",
+         " kỹ thuật khác có liên quan;"
         ]
        ],
        "same": false
       },
       {
-       "old": null,
+       "old": [
+        [
+         "=",
+         "b) "
+        ],
+        [
+         "-",
+         "Hoàn thành bàn giao, đưa vào khai thác theo quy định của Luật"
+        ],
+        [
+         "=",
+         " Đường bộ"
+        ],
+        [
+         "-",
+         ", quy định của pháp luật về"
+        ],
+        [
+         "=",
+         " xây dựng "
+        ],
+        [
+         "-",
+         "và quy định khác của pháp luật có liên quan"
+        ],
+        [
+         "=",
+         ";"
+        ]
+       ],
        "new": [
         [
+         "=",
+         "b) "
+        ],
+        [
          "+",
-         "b) Có hệ thống thiết bị lắp đặt tại các điểm thu được kết nối liên thông với Hệ thống điều hành và trung tâm dữ liệu thanh toán tiền phí sử dụng đường bộ cao tốc do Bộ Xây dựng đầu tư, tổ chức quản lý, vận hành, khai thác;"
+         "Có hệ thống thiết bị lắp đặt tại các điểm thu được kết nối liên thông với Hệ thống điều hành và trung tâm dữ liệu thanh toán tiền phí sử dụng"
+        ],
+        [
+         "=",
+         " đường bộ"
+        ],
+        [
+         "+",
+         " cao tốc do Bộ"
+        ],
+        [
+         "=",
+         " Xây dựng "
+        ],
+        [
+         "+",
+         "đầu tư, tổ chức quản lý, vận hành, khai thác"
+        ],
+        [
+         "=",
+         ";"
         ]
        ],
        "same": false
       },
       {
-       "old": null,
+       "old": [
+        [
+         "=",
+         "c) "
+        ],
+        [
+         "-",
+         "Có Đề án"
+        ],
+        [
+         "=",
+         " khai thác "
+        ],
+        [
+         "-",
+         "tài sản được người có thẩm quyền phê duyệt theo"
+        ],
+        [
+         "=",
+         " quy định của pháp luật về "
+        ],
+        [
+         "-",
+         "quản lý, sử dụng tài sản công."
+        ]
+       ],
        "new": [
         [
+         "=",
+         "c) "
+        ],
+        [
          "+",
-         "c) Hoàn thành bàn giao, đưa vào khai thác theo quy định của Luật Đường bộ, quy định của pháp luật về xây dựng và quy định khác của pháp luật có liên quan;"
+         "Hoàn thành bàn giao, đưa vào"
+        ],
+        [
+         "=",
+         " khai thác "
+        ],
+        [
+         "+",
+         "theo quy định của Luật Đường bộ,"
+        ],
+        [
+         "=",
+         " quy định của pháp luật về "
+        ],
+        [
+         "+",
+         "xây dựng và quy định khác của pháp luật có liên quan;"
         ]
        ],
        "same": false
@@ -91,11 +364,202 @@
        "same": false
       },
       {
-       "old": null,
+       "old": [
+        [
+         "=",
+         "2. Đường bộ cao tốc đã được quyết định chủ trương đầu tư trước ngày Luật Đường bộ có hiệu lực thi hành, khi đưa vào khai thác mà chưa đáp ứng quy định tại khoản 1 Điều 45, khoản 2 Điều 47 của Luật Đường bộ thì việc thu phí sẽ được triển khai thực hiện sau khi hoàn thành việc xây dựng, lắp đặt hạ tầng trạm thu phí, thiết bị phục vụ việc thu phí; "
+        ],
+        [
+         "-",
+         "các công trình dịch vụ công tại"
+        ],
+        [
+         "=",
+         " trạm dừng nghỉ; cơ sở hạ tầng kỹ thuật, thiết bị công nghệ để quản lý, điều hành giao thông"
+        ],
+        [
+         "-",
+         " và"
+        ],
+        [
+         "=",
+         " có Đề án khai thác tài sản được người có thẩm quyền phê duyệt theo quy định của pháp luật về quản lý, sử "
+        ],
+        [
+         "-",
+         "đụng"
+        ],
+        [
+         "=",
+         " tài sản công."
+        ]
+       ],
        "new": [
         [
+         "=",
+         "2. Đường bộ cao tốc đã được quyết định chủ trương đầu tư trước ngày Luật Đường bộ có hiệu lực thi hành, khi đưa vào khai thác mà chưa đáp ứng quy định tại khoản 1 Điều 45, khoản 2 Điều 47 của Luật Đường bộ thì việc thu phí sẽ được triển khai thực hiện sau khi hoàn thành việc xây dựng, lắp đặt hạ tầng trạm thu phí, thiết bị phục vụ việc thu phí; "
+        ],
+        [
          "+",
-         "2. Đường bộ cao tốc đã được quyết định chủ trương đầu tư trước ngày Luật Đường bộ có hiệu lực thi hành, khi đưa vào khai thác mà chưa đáp ứng quy định tại khoản 1 Điều 45, khoản 2 Điều 47 của Luật Đường bộ thì việc thu phí sẽ được triển khai thực hiện sau khi hoàn thành việc xây dựng, lắp đặt hạ tầng trạm thu phí, thiết bị phục vụ việc thu phí; đường ra, đường vào, bãi đỗ xe, khu vực vệ sinh, không gian nghỉ ngơi của trạm dừng nghỉ; cơ sở hạ tầng kỹ thuật, thiết bị công nghệ để quản lý, điều hành giao thông; có Đề án khai thác tài sản được người có thẩm quyền phê duyệt theo quy định của pháp luật về quản lý, sử dụng tài sản công."
+         "đường ra, đường vào, bãi đỗ xe, khu vực vệ sinh, không gian nghỉ ngơi của"
+        ],
+        [
+         "=",
+         " trạm dừng nghỉ; cơ sở hạ tầng kỹ thuật, thiết bị công nghệ để quản lý, điều hành giao thông"
+        ],
+        [
+         "+",
+         ";"
+        ],
+        [
+         "=",
+         " có Đề án khai thác tài sản được người có thẩm quyền phê duyệt theo quy định của pháp luật về quản lý, sử "
+        ],
+        [
+         "+",
+         "dụng"
+        ],
+        [
+         "=",
+         " tài sản công."
+        ]
+       ],
+       "same": false
+      }
+     ]
+    },
+    {
+     "num": "9",
+     "heading": "Điều 9. Phí, mức thu phí sử dụng đường cao tốc thuộc phạm vi quản lý của",
+     "status": "sửa",
+     "rows": [
+      {
+       "old": [
+        [
+         "=",
+         "Điều 9. Phí, mức phí sử dụng đường cao tốc thuộc phạm vi quản lý của"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "Điều 9. Phí, mức"
+        ],
+        [
+         "+",
+         " thu"
+        ],
+        [
+         "=",
+         " phí sử dụng đường cao tốc thuộc phạm vi quản lý của"
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "=",
+         "Bộ "
+        ],
+        [
+         "-",
+         "Giao thông vận tải"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "Bộ "
+        ],
+        [
+         "+",
+         "Xây dựng"
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "=",
+         "1. Phí sử dụng đường bộ cao tốc được xác định trên quãng đường thực tế phương tiện tham gia giao thông (km) và mức phí tương ứng với từng loại phương tiện (đông/km)."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "1. Phí sử dụng đường bộ cao tốc được xác định trên quãng đường thực tế phương tiện tham gia giao thông (km) và mức "
+        ],
+        [
+         "+",
+         "thu "
+        ],
+        [
+         "=",
+         "phí tương ứng với từng loại phương tiện (đông/km)."
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "=",
+         "2. Mức phí sử dụng đường bộ cao tốc thu đối với phương tiện lưu thông trên tuyên đường bộ cao tốc thuộc phạm vi quản lý của Bộ "
+        ],
+        [
+         "-",
+         "Giao thông vận tải"
+        ],
+        [
+         "=",
+         " quy định tại Phụ lục kèm theo Nghị định này."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "2. Mức phí sử dụng đường bộ cao tốc thu đối với phương tiện lưu thông trên tuyên đường bộ cao tốc thuộc phạm vi quản lý của Bộ "
+        ],
+        [
+         "+",
+         "Xây dựng"
+        ],
+        [
+         "=",
+         " quy định tại Phụ lục kèm theo Nghị định này."
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "=",
+         "3. Căn cứ mức phí quy định tại khoản 2 Điều này, mức phí áp dụng đối với từng tuyên, đoạn tuyên cao tộc được xác định cụ thê tại Đề án khai thác tài sản được cơ quan có thẩm quyền phê duyệt theo quy định."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "3. Căn cứ mức"
+        ],
+        [
+         "+",
+         " thu"
+        ],
+        [
+         "=",
+         " phí quy định tại khoản 2 Điều này, mức"
+        ],
+        [
+         "+",
+         " thu"
+        ],
+        [
+         "=",
+         " phí áp dụng đối với từng tuyên, đoạn tuyên cao tộc được xác định cụ thê tại Đề án khai thác tài sản được cơ quan có thẩm quyền phê duyệt theo quy định."
         ]
        ],
        "same": false
@@ -104,68 +568,774 @@
     },
     {
      "num": "10",
-     "heading": "Sửa đổi, bổ sung Điều 10",
-     "status": "chỉ có chữ mới",
+     "heading": "Điều 10. Quản lý và sử dụng phí sử dụng đường bộ cao tốc đối với phương tiện lưu thông trên tuyến đường bộ cao tốc thuộc phạm vi quản lý của Bộ Xây dựng trong trường hợp cơ quan quản lý đường bộ trực tiếp tổ chức khai thác tài sản kết cấu hạ tầng giao thông đường bộ cao tốc",
+     "status": "sửa",
      "rows": [
       {
-       "old": null,
+       "old": [
+        [
+         "=",
+         "Điều 10. Quản lý và sử dụng phí sử dụng đường bộ cao tốc trong trường hợp cơ quan quản lý đường bộ trực tiếp tổ chức khai thác tài sản kết cấu hạ tầng giao thông đường bộ cao tốc"
+        ]
+       ],
        "new": [
         [
+         "=",
+         "Điều 10. Quản lý và sử dụng phí sử dụng đường bộ cao tốc"
+        ],
+        [
          "+",
-         "Điều 10. Quản lý và sử dụng phí sử dụng đường bộ cao tốc đối với phương tiện lưu thông trên tuyến đường bộ cao tốc thuộc phạm vi quản lý của Bộ Xây dựng trong trường hợp cơ quan quản lý đường bộ trực tiếp tổ chức khai thác tài sản kết cấu hạ tầng giao thông đường bộ cao tốc"
+         " đối với phương tiện lưu thông trên tuyến đường bộ cao tốc thuộc phạm vi quản lý của Bộ Xây dựng"
+        ],
+        [
+         "=",
+         " trong trường hợp cơ quan quản lý đường bộ trực tiếp tổ chức khai thác tài sản kết cấu hạ tầng giao thông đường bộ cao tốc"
         ]
        ],
        "same": false
       },
       {
-       "old": null,
+       "old": [
+        [
+         "=",
+         "1. Cơ quan quản lý thu mở tài khoản tại Kho bạc nhà nước để quản lý phí sử dụng đường bộ cao tốc"
+        ],
+        [
+         "-",
+         " gồm: Tài khoản phí chờ nộp ngân sách và tài khoản chỉ hoạt động cung cấp dịch vụ, thu phí"
+        ],
+        [
+         "=",
+         "."
+        ]
+       ],
        "new": [
         [
+         "=",
+         "1. Cơ quan quản lý thu mở tài khoản"
+        ],
+        [
          "+",
-         "1. Cơ quan quản lý thu mở tài khoản phí chờ nộp ngân sách tại Kho bạc Nhà nước để quản lý phí sử dụng đường bộ cao tốc."
+         " phí chờ nộp ngân sách"
+        ],
+        [
+         "=",
+         " tại Kho bạc Nhà nước để quản lý phí sử dụng đường bộ cao tốc."
         ]
        ],
        "same": false
       },
       {
-       "old": null,
+       "old": [
+        [
+         "=",
+         "2. Phí sử dụng đường bộ cao tốc "
+        ],
+        [
+         "-",
+         "do trung ương quản lý nộp vào ngân sách trung ương, phí sử dụng đường bộ cao tốc do địa phương quản lý nộp vào ngân sách địa phương. Cơ quan quản lý "
+        ],
+        [
+         "=",
+         "thu được "
+        ],
+        [
+         "-",
+         "trích để lại một phần phí sử dụng đường bộ cao tốc thực thu trước khi"
+        ],
+        [
+         "=",
+         " nộp vào ngân sách nhà nước"
+        ],
+        [
+         "-",
+         " theo tỷ lệ (%) để chi cho hoạt động cung cấp dịch vụ, thu phí"
+        ],
+        [
+         "=",
+         ", cụ thể:"
+        ]
+       ],
        "new": [
         [
+         "=",
+         "2."
+        ],
+        [
          "+",
-         "2. Toàn bộ phí sử dụng đường bộ cao tốc thu được phải nộp vào ngân sách nhà nước, cụ thể:"
+         " Toàn bộ"
+        ],
+        [
+         "=",
+         " phí sử dụng đường bộ cao tốc thu được "
+        ],
+        [
+         "+",
+         "phải"
+        ],
+        [
+         "=",
+         " nộp vào ngân sách nhà nước, cụ thể:"
         ]
        ],
        "same": false
       },
       {
-       "old": null,
+       "old": [
+        [
+         "=",
+         "a) "
+        ],
+        [
+         "-",
+         "Tỷ lệ để lại và việc quản lý,"
+        ],
+        [
+         "=",
+         " sử dụng "
+        ],
+        [
+         "-",
+         "đối với"
+        ],
+        [
+         "=",
+         " phí sử dụng đường bộ "
+        ],
+        [
+         "-",
+         "cao tốc thuộc phạm vi"
+        ],
+        [
+         "=",
+         " quản lý "
+        ],
+        [
+         "-",
+         "của địa phương do Hội đông nhân dân cấp tỉnh quyết định"
+        ],
+        [
+         "=",
+         ";"
+        ]
+       ],
        "new": [
         [
+         "=",
+         "a) "
+        ],
+        [
          "+",
-         "a) Nhà cung cấp dịch vụ thanh toán tiền sử dụng đường bộ chuyển toàn bộ số tiền phí sử dụng đường bộ thu được vào tài khoản phí chờ nộp ngân sách nhà nước của cơ quan quản lý thu mở tại Kho bạc Nhà nước. Thời hạn chuyển tiền không quá 48 giờ kể từ thời điểm chốt số liệu theo quy định tại Nghị định số 119/2024/NĐ-CP ngày 30 tháng 9 năm 2024 của Chính phủ; trong đó, số tiền đã phát sinh trên tài khoản nhận tiền phí của nhà cung cấp dịch vụ thanh toán tiền sử dụng đường bộ phải được chuyển trong thời hạn không quá 24 giờ kể từ thời điểm chốt số liệu. Trường hợp hệ thống ngân hàng nghỉ làm việc vào ngày lễ, ngày nghỉ, dẫn đến không thể thực hiện việc chuyển tiền, nhà cung cấp dịch vụ thanh toán tiền sử dụng đường bộ thực hiện chuyển tiền vào ngày làm việc tiếp theo.\nTrong trường hợp giao dịch chuyển tiền bị gián đoạn do sự cố kỹ thuật của hệ thống thanh toán, hệ thống ngân hàng hoặc sự kiện bất khả kháng theo quy định của pháp luật, thời gian xử lý sự cố không tính vào thời hạn hoàn thành giao dịch. Nhà cung cấp dịch vụ thanh toán tiền sử dụng đường bộ có trách nhiệm thông báo bằng văn bản hoặc thư điện tử cho cơ quan quản lý thu về nguyên nhân gián đoạn và thời gian dự kiến khắc phục, đồng thời lập biên bản hoặc nhật ký hệ thống để xác nhận sự kiện gián đoạn và thực hiện lệnh chuyển tiền ngay sau khi sự cố được khắc phục;"
+         "Nhà cung cấp dịch vụ thanh toán tiền"
+        ],
+        [
+         "=",
+         " sử dụng "
+        ],
+        [
+         "+",
+         "đường bộ chuyển toàn bộ số tiền"
+        ],
+        [
+         "=",
+         " phí sử dụng đường bộ "
+        ],
+        [
+         "+",
+         "thu được vào tài khoản phí chờ nộp ngân sách nhà nước của cơ quan"
+        ],
+        [
+         "=",
+         " quản lý "
+        ],
+        [
+         "+",
+         "thu mở tại Kho bạc Nhà nước. Thời hạn chuyển tiền không quá 48 giờ kể từ thời điểm chốt số liệu theo quy định tại Nghị định số 119/2024/NĐ-CP ngày 30 tháng 9 năm 2024 của Chính phủ; trong đó, số tiền đã phát sinh trên tài khoản nhận tiền phí của nhà cung cấp dịch vụ thanh toán tiền sử dụng đường bộ phải được chuyển trong thời hạn không quá 24 giờ kể từ thời điểm chốt số liệu. Trường hợp hệ thống ngân hàng nghỉ làm việc vào ngày lễ, ngày nghỉ, dẫn đến không thể thực hiện việc chuyển tiền, nhà cung cấp dịch vụ thanh toán tiền sử dụng đường bộ thực hiện chuyển tiền vào ngày làm việc tiếp theo.\nTrong trường hợp giao dịch chuyển tiền bị gián đoạn do sự cố kỹ thuật của hệ thống thanh toán, hệ thống ngân hàng hoặc sự kiện bất khả kháng theo quy định của pháp luật, thời gian xử lý sự cố không tính vào thời hạn hoàn thành giao dịch. Nhà cung cấp dịch vụ thanh toán tiền sử dụng đường bộ có trách nhiệm thông báo bằng văn bản hoặc thư điện tử cho cơ quan quản lý thu về nguyên nhân gián đoạn và thời gian dự kiến khắc phục, đồng thời lập biên bản hoặc nhật ký hệ thống để xác nhận sự kiện gián đoạn và thực hiện lệnh chuyển tiền ngay sau khi sự cố được khắc phục"
+        ],
+        [
+         "=",
+         ";"
         ]
        ],
        "same": false
       },
       {
-       "old": null,
+       "old": [
+        [
+         "=",
+         "b) "
+        ],
+        [
+         "-",
+         "Tỷ lệ để lại đối với phí sử dụng đường bộ cao tốc thuộc phạm vi"
+        ],
+        [
+         "=",
+         " quản lý "
+        ],
+        [
+         "-",
+         "của Bộ Giao thông vận tải là sáu phẩy năm phân trăm (6,5%) trên"
+        ],
+        [
+         "=",
+         " số tiền thu phí sử dụng đường bộ cao tốc "
+        ],
+        [
+         "-",
+         "thực "
+        ],
+        [
+         "=",
+         "thu được"
+        ],
+        [
+         "-",
+         ", trong đó: Không phây hai phần trăm (0,2%) để chỉ cho hoạt động quản lý thu phí sử dụng đường bộ cao tốc của Cơ quan quản lý thu phí, thực hiện chỉ theo quy định của pháp luật phí, lệ phí; sáu phẩy ba phần trăm (6,3%) để chỉ phí thuê dịch vụ thanh toán tiền sử dụng đường bộ và chỉ phí thuê đơn vị vận hành thu và các chi phí có liên quan phục vụ công tác thu phí, chỉ tiết tại Khoản 3 Điều này"
+        ],
+        [
+         "=",
+         "."
+        ]
+       ],
        "new": [
         [
+         "=",
+         "b) "
+        ],
+        [
          "+",
-         "b) Trên cơ sở đối soát số liệu thu phí hàng tháng, cơ quan quản lý thu nộp toàn bộ số tiền thu phí sử dụng đường bộ cao tốc thu được vào ngân sách nhà nước. Thời gian chuyển tiền không quá ngày 20 của tháng tiếp theo và chi tiết theo mục lục ngân sách nhà nước hiện hành."
+         "Trên cơ sở đối soát số liệu thu phí hàng tháng, cơ quan"
+        ],
+        [
+         "=",
+         " quản lý "
+        ],
+        [
+         "+",
+         "thu nộp toàn bộ"
+        ],
+        [
+         "=",
+         " số tiền thu phí sử dụng đường bộ cao tốc thu được"
+        ],
+        [
+         "+",
+         " vào ngân sách nhà nước. Thời gian chuyển tiền không quá ngày 20 của tháng tiếp theo và chi tiết theo mục lục ngân sách nhà nước hiện hành"
+        ],
+        [
+         "=",
+         "."
         ]
        ],
        "same": false
       },
       {
-       "old": null,
+       "old": [
+        [
+         "=",
+         "3. Quản lý"
+        ],
+        [
+         "-",
+         " và sử dụng"
+        ],
+        [
+         "=",
+         " phí sử dụng đường bộ cao tốc "
+        ],
+        [
+         "-",
+         "thuộc phạm vi"
+        ],
+        [
+         "=",
+         " quản lý"
+        ],
+        [
+         "-",
+         " của Bộ Giao thông vận tải, cụ thê như sau:"
+        ]
+       ],
        "new": [
         [
+         "=",
+         "3."
+        ],
+        [
          "+",
-         "3. Đối với các tuyến đường bộ cao tốc do ngân sách trung ương và ngân sách địa phương hợp vốn đầu tư được chuyển giao cho Bộ Xây dựng quản lý, vận hành, khai thác, toàn bộ phí sử dụng đường bộ cao tốc được nộp vào ngân sách trung ương. Việc quản lý, phân chia sử dụng khoản thu thực hiện theo quy định của pháp luật về ngân sách nhà nước.\". .Điều 3. Thay thế một số cụm từ"
+         " Đối với các tuyến đường bộ cao tốc do ngân sách trung ương và ngân sách địa phương hợp vốn đầu tư được chuyển giao cho Bộ Xây dựng"
+        ],
+        [
+         "=",
+         " quản lý"
+        ],
+        [
+         "+",
+         ", vận hành, khai thác, toàn bộ"
+        ],
+        [
+         "=",
+         " phí sử dụng đường bộ cao tốc "
+        ],
+        [
+         "+",
+         "được nộp vào ngân sách trung ương. Việc"
+        ],
+        [
+         "=",
+         " quản lý"
+        ],
+        [
+         "+",
+         ", phân chia sử dụng khoản thu thực hiện theo quy định của pháp luật về ngân sách nhà nước.\". .Điều 3. Thay thế một số cụm từ"
         ]
        ],
        "same": false
+      },
+      {
+       "old": [
+        [
+         "-",
+         "a) Chỉ phí cung cấp dịch vụ thu phí được xác định trên cơ sở kết quá lựa chọn nhà cung cấp dịch vụ thanh toán tiền sử dụng đường bộ và đơn vị vận hành thu theo quy định của pháp luật về đấu thầu và pháp luật có liên quan; toàn bộ số tiền thu phí sử dụng đường bộ cao tốc thu được sau khi trừ chỉ phí cung cấp dịch vụ thu phí theo hợp đồng cung cấp dịch vụ thu phí (chi phí không quá sáu phẩy ba phần trăm (6,3%) trên tông số phí thực thu), nhà cung cấp dịch vụ thanh toán tiền sử dụng đường bộ chuyên vào tài khoản phí chờ nộp ngân sách của cơ quan quản lý thu mở tại Kho bạc nhà nước. Thời hạn chuyên tiền không quá 48 giờ, trong đó không quá 24 giờ đối với số tiền đã phát sinh trên tài khoản nhận tiền thu phí của nhà cung cấp dịch vụ thanh toán tiền sử dụng đường bộ kế từ thời điểm chốt số liệu đối soát. Trường hợp vào các ngày lễ, ngày nghỉ mà hệ thống ngân hàng nghỉ làm việc thì chuyển vào ngày làm việc kế tiếp;"
+        ]
+       ],
+       "new": null,
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "-",
+         "b) Cơ quan quản lý thu xác định số tiền phí được trích lại để chi cho hoạt động cung cấp dịch vụ, thu phí; chuyển số tiền được trích còn lại (sau khi trừ chi phí cung cấp dịch vụ thu phí theo hợp đồng cung cấp dịch vụ thu phí) vào tài khoản chi hoạt động cung cấp dịch vụ, thu phí của cơ quan quản lý thu mở tại Kho bạc nhà nước; phần còn lại nộp vào ngân sách nhà nước trong thời gian không quá ngày 20 của tháng tiếp theo và chỉ tiết theo mục lục ngân sách nhà nước hiện hành;"
+        ]
+       ],
+       "new": null,
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "-",
+         "c) Số tiền đã chuyên vào tài khoản chi hoạt động cung cấp dịch vụ, thu phí của cơ quan quản lý thu mở tại Kho bạc nhà nước được sử dụng để chỉ chung cho các nhiệm vụ sau: Thanh toán chi phí thuê đơn vị vận hành thu (nếu có) theo hợp đồng; thanh toán chi phí còn thiếu của hợp đồng thuê nhà cung cập dịch vụ thanh toán tiền sử dụng đường bộ (trong trường hợp số tiền được giữ lại theo hợp đồng thấp hơn chỉ phí thuê nhà cung cấp dịch vụ thanh toán tiền sử dụng\nđường bộ); chỉ phí cho hoạt động quản lý thu phí sử dụng đường bộ cao tốc của. cơ quan quản lý thu phí.\nHằng năm, cơ quan quản lý thu phải quyết toán thu, chỉ theo quy định.\nSau khi quyết toán thu, chỉ đúng chế độ, SỐ tiền phí được trích để lại chưa chỉ trong năm được chuyên sang năm sau để tiếp tục chỉ theo chế độ quy định; trường hợp hết 02 năm kế từ năm được chuyên nguồn, số tiền phí đã được chuyển nguôn không còn nhiệm vụ chỉ hoặc chính sách của Nhà nước thay đổi, số tiền phí được để lại không đủ bảo đảm chỉ phí cho hoạt động của tổ chức thu phí, cơ quan quản lý thu phải báo cáo Bộ quản lý chuyên ngành, để báo cáo Bộ Tài chính để nộp ngân sách nhà nước hoặc trình cơ quan có thẩm quyền sửa đổi tỷ lệ để lại cho phù hợp."
+        ]
+       ],
+       "new": null,
+       "same": false
+      }
+     ]
+    },
+    {
+     "num": "12",
+     "heading": "Điều 12. Trách nhiệm của cơ quan, tổ chức, cá nhân",
+     "status": "sửa",
+     "rows": [
+      {
+       "old": [
+        [
+         "=",
+         "Điều 12. Trách nhiệm của cơ quan, tổ chức, cá nhân"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "Điều 12. Trách nhiệm của cơ quan, tổ chức, cá nhân"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "1. Cơ quan quản lý thu là cơ quan quản lý đường bộ trực tiếp tổ chức khai thác tài sản kết cấu hạ tầng giao thông đường bộ cao tốc có trách nhiệm:"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "1. Cơ quan quản lý thu là cơ quan quản lý đường bộ trực tiếp tổ chức khai thác tài sản kết cấu hạ tầng giao thông đường bộ cao tốc có trách nhiệm:"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "a) Dự kiến số thu phí sử dụng đường bộ cao tốc, số nộp ngân sách, lập dự toán chỉ cho công tác quản lý, thu phí theo quy định của pháp luật về ngân sách Nhà nước, pháp luật phí và lệ phí và pháp luật về đường bộ; báo cáo cơ quan có thẩm quyền giao dự toán theo quy định của Luật Ngân sách nhà nước;"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "a) Dự kiến số thu phí sử dụng đường bộ cao tốc, số nộp ngân sách, lập dự toán chỉ cho công tác quản lý, thu phí theo quy định của pháp luật về ngân sách Nhà nước, pháp luật phí và lệ phí và pháp luật về đường bộ; báo cáo cơ quan có thẩm quyền giao dự toán theo quy định của Luật Ngân sách nhà nước;"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "b) Quản lý thu, nộp, sử dụng phí sử dụng đường bộ cao tốc theo quy định; | thực hiện kê khai, nộp phí sử dụng đường bộ cao tốc thu được theo tháng, quyết toán năm theo quy định về quản lý thuế;\nlð) Kiểm tra hoạt động, số thu từ cung cấp dịch vụ thu phí sử dụng đường bộ cao tốc của đơn vị vận hành thu, nhà cung cấp dịch vụ thanh toán tiền sử dụng đường bộ để bảo đảm thu đúng, thu đủ, nộp đúng hạn khoản thu phí sử dụng đường bộ cao tốc vào tài khoản phí chờ nộp ngân sách của đơn vị quản lý thu; thanh quyết toán chỉ phí thuê dịch vụ của nhà cung cấp dịch vụ thanh toán điện tử giao thông đường bộ, đơn vị vận hành thu theo quy định tại hợp đồng cung cấp dịch vụ;"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "b) Quản lý thu, nộp, sử dụng phí sử dụng đường bộ cao tốc theo quy định; | thực hiện kê khai, nộp phí sử dụng đường bộ cao tốc thu được theo tháng, quyết toán năm theo quy định về quản lý thuế;\nlð) Kiểm tra hoạt động, số thu từ cung cấp dịch vụ thu phí sử dụng đường bộ cao tốc của đơn vị vận hành thu, nhà cung cấp dịch vụ thanh toán tiền sử dụng đường bộ để bảo đảm thu đúng, thu đủ, nộp đúng hạn khoản thu phí sử dụng đường bộ cao tốc vào tài khoản phí chờ nộp ngân sách của đơn vị quản lý thu; thanh quyết toán chỉ phí thuê dịch vụ của nhà cung cấp dịch vụ thanh toán điện tử giao thông đường bộ, đơn vị vận hành thu theo quy định tại hợp đồng cung cấp dịch vụ;"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "đ) Báo cáo quyết toán phí sử dụng đường bộ cao tốc theo quy định của pháp luật về ngân sách nhà nước."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "đ) Báo cáo quyết toán phí sử dụng đường bộ cao tốc theo quy định của pháp luật về ngân sách nhà nước."
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "2. Cơ quan nhượng quyền thu phí sử dụng đường bộ cao tốc có trách nhiệm:"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "2. Cơ quan nhượng quyền thu phí sử dụng đường bộ cao tốc có trách nhiệm:"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "a) Quản lý thu, nộp giá trị chuyển nhượng theo quy định của pháp luật và hợp đồng đã ký;"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "a) Quản lý thu, nộp giá trị chuyển nhượng theo quy định của pháp luật và hợp đồng đã ký;"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "b) Tổ chức thực biện kiểm tra, giám sát việc thực hiện hợp đồng nhượng quyền thu phí theo hợp đồng đã ký kết và pháp luật có liên quan;"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "b) Tổ chức thực biện kiểm tra, giám sát việc thực hiện hợp đồng nhượng quyền thu phí theo hợp đồng đã ký kết và pháp luật có liên quan;"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "c) Kiểm tra hoạt động thu phí của đơn vị nhận chuyển nhượng thu phí bảo đảm thu đúng, thu đủ;"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "c) Kiểm tra hoạt động thu phí của đơn vị nhận chuyển nhượng thu phí bảo đảm thu đúng, thu đủ;"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "đ) Báo cáo quyết toán về công tác quản lý hợp đồng chuyển nhượng theo quy định."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "đ) Báo cáo quyết toán về công tác quản lý hợp đồng chuyển nhượng theo quy định."
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "3. Tổ chức nhận nhượng quyền thu phí sử dụng đường bộ cao tốc có trách nhiệm:"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "3. Tổ chức nhận nhượng quyền thu phí sử dụng đường bộ cao tốc có trách nhiệm:"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "a) Nộp số tiền nhận nhượng quyền vào ngân sách nhà nước theo quy định của pháp luật và hợp đồng đã ký;"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "a) Nộp số tiền nhận nhượng quyền vào ngân sách nhà nước theo quy định của pháp luật và hợp đồng đã ký;"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "b) Thực hiện báo cáo định kỳ, báo cáo đột xuất theo quy định. Hằng năm, gửi báo cáo doanh thu kèm theo báo cáo tài chính đã được kiểm toán theo quy định về cơ quan có thẩm quyền trước ngày 3Í tháng 3 năm sau để thực hiện quản lý hợp đồng theo quy định."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "b) Thực hiện báo cáo định kỳ, báo cáo đột xuất theo quy định. Hằng năm, gửi báo cáo doanh thu kèm theo báo cáo tài chính đã được kiểm toán theo quy định về cơ quan có thẩm quyền trước ngày 3Í tháng 3 năm sau để thực hiện quản lý hợp đồng theo quy định."
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "4. Đơn vị vận hành thu có trách nhiệm:"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "4. Đơn vị vận hành thu có trách nhiệm:"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "a) Thực hiện nhiệm vụ đối soát số liệu thu phí giữa lưu lượng phương tiện thực tế lưu thông với lưu lượng phương tiện thực hiện thu phí của nhà cung cấp dịch vụ thanh toán tiền sử dụng đường bộ bảo đảm thu đúng, thu đủ theo quy định về thu phí sử dụng đường bộ cao tốc và hợp đồng cung cấp dịch vụ vận hành thu phí;"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "a) Thực hiện nhiệm vụ đối soát số liệu thu phí giữa lưu lượng phương tiện thực tế lưu thông với lưu lượng phương tiện thực hiện thu phí của nhà cung cấp dịch vụ thanh toán tiền sử dụng đường bộ bảo đảm thu đúng, thu đủ theo quy định về thu phí sử dụng đường bộ cao tốc và hợp đồng cung cấp dịch vụ vận hành thu phí;"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "b) Thực hiện báo cáo định kỳ, báo cáo đột xuất theo quy định. Hằng năm, gửi báo cáo quyết toán thu phí sử dụng đường bộ cao tốc trong năm về đơn vị quản lý thu trước ngày 30 tháng 01 năm sau đề thực hiện quyết toán theo quy định tại hợp đồng."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "b) Thực hiện báo cáo định kỳ, báo cáo đột xuất theo quy định. Hằng năm, gửi báo cáo quyết toán thu phí sử dụng đường bộ cao tốc trong năm về đơn vị quản lý thu trước ngày 30 tháng 01 năm sau đề thực hiện quyết toán theo quy định tại hợp đồng."
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "5. Nhà cung cấp dịch vụ thanh toán tiền sử dụng đường bộ có trách nhiệm:"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "5. Nhà cung cấp dịch vụ thanh toán tiền sử dụng đường bộ có trách nhiệm:"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "a) Thực hiện nhiệm vụ đối soát số liệu thu phí giữa lưu lượng phương tiện thực tế lưu thông với lưu lượng phương tiện thực hiện thu phí với đơn vị vận hành thu theo quy định về thanh toán điện tử giao thông đường bộ để xác định số phí sử dụng đường bộ cao tốc phải thu; chuyền số tiền phí sử dụng đường bộ cao tốc ` đúng hạn vào tài khoản phí chờ nộp ngân sách của đơn vị quản lý thu phí theo qủy\nđịnh và hợp đồng cung cấp dịch vụ thanh toán điện tử.\nTrường hợp nhà cung cấp dịch vụ thanh toán tiền sử dụng đường bộ đồng thời là đơn vị vận hành thu, nhà cung cấp dịch vụ thanh toán tiền sử dụng đường bộ thực hiện đối soát số liệu thu phí giữa lưu lượng thực tế lưu thông với lưu lượng phương thực hiện thu phí bảo đảm thu đúng, thu đủ theo quy định;"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "a) Thực hiện nhiệm vụ đối soát số liệu thu phí giữa lưu lượng phương tiện thực tế lưu thông với lưu lượng phương tiện thực hiện thu phí với đơn vị vận hành thu theo quy định về thanh toán điện tử giao thông đường bộ để xác định số phí sử dụng đường bộ cao tốc phải thu; chuyền số tiền phí sử dụng đường bộ cao tốc ` đúng hạn vào tài khoản phí chờ nộp ngân sách của đơn vị quản lý thu phí theo qủy\nđịnh và hợp đồng cung cấp dịch vụ thanh toán điện tử.\nTrường hợp nhà cung cấp dịch vụ thanh toán tiền sử dụng đường bộ đồng thời là đơn vị vận hành thu, nhà cung cấp dịch vụ thanh toán tiền sử dụng đường bộ thực hiện đối soát số liệu thu phí giữa lưu lượng thực tế lưu thông với lưu lượng phương thực hiện thu phí bảo đảm thu đúng, thu đủ theo quy định;"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "b) Thực hiện báo cáo định kỳ, báo cáo đột xuất theo quy định. Hằng năm, , gửi báo cáo quyết toán thu phí sử dụng đường bộ cao tốc trong năm về đơn vị quản lý thu trước ngày 30 tháng 01 năm sau để thực hiện quyết toán theo quy định tại hợp đồng."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "b) Thực hiện báo cáo định kỳ, báo cáo đột xuất theo quy định. Hằng năm, , gửi báo cáo quyết toán thu phí sử dụng đường bộ cao tốc trong năm về đơn vị quản lý thu trước ngày 30 tháng 01 năm sau để thực hiện quyết toán theo quy định tại hợp đồng."
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "6. Bộ "
+        ],
+        [
+         "-",
+         "Giao thông vận tải"
+        ],
+        [
+         "=",
+         ", Ủy ban nhân dân cấp tỉnh, thành phố trực thuộc | trung ương có trách nhiệm: ("
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "6. Bộ "
+        ],
+        [
+         "+",
+         "Xây dựng"
+        ],
+        [
+         "=",
+         ", Ủy ban nhân dân cấp tỉnh, thành phố trực thuộc | trung ương có trách nhiệm: ("
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "=",
+         "a) Kiểm tra việc tổ chức thực hiện công tác quản lý thu phí sử dụng đường bộ cao tốc thuộc phạm vì quản lý; tổ chức tuyên truyền để tạo sự đồng thuận trong xã hội, bảo đảm an nỉnh, an toàn, kịp thời giải quyết các vấn đề phát sinh trong quá trình thu phí theo quy định của pháp luật;"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "a) Kiểm tra việc tổ chức thực hiện công tác quản lý thu phí sử dụng đường bộ cao tốc thuộc phạm vì quản lý; tổ chức tuyên truyền để tạo sự đồng thuận trong xã hội, bảo đảm an nỉnh, an toàn, kịp thời giải quyết các vấn đề phát sinh trong quá trình thu phí theo quy định của pháp luật;"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "b) Tổng hợp dự toán thu phí sử dụng đường bộ cao tốc trong dự toán ngân sách hằng năm, gửi Bộ Tài chính cùng thời điểm thảo luận dự toán thu - chí ngân sách nhà nước hằng năm theo quy định của Luật Ngân sách nhà nước."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "b) Tổng hợp dự toán thu phí sử dụng đường bộ cao tốc trong dự toán ngân sách hằng năm, gửi Bộ Tài chính cùng thời điểm thảo luận dự toán thu - chí ngân sách nhà nước hằng năm theo quy định của Luật Ngân sách nhà nước."
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "7. Cơ quan nhượng quyền thu phí sử dụng đường bộ cao tốc, tổ chức nhận nhượng quyên thu phí sử dụng đường bộ cao tốc, đơn vị vận hành thu, nhà cung cấp dịch vụ thanh toán tiền sử dụng đường bộ thực hiện báo cáo quyết toán vê công tác quản lý hợp đồng chuyển nhượng; báo cáo doanh thu; báo cáo quyết toán phí sử dụng đường bộ; báo cáo định kỳ, đột xuất theo quy định tại hợp đồng và quy định của Bộ "
+        ],
+        [
+         "-",
+         "Giao thông vận tải"
+        ],
+        [
+         "=",
+         " về hoạt động của trạm thu phí đường bộ. j\n§. Chủ phương tiện giao thông đường bộ có trách nhiệm:"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "7. Cơ quan nhượng quyền thu phí sử dụng đường bộ cao tốc, tổ chức nhận nhượng quyên thu phí sử dụng đường bộ cao tốc, đơn vị vận hành thu, nhà cung cấp dịch vụ thanh toán tiền sử dụng đường bộ thực hiện báo cáo quyết toán vê công tác quản lý hợp đồng chuyển nhượng; báo cáo doanh thu; báo cáo quyết toán phí sử dụng đường bộ; báo cáo định kỳ, đột xuất theo quy định tại hợp đồng và quy định của Bộ "
+        ],
+        [
+         "+",
+         "Xây dựng"
+        ],
+        [
+         "=",
+         " về hoạt động của trạm thu phí đường bộ. j §. Chủ phương tiện giao thông đường bộ có trách nhiệm:"
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "=",
+         "a) Thanh toán phí sử dụng đường bộ cao tốc theo quy định;"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "a) Thanh toán phí sử dụng đường bộ cao tốc theo quy định;"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "b) Thông báo, kê khai phương tiện sử dụng loại vé đường bộ toàn quốc cho đơn vị quản lý thu và nhà cung cấp dịch vụ thanh toán tiền sử dụng đường bộ để thực hiện việc cập nhật trong toàn bộ hệ thống thu phí điện tử không dừng.\nli"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "b) Thông báo, kê khai phương tiện sử dụng loại vé đường bộ toàn quốc cho đơn vị quản lý thu và nhà cung cấp dịch vụ thanh toán tiền sử dụng đường bộ để thực hiện việc cập nhật trong toàn bộ hệ thống thu phí điện tử không dừng.\nli"
+        ]
+       ],
+       "same": true
       }
      ]
     }
@@ -173,19 +1343,19 @@
    "instructions": [
     {
      "text": "Sửa đổi, bổ sung Điều 3",
-     "result": "chưa có văn bản cũ"
+     "result": "ok"
     },
     {
      "text": "Sửa đổi, bổ sung Điều 10",
-     "result": "chưa có văn bản cũ"
+     "result": "ok"
     },
     {
      "text": "Thay thế cụm \"mức phí\" bằng cụm từ \"mức thu phí\" tại Điều 9.",
-     "result": "chưa có văn bản cũ"
+     "result": "ok"
     },
     {
      "text": "Thay thế cụm từ \"Bộ Giao thông vận tải\" bằng cụm từ \"Bộ Xây dựng\" tại khoản 2 Điều 1; Điều 9; khoản 6, khoản 7 Điều 12.",
-     "result": "chưa có văn bản cũ"
+     "result": "ok"
     }
    ]
   }

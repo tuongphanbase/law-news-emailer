@@ -16,18 +16,227 @@
    },
    "articles": [
     {
-     "num": "7",
-     "heading": "Điều 7. Phân cấp quản lý trường phổ thông dân tộc bán trú",
-     "status": "mới",
+     "num": "5",
+     "heading": "Điều 5. Tên trường, biển tên trường",
+     "status": "sửa",
      "rows": [
+      {
+       "old": [
+        [
+         "=",
+         "Điều 5. Tên trường, biển tên trường"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "Điều 5. Tên trường, biển tên trường"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "1. Tên trường được quy định như sau: Trường phổ thông dân tộc bán trú + cấp học (tiểu học; trung học cơ sở; tiêu học và trung học cơ sở) + tên riêng của trường,"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "1. Tên trường được quy định như sau: Trường phổ thông dân tộc bán trú + cấp học (tiểu học; trung học cơ sở; tiêu học và trung học cơ sở) + tên riêng của trường,"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "2. Tên trường được ghi trên quyết định thành lập trường, con dấu của trường, biển tên trường và giây tờ giao dịch."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "2. Tên trường được ghi trên quyết định thành lập trường, con dấu của trường, biển tên trường và giây tờ giao dịch."
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "-",
+         "3. Biển tên trường ghi những nội dung sau:"
+        ]
+       ],
+       "new": null,
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "-",
+         "a) Góc phía trên bên trái: - Dòng thứ nhất: Ủy ban nhân dân huyện, quận, thị xã, thành phố thuộc tỉnh (sau đây gọi chung là Ủy ban nhân dân cập huyện) và tên huyện; - Dòng thứ hai: Phòng Giáo dục và Đào tạo."
+        ]
+       ],
+       "new": null,
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "-",
+         "b) Ở giữa ghi tên trường theo quy định tại khoản 1 của Điều này. Đối với trường PTDTBT tiêu học, trường PTDTBT tiêu học và trung học cơ sở có điểm trường, tên điểm trường ghi dưới tên trường."
+        ]
+       ],
+       "new": null,
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "-",
+         "c) Dưới cùng ghỉ địa chỉ, số điện thoại, email, website (nếu có) của nhà trường."
+        ]
+       ],
+       "new": null,
+       "same": false
+      },
       {
        "old": null,
        "new": [
         [
          "+",
-         "Điều 7. Phân cấp quản lý trường phổ thông dân tộc bán trú"
+         "4, Biển tên trường ghỉ những nội dung sau:"
         ]
        ],
+       "same": false
+      },
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "4. Tên trường và biển tên trường của trường PTDTBT có phân hiệu, điểm trường được quy định như sau:"
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "a) Tại trường chính: Thực hiện theo quy định tại khoản 1, khoản 2 và\nkhoản 3 Điều này; lu?"
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "a) Góc phía trên bên trái: Ủy ban nhân dân xã/phường/đặc khu (sau đây gọi chung là Ủy ban nhân dân cấp xã) và tên đơn vị hành chính cấp xã;"
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "b) Ở giữa ghi tên trường theo quy định tại khoản 1 của Điều này;"
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "e) Dưới cùng ghi địa chỉ, số điện thoại, email, website (nếu có) của nhà trường."
+        ]
+       ],
+       "same": false
+      }
+     ]
+    },
+    {
+     "num": "7",
+     "heading": "Điều 7. Phân cấp quản lý trường phổ thông dân tộc bán trú",
+     "status": "sửa",
+     "rows": [
+      {
+       "old": [
+        [
+         "=",
+         "Điều 7. Phân cấp "
+        ],
+        [
+         "-",
+         "quần"
+        ],
+        [
+         "=",
+         " lý trường "
+        ],
+        [
+         "-",
+         "phố thông đân"
+        ],
+        [
+         "=",
+         " tộc bán trú"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "Điều 7. Phân cấp "
+        ],
+        [
+         "+",
+         "quản"
+        ],
+        [
+         "=",
+         " lý trường "
+        ],
+        [
+         "+",
+         "phổ thông dân"
+        ],
+        [
+         "=",
+         " tộc bán trú"
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "-",
+         "1. Trường PTDTBT tiểu học, trường PTDTBT trung học cơ sở và trường\nPTDTBT tiêu học và trung học cơ sở do Chủ tịch Ủy ban nhân dân cập huyện quyết định thành lập và Ủy ban nhân dân cập huyện quản lý."
+        ]
+       ],
+       "new": null,
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "-",
+         "2. Phòng Giáo dục và Đào tạo giúp Ủy ban nhân dân cấp huyện thực hiện chức năng quản lý nhà nước về giáo dục đôi với trường PTDTBT tiêu học, trường PTDTBT trung học cơ sở và trường PTDTBT tiệu học và trung học cơ sở."
+        ]
+       ],
+       "new": null,
        "same": false
       },
       {
@@ -45,16 +254,12 @@
    ],
    "instructions": [
     {
-     "text": "Sửa đổi, bổ sung khoản 3, khoản 4 của Điều 5",
-     "result": "không đọc được nội dung mới"
-    },
-    {
      "text": "Sửa đổi, bổ sung khoản 3 Điều 5 như sau:",
-     "result": "không thấy Điều 5"
+     "result": "ok"
     },
     {
      "text": "Bổ sung khoản 4 Điều 5 như sau:",
-     "result": "không thấy Điều 5"
+     "result": "ok"
     },
     {
      "text": "Sửa đổi, bổ sung Điều 7",
@@ -72,28 +277,268 @@
    },
    "articles": [
     {
-     "num": "5",
-     "heading": "Điều 5. Tên trường, biển tên trường",
-     "status": "mới",
+     "num": "2",
+     "heading": "Điều 2. Trường phố thông dân tộc nội trú và học sinh dân tộc nội trú",
+     "status": "sửa",
      "rows": [
       {
-       "old": null,
+       "old": [
+        [
+         "=",
+         "Điều 2. Trường phố thông dân tộc nội trú và học sinh dân tộc nội trú"
+        ]
+       ],
        "new": [
         [
+         "=",
+         "Điều 2. Trường phố thông dân tộc nội trú và học sinh dân tộc nội trú"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "1, Trường PTDTNT được Nhà nước thành lập cho học sinh là người dân tộc thiểu số, học sinh thuộc gia đình định cư lâu dài tại vùng có điều kiện kinh tế - xã hội đặc biệt khó khăn nhằm mục tiêu tạo nguồn đào tạo nhân lực có chất lượng cho vùng đồng bào dân tộc thiểu số và miền núi, vùng có điều kiện kinh tế - xã hội đặc\nbiệt khó khăn."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "1, Trường PTDTNT được Nhà nước thành lập cho học sinh là người dân tộc thiểu số, học sinh thuộc gia đình định cư lâu dài tại vùng có điều kiện kinh tế - xã hội đặc biệt khó khăn nhằm mục tiêu tạo nguồn đào tạo nhân lực có chất lượng cho vùng đồng bào dân tộc thiểu số và miền núi, vùng có điều kiện kinh tế - xã hội đặc\nbiệt khó khăn."
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "2. Học sinh dân tộc nội trú"
+        ],
+        [
+         "-",
+         ":"
+        ],
+        [
+         "=",
+         " Học sinh thuộc đối tượng quy định tại Điều 9 "
+        ],
+        [
+         "-",
+         "của "
+        ],
+        [
+         "=",
+         "Quy chế này được tuyển vào học "
+        ],
+        [
+         "-",
+         "ở"
+        ],
+        [
+         "=",
+         " trường PTDTNT."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "2. Học sinh dân tộc nội trú"
+        ],
+        [
          "+",
+         " là"
+        ],
+        [
+         "=",
+         " học sinh thuộc đối tượng quy định tại Điều 9 Quy chế này được tuyển vào học "
+        ],
+        [
+         "+",
+         "tại"
+        ],
+        [
+         "=",
+         " trường PTDTNT"
+        ],
+        [
+         "+",
+         " hoặc tại cơ sở giáo dục phổ thông được cấp có thẩm quyền giao nhiệm vụ giáo dục học sinh dân tộc nội trú"
+        ],
+        [
+         "=",
+         "."
+        ]
+       ],
+       "same": false
+      }
+     ]
+    },
+    {
+     "num": "5",
+     "heading": "Điều 5. Tên trường, biển tên trường",
+     "status": "sửa",
+     "rows": [
+      {
+       "old": [
+        [
+         "=",
          "Điều 5. Tên trường, biển tên trường"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "Điều 5. Tên trường, biển tên trường"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "1. Việc đặt tên trường PTDTNT được quy định như sau\nTrường PTDTNT trung học cơ sở"
+        ],
+        [
+         "-",
+         " (hoặc:"
+        ],
+        [
+         "=",
+         " PTDTNT trung học "
+        ],
+        [
+         "-",
+         "phê thông;"
+        ],
+        [
+         "=",
+         "\nPTDTNT trung học cơ Sở và trung học "
+        ],
+        [
+         "-",
+         "phổ thông) +"
+        ],
+        [
+         "=",
+         " tên riêng"
+        ],
+        [
+         "-",
+         " (nếu có) + tên đơn vị hành chính cấp huyện (hoặc cấp tỉnh). |\n: 2."
+        ],
+        [
+         "=",
+         " Tên trường được ghi trên quyết định thành lập, biển tên trường, con"
+        ],
+        [
+         "-",
+         ":"
+        ],
+        [
+         "=",
+         " dấu và giây tờ giao "
+        ],
+        [
+         "-",
+         "địch"
+        ],
+        [
+         "=",
+         " của trường."
+        ],
+        [
+         "-",
+         " 3, Biển tên trường ghi những nội dung sau"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "1. Việc đặt tên trường PTDTNT được quy định như sau"
+        ],
+        [
+         "+",
+         ":"
+        ],
+        [
+         "=",
+         "\nTrường PTDTNT trung học cơ sở"
+        ],
+        [
+         "+",
+         "(rường"
+        ],
+        [
+         "=",
+         " PTDTNT trung học "
+        ],
+        [
+         "+",
+         "phổ thông/trường"
+        ],
+        [
+         "=",
+         " PTDTNT trung học cơ sở và trung học "
+        ],
+        [
+         "+",
+         "phô thông và"
+        ],
+        [
+         "=",
+         " tên riêng"
+        ],
+        [
+         "+",
+         ".\n2,"
+        ],
+        [
+         "=",
+         " Tên trường được ghi trên quyết định thành lập, biển tên trường, con dấu và giây tờ giao "
+        ],
+        [
+         "+",
+         "dịch"
+        ],
+        [
+         "=",
+         " của trường."
         ]
        ],
        "same": false
       },
       {
-       "old": null,
-       "new": [
+       "old": [
         [
-         "+",
-         "1. Việc đặt tên trường PTDTNT được quy định như sau:\nTrường PTDTNT trung học cơ sở(rường PTDTNT trung học phổ thông/trường PTDTNT trung học cơ sở và trung học phô thông và tên riêng.\n2, Tên trường được ghi trên quyết định thành lập, biển tên trường, con dấu và giây tờ giao dịch của trường."
+         "-",
+         "a) Góc phía trên, bên trái - Đối với trường PTDTNT trung học cơ sở\nDòng thứ nhất: Ủy ban nhân dân huyện, quận, thị xã, thành phố thuộc tỉnh, thành phố trực thuộc Trung ương (sau đây gọi chung là Ủy ban nhân dân cấp huyện) và tên huyện;\nDòng thứ hai: Phòng Giáo dục và Đảo tạo;\n- Đối với trường PTDTNT có cấp học cao nhất là cấp trung học. phổ thông\nDòng thứ nhất: Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương (sau đây gọi chung là Ủy ban nhân dân cập tỉnh) và tên tỉnh;\nDòng thứ hai: Sở Giáo dục và Đào tạo;"
         ]
        ],
+       "new": null,
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "-",
+         "b) Ở giữa ghi tên trường theo quy định tại khoản 1 của Điều này;"
+        ]
+       ],
+       "new": null,
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "-",
+         "c) Dưới cùng là địa chỉ, số điện thoại, email, website (nếu có) của nhà trường."
+        ]
+       ],
+       "new": null,
        "same": false
       },
       {
@@ -169,16 +614,853 @@
      ]
     },
     {
-     "num": "9",
-     "heading": "Điều 9. Đối tượng tuyển sinh",
-     "status": "mới",
+     "num": "6",
+     "heading": "Điều 6. Phân cấp quản lý",
+     "status": "sửa",
      "rows": [
       {
+       "old": [
+        [
+         "=",
+         "Điều 6. Phân cấp quản lý"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "Điều 6. Phân cấp quản lý"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "1"
+        ],
+        [
+         "-",
+         "."
+        ],
+        [
+         "=",
+         " Trường PTDTNT trung học cơ sở do "
+        ],
+        [
+         "-",
+         "Chủ tịch "
+        ],
+        [
+         "=",
+         "Ủy ban nhân dân cấp "
+        ],
+        [
+         "-",
+         "tỉnh quyết định thành lập, Ủy ban nhân dân cấp huyện"
+        ],
+        [
+         "=",
+         " quản lý."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "1"
+        ],
+        [
+         "+",
+         ","
+        ],
+        [
+         "=",
+         " Trường PTDTNT trung học cơ sở do Ủy ban nhân dân cấp "
+        ],
+        [
+         "+",
+         "xã"
+        ],
+        [
+         "=",
+         " quản lý."
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "=",
+         "2"
+        ],
+        [
+         "-",
+         "."
+        ],
+        [
+         "=",
+         " Trường PTDTNT có cấp học cao nhất là cấp trung học phổ thông do "
+        ],
+        [
+         "-",
+         "Chủ tịch Ủy ban nhân dân cấp tỉnh quyệt định thành lập, "
+        ],
+        [
+         "=",
+         "Sở Giáo dục và Đào tạo quản lý."
+        ],
+        [
+         "-",
+         " Sở Giáo dục và Đào tạo phôi hợp với Ủy ban nhân dân cấp huyện xây dựng nội dung phôi hợp quản lý và tổ chức các hoạt động giáo dục liên quan đến trường PTDTNT trung học cơ sở và trung học phô thông."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "2"
+        ],
+        [
+         "+",
+         ","
+        ],
+        [
+         "=",
+         " Trường PTDTNT có cấp học cao nhất là cấp trung học phổ thông do Sở Giáo dục và Đào tạo quản lý."
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "=",
+         "3. Trường Hữu Nghị 80, Trường Hữu Nghị T78 và Trường Phổ thông Vùng cao Việt Bắc do bộ, ngành trung ương quản lý; chịu Sự phối hợp quản lý của Sở Giáo dục và Đào tạo nơi trường đặt trụ sở về thực hiện chương trình, tổ chức thi tốt nghiệp và cấp bằng tốt nghiệp."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "3. Trường Hữu Nghị 80, Trường Hữu Nghị T78 và Trường Phổ thông Vùng cao Việt Bắc do bộ, ngành trung ương quản lý; chịu Sự phối hợp quản lý của Sở Giáo dục và Đào tạo nơi trường đặt trụ sở về thực hiện chương trình, tổ chức thi tốt nghiệp và cấp bằng tốt nghiệp."
+        ]
+       ],
+       "same": true
+      }
+     ]
+    },
+    {
+     "num": "9",
+     "heading": "Điều 9. Đối tượng tuyển sinh",
+     "status": "sửa",
+     "rows": [
+      {
+       "old": [
+        [
+         "=",
+         "Điều 9. Đối tượng "
+        ],
+        [
+         "-",
+         "tuyến"
+        ],
+        [
+         "=",
+         " sinh"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "Điều 9. Đối tượng "
+        ],
+        [
+         "+",
+         "tuyển"
+        ],
+        [
+         "=",
+         " sinh"
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "=",
+         "1. Học sinh là người dân tộc thiểu số mà bản thân và cha hoặc mẹ hoặc người giám hộ thường trú "
+        ],
+        [
+         "-",
+         "từ "
+        ],
+        [
+         "=",
+         "36 tháng liên tục trở lên tính đến ngày nộp hồ "
+        ],
+        [
+         "-",
+         "sợ tuyên"
+        ],
+        [
+         "=",
+         " sinh tại:"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "1. Học sinh là người dân tộc thiểu số mà bản thân và cha hoặc mẹ hoặc người giám hộ thường trú 36 tháng liên tục trở lên tính đến ngày nộp hồ "
+        ],
+        [
+         "+",
+         "sơ tuyển"
+        ],
+        [
+         "=",
+         " sinh tại:"
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "=",
+         "a) "
+        ],
+        [
+         "-",
+         "Xã, phường, thị trần khu vực II và thôn"
+        ],
+        [
+         "=",
+         " đặc biệt khó khăn vùng đồng "
+        ],
+        [
+         "-",
+         "bào"
+        ],
+        [
+         "=",
+         " dân tộc thiểu số và miền núi,"
+        ],
+        [
+         "-",
+         " Các xã đặc biệt khó khăn"
+        ],
+        [
+         "=",
+         " vùng bãi ngang ven biển và hải đảo theo quy định của cấp có thẩm quyền (sau đây gọi chung là "
+        ],
+        [
+         "-",
+         "xã,\nthôn"
+        ],
+        [
+         "=",
+         " đặc biệt khó khăn);"
+        ],
+        [
+         "-",
+         " |\nỈ"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "a) "
+        ],
+        [
+         "+",
+         "Thôn, xã"
+        ],
+        [
+         "=",
+         " đặc biệt khó khăn vùng đồng "
+        ],
+        [
+         "+",
+         "bảo"
+        ],
+        [
+         "=",
+         " dân tộc thiểu số và miền núi, vùng bãi ngang ven biển và hải đảo theo quy định của cấp có thẩm quyền (sau đây gọi chung là "
+        ],
+        [
+         "+",
+         "thôn, xã"
+        ],
+        [
+         "=",
+         " đặc biệt khó khăn);"
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "=",
+         "b) "
+        ],
+        [
+         "-",
+         "xã, phường, thị trấn khu vực H và khu vực Ï"
+        ],
+        [
+         "=",
+         " vùng đồng bào dân tộc thiểu số và miền núi theo quy định của cấp có thẩm quyền."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "b) "
+        ],
+        [
+         "+",
+         "Thôn"
+        ],
+        [
+         "=",
+         " vùng đồng bào dân"
+        ],
+        [
+         "+",
+         " tộc thiểu số và miền núi; xã, phường, đặc khu thuộc khu vực II hoặc khu vực I vùng đồng bào ân"
+        ],
+        [
+         "=",
+         " tộc thiểu số và miền núi theo quy định của cấp có thẩm quyền."
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "=",
+         "2. Học sinh dân tộc thiểu số rất ít người được quy định tại Nghị định số "
+        ],
+        [
+         "-",
+         "57/2017"
+        ],
+        [
+         "=",
+         "/NĐ-CP ngày "
+        ],
+        [
+         "-",
+         "09 tháng 5 năm 2017"
+        ],
+        [
+         "=",
+         " của Chính phủ Quy định chính sách ưu tiên tuyển sinh"
+        ],
+        [
+         "-",
+         " và"
+        ],
+        [
+         "=",
+         " hỗ trợ học tập đối với "
+        ],
+        [
+         "-",
+         "trẻ mẫu giáo, học sinh, sinh viên"
+        ],
+        [
+         "=",
+         " dân tộc thiểu số rất ít người."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "2. Học sinh dân tộc thiểu số rất ít người được quy định tại Nghị định số "
+        ],
+        [
+         "+",
+         "423/2026"
+        ],
+        [
+         "=",
+         "/NĐ-CP ngày "
+        ],
+        [
+         "+",
+         "26 tháng 11 năm 2026"
+        ],
+        [
+         "=",
+         " của Chính phủ Quy định chính sách ưu tiên tuyển sinh"
+        ],
+        [
+         "+",
+         ","
+        ],
+        [
+         "=",
+         " hỗ trợ học tập đối với "
+        ],
+        [
+         "+",
+         "người học thuộc các"
+        ],
+        [
+         "=",
+         " dân tộc thiểu số rất ít người."
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "=",
+         "3. Học sinh là người dân tộc Kinh mà bản thân và cha hoặc mẹ hoặc người giám hộ thường trú "
+        ],
+        [
+         "-",
+         "từ "
+        ],
+        [
+         "=",
+         "36 tháng liên tục trở lên tính đến ngày nộp "
+        ],
+        [
+         "-",
+         "hồ"
+        ],
+        [
+         "=",
+         " sơ tuyển sinh tại các "
+        ],
+        [
+         "-",
+         "xã, thôn"
+        ],
+        [
+         "=",
+         " đặc biệt khó khăn. Trường "
+        ],
+        [
+         "-",
+         "PTDINT được. tuyến"
+        ],
+        [
+         "=",
+         " không quá 10% học sinh là người dân tộc Kinh trong tổng số chỉ tiêu tuyển mới hằng năm."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "3. Học sinh là người dân tộc Kinh mà bản thân và cha hoặc mẹ hoặc người giám hộ thường trú 36 tháng liên tục trở lên tính đến ngày nộp "
+        ],
+        [
+         "+",
+         "hỗ"
+        ],
+        [
+         "=",
+         " sơ tuyển sinh tại các "
+        ],
+        [
+         "+",
+         "thôn, xã"
+        ],
+        [
+         "=",
+         " đặc biệt khó khăn. Trường "
+        ],
+        [
+         "+",
+         "PTDTNT được tuyển"
+        ],
+        [
+         "=",
+         " không quá 10% học sinh là người dân tộc Kinh trong tổng số chỉ tiêu tuyển mới hằng năm."
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "=",
+         "4. Trường hợp học sinh thuộc đối tượng tuyển sinh quy định tại khoản 1, khoản 2 và khoản 3 Điều này nhỏ hơn quy mô của trường "
+        ],
+        [
+         "-",
+         "PTDINT"
+        ],
+        [
+         "=",
+         " trên địa bàn, Ủy ban nhân dân cấp tỉnh có "
+        ],
+        [
+         "-",
+         "thê"
+        ],
+        [
+         "=",
+         " quy định thêm vùng tạo "
+        ],
+        [
+         "-",
+         "nguồn"
+        ],
+        [
+         "=",
+         " đào tạo nhân lực cho các dân tộc để tuyển sinh "
+        ],
+        [
+         "-",
+         "thêm "
+        ],
+        [
+         "=",
+         "đối tượng là người dân tộc "
+        ],
+        [
+         "-",
+         "thiểu số thuộc hệ nghèo, cận nghèo"
+        ],
+        [
+         "=",
+         " mà bản thân và cha hoặc mẹ hoặc người giám hộ thường trú từ 36 tháng liên tục trở lên tại vùng này tính đến ngày nộp "
+        ],
+        [
+         "-",
+         "hỗ"
+        ],
+        [
+         "=",
+         " sơ tuyển sinh."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "4. Trường hợp học sinh thuộc đối tượng tuyển sinh quy định tại khoản 1, khoản 2 và khoản 3 Điều này nhỏ hơn quy mô của trường "
+        ],
+        [
+         "+",
+         "PTDTNT"
+        ],
+        [
+         "=",
+         " trên địa bàn, Ủy ban nhân dân cấp tỉnh có "
+        ],
+        [
+         "+",
+         "thể"
+        ],
+        [
+         "=",
+         " quy định thêm vùng tạo "
+        ],
+        [
+         "+",
+         "nguôn"
+        ],
+        [
+         "=",
+         " đào tạo nhân lực cho các dân tộc để tuyển sinh đối tượng là người dân tộc "
+        ],
+        [
+         "+",
+         "thiêu số"
+        ],
+        [
+         "=",
+         " mà bản thân và cha hoặc mẹ hoặc người giám hộ thường trú từ 36 tháng liên tục trở lên tại vùng này tính đến ngày nộp "
+        ],
+        [
+         "+",
+         "hồ"
+        ],
+        [
+         "=",
+         " sơ tuyển sinh."
+        ]
+       ],
+       "same": false
+      }
+     ]
+    },
+    {
+     "num": "10",
+     "heading": "Điều 10. Điều kiện và hồ sơ dự tuyển",
+     "status": "sửa",
+     "rows": [
+      {
+       "old": [
+        [
+         "=",
+         "Điều 10. Điều kiện và hồ sơ dự tuyển"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "Điều 10. Điều kiện và hồ sơ dự tuyển"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "1. Điều kiện dự tuyển"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "1. Điều kiện dự tuyển"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "a) Thuộc đối tượng tuyến sinh quy định tại Điều 9 của Quy chế này;"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "a) Thuộc đối tượng tuyến sinh quy định tại Điều 9 của Quy chế này;"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "b) Đảm bảo các quy định tại Quy chế tuyển sinh trung học cơ sở và tuyên sinh trung học phô thông do Bộ Giáo dục và Đào tạo ban hành."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "b) Đảm bảo các quy định tại Quy chế tuyển sinh trung học cơ sở và tuyên sinh trung học phô thông do Bộ Giáo dục và Đào tạo ban hành."
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "2"
+        ],
+        [
+         "-",
+         "."
+        ],
+        [
+         "=",
+         " Hồ sơ dự tuyển"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "2"
+        ],
+        [
+         "+",
+         ","
+        ],
+        [
+         "=",
+         " Hồ sơ dự tuyển"
+        ],
+        [
+         "+",
+         " gồm:"
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "=",
+         "a) "
+        ],
+        [
+         "-",
+         "Tuyên sinh trung học cơ sở\n- Bản sao giấy khai sinh hợp lệ;\n- Căn cứ hợp pháp đề xác nhận"
+        ],
+        [
+         "=",
+         " thông tin "
+        ],
+        [
+         "-",
+         "về cư trú;\n- Học bạ cấp tiểu học hoặc các hồ sơ khác có giá trị thay thế học bạ;\n- Giấy xác nhận chế độ ưu tiên do cơ quan có thẩm quyền cấp (nếu có);"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "a) "
+        ],
+        [
+         "+",
+         "Bản kê khai"
+        ],
+        [
+         "=",
+         " thông tin "
+        ],
+        [
+         "+",
+         "học sinh bao gồm: Họ và tên, ngày tháng năm sinh, số Căn cước công dân/sô Căn cước, địa chỉ thường trú của học sinh, cha hoặc mẹ hoặc người giám hộ:\n3“"
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "=",
+         "b) "
+        ],
+        [
+         "-",
+         "Tuyển sinh trung học phổ thông\n- Bản sao giấy khai sinh hợp lệ;\n- Căn cứ hợp pháp để xác nhận thông tin về cư trú;\n- Bản sao chứng thực hoặc bản chụp/photo kèm bản chính để đối chiếu\nbằng tốt nghiệp trung học cơ sở hoặc giây chứng nhận tốt nghiệp trung học cơ sở tạm thời;\n- Học bạ cập trung học cơ SỞ; - Giấy xác nhận"
+        ],
+        [
+         "=",
+         " chế độ ưu tiên do cơ quan có thẩm quyền cấp"
+        ],
+        [
+         "-",
+         " (nêu có).\n6 LỞ"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "b) "
+        ],
+        [
+         "+",
+         "Minh chứng hưởng"
+        ],
+        [
+         "=",
+         " chế độ ưu tiên"
+        ],
+        [
+         "+",
+         " (nếu có)"
+        ],
+        [
+         "=",
+         " do cơ quan có thẩm quyền cấp"
+        ],
+        [
+         "+",
+         ", trong trường hợp chưa khai thác được thông tin trên cơ sở dữ liệu."
+        ]
+       ],
+       "same": false
+      }
+     ]
+    },
+    {
+     "num": "11",
+     "heading": "Điều 11. Phương thức tuyển sinh, chế độ ưu tiên và tuyên thắng",
+     "status": "sửa",
+     "rows": [
+      {
+       "old": [
+        [
+         "=",
+         "Điều 11. Phương thức tuyển sinh, chế độ ưu tiên và tuyên thắng"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "Điều 11. Phương thức tuyển sinh, chế độ ưu tiên và tuyên thắng"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "1. Phương thức tuyên sinh và chế độ ưu tiên được thực hiện theo quy ị định tại Quy chế tuyên sinh trung học cơ sở và tuyển sinh trung học phô thông , do Bộ Giáo dục và Đào tạo ban hành. l Ị"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "1. Phương thức tuyên sinh và chế độ ưu tiên được thực hiện theo quy ị định tại Quy chế tuyên sinh trung học cơ sở và tuyển sinh trung học phô thông , do Bộ Giáo dục và Đào tạo ban hành. l Ị"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "-",
+         "2. Tuyển thẳng [?] Tuyển thẳng vào trường PTDTNT các đối tượng sau:"
+        ]
+       ],
+       "new": null,
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "-",
+         "a) Học sinh dân tộc thiểu số rất ít người;"
+        ]
+       ],
+       "new": null,
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "-",
+         "b) Học sinh trung học cơ sở thuộc đối tượng quy định tại Điều 9 của Quy. chế này đạt giải cấp quốc gia, quốc tế về văn hóa, văn nghệ, thể dục thế thao, khoa . học, kỹ thuật được tuyên thẳng vào học trường PTDTNT trung học phô thông;"
+        ]
+       ],
+       "new": null,
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "-",
+         "c) Học sinh tiểu học thuộc đối tượng quy định tại Điều 9 của Quy. chế này. | đạt giải cấp tỉnh trở lên về văn hóa, văn nghệ, thể dục thê thao được tuyển thẳng ' vào học trường PTDTNT trung học cơ sở."
+        ]
+       ],
+       "new": null,
+       "same": false
+      },
+      {
        "old": null,
        "new": [
         [
          "+",
-         "Điều 9. Đối tượng tuyển sinh"
+         "2, Tuyến thắng vào trường PTDTNT các đối tượng sau:"
         ]
        ],
        "same": false
@@ -188,7 +1470,7 @@
        "new": [
         [
          "+",
-         "1. Học sinh là người dân tộc thiểu số mà bản thân và cha hoặc mẹ hoặc người giám hộ thường trú 36 tháng liên tục trở lên tính đến ngày nộp hồ sơ tuyển sinh tại:"
+         "a) Học sinh dân tộc thiểu số rất ít người quy định tại Nghị định số 423/2026/NĐ-CP ngày 26 tháng 11 năm 2026 của Chính phủ;"
         ]
        ],
        "same": false
@@ -198,50 +1480,194 @@
        "new": [
         [
          "+",
-         "a) Thôn, xã đặc biệt khó khăn vùng đồng bảo dân tộc thiểu số và miền núi, vùng bãi ngang ven biển và hải đảo theo quy định của cấp có thẩm quyền (sau đây gọi chung là thôn, xã đặc biệt khó khăn);"
+         "b) Học sinh thuộc đối tượng tuyển sinh quy định tại Điều 9 của Quy chế này đáp ứng các điều kiện tuyển thắng theo quy định của Bộ Giáo dục và Đào tạo về tuyển sinh, tiếp nhận học sinh đầu cấp."
+        ]
+       ],
+       "same": false
+      }
+     ]
+    },
+    {
+     "num": "12",
+     "heading": "Điều 12. Kế hoạch tuyến sinh, tổ chức tuyển sinh",
+     "status": "sửa",
+     "rows": [
+      {
+       "old": [
+        [
+         "=",
+         "Điều 12. Kế hoạch tuyến sinh, tổ chức tuyển sinh"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "Điều 12. Kế hoạch tuyến sinh, tổ chức tuyển sinh"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "1. Kế hoạch tuyển sinh |"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "1. Kế hoạch tuyển sinh |"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "a) Sở Giáo dục và Đào tạo lập kế hoạch tuyên sinh đối với trường.\nPTDTNT trên địa bàn tỉnh, trình Ủy ban nhân dân cấp tỉnh phê duyệt và ban: hành. Kế hoạch tuyển sinh gồm các nội dung chính sau: đối tượng, địa bản, phương thức, chỉ tiêu tuyến sinh; tỷ lệ tuyển sinh ở xã, thôn đặc biệt khó khăn, và các địa bàn khác; tổ chức công tác tuyến sinh;"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "a) Sở Giáo dục và Đào tạo lập kế hoạch tuyên sinh đối với trường.\nPTDTNT trên địa bàn tỉnh, trình Ủy ban nhân dân cấp tỉnh phê duyệt và ban: hành. Kế hoạch tuyển sinh gồm các nội dung chính sau: đối tượng, địa bản, phương thức, chỉ tiêu tuyến sinh; tỷ lệ tuyển sinh ở xã, thôn đặc biệt khó khăn, và các địa bàn khác; tổ chức công tác tuyến sinh;"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "b) Trường Hữu Nghị 80, Trường Hữu Nghị T78, Trường Phổ thông Vùng cao Việt Bắc lập kế hoạch tuyển sinh, báo cáo cơ quan chủ quản và trình Bộ Giáo đục và Đào tạo phê duyệt."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "b) Trường Hữu Nghị 80, Trường Hữu Nghị T78, Trường Phổ thông Vùng cao Việt Bắc lập kế hoạch tuyển sinh, báo cáo cơ quan chủ quản và trình Bộ Giáo đục và Đào tạo phê duyệt."
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "2. Tổ chức tuyển sinh"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "2. Tổ chức tuyển sinh"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "a) Sở Giáo "
+        ],
+        [
+         "-",
+         "đục"
+        ],
+        [
+         "=",
+         " và Đào tạo hướng dẫn "
+        ],
+        [
+         "-",
+         "tuyển sinh đối với các trường PTDTNT"
+        ],
+        [
+         "=",
+         " có cấp học cao nhất là trung học phổ thông "
+        ],
+        [
+         "-",
+         "và"
+        ],
+        [
+         "=",
+         " hướng dẫn "
+        ],
+        [
+         "-",
+         "tuyển sinh đối với các Phòng Giáo dục và Đào tạo"
+        ],
+        [
+         "=",
+         " có trường PTDTNT trung học cơ SỞ"
+        ],
+        [
+         "-",
+         ";"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "a) Sở Giáo "
+        ],
+        [
+         "+",
+         "dục"
+        ],
+        [
+         "=",
+         " và Đào tạo hướng dẫn "
+        ],
+        [
+         "+",
+         "trường PTDINT"
+        ],
+        [
+         "=",
+         " có cấp học Cao nhất là trung học phổ thông "
+        ],
+        [
+         "+",
+         "tổ chức tuyển sinh;"
+        ],
+        [
+         "=",
+         " hướng dẫn "
+        ],
+        [
+         "+",
+         "Ủy ban nhân dân cấp xã"
+        ],
+        [
+         "=",
+         " có trường PTDTNT trung học cơ sở"
+        ],
+        [
+         "+",
+         " đặt trên địa bàn chủ trì, phối hợp với Ủy ban nhân dân cập xã có đối tượng học sinh tham gia tuyển sinh thực hiện tuyển sinh theo Kế hoạch tuyển sinh của tỉnh/thành phố."
         ]
        ],
        "same": false
       },
       {
-       "old": null,
-       "new": [
+       "old": [
         [
-         "+",
-         "b) Thôn vùng đồng bào dân tộc thiểu số và miền núi; xã, phường, đặc khu thuộc khu vực II hoặc khu vực I vùng đồng bào ân tộc thiểu số và miền núi theo quy định của cấp có thẩm quyền."
+         "=",
+         "b) Trường Hữu Nghị 80, Trường Hữu Nghị T78 và Trường Phổ thông Vùng cao Việt Bắc tổ chức tuyển sinh theo kế hoạch được phê duyệt. ị ị"
         ]
        ],
-       "same": false
-      },
-      {
-       "old": null,
        "new": [
         [
-         "+",
-         "2. Học sinh dân tộc thiểu số rất ít người được quy định tại Nghị định số 423/2026/NĐ-CP ngày 26 tháng 11 năm 2026 của Chính phủ Quy định chính sách ưu tiên tuyển sinh, hỗ trợ học tập đối với người học thuộc các dân tộc thiểu số rất ít người."
+         "=",
+         "b) Trường Hữu Nghị 80, Trường Hữu Nghị T78 và Trường Phổ thông Vùng cao Việt Bắc tổ chức tuyển sinh theo kế hoạch được phê duyệt. ị ị"
         ]
        ],
-       "same": false
-      },
-      {
-       "old": null,
-       "new": [
-        [
-         "+",
-         "3. Học sinh là người dân tộc Kinh mà bản thân và cha hoặc mẹ hoặc người giám hộ thường trú 36 tháng liên tục trở lên tính đến ngày nộp hỗ sơ tuyển sinh tại các thôn, xã đặc biệt khó khăn. Trường PTDTNT được tuyển không quá 10% học sinh là người dân tộc Kinh trong tổng số chỉ tiêu tuyển mới hằng năm."
-        ]
-       ],
-       "same": false
-      },
-      {
-       "old": null,
-       "new": [
-        [
-         "+",
-         "4. Trường hợp học sinh thuộc đối tượng tuyển sinh quy định tại khoản 1, khoản 2 và khoản 3 Điều này nhỏ hơn quy mô của trường PTDTNT trên địa bàn, Ủy ban nhân dân cấp tỉnh có thể quy định thêm vùng tạo nguôn đào tạo nhân lực cho các dân tộc để tuyển sinh đối tượng là người dân tộc thiêu số mà bản thân và cha hoặc mẹ hoặc người giám hộ thường trú từ 36 tháng liên tục trở lên tại vùng này tính đến ngày nộp hồ sơ tuyển sinh."
-        ]
-       ],
-       "same": false
+       "same": true
       }
      ]
     }
@@ -249,23 +1675,19 @@
    "instructions": [
     {
      "text": "Sửa đổi, bổ sung khoản 2 của Điều 2",
-     "result": "không thấy Điều 2"
+     "result": "ok"
     },
     {
      "text": "Sửa đổi, bổ sung Điều 5",
      "result": "ok"
     },
     {
-     "text": "Sửa đổi, bổ sung khoản 1, khoản 2 của Điều 6",
-     "result": "không đọc được nội dung mới"
-    },
-    {
      "text": "Sửa đổi, bổ sung khoản 1 Điều 6 như sau:",
-     "result": "không thấy Điều 6"
+     "result": "ok"
     },
     {
      "text": "Sửa đổi, bổ sung khoản 2 Điều 6 như sau:",
-     "result": "không thấy Điều 6"
+     "result": "ok"
     },
     {
      "text": "Sửa đổi, bổ sung Điều 9",
@@ -273,15 +1695,15 @@
     },
     {
      "text": "Sửa đổi, bổ sung khoản 2 của Điều 10",
-     "result": "không thấy Điều 10"
+     "result": "ok"
     },
     {
      "text": "Sửa đổi, bổ sung khoản 2 của Điều 11",
-     "result": "không thấy Điều 11"
+     "result": "ok"
     },
     {
      "text": "Sửa đổi điểm a khoản 2 của Điều 12",
-     "result": "không thấy Điều 12"
+     "result": "ok"
     }
    ]
   },
@@ -364,11 +1786,11 @@
         ],
         [
          "=",
-         " xây dựng kế hoạch triển khai thực hiện việc tổ chức dạy học tiếng Việt cho trẻ là người dân tộc thiểu số trước khi vào lớp Một trên địa bàn; bố trí nhân sự, đảm"
+         " xây dựng kế hoạch triển khai thực hiện việc tổ chức dạy học tiếng Việt cho trẻ là người dân tộc thiểu số trước khi vào lớp Một trên địa bàn; bố trí nhân sự, "
         ],
         [
          "-",
-         " bảo"
+         "đảm bảo"
         ],
         [
          "=",
@@ -414,11 +1836,11 @@
         ],
         [
          "+",
-         "bảo "
+         "bảo đảm"
         ],
         [
          "=",
-         "đảm cơ sở vật chất, nguồn lực, kinh phí "
+         " cơ sở vật chất, nguồn lực, kinh phí "
         ],
         [
          "+",
@@ -477,15 +1899,7 @@
         ],
         [
          "-",
-         "chế"
-        ],
-        [
-         "=",
-         " "
-        ],
-        [
-         "-",
-         "độ"
+         "chế độ"
         ],
         [
          "=",
@@ -501,23 +1915,7 @@
         ],
         [
          "-",
-         "được"
-        ],
-        [
-         "=",
-         " "
-        ],
-        [
-         "-",
-         "phân"
-        ],
-        [
-         "=",
-         " "
-        ],
-        [
-         "-",
-         "công,"
+         "được phân công,"
         ],
         [
          "=",
@@ -525,11 +1923,11 @@
         ],
         [
          "-",
-         "hoạt động "
+         "hoạt động dạy"
         ],
         [
          "=",
-         "dạy học tiếng Việt cho trẻ là người dân tộc "
+         " học tiếng Việt cho trẻ là người dân tộc "
         ],
         [
          "-",
@@ -563,15 +1961,7 @@
         ],
         [
          "+",
-         "đầy"
-        ],
-        [
-         "=",
-         " "
-        ],
-        [
-         "+",
-         "đủ,"
+         "đầy đủ,"
         ],
         [
          "=",
@@ -587,31 +1977,15 @@
         ],
         [
          "+",
-         "em"
+         "em là người dân tộc thiêu số"
         ],
         [
          "=",
-         " "
+         " tham gia "
         ],
         [
          "+",
-         "là"
-        ],
-        [
-         "=",
-         " "
-        ],
-        [
-         "+",
-         "người dân tộc thiêu số"
-        ],
-        [
-         "=",
-         " tham gia dạy"
-        ],
-        [
-         "+",
-         ","
+         "dạy,"
         ],
         [
          "=",
@@ -804,55 +2178,7 @@
         ],
         [
          "-",
-         "Trưởng"
-        ],
-        [
-         "=",
-         " "
-        ],
-        [
-         "-",
-         "phòng"
-        ],
-        [
-         "=",
-         " "
-        ],
-        [
-         "-",
-         "Giáo"
-        ],
-        [
-         "=",
-         " "
-        ],
-        [
-         "-",
-         "dục"
-        ],
-        [
-         "=",
-         " "
-        ],
-        [
-         "-",
-         "và"
-        ],
-        [
-         "=",
-         " "
-        ],
-        [
-         "-",
-         "Đào"
-        ],
-        [
-         "=",
-         " "
-        ],
-        [
-         "-",
-         "tạo"
+         "Trưởng phòng Giáo dục và Đào tạo"
         ],
         [
          "=",
@@ -894,55 +2220,7 @@
         ],
         [
          "+",
-         "Chủ"
-        ],
-        [
-         "=",
-         " "
-        ],
-        [
-         "+",
-         "tịch"
-        ],
-        [
-         "=",
-         " "
-        ],
-        [
-         "+",
-         "Ủy"
-        ],
-        [
-         "=",
-         " "
-        ],
-        [
-         "+",
-         "ban"
-        ],
-        [
-         "=",
-         " "
-        ],
-        [
-         "+",
-         "nhân"
-        ],
-        [
-         "=",
-         " "
-        ],
-        [
-         "+",
-         "dân"
-        ],
-        [
-         "=",
-         " "
-        ],
-        [
-         "+",
-         "cấp xã"
+         "Chủ tịch Ủy ban nhân dân cấp xã"
         ],
         [
          "=",
@@ -1046,15 +2324,7 @@
         ],
         [
          "-",
-         "huyện, quận, thị"
-        ],
-        [
-         "=",
-         " xã"
-        ],
-        [
-         "-",
-         ", thành phố\n-_ thuộc tỉnh, thành phố thuộc thành phố trực thuộc Trung ương (sau đây gọi chung là Ủy ban nhân đân cấp huyện)"
+         "huyện, quận, thị xã, thành phố\n-_ thuộc tỉnh, thành phố thuộc thành phố trực thuộc Trung ương (sau đây gọi chung là Ủy ban nhân đân cấp huyện)"
         ],
         [
          "=",
@@ -1092,11 +2362,11 @@
         ],
         [
          "+",
-         "cấp"
+         "cấp xã"
         ],
         [
          "=",
-         " xã và các cơ quan có liên quan "
+         " và các cơ quan có liên quan "
         ],
         [
          "+",
@@ -1208,15 +2478,7 @@
         ],
         [
          "-",
-         "lý"
-        ],
-        [
-         "=",
-         "."
-        ],
-        [
-         "-",
-         " ¬"
+         "lý. ¬"
         ]
        ],
        "new": [
@@ -1242,11 +2504,7 @@
         ],
         [
          "+",
-         "ý của các cơ sở giáo dục quy định tại khoản 2 Điều 1 của Thông tư này trên địa bàn"
-        ],
-        [
-         "=",
-         "."
+         "ý của các cơ sở giáo dục quy định tại khoản 2 Điều 1 của Thông tư này trên địa bàn."
         ]
        ],
        "same": false
@@ -1283,87 +2541,7 @@
         ],
         [
          "-",
-         "phô"
-        ],
-        [
-         "=",
-         " "
-        ],
-        [
-         "-",
-         "thông"
-        ],
-        [
-         "=",
-         " "
-        ],
-        [
-         "-",
-         "thực"
-        ],
-        [
-         "=",
-         " "
-        ],
-        [
-         "-",
-         "hiện"
-        ],
-        [
-         "=",
-         " "
-        ],
-        [
-         "-",
-         "và"
-        ],
-        [
-         "=",
-         " "
-        ],
-        [
-         "-",
-         "tổ"
-        ],
-        [
-         "=",
-         " "
-        ],
-        [
-         "-",
-         "chức"
-        ],
-        [
-         "=",
-         " "
-        ],
-        [
-         "-",
-         "đạy"
-        ],
-        [
-         "=",
-         " "
-        ],
-        [
-         "-",
-         "học"
-        ],
-        [
-         "=",
-         " "
-        ],
-        [
-         "-",
-         "trực tuyến"
-        ],
-        [
-         "=",
-         ";"
-        ],
-        [
-         "-",
-         " kiểm tra, giám sát và"
+         "phô thông thực hiện và tổ chức đạy học trực tuyến; kiểm tra, giám sát và"
         ],
         [
          "=",
@@ -1379,15 +2557,7 @@
         ],
         [
          "-",
-         "tổ"
-        ],
-        [
-         "=",
-         " "
-        ],
-        [
-         "-",
-         "chức dạy học và kiểm tra, đánh giá kết quả học tập trực tuyến của các cơ sở giáo dục phổ thông thuộc phạm vi quản lý"
+         "tổ chức dạy học và kiểm tra, đánh giá kết quả học tập trực tuyến của các cơ sở giáo dục phổ thông thuộc phạm vi quản lý"
         ],
         [
          "=",
@@ -1425,83 +2595,11 @@
         ],
         [
          "+",
-         "thuộc"
+         "thuộc thẩm quyền quản lý nhà nước của cấp xã;"
         ],
         [
          "=",
-         " "
-        ],
-        [
-         "+",
-         "thẩm"
-        ],
-        [
-         "=",
-         " "
-        ],
-        [
-         "+",
-         "quyền"
-        ],
-        [
-         "=",
-         " "
-        ],
-        [
-         "+",
-         "quản"
-        ],
-        [
-         "=",
-         " "
-        ],
-        [
-         "+",
-         "lý"
-        ],
-        [
-         "=",
-         " "
-        ],
-        [
-         "+",
-         "nhà"
-        ],
-        [
-         "=",
-         " "
-        ],
-        [
-         "+",
-         "nước"
-        ],
-        [
-         "=",
-         " "
-        ],
-        [
-         "+",
-         "của"
-        ],
-        [
-         "=",
-         " "
-        ],
-        [
-         "+",
-         "cấp"
-        ],
-        [
-         "=",
-         " "
-        ],
-        [
-         "+",
-         "xã"
-        ],
-        [
-         "=",
-         "; giải quyết "
+         " giải quyết "
         ],
         [
          "+",
@@ -1513,15 +2611,7 @@
         ],
         [
          "+",
-         "thực"
-        ],
-        [
-         "=",
-         " "
-        ],
-        [
-         "+",
-         "hiện"
+         "thực hiện"
         ],
         [
          "=",
@@ -1568,23 +2658,7 @@
         ],
         [
          "-",
-         "Chỉ"
-        ],
-        [
-         "=",
-         " "
-        ],
-        [
-         "-",
-         "đạo"
-        ],
-        [
-         "=",
-         " "
-        ],
-        [
-         "-",
-         "Phòng"
+         "Chỉ đạo Phòng"
         ],
         [
          "=",
@@ -1592,95 +2666,7 @@
         ],
         [
          "-",
-         "và"
-        ],
-        [
-         "=",
-         " "
-        ],
-        [
-         "-",
-         "Đào"
-        ],
-        [
-         "=",
-         " "
-        ],
-        [
-         "-",
-         "tạo"
-        ],
-        [
-         "=",
-         " và "
-        ],
-        [
-         "-",
-         "các"
-        ],
-        [
-         "=",
-         " "
-        ],
-        [
-         "-",
-         "cơ"
-        ],
-        [
-         "=",
-         " "
-        ],
-        [
-         "-",
-         "quan"
-        ],
-        [
-         "=",
-         " "
-        ],
-        [
-         "-",
-         "có"
-        ],
-        [
-         "=",
-         " "
-        ],
-        [
-         "-",
-         "liên"
-        ],
-        [
-         "=",
-         " "
-        ],
-        [
-         "-",
-         "quan"
-        ],
-        [
-         "=",
-         " "
-        ],
-        [
-         "-",
-         "triển"
-        ],
-        [
-         "=",
-         " "
-        ],
-        [
-         "-",
-         "khai"
-        ],
-        [
-         "=",
-         " "
-        ],
-        [
-         "-",
-         "-_"
+         "và Đào tạo và các cơ quan có liên quan triển khai -_"
         ],
         [
          "=",
@@ -1688,15 +2674,7 @@
         ],
         [
          "-",
-         "địa"
-        ],
-        [
-         "=",
-         " "
-        ],
-        [
-         "-",
-         "phương"
+         "địa phương"
         ],
         [
          "=",
@@ -1710,23 +2688,7 @@
         ],
         [
          "+",
-         "Ban"
-        ],
-        [
-         "=",
-         " "
-        ],
-        [
-         "+",
-         "hành"
-        ],
-        [
-         "=",
-         " "
-        ],
-        [
-         "+",
-         "kế hoạch triển khai dạy học trực tuyến đối với các cơ sở"
+         "Ban hành kế hoạch triển khai dạy học trực tuyến đối với các cơ sở"
         ],
         [
          "=",
@@ -1734,95 +2696,7 @@
         ],
         [
          "+",
-         "quy"
-        ],
-        [
-         "=",
-         " "
-        ],
-        [
-         "+",
-         "định"
-        ],
-        [
-         "=",
-         " "
-        ],
-        [
-         "+",
-         "tại khoản 2 Điều 1 của Thông tư này thuộc thẩm quyền quản lý của cấp xã; bố\ntrí nguồn lực theo thẩm quyền"
-        ],
-        [
-         "=",
-         " và "
-        ],
-        [
-         "+",
-         "quy"
-        ],
-        [
-         "=",
-         " "
-        ],
-        [
-         "+",
-         "định"
-        ],
-        [
-         "=",
-         " "
-        ],
-        [
-         "+",
-         "của"
-        ],
-        [
-         "=",
-         " "
-        ],
-        [
-         "+",
-         "pháp"
-        ],
-        [
-         "=",
-         " "
-        ],
-        [
-         "+",
-         "luật"
-        ],
-        [
-         "=",
-         " "
-        ],
-        [
-         "+",
-         "để"
-        ],
-        [
-         "=",
-         " "
-        ],
-        [
-         "+",
-         "bảo"
-        ],
-        [
-         "=",
-         " "
-        ],
-        [
-         "+",
-         "đảm"
-        ],
-        [
-         "=",
-         " "
-        ],
-        [
-         "+",
-         "hạ tầng kỹ thuật phục vụ tổ chức"
+         "quy định tại khoản 2 Điều 1 của Thông tư này thuộc thẩm quyền quản lý của cấp xã; bố\ntrí nguồn lực theo thẩm quyền và quy định của pháp luật để bảo đảm hạ tầng kỹ thuật phục vụ tổ chức"
         ],
         [
          "=",
@@ -1830,15 +2704,7 @@
         ],
         [
          "+",
-         "các"
-        ],
-        [
-         "=",
-         " "
-        ],
-        [
-         "+",
-         "cơ sở giáo dục này"
+         "các cơ sở giáo dục này"
         ],
         [
          "=",
@@ -2100,15 +2966,7 @@
         ],
         [
          "-",
-         "xứ"
-        ],
-        [
-         "=",
-         " lý "
-        ],
-        [
-         "-",
-         "những"
+         "xứ lý những"
         ],
         [
          "=",
@@ -2156,15 +3014,7 @@
         ],
         [
          "-",
-         "các"
-        ],
-        [
-         "=",
-         " "
-        ],
-        [
-         "-",
-         "cấp"
+         "các cấp"
         ],
         [
          "=",
@@ -2186,15 +3036,7 @@
         ],
         [
          "+",
-         "xử"
-        ],
-        [
-         "=",
-         " lý "
-        ],
-        [
-         "+",
-         "khó khăn,"
+         "xử lý khó khăn,"
         ],
         [
          "=",
@@ -2218,15 +3060,7 @@
         ],
         [
          "+",
-         "cơ"
-        ],
-        [
-         "=",
-         " "
-        ],
-        [
-         "+",
-         "quan"
+         "cơ quan"
         ],
         [
          "=",
@@ -2347,10 +3181,6 @@
     {
      "text": "Sửa đổi, bổ sung khoản 1 của Điều 11",
      "result": "ok"
-    },
-    {
-     "text": "Sửa đổi, bổ sung khoản 2 và khoản 3 của Điều 12",
-     "result": "không đọc được nội dung mới"
     },
     {
      "text": "Sửa đổi, bổ sung khoản 2 Điều 12 như sau:",

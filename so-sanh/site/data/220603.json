@@ -10,22 +10,237 @@
    "heading": "Điều 1. Sửa đổi, bổ sung một số điều của Quyết định số 34/2025/QĐ-TTg ngày 15 tháng 9 năm 2025 của Thủ tướng Chính phủ về Quỹ Hỗ trợ việc làm ngoài nước",
    "target": {
     "number": "34/2025/QĐ-TTg",
-    "title": null,
-    "pdf": null,
-    "url": null
+    "title": "Về Quỹ Hỗ trợ việc làm ngoài nước",
+    "pdf": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/9/34-ttg.signed.pdf",
+    "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=215367"
    },
    "articles": [
     {
      "num": "10",
-     "heading": "Sửa đổi khoản 3 Điều 10 như sau:",
-     "status": "chỉ có chữ mới",
+     "heading": "Điều 10. Hỗ trợ người lao động phải về nước trước thời hạn đo bị tai nạn lao động, tai nạn rủi ro, ốm đau, bệnh tật đến mức không còn khả ' năng tiếp tục làm việc ở nước ngoài",
+     "status": "sửa",
      "rows": [
       {
-       "old": null,
+       "old": [
+        [
+         "=",
+         "Điều 10. Hỗ trợ người lao động phải về nước trước thời hạn đo bị tai nạn lao động, tai nạn rủi ro, ốm đau, bệnh tật đến mức không còn khả ' năng tiếp tục làm việc ở nước ngoài"
+        ]
+       ],
        "new": [
         [
+         "=",
+         "Điều 10. Hỗ trợ người lao động phải về nước trước thời hạn đo bị tai nạn lao động, tai nạn rủi ro, ốm đau, bệnh tật đến mức không còn khả ' năng tiếp tục làm việc ở nước ngoài"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "1. Mức hễ trợ: từ 10.000.000 đồng đến 30.000.000 đồng/trường hợp."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "1. Mức hễ trợ: từ 10.000.000 đồng đến 30.000.000 đồng/trường hợp."
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "2. Người lao động hoặc người được người lao động uỷ quyền hoặc người đại điện theo pháp luật của người lao động gửi giấy đề nghị hỗ trợ '(Mẫu theo Phụ lục I ban hành kèm theo Quyết định này) kèm theo 01 bộ hồ sơ chứng ' mỉnh theo một trong các hình thức: trực tuyến, trực tiếp, qua bưu chính hoặc thông qua doanh nghiệp, tổ chức, cá nhân đưa đi tới Quỹ. Hồ sơ gồm:"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "2. Người lao động hoặc người được người lao động uỷ quyền hoặc người đại điện theo pháp luật của người lao động gửi giấy đề nghị hỗ trợ '(Mẫu theo Phụ lục I ban hành kèm theo Quyết định này) kèm theo 01 bộ hồ sơ chứng ' mỉnh theo một trong các hình thức: trực tuyến, trực tiếp, qua bưu chính hoặc thông qua doanh nghiệp, tổ chức, cá nhân đưa đi tới Quỹ. Hồ sơ gồm:"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "a) Bản sao văn bản thanh lý hợp đồng ký giữa doanh nghiệp, tổ chức, cá nhân đưa đi và người lao động, nêu rõ lý do về nước trước thời hạn; hoặc văn bản thông báo của người sử dụng lao động về việc chấm dứt hợp đồng đối với . người lao động vì các lý do nêu trên;"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "a) Bản sao văn bản thanh lý hợp đồng ký giữa doanh nghiệp, tổ chức, cá nhân đưa đi và người lao động, nêu rõ lý do về nước trước thời hạn; hoặc văn bản thông báo của người sử dụng lao động về việc chấm dứt hợp đồng đối với . người lao động vì các lý do nêu trên;"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "b) Bản sao giấy khám sức khoẻ của người lao động hoặc giấy tờ khác chứng minh tình trạng bệnh tật, thương tật do cơ quan y tê nước sở tại câp;"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "b) Bản sao giấy khám sức khoẻ của người lao động hoặc giấy tờ khác chứng minh tình trạng bệnh tật, thương tật do cơ quan y tê nước sở tại câp;"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "c) Bản sao hộ chiêu của người lao động;\n.đ) Văn bản uỷ quyền (ghi rõ nội dung ủy quyền) hoặc giấy tờ chứng mỉnh quyền đại diện theo pháp luật theo quy định trong trường hợp người được uỷ quyên hoặc người đại diện theo pháp luật nộp hồ sơ.\nTrường hợp hồ sơ nộp thông qua doanh nghiệp, tổ chức, cá nhân đưa ởi thì doanh nghiệp, tổ chức, cá nhân lập đanh sách người lao động đề nghị hỗ trợ kèm theo hồ sơ của người lao động gửi Quỹ (Mẫu theo Phụ lục II ban hành kèm theo Quyết định này)."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "c) Bản sao hộ chiêu của người lao động;\n.đ) Văn bản uỷ quyền (ghi rõ nội dung ủy quyền) hoặc giấy tờ chứng mỉnh quyền đại diện theo pháp luật theo quy định trong trường hợp người được uỷ quyên hoặc người đại diện theo pháp luật nộp hồ sơ.\nTrường hợp hồ sơ nộp thông qua doanh nghiệp, tổ chức, cá nhân đưa ởi thì doanh nghiệp, tổ chức, cá nhân lập đanh sách người lao động đề nghị hỗ trợ kèm theo hồ sơ của người lao động gửi Quỹ (Mẫu theo Phụ lục II ban hành kèm theo Quyết định này)."
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "3. Trong thời gian "
+        ],
+        [
+         "-",
+         "10"
+        ],
+        [
+         "=",
+         " ngày làm việc kể từ ngày nhận đủ hồ sơ theo quy định, Quỹ "
+        ],
+        [
+         "-",
+         "kiểm"
+        ],
+        [
+         "=",
+         " tra, "
+        ],
+        [
+         "-",
+         "đối chiếu hỗ"
+        ],
+        [
+         "=",
+         " sơ và thực hiện "
+        ],
+        [
+         "-",
+         "hỗ"
+        ],
+        [
+         "=",
+         " trợ theo "
+        ],
+        [
+         "-",
+         "đề"
+        ],
+        [
+         "=",
+         " nghị của người lao động. Trường hợp không "
+        ],
+        [
+         "-",
+         "hễ"
+        ],
+        [
+         "=",
+         " trợ phải trả lời bằng văn bản và nêu "
+        ],
+        [
+         "-",
+         "rõ"
+        ],
+        [
+         "=",
+         " lý do."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "3. Trong thời gian "
+        ],
+        [
          "+",
-         "3. Trong thời gian 08 ngày làm việc kể từ ngày nhận đủ hồ sơ hợp lệ theo quy định, Quỹ kiêm tra, đôi chiêu hô sơ và thực hiện hồ trợ theo đê nghị của người lao động. Trường hợp không hỗ trợ phải trả lời bằng văn bản và nêu rỡ lý do."
+         "08"
+        ],
+        [
+         "=",
+         " ngày làm việc kể từ ngày nhận đủ hồ sơ "
+        ],
+        [
+         "+",
+         "hợp lệ "
+        ],
+        [
+         "=",
+         "theo quy định, Quỹ "
+        ],
+        [
+         "+",
+         "kiêm"
+        ],
+        [
+         "=",
+         " tra, "
+        ],
+        [
+         "+",
+         "đôi chiêu hô"
+        ],
+        [
+         "=",
+         " sơ và thực hiện "
+        ],
+        [
+         "+",
+         "hồ"
+        ],
+        [
+         "=",
+         " trợ theo "
+        ],
+        [
+         "+",
+         "đê"
+        ],
+        [
+         "=",
+         " nghị của người lao động. Trường hợp không "
+        ],
+        [
+         "+",
+         "hỗ"
+        ],
+        [
+         "=",
+         " trợ phải trả lời bằng văn bản và nêu "
+        ],
+        [
+         "+",
+         "rỡ"
+        ],
+        [
+         "=",
+         " lý do."
         ]
        ],
        "same": false
@@ -34,15 +249,183 @@
     },
     {
      "num": "11",
-     "heading": "Sửa đổi khoản 3 Điều 11 như sau:",
-     "status": "chỉ có chữ mới",
+     "heading": "Điều 11. Hỗ trợ người lao động phải về nước trước hạn vì người sử dụng lao động ở nước ngoài bị giải thể, phá sản hoặc thu hẹp sản, xuất đo thiên tai, dịch bệnh, bất ôn chính trị, chiến tranh, suy thoái kinh tế hoặc vì lý do bất khả kháng khác",
+     "status": "sửa",
      "rows": [
       {
-       "old": null,
+       "old": [
+        [
+         "=",
+         "Điều 11. Hỗ trợ người lao động phải về nước trước hạn vì người sử dụng lao động ở nước ngoài bị giải thể, phá sản hoặc thu hẹp sản, xuất đo thiên tai, dịch bệnh, bất ôn chính trị, chiến tranh, suy thoái kinh tế hoặc vì lý do bất khả kháng khác"
+        ]
+       ],
        "new": [
         [
+         "=",
+         "Điều 11. Hỗ trợ người lao động phải về nước trước hạn vì người sử dụng lao động ở nước ngoài bị giải thể, phá sản hoặc thu hẹp sản, xuất đo thiên tai, dịch bệnh, bất ôn chính trị, chiến tranh, suy thoái kinh tế hoặc vì lý do bất khả kháng khác"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "1. Mức hỗ trợ: từ 7.000.000 đồng đến 20.000.000 đồng/trường hợp."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "1. Mức hỗ trợ: từ 7.000.000 đồng đến 20.000.000 đồng/trường hợp."
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "2. Người lao động hoặc người được người lao động uỷ quyền hoặc người đại diện theo pháp luật của người lao động gửi giấy đề nghị hỗ trợ (Mẫu theo Phụ lục I ban hành kèm theo Quyết định này) kèm theo 01 bộ hồ sơ chứng minh theo một trong các hình thức: trực tuyến, trực tiếp, qua bưu chính hoặc thông qua doanh nghiệp, tổ chức, cá nhân đưa đi tới Quỹ. Hồ sơ gồm:"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "2. Người lao động hoặc người được người lao động uỷ quyền hoặc người đại diện theo pháp luật của người lao động gửi giấy đề nghị hỗ trợ (Mẫu theo Phụ lục I ban hành kèm theo Quyết định này) kèm theo 01 bộ hồ sơ chứng minh theo một trong các hình thức: trực tuyến, trực tiếp, qua bưu chính hoặc thông qua doanh nghiệp, tổ chức, cá nhân đưa đi tới Quỹ. Hồ sơ gồm:"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "a) Bán sao văn bản thanh lý hợp đồng ký giữa doanh nghiệp, tổ chức, cá nhân đưa đi và người lao động, nêu rõ lý do về nước trước thời hạn; hoặc văn bản thông báo của người sử dụng lao động; hoặc văn bản của cơ quan đại diện Việt Nam [?] nước sở tại theo để nghị xác minh của người lao động về việc người sử dụng lao động chấm dứt hợp đồng với người lao động vì các lý do nêu trên;"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "a) Bán sao văn bản thanh lý hợp đồng ký giữa doanh nghiệp, tổ chức, cá nhân đưa đi và người lao động, nêu rõ lý do về nước trước thời hạn; hoặc văn bản thông báo của người sử dụng lao động; hoặc văn bản của cơ quan đại diện Việt Nam [?] nước sở tại theo để nghị xác minh của người lao động về việc người sử dụng lao động chấm dứt hợp đồng với người lao động vì các lý do nêu trên;"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "b) Bản sao hộ chiêu của người lao động:\n.©) Văn bản uỷ quyền (ghi rõ nội dung ủy quyền) hoặc giấy tờ chứng minh quyền đại diện theo pháp luật theo quy định trong trường hợp người được uỷ quyền hoặc người đại diện theo pháp luật nộp hồ sơ.\nTrường hợp hồ sơ nộp thông qua doanh nghiệp, tổ chức, cá nhân đưa đi thì doanh nghiệp, tổ chức, cá nhân lập danh sách người lao động đề nghị hỗ trợ kèm theo hồ sơ của người lao động gửi Quỹ (Mẫu theo Phụ lục II ban hành kèm theo Quyết định này)."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "b) Bản sao hộ chiêu của người lao động:\n.©) Văn bản uỷ quyền (ghi rõ nội dung ủy quyền) hoặc giấy tờ chứng minh quyền đại diện theo pháp luật theo quy định trong trường hợp người được uỷ quyền hoặc người đại diện theo pháp luật nộp hồ sơ.\nTrường hợp hồ sơ nộp thông qua doanh nghiệp, tổ chức, cá nhân đưa đi thì doanh nghiệp, tổ chức, cá nhân lập danh sách người lao động đề nghị hỗ trợ kèm theo hồ sơ của người lao động gửi Quỹ (Mẫu theo Phụ lục II ban hành kèm theo Quyết định này)."
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "3. Trong thời gian "
+        ],
+        [
+         "-",
+         "10"
+        ],
+        [
+         "=",
+         " ngày làm việc kể từ ngày nhận đủ hồ sơ theo quy định, Quỹ "
+        ],
+        [
+         "-",
+         "kiểm"
+        ],
+        [
+         "=",
+         " tra, "
+        ],
+        [
+         "-",
+         "đối chiếu"
+        ],
+        [
+         "=",
+         " hô sơ và thực hiện "
+        ],
+        [
+         "-",
+         "hỗ"
+        ],
+        [
+         "=",
+         " trợ theo quy định. Trường hợp không hỗ trợ phải trả lời "
+        ],
+        [
+         "-",
+         "bằng"
+        ],
+        [
+         "=",
+         " văn bản và nêu rõ lý do."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "3. Trong thời gian "
+        ],
+        [
          "+",
-         "3. Trong thời gian 08 ngày làm việc kể từ ngày nhận đủ hồ sơ hợp lệ theo quy định, Quỹ kiêm tra, đôi chiêu hô sơ và thực hiện hồ trợ theo quy định.\nTrường hợp không hỗ trợ phải trả lời băng văn bản và nêu rõ lý do."
+         "08"
+        ],
+        [
+         "=",
+         " ngày làm việc kể từ ngày nhận đủ hồ sơ "
+        ],
+        [
+         "+",
+         "hợp lệ "
+        ],
+        [
+         "=",
+         "theo quy định, Quỹ "
+        ],
+        [
+         "+",
+         "kiêm"
+        ],
+        [
+         "=",
+         " tra, "
+        ],
+        [
+         "+",
+         "đôi chiêu"
+        ],
+        [
+         "=",
+         " hô sơ và thực hiện "
+        ],
+        [
+         "+",
+         "hồ"
+        ],
+        [
+         "=",
+         " trợ theo quy định.\nTrường hợp không hỗ trợ phải trả lời "
+        ],
+        [
+         "+",
+         "băng"
+        ],
+        [
+         "=",
+         " văn bản và nêu rõ lý do."
         ]
        ],
        "same": false
@@ -51,15 +434,168 @@
     },
     {
      "num": "12",
-     "heading": "Sửa đổi khoản 3 Điều 12 như sau:",
-     "status": "chỉ có chữ mới",
+     "heading": "Điều 12. Hỗ trợ người lao động phải về nước trước thời hạn do đơn phương chấm dứt hợp đồng lao động khi bị người sử dụng lao động ngược đãi, cưỡng bức lao động hoặc có nguy cơ rõ ràng đe dọa trực tiếp đến tính ' mạng, sức khoẻ hoặc bị quấy rối tình dục trong thời gian làm việc ở nước ngoài",
+     "status": "sửa",
      "rows": [
       {
-       "old": null,
+       "old": [
+        [
+         "=",
+         "Điều 12. Hỗ trợ người lao động phải về nước trước thời hạn do đơn phương chấm dứt hợp đồng lao động khi bị người sử dụng lao động ngược đãi, cưỡng bức lao động hoặc có nguy cơ rõ ràng đe dọa trực tiếp đến tính ' mạng, sức khoẻ hoặc bị quấy rối tình dục trong thời gian làm việc ở nước ngoài"
+        ]
+       ],
        "new": [
         [
+         "=",
+         "Điều 12. Hỗ trợ người lao động phải về nước trước thời hạn do đơn phương chấm dứt hợp đồng lao động khi bị người sử dụng lao động ngược đãi, cưỡng bức lao động hoặc có nguy cơ rõ ràng đe dọa trực tiếp đến tính ' mạng, sức khoẻ hoặc bị quấy rối tình dục trong thời gian làm việc ở nước ngoài"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "1. Mức hỗ trợ: từ 7.000.000 đồng đến 20.000.000 đồng/trường hợp."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "1. Mức hỗ trợ: từ 7.000.000 đồng đến 20.000.000 đồng/trường hợp."
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "2. Người lao động hoặc người được người lao động uỷ quyền hoặc người đại diện theo pháp luật của người lao động gửi giấy đề nghị hỗ trợ (Mẫu theo Phụ lục I ban hành kèm theo Quyết định này) kèm theo 01 bộ hồ sơ chứng minh theo một trong các hình thức: trực tuyến, trực tiếp, qua bưu chính hoặc thông qua doanh nghiệp, tổ chức, cá nhân đưa đi tới Quỹ. Hồ sơ gồm:\n- a) Bản sao văn bản thanh lý hợp đồng ký giữa doanh nghiệp, tổ chức, cá nhân đưa đi và người lao động, nêu rõ lý do về nước trước thời hạn; hoặc văn bản của cơ quan đại diện Việt Nam [?] nước sở tại theo đề nghị xác minh của người lao động về vụ việc dẫn đến người lao động phải đơn phương chấm dứt hợp đồng lao động hoặc biên bản làm việc, biên bản vụ việc do cơ quan chức năng nước sở tại lập;"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "2. Người lao động hoặc người được người lao động uỷ quyền hoặc người đại diện theo pháp luật của người lao động gửi giấy đề nghị hỗ trợ (Mẫu theo Phụ lục I ban hành kèm theo Quyết định này) kèm theo 01 bộ hồ sơ chứng minh theo một trong các hình thức: trực tuyến, trực tiếp, qua bưu chính hoặc thông qua doanh nghiệp, tổ chức, cá nhân đưa đi tới Quỹ. Hồ sơ gồm:\n- a) Bản sao văn bản thanh lý hợp đồng ký giữa doanh nghiệp, tổ chức, cá nhân đưa đi và người lao động, nêu rõ lý do về nước trước thời hạn; hoặc văn bản của cơ quan đại diện Việt Nam [?] nước sở tại theo đề nghị xác minh của người lao động về vụ việc dẫn đến người lao động phải đơn phương chấm dứt hợp đồng lao động hoặc biên bản làm việc, biên bản vụ việc do cơ quan chức năng nước sở tại lập;"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "b) Bản sao hộ chiêu của người lao động;\n.©) Văn bản uỷ quyền (ghi rõ nội dung ủ ủy quyền) hoặc giấy tờ chứng minh quyền đại diện theo pháp luật theo quy định trong trường hợp người được uỷ quyền hoặc người đại diện theo pháp luật nộp hồ sơ. |\nTrường hợp hồ sơ nộp thông qua doanh nghiệp, tổ chức, cá nhân đưa đi thì doanh nghiệp, tổ chức, cá nhân lập danh sách người lao động đề nghị hỗ trợ kèm theo hồ sơ của người lao động gửi Quỹ (Mẫu theo Phụ lục II ban hành kèm theo Quyết định này)."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "b) Bản sao hộ chiêu của người lao động;\n.©) Văn bản uỷ quyền (ghi rõ nội dung ủ ủy quyền) hoặc giấy tờ chứng minh quyền đại diện theo pháp luật theo quy định trong trường hợp người được uỷ quyền hoặc người đại diện theo pháp luật nộp hồ sơ. |\nTrường hợp hồ sơ nộp thông qua doanh nghiệp, tổ chức, cá nhân đưa đi thì doanh nghiệp, tổ chức, cá nhân lập danh sách người lao động đề nghị hỗ trợ kèm theo hồ sơ của người lao động gửi Quỹ (Mẫu theo Phụ lục II ban hành kèm theo Quyết định này)."
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "3. Trong thời gian "
+        ],
+        [
+         "-",
+         "10"
+        ],
+        [
+         "=",
+         " ngày làm việc kể từ ngày nhận đủ hồ sơ theo quy"
+        ],
+        [
+         "-",
+         " ¡"
+        ],
+        [
+         "=",
+         " định, Quỹ kiêm tra, đôi "
+        ],
+        [
+         "-",
+         "chiêu hô"
+        ],
+        [
+         "=",
+         " sơ và thực hiện "
+        ],
+        [
+         "-",
+         "hồ"
+        ],
+        [
+         "=",
+         " trợ theo quy định. Trường"
+        ],
+        [
+         "-",
+         " '"
+        ],
+        [
+         "=",
+         " hợp không hỗ trợ phải trả lời "
+        ],
+        [
+         "-",
+         "băng"
+        ],
+        [
+         "=",
+         " văn bản và nêu rõ lý do."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "3. Trong thời gian "
+        ],
+        [
          "+",
-         "3. Trong thời gian 08 ngày làm việc kể từ ngày nhận đủ hồ sơ hợp lệ theo quy định, Quỹ kiêm tra, đôi chiếu hồ Sơ và thực hiện hỗ trợ theo quy định.\nTrường hợp không hỗ trợ phải trả lời bằng văn bản và nêu rõ lý do."
+         "08"
+        ],
+        [
+         "=",
+         " ngày làm việc kể từ ngày nhận đủ hồ sơ "
+        ],
+        [
+         "+",
+         "hợp lệ "
+        ],
+        [
+         "=",
+         "theo quy định, Quỹ kiêm tra, đôi "
+        ],
+        [
+         "+",
+         "chiếu hồ"
+        ],
+        [
+         "=",
+         " Sơ và thực hiện "
+        ],
+        [
+         "+",
+         "hỗ"
+        ],
+        [
+         "=",
+         " trợ theo quy định.\nTrường hợp không hỗ trợ phải trả lời "
+        ],
+        [
+         "+",
+         "bằng"
+        ],
+        [
+         "=",
+         " văn bản và nêu rõ lý do."
         ]
        ],
        "same": false
@@ -68,9 +604,84 @@
     },
     {
      "num": "13",
-     "heading": "Sửa đổi điểm c khoản 1 Điều 13 như sau:",
-     "status": "chỉ có chữ mới",
+     "heading": "Điều 13. Hỗ trợ giải quyết tranh chấp phát sinh liên quan đến người lao động trong hoạt động đưa người lao động đi làm việc ở nước ngoài theo hợp đồng",
+     "status": "sửa",
      "rows": [
+      {
+       "old": [
+        [
+         "=",
+         "Điều 13. Hỗ trợ giải quyết tranh chấp phát sinh liên quan đến người lao động trong hoạt động đưa người lao động đi làm việc ở nước ngoài theo hợp đồng"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "Điều 13. Hỗ trợ giải quyết tranh chấp phát sinh liên quan đến người lao động trong hoạt động đưa người lao động đi làm việc ở nước ngoài theo hợp đồng"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "1. Hễ trợ người lao động chỉ phí thuê luật sư, tư vẫn pháp lý, án phí giải | quyết vụ việc"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "1. Hễ trợ người lao động chỉ phí thuê luật sư, tư vẫn pháp lý, án phí giải | quyết vụ việc"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "a) Mức hỗ trợ bằng 50% chi phí thuê luật sư, tư vấn pháp lý, án phí nhưng tối đa 50.000.000 đồng/vụ việc; trường hợp vụ việc liên quan đến nhiều người lao động, mức hỗ trợ tối đa 100.000.000 đồng/vụ việc;"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "a) Mức hỗ trợ bằng 50% chi phí thuê luật sư, tư vấn pháp lý, án phí nhưng tối đa 50.000.000 đồng/vụ việc; trường hợp vụ việc liên quan đến nhiều người lao động, mức hỗ trợ tối đa 100.000.000 đồng/vụ việc;"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "b) Người lao động, đại diện của nhóm lao động (đối với vụ việc có nhiều lao động) hoặc người được người lao động ủy quyên hoặc người đại diện theo pháp luật của người lao động gửi giấy đề nghị hỗ trợ (Mẫu theo Phụ lục I ban hành kèm theo Quyết định này) kèm theo 01 bộ hồ sơ chứng minh theo một trong các hình thức: trực tuyến, trực tiếp, qua bưu chính hoặc thông qua doanh nghiệp, tổ chức, cá nhân đưa đi tới Quỹ.\nHồ sơ gồm: Văn bản của cơ quan có thẩm quyền của nước sở tại về việc tiếp nhận hồ sơ khiếu nại của người lao động được hợp pháp hóa bởi cơ quan đại diện Việt Nam [?] nước sở tại; bản sao hợp đồng thuê luật sư, tự vấn pháp lý để bảo vệ quyền, lợi ích của người lao động khi phát sinh tranh chấp với ¡ người sử dụng lao động; bản sao hộ chiếu của người lao động; văn bản uỷ quyền (ghi rõ nội dung ủy quyền) hoặc giấy tờ chứng minh quyên đại điện theo pháp luật theo quy định trong trường hợp người được uỷ quyên hoặc người đại diện theo pháp luật nộp hồ sơ.\nTrường hợp hồ sơ nộp thông qua doanh nghiệp, tổ chức, cá nhân đưa đi thì doanh nghiệp, tổ chức, cá nhân có văn bản đề nghị hỗ trợ kèm theo hồ sơ của người lao động gửi Quỹ.\nli\nTrong thời gian 05 ngày làm việc kể từ ngày nhận đủ hồ sơ theo quy định, Quỹ kiểm tra, đối chiếu hỗ sơ và làm thủ tục hỗ trợ, mức bằng 25% giá trị hợp đồng thuê luật sư, tư vấn pháp lý, tối đa 25.000.000 đồng/vụ việc, trường hợp liên quan đến nhiều người lao động, tối đa 50.000.000 đồng/vụ việc. Trường hợp không hỗ trợ phải trả lời bằng văn bản và nêu rõ lý do."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "b) Người lao động, đại diện của nhóm lao động (đối với vụ việc có nhiều lao động) hoặc người được người lao động ủy quyên hoặc người đại diện theo pháp luật của người lao động gửi giấy đề nghị hỗ trợ (Mẫu theo Phụ lục I ban hành kèm theo Quyết định này) kèm theo 01 bộ hồ sơ chứng minh theo một trong các hình thức: trực tuyến, trực tiếp, qua bưu chính hoặc thông qua doanh nghiệp, tổ chức, cá nhân đưa đi tới Quỹ.\nHồ sơ gồm: Văn bản của cơ quan có thẩm quyền của nước sở tại về việc tiếp nhận hồ sơ khiếu nại của người lao động được hợp pháp hóa bởi cơ quan đại diện Việt Nam [?] nước sở tại; bản sao hợp đồng thuê luật sư, tự vấn pháp lý để bảo vệ quyền, lợi ích của người lao động khi phát sinh tranh chấp với ¡ người sử dụng lao động; bản sao hộ chiếu của người lao động; văn bản uỷ quyền (ghi rõ nội dung ủy quyền) hoặc giấy tờ chứng minh quyên đại điện theo pháp luật theo quy định trong trường hợp người được uỷ quyên hoặc người đại diện theo pháp luật nộp hồ sơ.\nTrường hợp hồ sơ nộp thông qua doanh nghiệp, tổ chức, cá nhân đưa đi thì doanh nghiệp, tổ chức, cá nhân có văn bản đề nghị hỗ trợ kèm theo hồ sơ của người lao động gửi Quỹ.\nli\nTrong thời gian 05 ngày làm việc kể từ ngày nhận đủ hồ sơ theo quy định, Quỹ kiểm tra, đối chiếu hỗ sơ và làm thủ tục hỗ trợ, mức bằng 25% giá trị hợp đồng thuê luật sư, tư vấn pháp lý, tối đa 25.000.000 đồng/vụ việc, trường hợp liên quan đến nhiều người lao động, tối đa 50.000.000 đồng/vụ việc. Trường hợp không hỗ trợ phải trả lời bằng văn bản và nêu rõ lý do."
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "e) Sau khi kết thúc vụ việc, người lao động hoặc đại điện nhóm lao động hoặc người được ủy quyền gửi giấy đề nghị hỗ trợ phần kinh phí còn lại (Mẫu theo Phụ lục I ban hành kèm theo Quyết định này) kèm theo 01 bộ hồ sơ chứng minh theo một trong các hình thức: trực tuyến, trực tiếp, qua bưu chính hoặc thông qua doanh nghiệp, tổ chức, cá nhân đưa đi tới Quỹ.\nHồ SƠ gồm: Bản sao văn bản thanh lý hợp đồng thuê luật sư, tư vấn pháp lý hoặc giây để nghị thanh toán phân chỉ phí còn lại; bản sao hóa đơn tài chính hoặc biên lai nhận tiên, biên lai án phí.\nTrong thời gian 10 ngày làm việc kể từ ngày nhận đủ hồ sơ theo quy định, Quỹ kiêm tra, đôi chiêu hỗ sơ và làm thủ tục hỗ trợ chỉ phí còn lại cho người lao động. Trường hợp không hồ trợ phải trả lời băng văn bản và nêu rõ lý do."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "e) Sau khi kết thúc vụ việc, người lao động hoặc đại điện nhóm lao động hoặc người được ủy quyền gửi giấy đề nghị hỗ trợ phần kinh phí còn lại (Mẫu theo Phụ lục I ban hành kèm theo Quyết định này) kèm theo 01 bộ hồ sơ chứng minh theo một trong các hình thức: trực tuyến, trực tiếp, qua bưu chính hoặc thông qua doanh nghiệp, tổ chức, cá nhân đưa đi tới Quỹ.\nHồ SƠ gồm: Bản sao văn bản thanh lý hợp đồng thuê luật sư, tư vấn pháp lý hoặc giây để nghị thanh toán phân chỉ phí còn lại; bản sao hóa đơn tài chính hoặc biên lai nhận tiên, biên lai án phí.\nTrong thời gian 10 ngày làm việc kể từ ngày nhận đủ hồ sơ theo quy định, Quỹ kiêm tra, đôi chiêu hỗ sơ và làm thủ tục hỗ trợ chỉ phí còn lại cho người lao động. Trường hợp không hồ trợ phải trả lời băng văn bản và nêu rõ lý do."
+        ]
+       ],
+       "same": true
+      },
       {
        "old": null,
        "new": [
@@ -80,20 +691,229 @@
         ]
        ],
        "same": false
+      },
+      {
+       "old": [
+        [
+         "=",
+         "2. Hỗ trợ thuê chỗ ở tạm thời cho người lao động theo quyết định của cơ quan có thẩm quyền trong thời gian giải quyết tranh chấp hợp đồng lao động với người sử dụng lao động mà người lao động không được bỗ trí chỗ ở."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "2. Hỗ trợ thuê chỗ ở tạm thời cho người lao động theo quyết định của cơ quan có thẩm quyền trong thời gian giải quyết tranh chấp hợp đồng lao động với người sử dụng lao động mà người lao động không được bỗ trí chỗ ở."
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "a) Mức hỗ trợ bằng 100% chỉ phí thực tế theo hóa đơn, chứng từ thuê chỗ ở cho người lao động;"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "a) Mức hỗ trợ bằng 100% chỉ phí thực tế theo hóa đơn, chứng từ thuê chỗ ở cho người lao động;"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "b) Căn cứ đự toán được Bộ Nội vụ phê duyệt, hợp đồng ký giữa đơn vị được giao nhiệm vụ với tổ chức, cá nhân cung cập chỗ ở cho người lao động và hóa đơn, chứng từ hợp lệ, Cơ quan điều hành Quỹ trình Hội đồng quản lý Quỹ ra quyết định hỗ trợ theo quy định của pháp luật."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "b) Căn cứ đự toán được Bộ Nội vụ phê duyệt, hợp đồng ký giữa đơn vị được giao nhiệm vụ với tổ chức, cá nhân cung cập chỗ ở cho người lao động và hóa đơn, chứng từ hợp lệ, Cơ quan điều hành Quỹ trình Hội đồng quản lý Quỹ ra quyết định hỗ trợ theo quy định của pháp luật."
+        ]
+       ],
+       "same": true
       }
      ]
     },
     {
      "num": "14",
-     "heading": "Sửa đổi khoản 3 Điều 14 như sau:",
-     "status": "chỉ có chữ mới",
+     "heading": "Điều 14. Hỗ trợ thân nhân của người lao động bị chết, mắt tích trong thời gian làm việc ở nước ngoài",
+     "status": "sửa",
      "rows": [
       {
-       "old": null,
+       "old": [
+        [
+         "=",
+         "Điều 14. Hỗ trợ thân nhân của người lao động bị chết, mắt tích trong thời gian làm việc ở nước ngoài"
+        ]
+       ],
        "new": [
         [
+         "=",
+         "Điều 14. Hỗ trợ thân nhân của người lao động bị chết, mắt tích trong thời gian làm việc ở nước ngoài"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "1. Mức hỗ trợ: 40.000.000 đồng/trường hợp."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "1. Mức hỗ trợ: 40.000.000 đồng/trường hợp."
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "2. Đại diện thân nhân của người lao động (bố, mẹ, vợ, chồng, con, anh/chJ/em ruột) hoặc người được thân nhân của người lao động uỷ quyền hoặc người đại diện theo pháp luật của thân nhân của người lao động gửi giấy đề nghị hỗ trợ rủi ro (Mẫu theo Phụ lục I ban hành kèm theo Quyết định này) kèm theo 01 bộ hồ sơ chứng minh theo một trong các hình thức: trực tuyến, trực tiếp, qua bưu chính hoặc thông qua doanh nghiệp, tổ chức, cá nhân đưa đi tới Quỹ. Hồ sơ gồm:"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "2. Đại diện thân nhân của người lao động (bố, mẹ, vợ, chồng, con, anh/chJ/em ruột) hoặc người được thân nhân của người lao động uỷ quyền hoặc người đại diện theo pháp luật của thân nhân của người lao động gửi giấy đề nghị hỗ trợ rủi ro (Mẫu theo Phụ lục I ban hành kèm theo Quyết định này) kèm theo 01 bộ hồ sơ chứng minh theo một trong các hình thức: trực tuyến, trực tiếp, qua bưu chính hoặc thông qua doanh nghiệp, tổ chức, cá nhân đưa đi tới Quỹ. Hồ sơ gồm:"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "a) Bản sao giấy chứng tử của người lao động hoặc văn bản của cơ quan có thẩm quyền của Việt Nam về việc tuyên bố người lao động đã chết hoặc mất tích trong thời gian làm việc ở nước ngoài theo hợp đồng:"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "a) Bản sao giấy chứng tử của người lao động hoặc văn bản của cơ quan có thẩm quyền của Việt Nam về việc tuyên bố người lao động đã chết hoặc mất tích trong thời gian làm việc ở nước ngoài theo hợp đồng:"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "b) Giấy tờ chứng minh quan hệ thân nhân với người lao động;\n.©) Văn bản uỷ quyền (ghi rõ nội dung ủy quyền) hoặc giấy tờ chứng minh quyền đại diện theo pháp luật theo quy định trong trường hợp người được thân nhân của người lao động uỷ quyền hoặc người đại diện theo pháp luật của thân nhân của người lao động nộp hồ sơ.\nTrường hợp hồ sơ nộp thông qua doanh nghiệp, tổ chức, cá nhân đưa đi : thì doanh nghiệp, tổ chức, cá nhân lập danh sách người lao động hỗ trợ kèm theo hỗ sơ của người lao động gửi Quỹ (Mẫu theo Phụ lục II ban hành kèm theo Quyết định này)."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "b) Giấy tờ chứng minh quan hệ thân nhân với người lao động;\n.©) Văn bản uỷ quyền (ghi rõ nội dung ủy quyền) hoặc giấy tờ chứng minh quyền đại diện theo pháp luật theo quy định trong trường hợp người được thân nhân của người lao động uỷ quyền hoặc người đại diện theo pháp luật của thân nhân của người lao động nộp hồ sơ.\nTrường hợp hồ sơ nộp thông qua doanh nghiệp, tổ chức, cá nhân đưa đi : thì doanh nghiệp, tổ chức, cá nhân lập danh sách người lao động hỗ trợ kèm theo hỗ sơ của người lao động gửi Quỹ (Mẫu theo Phụ lục II ban hành kèm theo Quyết định này)."
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "3. Trong thời gian "
+        ],
+        [
+         "-",
+         "10"
+        ],
+        [
+         "=",
+         " ngày làm việc kể từ ngày nhận đủ hồ sơ theo quy định, Quỹ "
+        ],
+        [
+         "-",
+         "kiêm"
+        ],
+        [
+         "=",
+         " tra, "
+        ],
+        [
+         "-",
+         "đôi chiêu"
+        ],
+        [
+         "=",
+         " hồ sơ và thực hiện hỗ trợ cho thân nhân người "
+        ],
+        [
+         "-",
+         "ị "
+        ],
+        [
+         "=",
+         "lao động. Trường hợp không hỗ trợ phải trả lời "
+        ],
+        [
+         "-",
+         "băng"
+        ],
+        [
+         "=",
+         " văn bản và nêu rõ lý do."
+        ],
+        [
+         "-",
+         " '"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "3. Trong thời gian "
+        ],
+        [
          "+",
-         "3. Trong thời gian 08 ngày làm việc kể từ ngày nhận đủ hồ sơ hợp lệ theo quy định, Quỹ kiểm tra, đối chiều hồ sơ và thực hiện hỗ trợ cho thân nhân người lao động. Trường hợp không hỗ trợ phải trả lời bằng văn bản và nêu rõ lý do."
+         "08"
+        ],
+        [
+         "=",
+         " ngày làm việc kể từ ngày nhận đủ hồ sơ "
+        ],
+        [
+         "+",
+         "hợp lệ "
+        ],
+        [
+         "=",
+         "theo quy định, Quỹ "
+        ],
+        [
+         "+",
+         "kiểm"
+        ],
+        [
+         "=",
+         " tra, "
+        ],
+        [
+         "+",
+         "đối chiều"
+        ],
+        [
+         "=",
+         " hồ sơ và thực hiện hỗ trợ cho thân nhân người lao động. Trường hợp không hỗ trợ phải trả lời "
+        ],
+        [
+         "+",
+         "bằng"
+        ],
+        [
+         "=",
+         " văn bản và nêu rõ lý do."
         ]
        ],
        "same": false
@@ -102,15 +922,150 @@
     },
     {
      "num": "15",
-     "heading": "Sửa đổi khoản 3 Điều 15 như sau:",
-     "status": "chỉ có chữ mới",
+     "heading": "Điều 15. Hỗ trợ đào tạo chuyển đỗi nghề cho người lao động",
+     "status": "sửa",
      "rows": [
       {
-       "old": null,
+       "old": [
+        [
+         "=",
+         "Điều 15. Hỗ trợ đào tạo chuyển đỗi nghề cho người lao động"
+        ]
+       ],
        "new": [
         [
+         "=",
+         "Điều 15. Hỗ trợ đào tạo chuyển đỗi nghề cho người lao động"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "Người lao động phải về nước trước hạn quy định tại Điều 10, Điều 11, Điều 12 Quyết định này có nhu cầu được đào tạo chuyển đổi nghề, được hỗ trợ chi phí đào tạo nâng cao trình độ kỹ năng nghề để tham gia thị trường lao động, ổn định cuộc sống như sau:"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "Người lao động phải về nước trước hạn quy định tại Điều 10, Điều 11, Điều 12 Quyết định này có nhu cầu được đào tạo chuyển đổi nghề, được hỗ trợ chi phí đào tạo nâng cao trình độ kỹ năng nghề để tham gia thị trường lao động, ổn định cuộc sống như sau:"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "1. Mức hỗ trợ 1.000.000 đồng/tháng, tối đa 06 tháng/người/khoá học."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "1. Mức hỗ trợ 1.000.000 đồng/tháng, tối đa 06 tháng/người/khoá học."
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "2. Sau khi hoàn thành khóa học, người lao động hoặc người được người lao động uỷ quyền hoặc người đại diện theo pháp luật của người lao động nộp Giấy đề nghị hỗ trợ (Mẫu theo Phụ lục II ban hành kèm theo Quyết định này) kèm theo 01 bộ hồ sơ chứng minh theo một trong các hình thức: trực tuyến, trực tiếp, qua bưu chính hoặc thông qua doanh nghiệp, tổ chức, cá nhân đưa đi tới Quỹ. Hồ sơ gồm:"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "2. Sau khi hoàn thành khóa học, người lao động hoặc người được người lao động uỷ quyền hoặc người đại diện theo pháp luật của người lao động nộp Giấy đề nghị hỗ trợ (Mẫu theo Phụ lục II ban hành kèm theo Quyết định này) kèm theo 01 bộ hồ sơ chứng minh theo một trong các hình thức: trực tuyến, trực tiếp, qua bưu chính hoặc thông qua doanh nghiệp, tổ chức, cá nhân đưa đi tới Quỹ. Hồ sơ gồm:"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "a) Bản sao chứng chỉ hoặc giấy chứng nhận hoàn thành khoá đào tạo nghề;"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "a) Bản sao chứng chỉ hoặc giấy chứng nhận hoàn thành khoá đào tạo nghề;"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "b) Phiếu thu, biên lai thu tiền đào tạo nghề của cơ sở đào tạo nghề;\n-. ©) Văn bản uỷ quyền (ghi rõ nội dung ủy quyền) hoặc giấy tờ chứng minh quyền đại diện theo pháp luật theo quy định trong trường hợp người được uỷ quyên hoặc người đại diện theo pháp luật nộp hồ sơ.\nTrường hợp hồ sơ nộp thông qua doanh nghiệp, tổ chức, cá nhân đưa đi thì doanh nghiệp, tổ chức, cá nhân lập danh sách người lao động đề nghị hỗ trợ kèm theo hồ sơ của người lao động gửi Quỹ (Mẫu theo Phụ lục H ban hành kèm theo Quyết định này)."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "b) Phiếu thu, biên lai thu tiền đào tạo nghề của cơ sở đào tạo nghề;\n-. ©) Văn bản uỷ quyền (ghi rõ nội dung ủy quyền) hoặc giấy tờ chứng minh quyền đại diện theo pháp luật theo quy định trong trường hợp người được uỷ quyên hoặc người đại diện theo pháp luật nộp hồ sơ.\nTrường hợp hồ sơ nộp thông qua doanh nghiệp, tổ chức, cá nhân đưa đi thì doanh nghiệp, tổ chức, cá nhân lập danh sách người lao động đề nghị hỗ trợ kèm theo hồ sơ của người lao động gửi Quỹ (Mẫu theo Phụ lục H ban hành kèm theo Quyết định này)."
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "3. Trong thời gian "
+        ],
+        [
+         "-",
+         "10"
+        ],
+        [
+         "=",
+         " ngày làm việc kể từ ngày nhận đủ hồ sơ theo quy định, Quỹ kiểm tra, đối chiếu "
+        ],
+        [
+         "-",
+         "hỗ"
+        ],
+        [
+         "=",
+         " sơ và làm thủ tục hỗ trợ. Trường hợp không hỗ trợ phải trả lời bằng văn bản và nêu rõ lý do."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "3. Trong thời gian "
+        ],
+        [
          "+",
-         "3. Trong thời gian 08 ngày làm việc kể từ ngày nhận đủ hồ sơ hợp lệ theo quy định, Quỹ kiểm tra, đối chiếu hồ sơ và làm thủ tục hỗ trợ. Trường hợp không hỗ trợ phải trả lời bằng văn bản và nêu rõ lý do."
+         "08"
+        ],
+        [
+         "=",
+         " ngày làm việc kể từ ngày nhận đủ hồ sơ "
+        ],
+        [
+         "+",
+         "hợp lệ "
+        ],
+        [
+         "=",
+         "theo quy định, Quỹ kiểm tra, đối chiếu "
+        ],
+        [
+         "+",
+         "hồ"
+        ],
+        [
+         "=",
+         " sơ và làm thủ tục hỗ trợ. Trường hợp không hỗ trợ phải trả lời bằng văn bản và nêu rõ lý do."
         ]
        ],
        "same": false
@@ -119,15 +1074,147 @@
     },
     {
      "num": "17",
-     "heading": "Sửa đổi khoản 3 Điều 17 như sau:",
-     "status": "chỉ có chữ mới",
+     "heading": "Điều 17. Hỗ trợ khai thác, phát triển và ỗn định thị trường lao động ngoài nước",
+     "status": "sửa",
      "rows": [
       {
-       "old": null,
+       "old": [
+        [
+         "=",
+         "Điều 17. Hỗ trợ khai thác, phát triển và ỗn định thị trường lao động ngoài nước"
+        ]
+       ],
        "new": [
         [
+         "=",
+         "Điều 17. Hỗ trợ khai thác, phát triển và ỗn định thị trường lao động ngoài nước"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "1. Doanh nghiệp tham gia các hoạt động khai thác, phát triển thị trường mới, mở rộng và ổn định thị trường lao động ngoài nước, tham gia khảo sát, đánh giá thị trường đang tiếp nhận lao động Việt Nam do Bộ Nội vụ và cơ quan đại diện Việt Nam [?] nước ngoài tổ chức, được hỗ trợ tiền vé máy bay khứ hồi cho 01 nhân viên của doanh nghiệp theo chỉ phí thực tế nhưng tối đa bằng giá vé hạng phố thông của hãng hàng không có khai thác hoặc liên kết khai thác chuyến bay từ Việt Nam đến quốc gia, vùng lãnh thổ công tác."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "1. Doanh nghiệp tham gia các hoạt động khai thác, phát triển thị trường mới, mở rộng và ổn định thị trường lao động ngoài nước, tham gia khảo sát, đánh giá thị trường đang tiếp nhận lao động Việt Nam do Bộ Nội vụ và cơ quan đại diện Việt Nam [?] nước ngoài tổ chức, được hỗ trợ tiền vé máy bay khứ hồi cho 01 nhân viên của doanh nghiệp theo chỉ phí thực tế nhưng tối đa bằng giá vé hạng phố thông của hãng hàng không có khai thác hoặc liên kết khai thác chuyến bay từ Việt Nam đến quốc gia, vùng lãnh thổ công tác."
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "2. Trong thời gian 15 ngảy làm việc kể từ ngày kết thúc chuyến công tác, doanh nghiệp gửi văn bản đề nghị hỗ trợ (Mẫu theo Phụ lục IV ban hành kèm theo Quyết định này) kèm theo 01 bộ hồ sơ đề nghị hỗ trợ theo một trong các hình thức: trực tuyến, trực tiếp hoặc qua bưu chính tới Quỹ. Hồ sơ pồm:"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "2. Trong thời gian 15 ngảy làm việc kể từ ngày kết thúc chuyến công tác, doanh nghiệp gửi văn bản đề nghị hỗ trợ (Mẫu theo Phụ lục IV ban hành kèm theo Quyết định này) kèm theo 01 bộ hồ sơ đề nghị hỗ trợ theo một trong các hình thức: trực tuyến, trực tiếp hoặc qua bưu chính tới Quỹ. Hồ sơ pồm:"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "a) Bản sao hộ chiều và thẻ lên máy bay của người đi công tác;"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "a) Bản sao hộ chiều và thẻ lên máy bay của người đi công tác;"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "b) Bản sao hóa đơn tài chính hoặc biên lai mua vé máy bay."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "b) Bản sao hóa đơn tài chính hoặc biên lai mua vé máy bay."
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "3. Trong thời gian "
+        ],
+        [
+         "-",
+         "10"
+        ],
+        [
+         "=",
+         " ngày làm việc kể từ ngày nhận đủ hồ sơ theo quy định, Quỹ kiểm tra, đối chiếu hồ sơ và làm thủ tục hỗ trợ"
+        ],
+        [
+         "-",
+         ","
+        ],
+        [
+         "=",
+         " trường hợp không hỗ"
+        ],
+        [
+         "-",
+         "."
+        ],
+        [
+         "=",
+         " trợ phải trả lời bằng văn bản và nêu rõ lý do."
+        ],
+        [
+         "-",
+         " Ị"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "3. Trong thời gian "
+        ],
+        [
          "+",
-         "3. Trong thời gian 08 ngày làm việc kể từ ngày nhận đủ hồ sơ hợp lệ theo quy định, Quỹ kiểm tra, đối chiếu hồ sơ và làm thủ tục hỗ trợ. Trường hợp không hỗ trợ phải trả lời bằng văn bản và nêu rõ lý do."
+         "08"
+        ],
+        [
+         "=",
+         " ngày làm việc kể từ ngày nhận đủ hồ sơ"
+        ],
+        [
+         "+",
+         " hợp lệ"
+        ],
+        [
+         "=",
+         " theo quy định, Quỹ kiểm tra, đối chiếu hồ sơ và làm thủ tục hỗ trợ"
+        ],
+        [
+         "+",
+         "."
+        ],
+        [
+         "=",
+         " Trường hợp không hỗ trợ phải trả lời bằng văn bản và nêu rõ lý do."
         ]
        ],
        "same": false
@@ -136,15 +1223,165 @@
     },
     {
      "num": "19",
-     "heading": "Sửa đổi khoản 3 Điều 19 như sau:",
-     "status": "chỉ có chữ mới",
+     "heading": "Điều 19. Hỗ trợ doanh nghiệp chỉ phí đưa thi hài, di hài của người lao ị -_ động bị chết về nước",
+     "status": "sửa",
      "rows": [
       {
-       "old": null,
+       "old": [
+        [
+         "=",
+         "Điều 19. Hỗ trợ doanh nghiệp chỉ phí đưa thi hài, di hài của người lao ị -_ động bị chết về nước"
+        ]
+       ],
        "new": [
         [
+         "=",
+         "Điều 19. Hỗ trợ doanh nghiệp chỉ phí đưa thi hài, di hài của người lao ị -_ động bị chết về nước"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "1. Doanh nghiệp phải đưa thị hài, dị hài của người lao động bị chết trong thời gian làm việc ở nước ngoài khi người sử dụng lao động bị phá sản, không ¡ có khả năng thanh toán chỉ phí và người lao động không được bảo hiểm chỉ trả, được hỗ trợ 50% chỉ phí thực tế vận chuyển thi hài, di hài của người lao động từ quốc gia, vùng lãnh thổ nơi người lao động làm việc về Việt Nam."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "1. Doanh nghiệp phải đưa thị hài, dị hài của người lao động bị chết trong thời gian làm việc ở nước ngoài khi người sử dụng lao động bị phá sản, không ¡ có khả năng thanh toán chỉ phí và người lao động không được bảo hiểm chỉ trả, được hỗ trợ 50% chỉ phí thực tế vận chuyển thi hài, di hài của người lao động từ quốc gia, vùng lãnh thổ nơi người lao động làm việc về Việt Nam."
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "2. Doanh nghiệp gửi văn bản đề nghị hỗ trợ (Mẫu theo Phụ lục IV ban hành kèm theo Quyết định này) kèm theo 01 bộ hồ sơ chứng minh theo một trong các hình thức: trực tuyến, trực tiếp hoặc qua bưu chính tới Quỹ. Hồ sơ gồm:"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "2. Doanh nghiệp gửi văn bản đề nghị hỗ trợ (Mẫu theo Phụ lục IV ban hành kèm theo Quyết định này) kèm theo 01 bộ hồ sơ chứng minh theo một trong các hình thức: trực tuyến, trực tiếp hoặc qua bưu chính tới Quỹ. Hồ sơ gồm:"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "a) Bản sao giấy chứng tử của người lao động hoặc văn bản của cơ quan có thẩm quyền của Việt Nam về việc tuyên bố người lao động đã chết;"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "a) Bản sao giấy chứng tử của người lao động hoặc văn bản của cơ quan có thẩm quyền của Việt Nam về việc tuyên bố người lao động đã chết;"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "b) Bản sao văn bản của cơ quan có thẩm quyền của nước sở tại về việc người sử dụng lao động ở nước ngoài bị phá sản hoặc văn bản tuyên bố phá sản của người sử dụng lao động ở nước ngoài, được hợp pháp hoá theo quy định;"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "b) Bản sao văn bản của cơ quan có thẩm quyền của nước sở tại về việc người sử dụng lao động ở nước ngoài bị phá sản hoặc văn bản tuyên bố phá sản của người sử dụng lao động ở nước ngoài, được hợp pháp hoá theo quy định;"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "c) Báo giá chi phí vận chuyển thi hài, đi hài người lao động của 03 hãng hàng không có khai thác hoặc liên kết khai thác chuyến bay từ quốc gia, vùng lãnh thô nơi người lao động làm việc về Việt Nam;"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "c) Báo giá chi phí vận chuyển thi hài, đi hài người lao động của 03 hãng hàng không có khai thác hoặc liên kết khai thác chuyến bay từ quốc gia, vùng lãnh thô nơi người lao động làm việc về Việt Nam;"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "d) Bản sao hoá đơn tài chính của đơn vị vận chuyển."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "d) Bản sao hoá đơn tài chính của đơn vị vận chuyển."
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "3. Trong thời gian "
+        ],
+        [
+         "-",
+         "10"
+        ],
+        [
+         "=",
+         " ngày làm việc kể từ ngày nhận đủ hồ sơ theo quy định, Quỹ kiểm tra, đối chiếu hồ sơ và làm thủ tục hỗ trợ"
+        ],
+        [
+         "-",
+         ","
+        ],
+        [
+         "=",
+         " trường hợp không hỗ trợ phải trả lời bằng văn bản và nêu rõ lý do."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "3. Trong thời gian "
+        ],
+        [
          "+",
-         "3. Trong thời gian 08 ngày làm việc kể từ ngày nhận đủ hồ sơ hợp lệ theo quy định, Quỹ kiểm tra, đối chiếu hồ sơ và làm thủ tục hỗ trợ. Trường hợp không hỗ trợ phải trả lời bằng văn bản và nêu rõ lý do."
+         "08"
+        ],
+        [
+         "=",
+         " ngày làm việc kể từ ngày nhận đủ hồ sơ"
+        ],
+        [
+         "+",
+         " hợp lệ"
+        ],
+        [
+         "=",
+         " theo quy định, Quỹ kiểm tra, đối chiếu hồ sơ và làm thủ tục hỗ trợ"
+        ],
+        [
+         "+",
+         "."
+        ],
+        [
+         "=",
+         " Trường hợp không hỗ trợ phải trả lời bằng văn bản và nêu rõ lý do."
         ]
        ],
        "same": false
@@ -155,35 +1392,35 @@
    "instructions": [
     {
      "text": "Sửa đổi khoản 3 Điều 10 như sau:",
-     "result": "chưa có văn bản cũ"
+     "result": "ok"
     },
     {
      "text": "Sửa đổi khoản 3 Điều 11 như sau:",
-     "result": "chưa có văn bản cũ"
+     "result": "ok"
     },
     {
      "text": "Sửa đổi khoản 3 Điều 12 như sau:",
-     "result": "chưa có văn bản cũ"
+     "result": "ok"
     },
     {
      "text": "Sửa đổi điểm c khoản 1 Điều 13 như sau:",
-     "result": "chưa có văn bản cũ"
+     "result": "ok (khoản mới)"
     },
     {
      "text": "Sửa đổi khoản 3 Điều 14 như sau:",
-     "result": "chưa có văn bản cũ"
+     "result": "ok"
     },
     {
      "text": "Sửa đổi khoản 3 Điều 15 như sau:",
-     "result": "chưa có văn bản cũ"
+     "result": "ok"
     },
     {
      "text": "Sửa đổi khoản 3 Điều 17 như sau:",
-     "result": "chưa có văn bản cũ"
+     "result": "ok"
     },
     {
      "text": "Sửa đổi khoản 3 Điều 19 như sau:",
-     "result": "chưa có văn bản cũ"
+     "result": "ok"
     }
    ]
   }

@@ -10,253 +10,832 @@
    "heading": "Điều 1. Sửa đổi, bổ sung Điều 3",
    "target": {
     "number": "33/2025/NĐ-CP",
-    "title": null,
-    "pdf": null,
-    "url": null
+    "title": "Quy định chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức của Bộ Xây dựng",
+    "pdf": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/3/33-11cp.signed.pdf",
+    "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=212955"
    },
    "articles": [
     {
      "num": "3",
-     "heading": "Sửa đổi, bổ sung Điều 3",
-     "status": "chỉ có chữ mới",
+     "heading": "Điều 3. Cơ cấu tổ chức",
+     "status": "sửa",
      "rows": [
       {
-       "old": null,
+       "old": [
+        [
+         "=",
+         "Điều 3. Cơ "
+        ],
+        [
+         "-",
+         "cầu"
+        ],
+        [
+         "=",
+         " tổ chức"
+        ]
+       ],
        "new": [
         [
+         "=",
+         "Điều 3. Cơ "
+        ],
+        [
          "+",
-         "Điều 3. Cơ cấu tổ chức"
+         "cấu"
+        ],
+        [
+         "=",
+         " tổ chức"
         ]
        ],
        "same": false
       },
       {
-       "old": null,
-       "new": [
+       "old": [
         [
-         "+",
+         "=",
          "1. Văn phòng."
         ]
        ],
-       "same": false
-      },
-      {
-       "old": null,
        "new": [
         [
+         "=",
+         "1. Văn phòng."
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "2. "
+        ],
+        [
+         "-",
+         "Thanh tra"
+        ],
+        [
+         "=",
+         "."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "2. "
+        ],
+        [
          "+",
-         "2. Vụ Hợp tác quốc tế."
+         "Vụ Hợp tác quốc tế"
+        ],
+        [
+         "=",
+         "."
         ]
        ],
        "same": false
       },
       {
-       "old": null,
+       "old": [
+        [
+         "=",
+         "3. Vụ "
+        ],
+        [
+         "-",
+         "Hợp tác quốc tế"
+        ],
+        [
+         "=",
+         "."
+        ]
+       ],
        "new": [
         [
+         "=",
+         "3. Vụ "
+        ],
+        [
          "+",
-         "3. Vụ Pháp chế."
+         "Pháp chế"
+        ],
+        [
+         "=",
+         "."
         ]
        ],
        "same": false
       },
       {
-       "old": null,
+       "old": [
+        [
+         "=",
+         "4. Vụ "
+        ],
+        [
+         "-",
+         "Pháp chế"
+        ],
+        [
+         "=",
+         "."
+        ]
+       ],
        "new": [
         [
+         "=",
+         "4. Vụ "
+        ],
+        [
          "+",
-         "4. Vụ Kế hoạch - Tài chính."
+         "Kế hoạch - Tài chính"
+        ],
+        [
+         "=",
+         "."
         ]
        ],
        "same": false
       },
       {
-       "old": null,
-       "new": [
+       "old": [
         [
-         "+",
+         "=",
          "5. Vụ Tổ chức cán bộ."
         ]
        ],
-       "same": false
-      },
-      {
-       "old": null,
        "new": [
         [
+         "=",
+         "5. Vụ Tổ chức cán bộ."
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "6. Vụ "
+        ],
+        [
+         "-",
+         "Kế"
+        ],
+        [
+         "=",
+         " hoạch - "
+        ],
+        [
+         "-",
+         "Tài chính"
+        ],
+        [
+         "=",
+         "."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "6. Vụ "
+        ],
+        [
          "+",
-         "6. Vụ Quy hoạch - Kiến trúc."
+         "Quy"
+        ],
+        [
+         "=",
+         " hoạch - "
+        ],
+        [
+         "+",
+         "Kiến trúc"
+        ],
+        [
+         "=",
+         "."
         ]
        ],
        "same": false
       },
       {
-       "old": null,
+       "old": [
+        [
+         "=",
+         "7. Vụ "
+        ],
+        [
+         "-",
+         "Quy hoạch - Kiến trúc"
+        ],
+        [
+         "=",
+         "."
+        ]
+       ],
        "new": [
         [
+         "=",
+         "7. Vụ "
+        ],
+        [
          "+",
-         "7. Vụ Vận tải và An toàn giao thông."
+         "Vận tải và An toàn giao thông"
+        ],
+        [
+         "=",
+         "."
         ]
        ],
        "same": false
       },
       {
-       "old": null,
+       "old": [
+        [
+         "=",
+         "8. Vụ "
+        ],
+        [
+         "-",
+         "Vận tải và An toàn giao thông"
+        ],
+        [
+         "=",
+         "."
+        ]
+       ],
        "new": [
         [
+         "=",
+         "8. Vụ "
+        ],
+        [
          "+",
-         "8. Vụ Khoa học công nghệ, môi trường và Vật liệu xây dựng."
+         "Khoa học công nghệ, môi trường và Vật liệu xây dựng"
+        ],
+        [
+         "=",
+         "."
         ]
        ],
        "same": false
       },
       {
-       "old": null,
+       "old": [
+        [
+         "=",
+         "9. "
+        ],
+        [
+         "-",
+         "Vụ Khoa học công nghệ, môi trường và Vật liệu xây dựng"
+        ],
+        [
+         "=",
+         "."
+        ]
+       ],
        "new": [
         [
+         "=",
+         "9. "
+        ],
+        [
          "+",
-         "9. Cục Hàng không Việt Nam."
+         "Cục Hàng không Việt Nam"
+        ],
+        [
+         "=",
+         "."
         ]
        ],
        "same": false
       },
       {
-       "old": null,
+       "old": [
+        [
+         "=",
+         "10. Cục "
+        ],
+        [
+         "-",
+         "Kinh tế - Quản lý đầu tư xây dựng"
+        ],
+        [
+         "=",
+         "."
+        ]
+       ],
        "new": [
         [
+         "=",
+         "10. Cục "
+        ],
+        [
          "+",
-         "10. Cục Đường bộ Việt Nam."
+         "Đường bộ Việt Nam"
+        ],
+        [
+         "=",
+         "."
         ]
        ],
        "same": false
       },
       {
-       "old": null,
+       "old": [
+        [
+         "=",
+         "11. Cục "
+        ],
+        [
+         "-",
+         "Giám định nhà nước về chất lượng công trình xây dựng"
+        ],
+        [
+         "=",
+         "."
+        ]
+       ],
        "new": [
         [
+         "=",
+         "11. Cục "
+        ],
+        [
          "+",
-         "11. Cục Hàng hải và Đường thủy Việt Nam."
+         "Hàng hải và Đường thủy Việt Nam"
+        ],
+        [
+         "=",
+         "."
         ]
        ],
        "same": false
       },
       {
-       "old": null,
+       "old": [
+        [
+         "=",
+         "12. Cục "
+        ],
+        [
+         "-",
+         "Phát triển đô thị"
+        ],
+        [
+         "=",
+         "."
+        ]
+       ],
        "new": [
         [
+         "=",
+         "12. Cục "
+        ],
+        [
          "+",
-         "12. Cục Đường sắt Việt Nam."
+         "Đường sắt Việt Nam"
+        ],
+        [
+         "=",
+         "."
         ]
        ],
        "same": false
       },
       {
-       "old": null,
+       "old": [
+        [
+         "=",
+         "13. Cục "
+        ],
+        [
+         "-",
+         "Kết cầu hạ tầng xây dựng"
+        ],
+        [
+         "=",
+         "."
+        ]
+       ],
        "new": [
         [
+         "=",
+         "13. Cục "
+        ],
+        [
          "+",
-         "13. Cục Đăng kiểm Việt Nam."
+         "Đăng kiểm Việt Nam"
+        ],
+        [
+         "=",
+         "."
         ]
        ],
        "same": false
       },
       {
-       "old": null,
+       "old": [
+        [
+         "=",
+         "14. Cục Quản lý "
+        ],
+        [
+         "-",
+         "nhà và thị trường bất động sản"
+        ],
+        [
+         "=",
+         "."
+        ]
+       ],
        "new": [
         [
+         "=",
+         "14. Cục "
+        ],
+        [
          "+",
-         "14. Cục Kinh tế - Quản lý đầu tư xây dựng."
+         "Kinh tế - "
+        ],
+        [
+         "=",
+         "Quản lý "
+        ],
+        [
+         "+",
+         "đầu tư xây dựng"
+        ],
+        [
+         "=",
+         "."
         ]
        ],
        "same": false
       },
       {
-       "old": null,
+       "old": [
+        [
+         "=",
+         "15. Cục "
+        ],
+        [
+         "-",
+         "Đường bộ Việt Nam"
+        ],
+        [
+         "=",
+         "."
+        ]
+       ],
        "new": [
         [
+         "=",
+         "15. Cục "
+        ],
+        [
          "+",
-         "15. Cục Giám định nhà nước về chất lượng công trình xây dựng."
+         "Giám định nhà nước về chất lượng công trình xây dựng"
+        ],
+        [
+         "=",
+         "."
         ]
        ],
        "same": false
       },
       {
-       "old": null,
+       "old": [
+        [
+         "=",
+         "16. Cục "
+        ],
+        [
+         "-",
+         "Hàng hải và Đường thủy Việt Nam"
+        ],
+        [
+         "=",
+         "."
+        ]
+       ],
        "new": [
         [
+         "=",
+         "16. Cục "
+        ],
+        [
          "+",
-         "16. Cục Phát triển đô thị."
+         "Phát triển đô thị"
+        ],
+        [
+         "=",
+         "."
         ]
        ],
        "same": false
       },
       {
-       "old": null,
+       "old": [
+        [
+         "=",
+         "17. Cục "
+        ],
+        [
+         "-",
+         "Hàng không Việt Nam"
+        ],
+        [
+         "=",
+         "."
+        ]
+       ],
        "new": [
         [
+         "=",
+         "17. Cục "
+        ],
+        [
          "+",
-         "17. Cục Quản lý nhà và thị trường bất động sản."
+         "Quản lý nhà và thị trường bất động sản"
+        ],
+        [
+         "=",
+         "."
         ]
        ],
        "same": false
       },
       {
-       "old": null,
+       "old": [
+        [
+         "=",
+         "18. Cục "
+        ],
+        [
+         "-",
+         "Đường sắt Việt Nam"
+        ],
+        [
+         "=",
+         "."
+        ]
+       ],
        "new": [
         [
+         "=",
+         "18. Cục "
+        ],
+        [
          "+",
-         "18. Cục Kết cấu hạ tầng xây dựng."
+         "Kết cấu hạ tầng xây dựng"
+        ],
+        [
+         "=",
+         "."
         ]
        ],
        "same": false
       },
       {
-       "old": null,
+       "old": [
+        [
+         "=",
+         "19. Cục "
+        ],
+        [
+         "-",
+         "Đăng kiểm Việt Nam"
+        ],
+        [
+         "=",
+         "."
+        ]
+       ],
        "new": [
         [
+         "=",
+         "19. Cục "
+        ],
+        [
          "+",
-         "19. Cục Chuyển đổi số."
+         "Chuyển đổi số"
+        ],
+        [
+         "=",
+         "."
         ]
        ],
        "same": false
       },
       {
-       "old": null,
+       "old": [
+        [
+         "=",
+         "20. "
+        ],
+        [
+         "-",
+         "Trung tâm Công nghệ thông tin"
+        ],
+        [
+         "=",
+         "."
+        ]
+       ],
        "new": [
         [
+         "=",
+         "20. "
+        ],
+        [
          "+",
-         "20. Báo Xây dựng."
+         "Báo Xây dựng"
+        ],
+        [
+         "=",
+         "."
         ]
        ],
        "same": false
       },
       {
-       "old": null,
+       "old": [
+        [
+         "=",
+         "21. "
+        ],
+        [
+         "-",
+         "Báo"
+        ],
+        [
+         "=",
+         " Xây dựng."
+        ]
+       ],
        "new": [
         [
+         "=",
+         "21. "
+        ],
+        [
          "+",
-         "21. Tạp chí Xây dựng."
+         "Tạp chí"
+        ],
+        [
+         "=",
+         " Xây dựng."
         ]
        ],
        "same": false
       },
       {
-       "old": null,
-       "new": [
+       "old": [
         [
-         "+",
-         "22. Học viện Chiến lược, bồi dưỡng cán bộ xây dựng.\nCác tổ chức quy định từ khoản 1 đến khoản 19 Điều này là tổ chức giúp Bộ trưởng thực hiện chức năng quản lý nhà nước; các tổ chức quy định từ khoản 20 đến khoản 22 Điều này là đơn vị sự nghiệp công lập phục vụ chức năng quản lý nhà nước của bộ.\nVụ Kế hoạch - Tài chính có 04 phòng.\nCục Hàng không Việt Nam là Cục loại 1. Cục Hàng không Việt Nam, Cục Đường bộ Việt Nam, Cục Hàng hải và Đường thủy Việt Nam được sử dụng con dấu hình Quốc huy.\nBộ trưởng Bộ Xây dựng ban hành quyết định quy định chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức của các đơn vị thuộc bộ; trình Thủ tướng Chính phủ ban hành quyết định về danh sách các đơn vị sự nghiệp công lập khác thuộc bộ theo quy định."
+         "=",
+         "22. "
+        ],
+        [
+         "-",
+         "Tạp chí"
+        ],
+        [
+         "=",
+         " Xây dựng."
         ]
        ],
+       "new": [
+        [
+         "=",
+         "22. "
+        ],
+        [
+         "+",
+         "Học viện Chiến lược, bồi dưỡng cán bộ"
+        ],
+        [
+         "=",
+         " xây dựng."
+        ],
+        [
+         "+",
+         "\nCác tổ chức quy định từ khoản 1 đến khoản 19 Điều này là tổ chức giúp Bộ trưởng thực hiện chức năng quản lý nhà nước; các tổ chức quy định từ khoản 20 đến khoản 22 Điều này là đơn vị sự nghiệp công lập phục vụ chức năng quản lý nhà nước của bộ.\nVụ Kế hoạch - Tài chính có 04 phòng.\nCục Hàng không Việt Nam là Cục loại 1. Cục Hàng không Việt Nam, Cục Đường bộ Việt Nam, Cục Hàng hải và Đường thủy Việt Nam được sử dụng con dấu hình Quốc huy.\nBộ trưởng Bộ Xây dựng ban hành quyết định quy định chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức của các đơn vị thuộc bộ; trình Thủ tướng Chính phủ ban hành quyết định về danh sách các đơn vị sự nghiệp công lập khác thuộc bộ theo quy định."
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "-",
+         "23. Học viện Chiến lược, bồi dưỡng cán bộ xây dựng.\nCác tổ chức quy định từ khoản 1 đến khoản 19 Điều này là tổ chức giúp Bộ trưởng thực hiện chức năng quản lý nhà nước; các tổ chức quy định từ khoản 20 đến khoản 23 Điều này là đơn vị sự nghiệp công lập phục vụ chức năng quản\nlý nhà nước của bộ.\nVụ Kế hoạch - Tài chính có 05 phòng.\nCục Hàng hải và Đường thủy Việt Nam, Cục Hàng không Việt Nam, Cục Đường bộ Việt Nam có cơn dấu hình Quốc huy.\nBộ jrưởng Bộ Xây dựng ban hành quyết định quy định chức năng, nhiệm\nvụ, quyền hạn và cơc: cầu tổ chức của các đơn vị thuộc bộ; trình Thủ tướng Chính\nphủ ban hành quyết “định về danh sách các đơn vị sự nghiệp công lập khác thuộc bộ theo quy định."
+        ]
+       ],
+       "new": null,
        "same": false
       }
      ]
     },
     {
      "num": "4",
-     "heading": "Bổ sung khoản 4 vào sau khoản 3 Điều 4",
-     "status": "chỉ có chữ mới",
+     "heading": "Điều 4. Hiệu lực thi hành",
+     "status": "sửa",
      "rows": [
+      {
+       "old": [
+        [
+         "=",
+         "Điều 4. Hiệu lực thi hành"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "Điều 4. Hiệu lực thi hành"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "1. Nghị định này có hiệu lực thi hành từ ngày 01 tháng 03 năm 2025,"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "1. Nghị định này có hiệu lực thi hành từ ngày 01 tháng 03 năm 2025,"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "2. Nghị định này thay thế các Nghị định sau:"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "2. Nghị định này thay thế các Nghị định sau:"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "a) Nghị định số 52/2022/NĐ-CP ngày 08 tháng 8 năm 2022 của Chính phủ\nquy định chức năng, nhiệm vụ, quyền hạn và cơ cầu tổ chức của Bộ Xây dựng;"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "a) Nghị định số 52/2022/NĐ-CP ngày 08 tháng 8 năm 2022 của Chính phủ\nquy định chức năng, nhiệm vụ, quyền hạn và cơ cầu tổ chức của Bộ Xây dựng;"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "b) Nghị định số 56/2022/NĐ-CP ngày 24 tháng 8 năm 2022 của Chính phủ quy định chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức của Bộ Giao thông vận tải."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "b) Nghị định số 56/2022/NĐ-CP ngày 24 tháng 8 năm 2022 của Chính phủ quy định chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức của Bộ Giao thông vận tải."
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "3. Cục Đường bộ Việt Nam, Cục Đường cao tốc Việt Nam, Cục Hàng hải Việt Nam, Cục Đường thủy nội địa Việt Nam, Cục Hàng không Việt Nam tiếp tục hoạt động theo quy định hiện hành cho đến khi Bộ trưởng Bộ Xây dựng hoàn thành việc sắp xếp và ban hành quyết định quy định chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức của các đơn vị này theo quy định, hoàn thành trước ngày 31 tháng 3 năm 2025. Vụ Quản lý doanh nghiệp tiếp tục duy trì để thực hiện các thủ tục pháp lý liên quan đến tái cơ cầu Tổng công ty Công nghiệp tàu thủy và chấm dứt hoạt động trước ngày 31 tháng 12 năm 2030."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "3. Cục Đường bộ Việt Nam, Cục Đường cao tốc Việt Nam, Cục Hàng hải Việt Nam, Cục Đường thủy nội địa Việt Nam, Cục Hàng không Việt Nam tiếp tục hoạt động theo quy định hiện hành cho đến khi Bộ trưởng Bộ Xây dựng hoàn thành việc sắp xếp và ban hành quyết định quy định chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức của các đơn vị này theo quy định, hoàn thành trước ngày 31 tháng 3 năm 2025. Vụ Quản lý doanh nghiệp tiếp tục duy trì để thực hiện các thủ tục pháp lý liên quan đến tái cơ cầu Tổng công ty Công nghiệp tàu thủy và chấm dứt hoạt động trước ngày 31 tháng 12 năm 2030."
+        ]
+       ],
+       "same": true
+      },
       {
        "old": null,
        "new": [
@@ -273,11 +852,11 @@
    "instructions": [
     {
      "text": "Sửa đổi, bổ sung Điều 3",
-     "result": "chưa có văn bản cũ"
+     "result": "ok"
     },
     {
      "text": "Bổ sung khoản 4 vào sau khoản 3 Điều 4",
-     "result": "chưa có văn bản cũ"
+     "result": "ok"
     }
    ]
   }
