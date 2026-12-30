@@ -355,6 +355,26 @@ class Commands(unittest.TestCase):
                 self.run_command("send")
             self.assertEqual(len(sent), 1)
 
+    def test_the_week_goes_to_the_morning_summary(self):
+        with mock.patch("requests.get", self.site), mock.patch("law_news.read_document", self.fake_read):
+            self.run_command("generate")
+            self.run_command("digest")
+            self.check_saved_week()
+
+    def check_saved_week(self):
+        saved = json.loads(Path("docs/digest.json").read_text())
+        block = saved["blocks"][-1]
+        self.assertEqual((block["type"], block["heading"]), ("links", "Sắp có hiệu lực"))
+        self.assertIn("docid=220775", block["items"][0]["url"])
+        self.assertIn("5/1", block["items"][0]["meta"])
+        self.assertIn("tư vấn pháp lý", saved["note"])
+        self.assertTrue(json.loads(Path("state/documents.json").read_text())["documents"]["220775"]["told"])
+        self.assertIn("This week", self.run_command("due"))
+        with mock.patch("law_news.today", lambda: date(2027, 1, 4)):  # a quiet week saves nothing
+            self.run_command("generate")
+            self.run_command("digest")
+        self.assertEqual(json.loads(Path("docs/digest.json").read_text())["generated_at"], saved["generated_at"])
+
     def test_a_document_at_odds_with_the_site_is_read_once_more(self):
         os.makedirs("state")
         old = doc("111/2026/TT-BGDĐT", "2027-01-05", ["2026-12-18"], id="220775")

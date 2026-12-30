@@ -12,12 +12,12 @@ on:
   workflow_dispatch:
     inputs:
       preview:
-        description: "Chỉ soạn thử, không gửi email (bỏ chọn để gửi thật)"
+        description: "Chỉ soạn thử, không lưu vào bản tin sáng (bỏ chọn để lưu thật)"
         type: boolean
         default: true
 
 permissions:
-  contents: write   # commit state/ and latest.json
+  contents: write   # commit state/ and docs/digest.json
 
 concurrency:
   group: weekly-bulletin
@@ -32,7 +32,6 @@ jobs:
       # Only a run started by hand can be a preview; scheduled runs always send.
       PREVIEW: ${{ github.event_name == 'workflow_dispatch' && inputs.preview }}
       # Without the Gmail secrets the Send step is skipped with a warning.
-      HAS_GMAIL: ${{ secrets.GMAIL_ADDRESS != '' && secrets.GMAIL_APP_PASSWORD != '' && secrets.LAW_RECIPIENT != '' }}
     steps:
       - uses: actions/checkout@v7
       - uses: actions/setup-python@v7
@@ -63,10 +62,6 @@ jobs:
         if: steps.source.outputs.ok == 'true'
         run: python law_news.py generate
 
-      - name: Warn that the Gmail secrets are missing
-        if: steps.source.outputs.ok == 'true' && env.HAS_GMAIL != 'true'
-        run: echo "::warning::GMAIL_ADDRESS / GMAIL_APP_PASSWORD / LAW_RECIPIENT are not set, so no email was sent. Add them in Settings -> Secrets and variables -> Actions."
-
       - name: Keep the draft on the run's page
         if: steps.source.outputs.ok == 'true'
         uses: actions/upload-artifact@v7
@@ -76,13 +71,12 @@ jobs:
           if-no-files-found: ignore
           retention-days: 14
 
-      - name: Send email
-        if: steps.source.outputs.ok == 'true' && env.HAS_GMAIL == 'true' && env.PREVIEW != 'true'
-        env:
-          GMAIL_ADDRESS: ${{ secrets.GMAIL_ADDRESS }}
-          GMAIL_APP_PASSWORD: ${{ secrets.GMAIL_APP_PASSWORD }}
-          LAW_RECIPIENT: ${{ secrets.LAW_RECIPIENT }}
-        run: python law_news.py send
+      - name: Save the week's news for the morning summary
+        # Since 30/12/2026 no email of its own: the news goes to
+        # docs/digest.json, and emailer-dashboard's morning summary email the
+        # next morning has a "Luật mới trong tuần" section. A preview saves nothing.
+        if: steps.source.outputs.ok == 'true' && env.PREVIEW != 'true'
+        run: python law_news.py digest
 
       - name: Save state
         if: always() && steps.due.outputs.due == 'true'
@@ -91,6 +85,7 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add state
           [ -f latest.json ] && git add latest.json
+          [ -f docs/digest.json ] && git add docs/digest.json
           if ! git diff --cached --quiet; then
             git commit -q -m "Update bulletin state [skip ci]"
             git pull -q --rebase origin "$GITHUB_REF_NAME"

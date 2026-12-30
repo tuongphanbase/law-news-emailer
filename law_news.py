@@ -3,7 +3,12 @@
     python law_news.py check      # can this machine read the government site?
     python law_news.py due        # GitHub Actions: is this week's email still to do?
     python law_news.py generate   # read new documents, write ./email/ if there is news
+    python law_news.py digest     # save it to docs/digest.json and remember what was told
     python law_news.py send       # send ./email/ and remember what was told
+
+Since 30/12/2026 the workflow runs `digest`, not `send`: the week's news goes in
+the "Tổng hợp buổi sáng" email of emailer-dashboard, the morning after the
+weekly run, with no email of its own. `send` is kept for an email sent by hand.
 
 Source: vanban.chinhphu.vn (Cổng Thông tin điện tử Chính phủ). Everything in
 the email is quoted from the site or from the document itself; nothing is
@@ -648,6 +653,48 @@ def build(news, notes, config, now):
     return subject, "\n".join(p), "\n".join(t)
 
 
+# --- The morning summary ---------------------------------------------------------
+
+DIGEST_SECTIONS = (("soon", "Sắp có hiệu lực"), ("just", "Vừa có hiệu lực"),
+                   ("later", "Mới ban hành, áp dụng sau"), ("unknown", "Chưa rõ ngày hiệu lực"))
+
+
+def digest_parts(news, notes, now):
+    """(blocks, text, note): the week's news for emailer-dashboard's morning
+    summary (docs/digest.json). One list per section of the email: the
+    document, linked to its page, with its number and date; the quotes stay
+    out, as they would make the summary too long."""
+    blocks, text = [], []
+    line = unreadable_line(unreadable_spots(news))
+    if line:
+        blocks.append({"type": "lines", "lines": [line]})
+        text.append(line)
+    for key, title in DIGEST_SECTIONS:
+        items = []
+        for first, days, doc in news[key]:
+            label = short(first, now) if first else "chưa rõ ngày"
+            name = doc["title"] + (" (một phần văn bản)" if part_only(doc, first) else "")
+            note = date_note(doc, days[:1])
+            items.append({"title": name, "url": detail_url(doc["id"]),
+                          "meta": f"{kind_and_number(doc)}, {label}" + ("*" if note and first else "")})
+            text.append(f"{label}: {name} ({kind_and_number(doc)}) {detail_url(doc['id'])}")
+        if items:
+            blocks.append({"type": "links", "heading": title, "items": items})
+    foot = list(notes) + ["* Ngày chưa đối chiếu được giữa trang thông tin và bản gốc, hoặc do máy đọc từ bản quét. "
+                          "Bấm vào văn bản để đọc bản gốc. Nguồn: www.chinhphu.vn. Đây không phải tư vấn pháp lý."]
+    return blocks, text, " ".join(foot)
+
+
+def remember_told(meta):
+    """Mark what the week's email or summary told, once it is out."""
+    state = botkit.load_json(STATE_FILE) or {"documents": {}}
+    for docid in meta["told"]:
+        state["documents"][docid]["told"] = True
+    for docid, days in meta["reminded"]:
+        state["documents"][docid]["reminded"] += days
+    botkit.save_json(STATE_FILE, state)
+
+
 # --- Commands ------------------------------------------------------------------
 
 
@@ -735,6 +782,8 @@ def cmd_generate():
     botkit.save_json(os.path.join(EMAIL_DIR, "meta.json"), {
         "told": [doc["id"] for _, _, doc in told],
         "reminded": [[doc["id"], days] for _, days, doc in news["soon"]]})
+    blocks, lines, note = digest_parts(news, notes, now)
+    botkit.save_json(os.path.join(EMAIL_DIR, "digest.json"), {"blocks": blocks, "text": lines, "note": note})
     summary(f"Email đã soạn: {subject} ({counts})")
     if line := unreadable_line(unreadable_spots(news)):
         summary(line)
@@ -756,20 +805,33 @@ def cmd_send():
     print(f"Sent to {len(recipients)} recipient(s).")
 
     # Remember what was told only once the email actually went out.
-    state = botkit.load_json(STATE_FILE) or {"documents": {}}
-    for docid in draft["meta"]["told"]:
-        state["documents"][docid]["told"] = True
-    for docid, days in draft["meta"]["reminded"]:
-        state["documents"][docid]["reminded"] += days
-    botkit.save_json(STATE_FILE, state)
+    remember_told(draft["meta"])
     botkit.save_json(LATEST_FILE, {"subject": draft["subject"], "preview": draft["text"][:1500],
                                    "sent_at": datetime.now(ZoneInfo("UTC")).isoformat(timespec="seconds")})
     mark_week(today())
 
 
-COMMANDS = {"check": cmd_check, "due": cmd_due, "generate": cmd_generate, "send": cmd_send}
+def cmd_digest():
+    """Save the week's news to docs/digest.json for the morning summary
+    email, and remember it as told. A week with no news saves nothing: the
+    summary then has no law section."""
+    if previewing():
+        print("A preview: nothing is saved.")
+        return
+    meta = botkit.load_json(os.path.join(EMAIL_DIR, "meta.json"))
+    part = botkit.load_json(os.path.join(EMAIL_DIR, "digest.json"))
+    if meta is None or part is None:
+        print("No news this week - nothing to save.")
+        return
+    botkit.save_digest(blocks=part["blocks"], text=part["text"], note=part["note"])
+    remember_told(meta)
+    mark_week(today())
+    summary(f"Đã lưu vào {botkit.DIGEST_FILE} cho email tổng hợp buổi sáng: {len(meta['told'])} văn bản.")
+
+
+COMMANDS = {"check": cmd_check, "due": cmd_due, "generate": cmd_generate, "digest": cmd_digest, "send": cmd_send}
 
 if __name__ == "__main__":
     if len(sys.argv) != 2 or sys.argv[1] not in COMMANDS:
-        sys.exit("Usage: python law_news.py [check|due|generate|send]")
+        sys.exit("Usage: python law_news.py [check|due|generate|digest|send]")
     COMMANDS[sys.argv[1]]()

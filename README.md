@@ -6,6 +6,13 @@ Mỗi sáng thứ Hai, bot gửi một email về các văn bản pháp luật *
 trong 14 ngày tới** và các văn bản mới ban hành, theo những chủ đề bạn chọn.
 Miễn phí, không cần khóa API, không chạy gì trên máy của bạn.
 
+> Từ 30/12/2026 bot không gửi email riêng nữa. Lượt chạy hằng tuần lưu tin vào
+> `docs/digest.json` (`python law_news.py digest`), và email "Tổng hợp buổi sáng"
+> của [emailer-dashboard](https://github.com/tuongphanbase/emailer-dashboard)
+> sáng hôm sau có mục "Luật mới trong tuần": ngày, tên văn bản và đường dẫn tới
+> bản gốc. Các đoạn trích điều khoản không đưa vào để email tổng hợp không quá dài.
+> Muốn gửi email đầy đủ bằng tay thì chạy `generate` rồi `send`.
+
 Bot **chỉ trích từ văn bản**: ngày hiệu lực, điều khoản hiệu lực, phạm vi điều
 chỉnh và đối tượng áp dụng. Bot không tóm tắt và không khuyên bạn phải làm gì.
 Đây không phải tư vấn pháp lý.
