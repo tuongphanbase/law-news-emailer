@@ -1,0 +1,267 @@
+{
+ "id": "220977",
+ "number": "42/2026/TT-BNV",
+ "title": "Sửa đổi, bổ sung một số điều của Thông tư số 05/2025/TT-BNV ngày 14 tháng 5 năm 2025 của Bộ trưởng Bộ Nội vụ quy định nghiệp vụ lưu trữ tài liệu lưu trữ số và Thông tư số 06/2025/TT-BNV ngày 15 tháng 5 năm 2025 của Bộ trưởng Bộ Nội vụ quy định chi tiết một số điều của Luật Lưu trữ",
+ "issued": "2026-12-30",
+ "pdf": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/42-bnv.signed.pdf",
+ "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=220977",
+ "sections": [
+  {
+   "heading": "Điều 1. Bãi bỏ khoản 1 Điều 19 Thông tư số 05/2025/TT-BNV",
+   "target": {
+    "number": "05/2025/TT-BNV",
+    "title": "Quy định nghiệp vụ lữu trữ tài liệu lưu trữ số",
+    "pdf": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/5/05-bnv.pdf",
+    "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=213680"
+   },
+   "articles": [
+    {
+     "num": "19",
+     "heading": "Điều 19. Thu nộp hồ sơ, tài liệu lưu trữ số vào lưu trữ hiện hành",
+     "status": "sửa",
+     "rows": [
+      {
+       "old": [
+        [
+         "=",
+         "Điều 19. Thu nộp hồ sơ, tài liệu lưu trữ số vào lưu trữ hiện hành"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "Điều 19. Thu nộp hồ sơ, tài liệu lưu trữ số vào lưu trữ hiện hành"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "-",
+         "1. Thời hạn nộp"
+        ]
+       ],
+       "new": null,
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "-",
+         "a) Đơn vị, cá nhân nộp hồ sơ, tài liệu số vào lưu trữ hiện hành trên Hệ thống trong thời hạn 60 ngày kể từ ngày kết thúc công việc."
+        ]
+       ],
+       "new": null,
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "-",
+         "b) Trường hợp đơn vị, cá nhân có nhu cầu sử dụng hồ sơ, tài liệu đã đến hạn nộp để phục vụ công việc thì vẫn phải thực hiện nộp theo đúng quy định và được cấp quyền sử dụng thường xuyên, không qua xét duyệt của người có thẩm quyền trong thời hạn 360 ngày kể từ ngày đến hạn nộp hồ sơ, tài liệu."
+        ]
+       ],
+       "new": null,
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "=",
+         "2. Lưu trữ hiện hành tiếp nhận hồ sơ, tài liệu và thực hiện:"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "2. Lưu trữ hiện hành tiếp nhận hồ sơ, tài liệu và thực hiện:"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "a) Rà soát tiêu đề hồ sơ, tài liệu; thời hạn lưu trữ của hồ sơ, tài liệu; thành phần tài liệu trong hồ sơ; các trường thông tin mô tả hồ sơ, tài liệu."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "a) Rà soát tiêu đề hồ sơ, tài liệu; thời hạn lưu trữ của hồ sơ, tài liệu; thành phần tài liệu trong hồ sơ; các trường thông tin mô tả hồ sơ, tài liệu."
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "b) Hiệu chỉnh lại các trường thông tin mô tả hồ sơ, tài liệu nộp bảo đảm đúng quy định của pháp luật, quy định của cơ quan về hồ sơ, tài liệu nộp."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "b) Hiệu chỉnh lại các trường thông tin mô tả hồ sơ, tài liệu nộp bảo đảm đúng quy định của pháp luật, quy định của cơ quan về hồ sơ, tài liệu nộp."
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "c) Xác nhận “đồng ý” đối với hồ sơ, tài liệu đáp ứng yêu cầu và “trả lại” đối với hồ sơ, tài liệu chưa đáp ứng yêu cầu, nêu rõ lý do và yêu cầu để đơn vị, cá nhân nộp hoàn thiện, thực hiện nộp lại."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "c) Xác nhận “đồng ý” đối với hồ sơ, tài liệu đáp ứng yêu cầu và “trả lại” đối với hồ sơ, tài liệu chưa đáp ứng yêu cầu, nêu rõ lý do và yêu cầu để đơn vị, cá nhân nộp hoàn thiện, thực hiện nộp lại."
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "3. Thời gian xác nhận của lưu trữ hiện hành không quá 60 ngày kể từ ngày đơn vị, cá nhân nộp hồ sơ, tài liệu trên Hệ thống."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "3. Thời gian xác nhận của lưu trữ hiện hành không quá 60 ngày kể từ ngày đơn vị, cá nhân nộp hồ sơ, tài liệu trên Hệ thống."
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "4. Người đứng đầu cơ quan, tổ chức quy định cụ thể việc nộp hồ sơ, tài liệu lưu trữ số vào lưu trữ hiện hành phù hợp với chức năng, năng lực xử lý của Hệ thống."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "4. Người đứng đầu cơ quan, tổ chức quy định cụ thể việc nộp hồ sơ, tài liệu lưu trữ số vào lưu trữ hiện hành phù hợp với chức năng, năng lực xử lý của Hệ thống."
+        ]
+       ],
+       "same": true
+      }
+     ]
+    }
+   ],
+   "instructions": [
+    {
+     "text": "Bãi bỏ khoản 1 Điều 19 Thông tư số 05/2025/TT-BNV",
+     "result": "ok"
+    }
+   ]
+  },
+  {
+   "heading": "Điều 2. Sửa đổi, bổ sung, bãi bỏ một số điều của Thông tư số 06/2025/TT-BNV",
+   "target": {
+    "number": "06/2025/TT-BNV",
+    "title": null,
+    "pdf": null,
+    "url": null
+   },
+   "articles": [
+    {
+     "num": "21",
+     "heading": "Sửa đổi, bổ sung điểm a khoản 1 Điều 21 như sau:",
+     "status": "chỉ có chữ mới",
+     "rows": [
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "a) Độc giả thực hiện xác thực danh tính bằng phương thức điện tử theo pháp luật về định danh và xác thực điện tử. Trường hợp chưa xác thực được bằng phương thức điện tử, độc giả xuất trình một trong các giấy tờ còn giá trị sử dụng gồm: thẻ Căn cước, thẻ Căn cước công dân, hộ chiếu hoặc giấy tờ khác có dán ảnh do cơ quan nhà nước có thẩm quyền cấp.\nTrường hợp sử dụng tài liệu lưu trữ để phục vụ công tác phải có giấy giới thiệu hoặc văn bản đề nghị của cơ quan, tổ chức nơi công tác."
+        ]
+       ],
+       "same": false
+      }
+     ]
+    },
+    {
+     "num": "21",
+     "heading": "Sửa đổi, bổ sung điểm b, điểm c khoản 2 Điều 21 như sau:",
+     "status": "chỉ có chữ mới",
+     "rows": [
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "b) Viên chức phục vụ độc giả trình phiếu yêu cầu của độc giả cho người đứng đầu lưu trữ lịch sử xem xét, phê duyệt. Đối với tài liệu lưu trữ tiếp cận có điều kiện quy định tại điểm a khoản 3 Điều 25 Luật Lưu trữ, lưu trữ lịch sử xin ý kiến của cơ quan tham mưu quản lý nhà nước về lưu trữ theo thẩm quyền. Đối với tài liệu lưu trữ tư quy định tại điểm b khoản 3 Điều 25 Luật Lưu trữ, lưu trữ lịch sử xin ý kiến chủ sở hữu tài liệu.\nCăn cứ ý kiến trả lời của cơ quan tham mưu quản lý nhà nước về lưu trữ hoặc chủ sở hữu tài liệu lưu trữ tư, người đứng đầu lưu trữ lịch sử phê duyệt phiếu yêu cầu nếu được đồng ý; từ chối phê duyệt nếu không được đồng ý."
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "c) Trường hợp phiếu yêu cầu của độc giả được người đứng đầu lưu trữ lịch sử phê duyệt, viên chức phục vụ độc giả bàn giao tài liệu hoặc cấp quyền đọc tài liệu cho độc giả. Đối với tài liệu giấy, độc giả kiểm tra tài liệu và ký nhận vào Sổ giao nhận tài liệu lưu trữ theo mẫu tại Phụ lục IX. Trường hợp phiếu yêu cầu của độc giả không được phê duyệt, viên chức phục vụ độc giả thông báo cho độc giả."
+        ]
+       ],
+       "same": false
+      }
+     ]
+    },
+    {
+     "num": "28",
+     "heading": "Sửa đổi, bổ sung khoản 4 Điều 28 như sau:",
+     "status": "chỉ có chữ mới",
+     "rows": [
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "4. Thời hạn giải quyết hồ sơ đề nghị công nhận tài liệu lưu trữ có giá trị đặc biệt chậm nhất là 37 ngày kể từ ngày nhận đầy đủ hồ sơ hợp lệ."
+        ]
+       ],
+       "same": false
+      }
+     ]
+    }
+   ],
+   "instructions": [
+    {
+     "text": "Sửa đổi, bổ sung điểm a khoản 1 Điều 21 như sau:",
+     "result": "chưa có văn bản cũ"
+    },
+    {
+     "text": "Sửa đổi, bổ sung điểm b, điểm c khoản 2 Điều 21 như sau:",
+     "result": "chưa có văn bản cũ"
+    },
+    {
+     "text": "Sửa đổi, bổ sung khoản 4 Điều 28 như sau:",
+     "result": "chưa có văn bản cũ"
+    },
+    {
+     "text": "Bãi bỏ khoản 6 Điều 1.",
+     "result": "chưa có văn bản cũ"
+    },
+    {
+     "text": "Bãi bỏ khoản 6 Điều 28.",
+     "result": "chưa có văn bản cũ"
+    },
+    {
+     "text": "Bãi bỏ Chương VI gồm các Điều 31, 32, 33, 34, 35 và 36.",
+     "result": "chưa có văn bản cũ"
+    }
+   ]
+  }
+ ]
+}

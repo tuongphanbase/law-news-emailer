@@ -1,0 +1,2118 @@
+uc biệt TY, À TRUYỀN 'THÔNG CHÍNH PHÙ
+nchinl phụ.
+
+“$, Cơ quan phát hành: VĂN PHÒNG CHÍNH PHỦ s® tan
+
+312.2006 09.00.54 "07.00
+
+CHÍNH PHỦ CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
+Độc lập - Tự do - Hạnh phúc
+Số: 458/2026/NĐ-CP Hà Nội, ngày 28 tháng 12 năm 2026
+NGHỊ ĐỊNH
+
+Sửa đổi, bổ sung một số điều của Nghị định số 27/2026/NĐ-CP
+
+ngày 19 tháng 01 năm 2026 của Chính phủ quy định về
+Cơ sở dữ liệu quốc gia về cán bộ, công chức, viên chức
+
+Căn cứ Luật Tổ chức Chính phủ số 63/2025/QH15;
+
+Căn cứ Luật Cán bộ, công chức số 80/2025/QH15;
+
+Căn cứ Luật Viên chức số 129/2025/QH15;
+
+Căn cứ Luật Cơ yếu số 05/2011/QH13;
+
+Căn cứ Luật Giao dịch điện tử số 20/2023/QH15;
+
+Căn cứ Luật Lưu trữ số 33/2024/QH15;
+
+Căn cứ Luật Dữ liệu số 60/2024/QH15,
+
+Căn cứ Luật Bảo vệ dữ liệu cá nhân số 91/2025/QH15;
+
+Căn cứ Luật An ninh mạng số 1 16/2025/QH15;
+
+Căn cứ Luật Bảo vệ bí mật nhà nước số 1 17/2025/QH15;
+
+Căn cứ Luật Chuyển đổi số số 148/2025/QH15;
+
+Theo đề nghị của Bộ trưởng Bộ Nội vụ;
+
+Chính phủ ban hành Nghị định sửa đổi, bổ sung một số điều của Nghị định
+số 27/2026/NĐ-CP ngày 19 tháng 01 năm 2026 của Chính phủ quy định về Cơ sở
+dữ liệu quốc gia về cán bộ, công chức, viên chúc.
+
+Điều 1. Sửa đổi, bổ sung điểm d khoản 2 Điều 2
+
+*đ) Bộ, cơ quan ngang bộ;”.
+
+Điều 2. Sửa đổi, bổ sung Điều 3
+
+“Điều 3. Giải thích từ ngữ
+
+1. Cơ sở dữ liệu quốc gia về cán bộ, công chức, viên chức là cơ sở dữ liệu
+dùng chung quốc gia, chứa dữ liệu phản ánh các thông tin cơ bản về cán bộ, công
+chức, viên chức trong công tác quản lý của các cơ quan, tổ chức, đơn vị; được lưu
+trữ tập trung, chia sẻ, khai thác, sử dụng trên phạm vi toàn quốc. Cơ sở dữ liệu
+
+quốc gia về cán bộ, công chức, viên chức có Nền tảng quản lý cán bộ, công chức,
+viên chức quốc gia để cung cấp các chức năng, dịch vụ phục vụ quản lý cán bộ,
+
+2
+
+công chức, viên chức và kết nối, chia sẻ thông tin, dữ liệu với các cơ sở dữ liệu quốc
+gia, cơ sở dữ liệu, nền tảng sô, hệ thống thông tin có liên quan.
+
+2. Nền tảng quản lý cán bộ, công chức, viên chức quốc gia là nền tảng số
+dùng chung quốc gia được xây dựng, vận hành tập trung, bảo đảm thực hiện các
+chức năng, dịch vụ của Cơ sở dữ liệu quốc gia về cán bộ, công chức, viên chức,
+phục vụ các cơ quan, tổ chức, đơn vị, cán bộ, công chức, viên chức theo thẩm
+quyền, trách nhiệm được giao.
+
+3. Hệ thống thông tin quản lý cán bộ, công chức, viên chức là hệ thống thông
+tin do các cơ quan quản lý cán bộ, công chức, viên chức thiết lập để quản lý, cập
+nhật, lưu trữ dữ liệu, hồ sơ điện tử và thực hiện các nghiệp vụ quản lý cán bộ,
+công chức, viên chức trong phạm vi quản lý trên môi trường điện tử. Dữ liệu trong
+hệ thống thông tin quản lý cán bộ, công chức, viên chức bao gồm đầy đủ các thành
+phần dữ liệu cán bộ, công chức, viên chức thuộc Cơ sở dữ liệu quốc gia về cán
+bộ, công chức, viên chức và các thành phần khác phục vụ yêu cầu quản lý riêng.
+
+4. Hồ sơ điện tử của cán bộ, công chức, viên chức là hồ sơ được tạo lập, cập
+nhật, sử dụng, lưu trữ bằng phương thức điện tử, bao gồm các thông tin, dữ liệu
+về cán bộ, công. chức, viên chức trong quá trình làm việc, công tác từ khi được
+bầu cử hoặc tuyển dụng đến khi thôi việc hoặc nghỉ hưu.
+
+5. Lý lịch điện tủ, lý lịch tóm tắt điện tử, Sơ yếu lý lịch điện tử của cán bộ,
+công chức, viên chức là lý lịch, lý lịch tóm tắt, sơ yếu lý lịch được tạo lập, lưu trữ
+bằng phương thức điện tử, bao gôm các thông tin theo quy định của cấp có thẩm
+quyền về quản lý hồ sơ cán bộ, công chức, viên chức.
+
+6. Khai thác dữ liệu là hoạt động truy cập, tra cứu, phân tích, tổng hợp dữ
+liệu từ Cơ sở dữ liệu quốc gia vê cán bộ, công chức, viên chức. Hoạt động khai
+thác dữ liệu có thể thực hiện trực tiếp hoặc gián tiếp thông qua các hệ thống thông
+tin khác.
+
+7. Sử dụng dữ liệu là hoạt động vận dụng, áp dụng thông tin, dữ liệu được
+khai thác từ Cơ sở dữ liệu quốc gia về cán bộ, công chức, viên chức vào công tác
+quản lý, lãnh đạo, chỉ đạo, điều hành của cơ quan có thẩm quyền; công tác giải
+quyết thủ tục hành chính, cung cấp dịch vụ công; công tác quản lý nhà nước về
+cán bộ, công chức, viên chức và các mục đích hợp pháp khác của tổ chức, cá nhân
+sử dụng dữ liệu.
+
+8. Đồng bộ dữ liệu là quá trình bao gồm các hoạt động kết nối, chia sẻ dữ
+liệu giữa Cơ sở dữ liệu quốc gia về cán bộ, công chức, viên chức với các cơ sở dữ
+liệu, hệ thống thông tin liên quan để thu thập, đối chiếu, cập nhật bảo đảm sự
+chính xác, thống nhất về dữ liệu giữa các cơ sở dữ liệu, hệ thống thông tin.
+
+9. Tài liệu điện tử là thành phần hồ sơ cán bộ, công chức, viên chức được số
+hóa từ tài liệu giấy hợp lệ hoặc được tạo lập, xác thực bằng ký số theo quy định.”.
+
+Điều 3. Sửa đổi, bổ sung Điều 5
+
+1. Sửa đổi Điều 5
+
+“Điều 5. Dữ liệu trong Cơ sở dữ liệu quốc gia về cán bộ, công chức, viên
+chức
+
+1. Dữ liệu về cán bộ, công chức, viên chức trong Cơ sở dữ liệu quốc gia, bao
+gồm:
+
+a) Dữ liệu phản ánh thông tin cơ bản về bản thân, bao gồm các thông tin
+
+để xác định danh tính, thành phần xuất thân, định danh cán bộ, công chức, viên
+chức;
+
+b) Dữ liệu phản ánh thông tin quan hệ gia đình;
+c) Dữ liệu phản ánh thông tin lịch sử bản thân;
+
+d) Dữ liệu phản ánh thông tin về tuyển dụng, bầu cử, bổ nhiệm, quy hoạch,
+điều động, luân chuyển, biệt phái, thôi việc, nghỉ hưu;
+
+đ) Dữ liệu phản ánh thông tin về học vấn, trình độ chuyên môn, quá trình
+đào tạo; quá trình bồi dưỡng chuyên môn, nghiệp vụ, bao gồm lý luận chính trị;
+
+quốc phòng, an ninh; quản lý nhà nước, kỹ năng chuyên môn, nghiệp vụ; ngoại
+ngữ, tin học, tiếng dân tộc;
+
+e) Dữ liệu phản ánh thông tin về cơ quan, đơn vị làm việc; vị trí việc làm;
+chức danh, chức vụ; tiền lương cơ bản, phụ cấp lương; đánh giá, xếp loại chất
+lượng; thi đua, khen thưởng; kỷ luật;
+
+ø) Dữ liệu phản ánh thông tin về việc tham gia tổ chức chính trị, tổ chức
+chính trị - xã hội;
+
+h) Dữ liệu phản ánh thông tin về việc đã từng tham gia lực lượng vũ trang;
+1) Dữ liệu phản ánh thông tin về kinh tế bản thân;
+
+k) Dữ liệu phản ánh thông tin về tình trạng sức khỏe và các thành phần hồ
+sơ khác theo quy định của cơ quan có thẩm quyền về hồ sơ cán bộ.
+
+2. Các dữ liệu quy định tại khoản 1 Điều này và dữ liệu chủ, dữ liệu tham
+chiếu của Cơ sở dữ liệu quốc gia về cán bộ, công chức, viên chức được quy định
+cụ thể tại Phụ lục kèm theo Nghị định này. Trong quá trình tổ chức, triển khai
+thực hiện, cơ quan chủ quản cơ sở dữ liệu quốc gia về cán bộ, công chức, viên
+chức chủ trì, phối hợp các cơ quan liên quan báo cáo Thủ tướng Chính phủ ban
+hành quyết định điều chỉnh cho phù hợp với thực tiễn phát triển cơ sở dữ liệu.”.
+
+2. Thay thế Phụ lục dữ liệu về cán bộ, công chức, viên chức trong cơ sở dữ
+
+liệu quốc gia về cán bộ, công chức, viên chức bằng Phụ lục ban hành kèm theo
+Nghị định này.
+
+Điều 4. Sửa đổi, bổ sung Điều 6
+“Điều 6. Nền tảng quản lý cán bộ, công chức, viên chức quốc gia
+
+lệ Nền tảng quản lý cán bộ, công chức, viên chức quốc gia được thiết lập đề
+cung cấp các dịch vụ, chức năng như:
+
+a) Cung cấp thông tin về chính sách, pháp luật về cán bộ, công chức, viên
+chức; hoạt động quản lý, thực hiện chính sách, pháp luật về cán bộ, công chức,
+viên chức; cung cấp thông tin, dữ liệu về cán bộ, công chức, viên chức cho các cơ
+quan, tổ chức, đơn vị, cá nhân theo quy định của pháp luật;
+
+b) Quản lý, tạo lập, cập nhật, kiểm tra, đối soát, phê duyệt thông tin, dữ liệu,
+hồ sơ điện tử trong suốt vòng đời công tác của cán bộ, công chức, viên chức từ
+khi tiếp nhận, tuyển dụng đến khi thôi việc, nghỉ hưu;
+
+c) Khai thác, phân tích dữ liệu đề tổng hợp, thống kê, phân tích cơ cấu, biến
+động, chất lượng đội ngũ, dự báo nhân lực; cung cấp thông tin, dữ liệu trong quá
+trình xử lý, thực hiện các quy trình, nghiệp vụ quản lý cán bộ, công chức, viên
+chức;
+
+d) Kết nối, điều phối cung cấp, chia sẻ thông tin, dữ liệu giữa Cơ SỞ dữ liệu
+quốc gia về cán bộ, công chức, viên chức với các cơ sở dữ liệu, nền tảng số, hệ
+thống thông tin có liên quan theo phương thức kết nối được quy định tại khoản 1
+Điều 10, khoản 1 Điều 14 Nghị định này; xác thực định danh người dùng và các
+dịch vụ, chức năng liên quan khác đáp ứng yêu cầu quản lý cán bộ, công chức,
+viên chức.
+
+2. Nền tảng quản lý cán bộ, công chức, viên chức quốc gia thực hiện chức
+năng liên kết Cơ sở dữ liệu quốc gia về cán bộ, công chức, viên chức với Nền tảng
+định danh và xác thực điện tử đề tích hợp đăng nhập bằng tài khoản định danh
+điện tử đối với người dùng.
+
+3. Việc xây dựng, triển khai Nền tảng quản lý cán bộ, công chức, viên chức
+quốc gia thực hiện theo quy định về xây dựng, quản lý nền tảng số dùng chung tại
+Luật Chuyển đỗi số và quy định, hướng dẫn của cơ quan có thẩm quyền.
+
+4. Bộ Nội vụ xây dựng, ban hành Kiến trúc Cơ sở dữ liệu quốc gia về cán
+bộ, công chức, viên chức, trong đó bao gồm kiến trúc dữ liệu, kiến trúc nền tảng
+phù hợp với Khung kiến trúc tổng thể quốc gia số, Khung kiến trúc dữ liệu quốc
+gia.”.
+
+Điều 5. Sửa đổi, bổ sung khoản 2 Điều 8
+
+“2. Thông tin, dữ liệu, tài liệu điện tử từ hoạt động số hóa, chuẩn hóa hồ sơ,
+giấy tờ của các cơ quan, tổ chức, đơn vị; hoạt động quản lý cán bộ, công chức, viên
+chức trên các hệ thống thông tin, nền tảng sô liên quan.”.
+
+Điều 6. Sửa đổi, bổ sung Điều 16
+
+“Điều 16. Hồ sơ điện tử
+
+1. Hồ sơ điện tử cán bộ, công chức, viên chức bao gồm:
+
+a) Lý lịch điện tử; Lý lịch tóm tắt điện tử; Sơ yếu lý lịch điện tử;
+
+b) Các thành phần hồ sơ khác theo quy định của cơ quan có thẩm quyền về
+quản lý hồ sơ cán bộ, công chức, viên chức;
+
+c) Nguồn dữ liệu để tạo lập các thành phần hồ sơ điện tử quy định tại điểm
+a, điểm b khoản này từ dữ liệu cán bộ, công chức, viên chức, tài liệu điện tử;
+
+d) Các thành phần hồ sơ điện tử có cấu trúc, bố cục và nội dung thông tin
+
+thống nhất với thành phần hồ sơ theo quy định của cơ quan có thẩm quyền về
+quản lý hồ sơ cán bộ.
+
+2. Mỗi cán bộ, công chức, viên chức có một hỗ sơ điện tử được gắn mã định
+danh duy nhất (mã định danh hồ sơ điện tử) sử dụng thống nhất trong các cơ quan
+nhà nước.
+
+3. Sử dụng Số định danh cá nhân làm mã định danh hồ sơ điện tử cán bộ,
+công chức, viên chức.
+
+4. Hồ sơ điện tử của cán bộ, công chức, viên chức được quản lý, lưu trữ trên
+Cơ sở dữ liệu quốc gia về cán bộ, công chức, viên chức trong toàn bộ thời gian
+công tác, bao gồm cả trường hợp đã nghỉ hưu, thôi việc. Thời hạn lưu trữ thông
+tin, đữ liệu, hồ sơ điện tử thực hiện theo quy định của pháp luật về văn thư, lưu
+trữ; pháp luật về cán bộ, công chức, viên chức và pháp luật về dữ liệu, bảo đảm
+duy trì tính toàn vẹn, tính sẵn sàng và khả năng truy cập của dữ liệu.
+
+5. Toàn bộ quá trình tạo lập, cập nhật, truy cập, khai thác, sử dụng hồ sơ điện
+tử của cán bộ, công chức, viên chức được ghi nhật ký điện tử trên Cơ sở dữ liệu
+quốc gia về cán bộ, công chức, viên chức để phục vụ quản lý, truy vết khi cần
+thiết.”.
+
+Điều 7. Sửa đổi, bổ sung Điều 17
+
+“Điều 17. Lý lịch điện tứ, Lý lịch tóm tắt điện tử, Sơ yếu lý lịch điện tử
+
+1. Lý lịch điện tử, Lý lịch tóm tắt điện tử, Sơ yếu lý lịch điện tử được tạo lập
+đồng thời với quá trình tạo lập hồ sơ điện tử và gắn với một hồ sơ điện tử duy nhất
+thông qua mã định danh hồ sơ điện tử.
+
+2. Cấu trúc của Lý lịch điện tử, Lý lịch tóm tắt điện tử, Sơ yếu lý lịch điện
+tử được tạo lập phù hợp với quy định của cơ quan có thẩm quyền về quản lý hồ
+sơ cán bộ, công chức, viên chức. Nguồn dữ liệu tạo lập từ dữ liệu về cán bộ, công
+chức, viên chức.”.
+
+Điều 8. Sửa đổi, bổ sung Điều 18
+“Điều 18. Tạo lập hồ sơ điện tử
+1. Trách nhiệm tạo lập hồ sơ điện tử:
+
+Cơ quan quản lý cán bộ, công chức, viên chức hoặc cơ quan được phân cấp,
+ủy quyền thực hiện tạo lập hồ sơ điện tử cán bộ, công chức, viên chức. Trường
+hợp hồ sơ điện tử đã có trên Cơ sở dữ liệu quốc gia về cán bộ, công chức, viên
+chức, thì phải kế thừa, sử dụng lại, không được tạo lập mới gây trùng lặp. Việc
+tạo lập được thực hiện trên Cơ sở dữ liệu quốc gia về cán bộ, công chức, viên
+chức.
+
+2. Thời gian tạo lập hồ sơ điện tử:
+
+Trong thời hạn 05 ngày làm việc kể từ ngày công bố hoặc ban hành quyết định
+bầu cử, phê chuẩn, bổ nhiệm, chỉ định, tuyển dụng, cơ quan, tổ chức, cá nhân có
+thẩm quyền quy định tại khoản 1 Điều này phải hoàn thành tạo lập hồ sơ điện tử.
+
+3. Trường hợp quy trình bổ nhiệm, tiếp nhận, tuyển dụng cán bộ, công chức,
+viên chức thực hiện bằng phương thức điện tử thì hồ sơ điện tử của cán bộ, công
+chức, viên chức được tạo lập đồng thời cùng với việc ban hành quyết định bỗ
+nhiệm, tiếp nhận, tuyển dụng.”.
+
+Điều 9. Sửa đổi, bổ sung khoản 1, điểm b và điểm e khoản 2, khoản 3 và
+khoản 5 Điều 19
+
+1. Sửa đổi, bổ sung khoản 1 Điều 19
+*1, Kê khai hồ sơ điện tử lần đầu:
+
+Sau khi hồ sơ điện tử được tạo lập, trong thời hạn 07 ngày làm việc, cán bộ,
+công chức, viên chức có trách nhiệm kê khai đầy đủ thông tin, dữ liệu trên hỗ sơ
+điện tử và gửi thông tin, dữ liệu trên hệ thống để cơ quan có thẩm quyền kiểm tra,
+xác thực, phê duyệt. Cán bộ, công chức, viên chức chịu trách nhiệm trước pháp
+luật về tính trung thực, chính xác đối với dữ liệu đã kê khai.”.
+
+2. Sửa đổi, bổ sung điểm b và điểm c khoản 2 Điều 19
+
+“b) Cơ quan sử dụng cán bộ, công chức, viên chức có trách nhiệm cập nhật
+các thông tin, dữ liệu của cán bộ, công chức, viên chức phát sinh từ nghiệp vụ
+quản lý trong thời hạn không quá 03 ngày làm việc kể từ khi có thông tin phát
+sinh;
+
+ế) Đối với các dữ liệu liên quan tới cán bộ, công chức, viên chức sinh ra từ
+quy trình nghiệp vụ xử lý bằng phương thức điện tử, có ký số theo đúng thẩm
+quyền, đữ liệu được cập nhật, đồng bộ vào hồ sơ điện tử chậm nhất 01 ngày làm
+việc sau khi quy trình xử lý nghiệp vụ được hoàn thành;”.
+
+l¿
+
+3. Sửa đổi, bổ sung khoản 3 Điều 19
+“3, Phê duyệt hồ sơ điện tử:
+
+a) Cơ quan quản lý cán bộ, công chức, viên chức hoặc cơ quan được phân
+cấp, ủy quyền quản lý cán bộ, công chức, viên chức có trách nhiệm phê duyệt
+thông tin, dữ liệu trước khi cập nhật vào Cơ sở dữ liệu quốc gia về cán bộ, công
+chức, viên chức và chịu trách nhiệm về tính đầy đủ, chính xác của thông tin, dữ
+liệu đã được phê duyệt.
+
+Trước khi phê duyệt, phải kiểm tra, xác thực thông tin, dữ liệu do cán bộ,
+công chức, viên chức kê khai, cập nhật và kiểm tra tài liệu chứng minh kèm theo
+(nếu có) để bảo đảm thông tin, dữ liệu đầy đủ, hợp lệ, chính xác và thống nhất.
+Trường hợp thông tin, dữ liệu còn thiếu, chưa hợp lệ, có sai lệch hoặc chưa đủ
+căn cứ xác thực, người thực hiện kiểm tra, xác thực trả lại trên hệ thống cho người
+kê khai, cập nhật và nêu rõ lý do, nội dung cần sửa đổi, bổ Sung.
+
+Việc thực hiện kiểm tra, xác thực và phê duyệt phải giao cho các cá nhân
+khác nhau được giao nhiệm vụ và có thẩm quyền tương ứng trong quản lý hồ sơ
+cán bộ, công chức, viên chức;
+
+b) Thời hạn kiểm tra, xác thực không quá 02 ngày làm việc kể từ thời điểm
+nhận được thông báo trên hệ thống về việc cán bộ, công chức, viên chức gửi thông
+tin, dữ liệu đề nghị phê duyệt. Trường hợp thông tin, dữ liệu được gửi lại sau khi
+
+sửa đổi, bổ sung, thời hạn kiểm tra, xác thực được tính kể từ thời điểm cơ quan
+nhận được thông báo trên hệ thống về việc gửi lại.
+
+Thời hạn phê duyệt không quá 01 ngày làm việc kể từ thời điểm người có
+thẩm quyền phê duyệt nhận được trên hệ thống kết quả kiểm tra, xác thực xác
+định thông tin, dữ liệu đủ điều kiện phê duyệt. Người có thẩm quyền thực hiện
+phê duyệt trên hệ thống bằng chữ ký số chuyên dùng công vụ;
+
+c) Sau khi phê duyệt, thông tin, dữ liệu được cập nhật, lưu trữ vào Cơ sở dữ
+liệu quốc gia về cán bộ, công chức, viên chức và cập nhật lên hồ sơ điện tử của
+cán bộ, công chức, viên chức.”.
+
+4. Bổ sung khoản 5 Điều 19
+
+“5, Xử lý thông tin, dữ liệu sai lệch
+
+a) Thông tin, dữ liệu của cán bộ, công chức, viên chức khi phát hiện sai lệch
+phải được cập nhật, chỉnh sửa kịp thời. Trách nhiệm cập nhật, chỉnh sửa thuộc tổ
+chức, đơn vị có thẩm quyền và cá nhân cán bộ, công chức, viên chức đã tạo lập,
+cập nhật thông tin, dữ liệu theo quy định tại Nghị định này. Việc cập nhật thông
+tin, dữ liệu lên hệ thống chỉ được thực hiện sau khi đã kiểm tra và có đủ căn cứ
+để cập nhật, chỉnh sửa;
+
+§
+
+b) Đối với thông tin, dữ liệu phát hiện sai lệch khi thực hiện đồng bộ dữ liệu
+với các cơ sở dữ liệu, hệ thống thông tin chứa dữ liệu chủ để đối soát, thì sử dụng
+dữ liệu chủ làm nguồn dữ liệu chính thức, hợp lệ. Trường hợp dữ liệu chủ có sai
+lệch, tổ chức, cá nhân tạo lập dữ liệu đó có trách nhiệm thông báo cho cơ quan
+chủ quản cơ sở dữ liệu chứa dữ liệu chủ cập nhật theo quy định của pháp luật.".
+
+Điều 10. Sửa đổi, bổ sung Điều 20
+“Điều 20. Sử dụng hồ sơ điện tử của cán bộ, công chức, viên chức
+
+1. Thành phần hồ sơ điện tử trong Cơ sở dữ liệu quốc gia về cán bộ, công
+chức, viên chức được ký số hợp lệ, đúng quy định của pháp luật thì có giá trị pháp
+lý như thành phần hồ sơ giấy và được sử dụng thay thế các thành phần hồ sơ giấy
+theo lộ trình phù hợp trong công tác quản lý cán bộ, công chức, viên chức theo
+quy định của pháp luật và cơ quan có thẩm quyền.
+
+2. Trường hợp do yêu cầu nghiệp vụ phải sử dụng hồ sơ giấy, cơ quan quản
+lý hoặc cơ quan, đơn vị sử dụng cán bộ, công chức, viên chức khai thác, trích xuất
+từ hồ sơ điện tử trên Cơ sở dữ liệu quốc gia về cán bộ, công chức, viên chức,
+chuyền đổi sang bản giấy để sử dụng. Việc chuyên đổi sang bản giấy từ hồ sơ điện
+tử thực hiện theo quy định của pháp luật về giao dịch điện tử, ghi rõ nguồn thông
+tin, thời điểm, tổ chức, cá nhân khai thác. Cán bộ, công chức, viên chức không phải
+chuẩn bị lại các thành phần hồ sơ đã có trong hồ sơ điện tử.
+
+3. Cơ quan quản lý và sử dụng cán bộ, công chức, viên chức không được yêu
+cầu cán bộ, công chức, viên chức cung cấp lại thông tin, thành phần hồ sơ đã có
+trong Cơ sở dữ liệu quốc gia về cán bộ, công chức, viên chức, trừ trường hợp cần
+thiết nhằm đảm bảo quyền, lợi ích hợp pháp của cá nhân, cơ quan, tổ chức. Trường
+hợp phát hiện thông tin, dữ liệu có sai lệch, cán bộ, công chức, viên chức, cơ quan
+quản lý và sử dụng cán bộ, công chức, viên chức có trách nhiệm cập nhật thông
+tin, dữ liệu thuộc phạm vĩ thẩm quyền của mình lên hồ sơ điện tử của cán bộ, công
+chức, viên chức.
+
+4. Trừ trường hợp quy định tại khoản 5 Điều này, cơ quan, tổ chức, cá nhân
+có thẩm quyền chỉ được truy cập, xem hồ sơ điện tử của cán bộ, công chức, viên
+chức theo quy định của pháp luật khi được người đó đồng ý bằng thông điệp dữ
+liệu trên Cơ sở dữ liệu quốc gia về cán bộ, công chức, viên chức. Cán bộ, công
+chức, viên chức có quyền rút lại ý kiến đã đồng ý khi cơ quan, tổ chức, cá nhân
+có thẩm quyền chưa truy cập, xem hồ sơ.
+
+5. Trường hợp phục vụ công tác cán bộ, hoạt động quản lý nhà nước theo
+quy định của pháp luật và các hoạt động khác không cần sự đồng ý của chủ thể
+dữ liệu cá nhân theo quy định của Luật Bảo vệ dữ liệu cá nhân, thì tổ chức, cá
+nhân có thẩm quyền được phép truy cập, xem hỗ sơ điện tử cán bộ, công chức,
+viên chức trong phạm vi thẩm quyền, nhiệm vụ được giao, đồng thời có nghĩa vụ
+
+9
+
+bảo mật thông tin, bảo vệ dữ liệu cá nhân theo quy định của pháp luật. Việc truy
+cập, xem hồ sơ điện tử của cán bộ, công chức, viên chức phải được hệ thống ghi
+nhật ký tối thiểu các thông tin gồm: tổ chức, cá nhân truy cập, thời điểm truy cập,
+nội dung truy cập, xem thông tin về việc trích xuất (nếu có). Đồng thời phải thiết
+lập cơ chế giám sát xử lý dữ liệu theo quy định của pháp luật bảo vệ dữ liệu cá nhân.
+
+6. Khi cán bộ, công chức, viên chức thay đôi cơ quan, đơn vị công tác, hồ sơ
+điện tử phải được chuyển giao quyền quản lý đồng bộ với thẩm quyền quản lý hồ
+sơ giấy của cán bộ, công chức, viên chức và được thực hiện trên Cơ sở dữ liệu
+quốc gia về cán bộ, công chức, viên chức.”
+
+Điều 11. Sửa đổi, bổ sung Điều 23
+
+“Kinh phí cho việc xây dựng, phát triển, cập nhật, duy trì, khai thác, sử dụng
+Cơ sở dữ liệu quốc gia về cán bộ, công chức, viên chức, Nền tảng quản lý cán bộ,
+công chức, viên chức quốc gia được bảo đảm bằng ngân sách nhà nước và nguồn
+kinh phí hợp pháp khác theo quy định của pháp luật.”.
+
+Điều 12. Sửa đổi, bổ sung Điều 24
+
+#1. Sử dụng Mạng Truyền số liệu chuyên dùng trong các cơ quan Đảng và
+Nhà nước làm hạ tầng truyền dẫn để kết nối, chia sẻ dữ liệu giữa Cơ SỞ dữ liệu
+quốc gia về cán bộ, công chức, viên chức với các cơ sở dữ liệu, nền tảng số, hệ
+thống thông tin liên quan khác để tăng cường bảo đảm an ninh, an toàn dữ liệu
+cho Cơ sở dữ liệu quốc gia về cán bộ, công chức, viên chức.
+
+2. Sử dụng Nền tảng định danh và xác thực điện tử do Bộ Công an xây dựng,
+quản lý vận hành đề tích hợp đăng nhập bằng tài khoản định danh điện tử đối với
+người dùng khi sử dụng Cơ sở dữ liệu quốc gia về cán bộ, công chức, viên chức.”.
+
+Điều 13. Sửa đổi, bổ sung khoản 2 Điều 25
+
+“2. Thực hiện các giải pháp kiểm soát truy cập, kiểm tra, đánh giá an toàn,
+bảo mật thông tin, dữ liệu đối với Cơ sở dữ liệu quốc gia về cán bộ, công chức,
+viên chức; các cơ sở dữ liệu, nền tảng, hệ thống thông tin tham gia kết nối, chia
+sẻ dữ liệu theo quy định của pháp luật về dữ liệu, an ninh mạng.”.
+
+Điều 14. Sửa đổi, bổ sung khoản 4, khoản 5 Điều 26
+
+“4, Chủ trì, phối hợp với các cơ quan liên quan xây dựng và thường xuyên
+cập nhật, mở rộng, nâng cấp, phát triển Cơ sở dữ liệu quốc gia về cán bộ, công
+chức, viên chức, Nền tảng quản lý cán bộ, công chức, viên chức quốc gia đáp ứng
+yêu cầu dùng chung về quản lý cán bộ, công chức, viên chức trên môi trường điện
+tử và yêu cầu về quản lý, khai thác, sử dụng dữ liệu, hồ sơ điện tử; triển khai các
+giải pháp bảo đảm an toàn, an ninh trong quá trình vận hành, bảo đảm duy trì hoạt
+động trong trường hợp xảy ra sự cố mất an toàn.
+
+10
+
+5. Chủ trì, phối hợp với các bộ, ngành, cơ quan liên quan tổ chức kết nối Cơ
+sở dữ liệu quốc gia về cán bộ, công chức, viên chức, Nền tảng quản lý cán bộ,
+công chức, viên chức quốc gia với các cơ sở dữ liệu, các nền tảng số, hệ thống
+thông tin liên quan khác đề thu thập, đồng bộ dữ liệu.”.
+
+Điều 15. Bổ sung điểm c vào sau điểm b khoản 4 Điều 27
+
+*e) Kết nối Nền tảng định danh và xác thực điện tử với Cơ sở dữ liệu quốc
+gia về cán bộ, công chức, viên chức để tích hợp đăng nhập bằng tài khoản định
+danh điện tử đối với người dùng.”.
+
+Điều 16. Sửa đổi tên Điều 30 và sửa đổi, bổ sung khoản 1, khoản 2 Điều 30
+
+1. Sửa đổi tên Điều 30
+
+“Điều 30. Trách nhiệm của các bộ, eơ quan ngang bộ; Ủy ban nhân dân
+các tỉnh, thành phố và các cơ quan khác của Nhà nước”.
+
+2. Sửa đổi, bổ sung khoản 1 Điều 30
+
+“1, Bảo đảm các điều kiện cần thiết để duy trì, cập nhật hệ thống thông tin
+quản lý cán bộ, công chức, viên chức thuộc phạm vi quản lý đã được xây dựng để
+phục vụ công tác quản lý và yêu cầu theo đặc thù riêng ngoài các chức năng, dịch
+vụ được phát triển trên Cơ sở dữ liệu quốc gia về cán bộ, công chức, viên chức,
+Nền tảng quản lý cán bộ, công chức, viên chức quốc gia. Không mở rộng “phát
+triển các chức năng, dịch vụ đã được cung cấp trên Cơ sở dữ liệu quốc gia về cán
+bộ, công chức, viên chức, Nền tảng quản lý cán bộ, công chức, viên chức quốc
+gia để tránh trùng lặp đầu tư.”.
+
+3. Sửa đổi, bổ sung khoản 2 Điều 30
+
+“2. Chỉ đạo, hướng dẫn các cơ quan, tổ chức, đơn vị, cá nhân thuộc phạm vi
+quản lý thường xuyên khai thác, sử dụng các dịch vụ, chức năng cung cấp trên Cơ
+sở dữ liệu quốc gia về cán bộ, công chức, viên chức, Nền tảng quản lý công chức,
+viên chức quốc gia; rà soát, cập nhật, khai thác, sử dụng đữ liệu, hồ sơ điện tử của
+cán bộ, công chức, viên chức đúng phạm vi, thẩm quyền được cấp; bảo đảm dữ
+liệu, hồ sơ điện tử của cán bộ, công chức, viên chức được cập nhật thường xuyên,
+kịp thời; thực hiện rà soát, kiểm tra, xác thực dữ liệu trước khi phê duyệt cập nhật
+dữ liệu và chịu trách nhiệm về tính đầy đủ, chính xác các thông tin, dữ liệu.”.
+
+Điều 17. Điều khoản thi hành
+1. Nghị định này có hiệu lực thi hành từ ngày 01 tháng 01 năm 2027.
+
+2. Các Bộ trưởng, Thủ trưởng cơ quan ngang bộ, Chủ tịch Ủy ban nhân dân
+các tỉnh, thành phố và các cơ quan, tổ chức, cá nhân có liên quan chịu trách nhiệm
+thi hành Nghị định này.
+
+11
+
+Điều 18. Quy định chuyển tiếp
+
+Hệ thống thông tin/Cơ sở dữ liệu quản lý cán bộ, công chức, viên chức đã
+được các bộ, cơ quan ở Trung ương, Ủy ban nhân dân các tỉnh, thành phố xây
+dựng trước khi Nền tảng quản lý cán bộ, công chức, viên chức quốc gia vận
+hành, thì các bộ, cơ quan ở Trung ương, Ủy ban nhân dân các tỉnh, thành phó
+tiếp tục vận hành; duy trì kết nối, thường xuyên cập nhật, đồng bộ dữ liệu với
+Cơ sở dữ liệu quốc gia về cán bộ, công chức, viên chức cho đến khi Nền tảng
+quản lý cán bộ, công chức, viên chức quốc gia vận hành, sử dụng chính thức
+theo hướng dẫn của cơ quan chủ quản Cơ sở dữ liệu quốc gia về cán bộ, công
+chức, viên chức.
+
+Nơi nhận: TM. CHÍNH PHỦ
+- Ban Bí thư Trung ương Đảng;
+- Thủ tướng, các Phó Thủ tướng Chính phủ;
+- Các bộ, cơ quan ngang bộ;
+- HĐND, UBND các tỉnh, thành phố;
+- Văn phòng Trung ương và các Ban của Đảng;
+- Văn phòng Tổng Bí thư;
+- Văn phòng Chủ tịch nước;
+- Hội đồng Dân tộc và các Ủy ban của Quốc hội;
+- Văn phòng Quốc hội;
+~ Tòa án nhân dân tối cao;
+- Viện kiểm sát nhân dân tối cao;
+- Kiểm toán nhà nước;
+- Ủy ban Trung ương Mặt trận Tổ quốc Việt Nam;
+- Cơ quan trung ương của các tổ chức chính trị - xã hội;
+các Vụ, Cục, Công báo;
+
+
+DỮ LIỆU VÈ CÁN
+DỮ LIỆU QUÓÔđỳ
+
+ngày 2Š tháng 1 2 năm 2026 của Chính ph)
+
+Trách nhiệm cập
+nhật thông tin, dữ
+liệu có phát sinh,
+thay đỗi trong
+quá trình làm việc
+của cán bộ, công
+chức, viên chức
+
+TT | Nhóm dữ liệu/dữ liệu Waiœs | Tuấn
+ÿ : dữ liệu
+
+I Dữ liệu phản ánh thông tin eơ bản về bản thân, bao gồm các thông tin
+cơ bản để xác định danh tính, định danh cán bộ, công chức, viên chức
+
+1 | Ảnh đại điện Dữ liệu chủ | „ SỐ 1 Cán bộ, công chức,
+Nội vụ viên chức
+.n. . ..ẻẽố : Cơ quan sử dụng
+$ |” hiểu căn bộ,scông chức [run nạn cu Bộ _ | cán bộ, công chức,
+viên chức N TÀ 8
+Nội vụ viên chức
+3_ | Đôi tượng CBCCVC Dữ liệu chủ
+4__ | Trạng thái công tác Dữ liệu chủ :
+DI: An l R Cơ quan sử dụng
+5| Đơn vị quản lý Dữ liệu chủ Bộ gắn bề, gẽng biyla
+6_ | Đơn vị sử dụng Dữ liệu chủ | Nội vụ đit nh ~.
+Mã định danh hô sơ cán bộ, | „...... h
+7 Dữ liệu chủ
+
+công chức, viên chức
+
+8 Họ, chữ đệm và tên khail Dữ liệu
+sinh tham chiêu
+
+Dữ liệu
+
+°- | 088/861 Nhắo tham chiếu
+
+¬ Dữ liệu
+10 | Giới tính #W phiền
+: : Xà. s4 Dữ liệu
++È..|nhèÿ, thi, T58 ginh tham chiếu | Cơ sở dữ
+Nơi đăng ký khai sinh (quốc liệu quốc | Cán bộ, công chức,
+J2 gia; tỉnh/thành phố;|_ Dữ liệu gia về viên chức
+xã/phường/đặc khu; địa chỉ| tham chiếu | dân cư
+chỉ tiết)
+Dữ liệu
+
+13. [Nơi sinh theo hỗ sơ gốc tham chiến
+
+Quê quán (quốc gia;
+
+tỉnh/“thành phố;| Dữ liệu
+xã/phường/đặc khu; địa chỉ| tham chiếu
+chỉ tiết)
+
+14
+
+
+: Ì Trách nhiệm cập
+viể nhật thông tin, dữ
+th Á Nsuàn | liệu có phát sinh,
+TT | Nhóm dữliệudữliệu |` Vaitrờ | 86 thay đổi trong
+* dữ liệu Sản R VÀ
+Ì quá trình làm việc
+của cán bộ, công
+chức, viên chức
+. À £ Dữ liệu
+1S | Quê quán theo hô sơ gốc tham chiếu
+ĐÓ 1 Dữ liệu
+ĐÓ AI TH MIE tham chiếu
+¬ Dữ liệu
+Lị | TÔnggiấo tham chiếu
+Thành phần gia đình xuất|.... $
+Lộ thân Dữ liệu chủ| mo Í Cán bộ, công chức,
+19_ | Đôi tượng chính sách Dữ liệu chủ | Nội vụ viên chức
+20_ | Là gia đình liệt sĩ Dữ liệu chủ
+21 | Số định danh cá nhân dầu
+tham chiêu
+22 Ngày, tháng, nắm cấp sô1 Dữ liệu
+định danh cá nhân tham chiêu
+Nơi câp sô định danh cá| Dữ liệu
+23 š :&
+nhân tham chiêu
+lan. =g giế Dữ liệu ¬
+24 | Sô hộ chiêu fiam,clbi Cơ Sở dữ
+x. LÁ Dữliệu | liêu quốc
+25_ | Ngày cấp hộ chiêu tham chiếu gia về
+26 [Nơi câp hộ chiêu 4. | Cơ sở dữ
+tham chiêu liêu quốc
+Nơi đăng ký thường trú cù HUÖ# Í Cán bộ, công chức,
+MÔ cế và § ⁄ x.i5ã gia vê bêt :
+27 (quốc gia; tỉnh/“thành phô;| Dữ liệu suất nhà viên chức
+xã/phường/đặc khu; địa chỉ| tham chiêu |“, „. MP
+so) SIỂ cảnh; Cơ
+chỉ tiết) "1"
+n TT sở dữ
+Nơi ở hiện nay (quốc gia; liêu căn
+28 tỉnh/“thành phô;| Dữ liệu kiệm
+xã/phường/đặc khu; địa chỉ| tham chiêu | R
+vn công dân
+chỉ tiết)
+29 _ | Số thuê bao di độn ĐI
+EENES PGEPDRRSKHVHiEp tham chiêu
+30 | Địa chỉ thư điện tử PHI
+tham chiêu
+Dữ liệu
+
+31 | Tình trạng hôn nhân tham chiến
+
+
+Trách nhiệm cập
+nhật thông tin, dữ
+
+Nuuẫn liệu có phát sinh,
+TT | Nhóm dữ liệu/dữ liệu Vai trò A9 thay đổi trong
+D dữ liệu DU n SA
+š quá trình làm việc
+của cán bộ, công
+chức, viên chức
+T7... . Dữ liệu Bộ Tài
+32_ |Mã số bảo hiểm xã hội tham chiêu chính
+(Cơ sở
+dữ liệu | Cán bộ, công chức,
+33 | Mã thẻ bảo hiểm y tế Dũ liệu Là t4 ĐỀ GP
+tham chiêu về bảo
+hiểm xã
+hội)
+34_ | Tài khoản mạng xã hội
+- _ |Loại mạng xã hội Dữ liệu chủ | „ PÔ - | Cán bộ, công chức,
+Nội vụ viên chức
+-_ | Tên tài khoản Dữliệuhủ|. , ” [CR2 /0ống chượ,
+Nội vụ viên chức
+- _ | Đường dẫn (URL) Dữ liệu chủ | „ PS | Cán bộ, công chức,
+Nội vụ viên chức
+- _ | Số điện thoại đăng ký Dữ liệu chủ | „ PÊ | Cán bộ, công chức,
+Nội vụ viên chức
+Ẩn uêt, Ị “.. : Bộ Cán bộ, công chức,
+- |Email đăng ký Dữ liệu chủ Ni vụ viên chức
+-_ | Thời gian thiết lập Dữ liệu chủ | „ Pộ _ | Cán bộ, công chức,
+Nội vụ viên chức
+-_ | Mục đích sử dụng Dữ liệu chủ sài mm Độ, con KHÊN,
+Nội vụ viên chức
+35 Những vân đề khác cân bỗ Dữ liệu chủ Bộ Cán bộ, công chức,
+sung Nội vụ viên chức
+II | Dữ liệu phản ánh thông tin về quan hệ gia đình
+IH.1 | Về thân nhân bên bản thân
+da) | Thông tin chung
+Ị Tên môi quan hệ của thân Dữ liệu
+nhân với bản thân tham chiêu
+2 Họ, chữ đệm và tên khai Dữ liệu Cơ sở dữ
+sinh tham chiêu | liệu quốc | Cán bộ, công chức,
+: Ẹ VI Dữ liệu gia về viên chức
+3 |Ngày, tháng, năm sinh Ấn chiên lSdSn cm
+4 | Tình trạng sống Thu
+
+tham chiếu
+
+
+Trách nhiệm cập
+nhật thông tin, dữ
+liệu có phát sinh,
+thay đổi trong
+quá trình làm việc
+của cán bộ, công
+chức, viên chức
+
+À
+TT | Nhóm dữ liệu/dữ liệu Vaitro | Tgưồn
+: : dữ liệu
+
+x £ £ vvz Dữ liệu
+
+5 |Năm mất (chêt), mật tích tham chiếu
+, £ h Ấp Dữ liệu
+
+6 |Lý do mât (chêt), mât tích thưøi chiếu
+7 | Số định danh cá nhân Dữ liệu
+
+tham chiêu
+"1 Dữ liệu
+
+8 |Dântộc tham chiếu
+na... Dữ liệu
+
+2 |Tôn giáo tham chiếu
+` Dữ liệu
+
+1Ú |Giới tính tham chiếu
+11 |Quốc tịch TH UỂN
+
+tham chiếu
+
+Năm kết hôn (đối với trường
+12 |hợp quan hệ thân nhân là
+vợ/chông)
+
+Dữ liệu
+tham chiêu
+
+Năm ly hôn (đối với trường Dữ liêu
+13 |hợp quan hệ thân nhân là ,
+
+tham chiếu
+
+vợ/chông)
+
+14. |Quê quán to 2:
+1 tham chiếu
+
+¬ Dữ liệu
+15 |Nơi ở hiện nay tham chiếu
+
+TT ¿ : z Dữ liệu
+16 | Nơi đăng ký thường trú tham chiến
+17 |Nghê nghiệp Dữ liệu chủ
+18 | Chức vụ Dữ liệu chủ
+
+19 | Cơ quan/tổ chức công tác | Dữ liệu chủ
+
+Loại hình cơ quan/tổ chức
+20 | (nêu là tổ chức nước ngoài; | Dữ liệu chủ Bộ
+liên kêt nước ngoài) Nội vụ
+
+Địa chỉ trụ sở cơ quan/tổ
+chức công tác (địa chỉ,
+xã/phường, tỉnh/thành phố;
+quốc gia)
+
+21 Dỡ liệu chủ
+
+
+Trách nhiệm cập
+nhật thông tin, dữ
+liệu có phát sinh,
+thay đỗi trong
+quá trình làm việc
+của cán bộ, công
+chức, viên chức
+
+À
+TT | Nhóm dữ liệu/dữ liệu Vaitrò | Nguồn
+: : dữ liệu
+
+Dữ liệu Bộ Giáo
+
+22_ | Cơ sở học tập, đào tạo tham chiếu 8u ệ
+
+Cán bộ, công chức,
+
+Địa chỉ trụ sở cơ sở học tập,|_ Dữ liệu Đào tạo ViỆH che
+23 : vé
+đào tạo tham chiêu
+24 Đảng viên Đảng cộng sản| Dữ liệu Ban Tô
+Việt Nam tham chiêu chức | Cán bộ, công chức,
+" §b lên chú
+25 | Số hiệu Đảng viên D8liu | vui nuyệc
+X1 *ng tham chiếu 5
+2ø_ | Tham gia tổ chức chính trị -|_ Dữ liệu
+xã hội ở nước ngoài tham chiêu
+Tên tổ chức chính trị - xã hội| Dữ liệu m..- F
+PT Tin p » SX Cán bộ, công chức,
+ở nước ngoài tham chiêu viền chúc
+28 _| Thái độ chính trị Bộ
+, = Câ
+29 |Làm cho chế độ cũ c0 n, la Hư G
+tham chiêu
+VÀ J2Ä Dữ liệu by ¬n mảng dụng
+30 | Tiên án/tiên sự :Á cán bộ, công chức,
+tham chiêu VÀ 8
+viên chức
+b)_ | Thông tin có yêu tô nước ngoài
+h Ở nước ngoài từ ngày, Dữ liệu
+tháng, năm tham chiêu
+2 Ở nước ngoài đến ngày,| Dữ liệu
+tháng, năm tham chiêu
+3 |Mục đích sài liệu Si in
+tham chiêu | giao; Bộ
+‹ sử Dữ liệu Công an
+4 ô hộ L Ấ % 8 Ấ _sấ „
+ĐÓ Hộ GHIỂU tham chiêu và cơ | Cán bộ, công chức,
+mẽ. Dữ liệu quan viên chức
+5 _ | Ngày cấp hộ chiêu tham chiếu khác có
+"...-.. ữ liệ thâ
+6 |Nơi câp hộ chiêu vùi liệu. `
+tham chiêu | quyên
+`. Dữ liệu
+7 :,JÊỤP.EH di tham chiếu
+Dữ liệu
+
+§_ | Cơ quan cử đi tham chiếu
+
+
+Trách nhiệm cập
+nhật thông tin, dữ
+liệu có phát sinh,
+
+À
+TT | Nhóm dữ liệu/dữ liệu Vaitrò | Nguin | thay đổi trọng
+: : dữ liệu Bì d2 X ñ VÀ
+: quá trình làm việc
+của cán bộ, công
+chức, viên chức
+Dữ liệu
+9 2 ^ ` vs
+Cơ sở học tập, đào tạo thuøi chiếu
+10 Địa chỉ trụ sở cơ sở học tập,| Dữ liệu
+đào tạo tham chiêu
+& sa Dữ liệu
+11 Ỗ vn
+Quốc gia tham chiêu
+12 | Ngành nghề đào tạo = lậu
+l tham chiêu
+13 | Kinh phí đào tạo p0”
+l tham chiêu
+Dữ liệu
+Hình thức cộng tác tham ciiến
+15 |Nội dung cộng tác, làm việc sài “an
+: \ l 7 | tham chiêu
+16 | Mức tiền lương, thù lao x—
+É› tham chiêu
+¬ Dữ liệu
+17 ắ ầ là,
+Giá trị đầu tư tham chiếu
+©) _| Thông tin tài sản ở nước ngoài
+` Dữ liệu
+LISẾ IỂNI hấm tham chiêu
+.. Dữ liệu
+Giá trị tài sản điưmn chiêu
+. : và „ ~. . Bồ Lễ ^ ^ tả
+5 ÙPWn chỉ tài săn Dữ liệu ẹ Cán bộ, công chức,
+tham chiêu | Công an viên chức
+
+Dữ liệu
+
+4_ |Nguỗn gốc tài sản v
+bibkg oi0li eu tham chiêu
+
+z | Chỉ tiết thông tin có tài sản ở| _ Dữ liệu
+nước ngoài (nêu có) tham chiêu
+
+II2 | Về thân nhân bên vợ (chồng)
+
+Tên mối quan hệ của thân
+l |nhân bên vợ (chông) với bản
+thân
+
+Dữ liệu Cơ sở dữ | Cán bộ, công chức,
+tham chiêu | liệu quốc viên chức
+
+
+Trách nhiệm cập
+nhật thông tin, dữ
+
+Nguồn liệu có phát sinh,
+TT Nhóm đữ liệu/dữ liệu Vai trò dữ liêu thay đôi trong
+: quá trình làm việc
+của cán bộ, công
+: chức, viên chức
+Các thông tin khác về thân gia về
+nhân bên vợ (chồng) gồm dân cư
+
+2 các thông tin, dữ liệu như| Dữ liệu
+quy định tại tiêu mục II.I| tham chiêu
+Mục này (trừ năm kết hôn,
+năm ly hôn)
+
+HH | Dữ liệu phản ánh thông tin lịch sử bản thân
+
+HILI | Bị bắt, bị tù
+
+: ¬.. Dữ liệu
+1_ | Vi phạm bị bắt, tù tham chiếu
+2 IBỈ bắt, tù từ ngày, tháng,| Dữ liệu
+năm tham chiêu Bộ Cán bộ, công chức,
+3 Bị bắt, tù đến ngày, tháng 1 Dữ liệu | Công an viên chức
+năm tham chiêu
+Dữ liệu
+
+4_ |Nơi bị bắt, tù tieatgiit
+
+IH.2 | Làm việc cho chế độ cũ
+
+.. k Dữ liệu
+1 | Tên tổ chức tham chiếu
++ ' Dữ liệu
+2 | Lĩnh vực hoạt động tham chiếu
+“- : Dữ liệu
+3 | Địa điêm trụ sở tam chiếu
+ắ Ngày, tháng, năm bắt đầu| Dữ liệu Bộ Cán bộ, công chức,
+tham gia tham chiêu | Công an viên chức
+s |Ngày, tháng, năm kết thúc|_ Dữ liệu
+tham gia tham chiêu
+Chức danh/chức vụ trong tổ| Dữ liệu
+6 b v
+chức tham chiêu
+7 Công việc/nhiệm vụ thực| Dữ liệu
+hiện tham chiêu
+
+HI3 | Liên quan đến yếu tố nước ngoài
+
+Dữ liệu
+
+1 | Loại yếu tố nước ngoài sẽ
+lẻ: — kg gớgc tham chiêu
+
+
+Trách nhiệm cập
+nhật thông tin, dữ
+
+Nguồn liệu có phát sinh,
+TT Nhóm dữ liệu/dữ liệu Vai trò 5 LÁ thay đỗi trong
+: dữ liệu TU R SA
+: quá trình làm việc
+của cán bộ, công
+chức, viên chức
+Ấy ` Dỡ liệu
+2_ | Từ tháng/năm thaøa chiếu
+h , x Dữ liệu
+3 | Đên tháng/năm tham chiếu
+J Dữ liệu
++ | Quốc gia tham chiếu
+š Dữ liệu
+” _;|-BIMP íGh tham chiếu
+6 Tên cá nhân/tổ chức ở nước| Dữ liệu
+ngoài tham chiêu
+n .- Dữ liệu
+7 |Sô hộ chiêu tham chiên
+Xu ng „ Dữ liệu
+§_ | Địa chỉ lưu trú tham chiếu
+¬ l Dữ liệu
+9 |Nguôn kinh phí than hibtí
+10 Hoạt động khác trong thời. Dữ liệu
+gian ở nước ngoài s. nang Bộ Cần bộ, công chứo,
+1I | Nội dung công tác/làm việc hờ Công an viên chức
+
+tham chiếu
+
+Địa chỉ cá nhân, tổ chức
+12 |nước ngoài tại Việt Nam
+(tỉnh/thành phó)
+
+Dỡ liệu
+tham chiêu
+
+Địa chỉ cá nhân, tổ chức
+13 |nước ngoài tại Việt Nam
+(xã/phường)
+
+Dữ liệu
+tham chiêu
+
+Địa chỉ cá nhân, tổ chức
+
+: xin Dữ liệ
+
+14 |nước ngoài tại Việt Nam Ty
+Sế: tham chiêu
+
+(chi tiết)
+
+15 Địa chỉ chi tiết tại nước| Dữ liệu
+ngoài tham chiêu
+
+l6 Tên của tổ chức, cá nhân| Dữ liệu
+nước ngoài tham chiêu
+Lĩnh vực/công việc của tôi Dữ liệu
+
+17 cN , ` :Á
+chức/cá nhân nước ngoài tham chiêu
+
+Dữ liệu
+
+18 | Chỉ tiết nội dung công việc thơm chiêu
+
+
+Trách nhiệm cập
+nhật thông tin, dữ
+
+nhuễu liệu có phát sinh,
+TT | Nhóm dữ liệu/dữ liệu Vai trò T thay đổi trong
+: : dữ liệu SaU ã TA
+: quá trình làm việc
+của cán bộ, công
+chức, viên chức
+19 Loại đơn vị tiên tệ của tiên| Dữ liệu
+lương, thù lao tham chiêu
+.Ä x Dữ liệu
+20: | Tiên lương, thù lao thaøn chiến
+Tên tổ chức/cá nhân nước| Dữ liệu
+21 Xã Ä LAN 3 :Á
+ngoài thuê tài sản tham chiêu
+Than sự ` Dữ liệu
+22 | Địa chỉ tại nước ngoài tam chiến
+23 | Loại tài sản cho thuê cả xẻ
+tham chiêu
+ễ TT ng .. Dữ liệu
+24 | Địa chỉ tài sản (nêu có) tham chiếu
+25 | Mục đích thuê tài sản tiến
+tham chiêu
+26 Loại đơn vị tiên tệ giá trị cho|_ Dữ liệu
+thuê tham chiêu
+27 | Giá trị cho thuê PP UANGU
+tham chiêu
+mm... ` Dữ liệu
+28 | Tên tổ chức trao tặng tài sản tin chiếu
+Loại huân, huy chương, BIẢI Dự liệu
+29 |thưởng, học hàm, học vị tham chiến
+hoặc danh hiệu
+ý Š Dữ liệu
+30 | Lý do trao tặng tham chiến
+”.. . Dữ liệu
+31 | Tiên, hiện vật (nêu có) tham chiếu
+Tên tổ chức, cá nhân trao| Dữ liệu
+Sách S/E
+tặng tham chiêu
+. Dỡ liệu
+S5 ,tanliqp Ủng tham chiếu
+HT c Dữ liệu
+v4 p5) tham chiếu
+, % Dỡ liệu
+D5 lào ÉD DEHD tham chiếu
+36. | Hình thức nhận ...
+
+tham chiếu
+
+
+10
+
+Trách nhiệm cập
+nhật thông tin, dữ
+
+nguễn liệu có phát sinh,
+TT | Nhóm dữ liệu/dữ liệu Vai trò = thay đổi trong
+: dữ liệu TÊN 3 SÀ
+: quá trình làm việc
+của cán bộ, công
+: chức, viên chức
+Môi quan hệ với cá nhân, tô| Dữ liệu
+Si B8 i00 cổ
+chức tặng tham chiêu
+Quốc gia của tổ chức, cá| Dữ liệu
+38 h Tưng: bự k
+nhân người nước ngoài tham chiêu
+30 Tên cá nhân/tổ chức nước | Dữ liệu
+ngoài tham chiêu
+¬. Dữ liệu
+30. | lanh tham chiếu
+& Dữ liệu
+/H:: [HẠNH vụo tham chiếu
+Đơn vị tiên tệ của giá trị đâu| Dữ liệu
+42 :Á
+tư tham chiêu
+. Dữ liệu
+43 | Giá trị đầu tư tham chiếu
+A £ Dữ liệu
+44 |Hình thức tham chiều
+: Dữ liệu
+Kế là cha tham chiếu
+HP 2 3 Dữ liệu
+46 | Sô tài khoản chuyên tham chiếu
+Dữ liệu
+
+47 | Sõ tài khoản nhận tham chiếu
+
+¿g |Đơnvị tiền tệ của giá trị tài| Dữ liệu
+
+sản chuyển tham chiếu
+— : Dữ liệu
+4 ắ ài sả ê “GIẢ
+9 | Giá trị tài sản chuyên tham chiếu
+Dữ liệu
+
+50 | Thông tin người nhận thưa chiều
+
+Dữ liệu phản ánh thông tin về tuyển dụng, bầu cử, bố nhiệm, quy
+
+si hoạch, điều động, luân chuyền, biệt phái, thôi việc, nghỉ hưu
+
+IV.1 | Về tuyển dụng, bầu cử, bố nhiệm
+
+Nghề nghiệp trước khi tuyên |. ... Ẫ Bộ Cán bộ, công chức,
+: dụng, bầu cử, bổ nhiệm DEN le th Nội vụ viên chức
+Ẫ # : Ậ Z Cơ quan sử dụng
+2 gây, À Kháng: ĐỘ, HẠNG Dữ liệu chủ cải cán bộ, công chức,
+dụng lân đâu Nội vụ
+
+viên chức
+
+
+lãi
+
+Trách nhiệm cập
+nhật thông tin, dữ
+liệu có phát sinh,
+thay đối trong
+quá trình làm việc
+của cán bộ, công
+chức, viên chức
+
+À
+TT | Nhóm dữ liệu/dữ liệu Vaiu | Tguẩn
+k \ dữ liệu
+
+Cơ quan sử dụng
+
+3 |Cơ quan tuyển dụng lần đầu | Dữ liệu chủ cụ cán bộ, công chức,
+Nội vụ TÀ "
+viên chức
+Ấy Ả À R Cơ quan sử dụng
+Ạ Quyệt định tuyên dụng lân Dữ liệu chủ Bộ cán bộ, công chức,
+đâu Nội vụ j4 :
+viên chức
+` Ậ À R Cơ quan sử dụng
+5. | TU PHIẾN dụng vấn sai ung cạ| „ ĐỀ -Í vụ hà năng chức,
+(nêu có) Nội vụ VÀ :
+viên chức
+: ‹ Bộ Cơ quan sử dụng
+6 | Cơ quan tuyên dụng lân sau | Dữ liệu chủ s. cán bộ, công chức,
+Nội vụ VÀ, l
+viên chức
+vị trí được tuyển dụng, bầu | _..... ` Bộ bác ko le vũ DẸDE
+7 "Ý.... Dữ liệu chủ xi cán bộ, công chức,
+cử, bô nhiệm Nội vụ TẢ ;
+viên chức
+: ậ Z ` R Cơ quan sử dụng
+8 Ngày, “tháng, ĐUỜU VNU EU liệu chủ Hộ cán bộ, công chức,
+quan hiện đang công tác Nội vụ n4 ;
+viên chức
+Bô Cơ quan sử dụng
+9 | Chức vụ hiện tại Dữ liệu chủ Jmẽ cán bộ, công chức,
+Nội vụ nn Ẽ
+viên chức
+Ngày bổ nhiệm chức vụ hiện | _.„. ,.. : Bộ Pếi luc =iòn dụng
+10 ñ Dữ liệu chủ Xã cán bộ, công chức,
+tại Nội vụ VÀ Ế
+: : viên chức
+` Ậ _ B121. 5 " Cơ quan sử dụng
+W1 |. bó nhiệm lABMGImenagvn| , SỐ 1 vá bà gõngghứo,
+chuẩn nhiệm kỳ tiếp theo Nội vụ l4 ñ
+viên chức
+Bô Cơ quan sử dụng
+12 | Chức vụ kiêm nhiệm Dữ liệu chủ Xi cán bộ, công chức,
+Nội vụ TT ;
+viên chức
+Bô Cơ quan sử dụng
+13 | Công việc chính được giao | Dữ liệu chủ A4” cán bộ, công chức,
+Nội vụ VÀ £
+viên chức
+L4 |§ở trường công tảo Dữ liệu chủ | „ ÔỘ | Cần bộ, công chức,
+Nội vụ viên chức
+ˆ ¬ 7 h Km. „ Bộ Cán bộ, công chức,
+1Š | Công việc làm lâu nhất Dữ liệu chủ
+
+Nội vụ viên chức
+
+
+12
+
+Trách nhiệm cập
+nhật thông tin, dữ
+
+Nguồn liệu có phát sinh,
+TT Nhóm dữ liệu/dữ liệu Vai trò đt liền thay đôi trong
+: quá trình làm việc
+của cán bộ, công
+chức, viên chức
+¬- 5 + Ð Cơ quan sử dụng
+LỆ ^ ^ Bồ H
+16 Quyết định tuyên dụng/Bô | „~ ,.. , Š SƯ ƯA vn :
+nhiệm/phê chuân ĐhỤ GEHIEHI Nội vụ | °Ẻ bibnh Luên
+IV.2 | Về quy hoạch
+l Chức danh, chức vụ được |„.„.. &
+up Hiệngh Dữ liệu chủ : rả
+ñ == : Bộ cơ quan sử dụng
+Kỳ quy hoạch Dữ liệu chủ Nôi vu | tán bộ, công chức,
+3 |Nguồn nhân sự quy hoạch | Dữ liệu chủ mm viên chức
+4 | Quyết định quy hoạch Dữ liệu chủ
+IV43 về điều động, luân chuyển,
+biệt phái
+Đi À ^ ^ A VÀ -
+l : An động, luân chuyên, biệt Dữ liệu chủ
+Cơ quan điều động, luân|„...... :
+2 lì š 2
+chuyển, biệt phái Ngin hàn:
+3 | Cơ quan tiếp nhận Dữ liệu chủ
+Ngày quyết định (ngày điều :
+4 lđộng, luân chuyên, biệt | Dữ liệu chủ Bộ kài Lư sẻ km:
+phi) Nội vụ | k Ôn àc
+Ti viên chức
+5 tức „lu phái từ ngày, Dữ liệu chủ
+6 1ê24 phái đên ngày, tháng, Dữ liệu chủ
+1 Quyết định điều động, luân |„...... ;
+chuyên, biệt phái lũ liên hủ
+IV.4 | Về thôi việc, nghỉ hưu
+¡ |Nsày, tháng năm thôi Dữ liêu chủ
+việc/nghỉ hưu _ Bô Nôi Cơ quan sử dụng
+2 |Quyết định thôi việc/nghỉ Dữ liêu chủ vụ _ | cán bộ, công chức,
+hưu Ú 1ÿU/CHU 7 viên chức
+3. |Lý do thôi việc Dữ liệu chủ
+
+Dữ liệu phản ánh thông tin về học vấn, trình độ chuyên môn, quá trình
+đào tạo; quá trình bồi dưỡng chuyên môn, nghiệp vụ, bao gồm lý luận
+
+
+13
+
+Trách nhiệm cập
+nhật thông tin, dữ
+
+Nguồn liệu có phát sinh,
+TT | Nhóm dữ liệu/dữliệu Vai trò — thay đổi trong
+s dữ liệu mỹ : "
+k quá trình làm việc
+của cán bộ, công
+chức, viên chức
+chính trị; quốc phòng, an ninh; quản lý nhà nước, kỹ năng chuyên môn,
+nghiệp vụ; tin học, ngoại ngữ
+V.I |Về học vấn, trình độ
+¬ T Dữ liệu
+1 | Hệ giáo dục phô thông tham chiếu
+2 Lớp tôt nghiệp hệ giáo dục|_ Dữ liệu
+phô thông tham chiêu
+3 Năm tôt nghiệp giáo dục phô| Dữ liệu
+thông tham chiều
+Chức danh khoa học (học| Dữ liệu ` ˆ
+4 : :4¿. | Bộ Giáo ⁄
+hàm) tham chiêu „| Cán bộ, công chức,
+Dữ liệu CH Tô viên chức
+5 |Năm công nhận chức danh ẹt: Đào tạo
+tham chiêu
+, h Dữ liệu
+6__ | Học vị cao nhât tham chiếu
+Hà co Ủ R . Dữ liệu
+7 |Năm công nhận học vị tha chiếu
+` = : R Dỡ liệu
+8 |Ngành, lĩnh vực công nhận tham chiếu
+V.2 | Quá trình đào tạo chuyên môn, đào tạo lý luận chính trị
+a) | Đào tạo chuyên môn
+: : Xu. l9ố, SÃ Dữ liệu
+1 |Ngày, tháng, năm bắt đầu than chiếu
+š 2 _ J. Dữ liệu
+2 |Ngày, tháng, năm kết thúc tham chiếu
+3 | Tên chuyên ngành đào tạo n8 ĐẦU,
+tham chiêu —
+Ä ¬ Dữ liệu „| Cán bộ, công chức,
+4_ | Tên cơ sở đào tạo SE dục và by :
+tham chiêu : viên chức
+TT Đào tạo
+53 |Nước đào tạo Đa ma
+Ề tham chiêu
+6 | Hình thức đảo tạo nhện
+tham chiêu
+7 | Tên văn bằng được cấp HH
+
+tham chiếu
+
+
+14
+
+Trách nhiệm cập
+nhật thông tin, dữ
+
+Neuẫn liệu có phát sinh,
+TT Nhóm dữ liệu/dữ liệu Vai trò be thay đổi trong
+: dữ liệu “2/3 ` SA
+: quá trình làm việc
+của cán bộ, công
+chức, viên chức
+8 - |Trình độ đào tạo DHIIÊU
+tham chiêu
+"..-. Ạ Dữ liệu
+9| Loại văn băng được cấp tham chiếu
+Ắ :VẤ LẠ Dữ liệu
+10 |Xếp loại tôt nghiệp tham chiếu
+Â 1L *A * * Ã Dữ liệu
+II | Sô hiệu văn băng được cấp tham chiến
+` h x £ Dỡ liệu
+12_ |Ngày, tháng, năm cấp tham chiếu
+„. Lề £ Dỡ liệu
+13 | Văn băng được cấp tham chiếu
+Đào tạo nước ngoài:
+14 Tên cơ quan cử đi học nước Dữ liệu
+ngoài (diện được cử tuyển) | tham chiêu
+.. Dữ liệu
+15 | Sô hộ chiêu tham chiếu
+" R Dữ liệu
+16 | Địa chỉ học tập tham chiếu
+: : Dữ liệu
+Lý. EMMpU tham chiếu
+18 Hoạt động khác trong thời| Dữ liệu
+gian ở nước ngoài tham chiêu
+Ngày, tháng, năm văn bằng Dữ liêu
+19 |được công nhận tại Việt l
+tham chiêu
+Nam
+20 Quyệt định cử đi học nước Dữ liệu Bộ Giáo ¬
+ngoài (diện được cử tuyên) | tham chiêu R Cán bộ, công chức,
+7 h = a nẻ Tư dục và TA :
+Giây chứng nhận văn băng| Dữ liệu š viên chức
+đào tạo ở nước ngoài tham chiêu
+b) | Đào tạo lý luận chính trị
+Z2 HÀ Dữ liệu .
+IÄöšgn: thng;:riámBNHGdU tham chiêu đìng VIỆP Í Cán bộ, công chức,
+Chính trị sấu :
+, Dữ liêu Pin" viên chức
+2 |Ngày, tháng, năm kết thúc : quốc gia
+
+tham chiếu
+
+
+15
+
+Trách nhiệm cập
+nhật thông tin, dữ
+
+: ¬... "¬ Nguồn liệu có phát sinh,
+TT Nhóm dữ liệu/dữ liệu Vai trò dữ liêu thay đôi trong
+: quá trình làm việc
+của cán bộ, công
+: chức, viên chức
+3. | Tên cơ sở đào tạo =. BA kh :
+4 | Hình thức đào tạo CN
+tham chiêu
+5 _ | Tên văn bằng được cấp . Ki
+tham chiêu
+6 _ | Trình độ đào tạo Nhàn
+tham chiều
+7 |Loại văn bằng được cấp Đ liệu
+tham chiêu
+Ấ . Dữ liệu
+Š | Xếp loại tham chiếu
+9. | Số hiệu văn bằng được cấp s Bàu,
+tham chiêu
+10 |Ngày, tháng, năm cấp Mày liêu
+tham chiêu
+I1 | Văn bằng được cấp sài BỀN,
+tham chiêu
+V.3_| Về bồi dưỡng chuyên môn, nghiệp vụ
+II |Ngày, tháng, năm bắtđầu | Dữ liệu chủ
+2_ |Ngày, tháng, năm kếtthúc | Dữ liệu chủ
+3 _ | Tên cơ sở đào tạo, bồi dưỡng | Dữ liệu chủ
+4 _ | Hình thức đào tạo, bồi dưỡng | Dữ liệu chủ
+5 |Tên chứng nhận được cấp | Dữliệuchủ| Bộ ữ HE Sử dụng
+6_ | Tên chương trình bồi dưỡng | Dữ liệu chủ | Nội vụ 7” bộ, . Lân
+: : : viên chức
+7 _ | Số hiệu chứng nhận được cấp | Dữ liệu chủ
+8 |Ngày, tháng, năm cấp Dữ liệu chủ
+9_ | Giấy chứng nhận được cấp | Dữ liệu chủ
+10 | Quyết định cử đi bồi dưỡng | Dữ liệu chủ
+V.4 |Bồi dưỡng Kiến thức quốc phòng và an ninh
+
+Từ ngày, tháng, năm
+
+Dữ liệu
+tham chiêu
+
+Bộ Quốc | Cán bộ, công chức,
+phòng viên chức
+
+
+l6
+
+Trách nhiệm cập
+nhật thông tin, dữ
+
+Nguồn liệu có phát sinh,
+TT | Nhóm dữ liệu/dữ liệu Vai trò TP thay đổi trong
+dữ liệu BS ẫ VÀ
+: quá trình làm việc
+của cán bộ, công
+chức, viên chức
+4 ` £ # Dữ liệu
+2_ | Đên ngày, tháng, năm thaøi chiến
+#z + q1 Dỡ liệu
+3. | Đôi tượng bôi dưỡng tham chiếu
+R Lựa ›:; ~_ | Dữ liệu
+4| Tên cơ sở đào tạo, bôi dưỡng tham chiếu
+5 _ | Hình thức đào tạo, bồi dưỡng | Dữ liệu „
+tham chiêu
+6 Tên giây chứng nhận được | Dữ liệu ,
+cập tham chiêu
+5 , x.- -Á Dữ liệu
+7 | Ngày, tháng, năm cấp thaøi chiêu
+2 Ẹ Ẫ Dữ liệu
+§ | Giây chứng nhận tham chiếu
+V.5 |Bồi dưỡng chức danh lãnh đạo, quản lý
+1 | Từ ngày, tháng, năm Dỡ liệu chủ
+2__| Đên ngày, tháng, năm Dữ liệu chủ
+3__ | Tên chương trình bôi dưỡng | Dữ liệu chủ
+4| Tên cơ sở đào tạo, bôi dưỡng | Dữ liệu chủ
+5 _ | Hình thức đào tạo, bôi dưỡng | Dữ liệu chủ Bộ Cơ quan sử dụng
+6 Tên giây chứng nhận được Dữ liệu chủ Nội vụ | cán bộ, công chức,
+cập viên chức
+7 _ | Ngày, tháng, năm cấp Dữ liệu chủ
+8_ | Giây chứng nhận Dữ liệu chủ
+9_ | Quyết định cử đi bôi dưỡng | Dữ liệu chủ
+V.6 | Ngoại ngữ
+`. Dữ liệu
+[_ [Nước đào tạo tham chiếu
+Su Dữ liệu
+2 | Tên cơ sở đào tạo, bôi dưỡn aguÖẾ ô Giá
+: Š [tham chiếu | Bộ GHẦO Cán bộ, công chức,
+3ˆ | Hình thức đào tạo, bồi dưỡng | D#liêu | S5 YÄ NHGN.DHỮC
+BÓ Dạ) Š | tham chiêu Đào tạo
+4 Loại văn bằng/chứng| Dữliệu
+
+chỉ/chứng nhận được cấp tham chiếu
+
+
+17
+
+Trách nhiệm cập
+nhật thông tin, dữ
+liệu có phát sinh,
+thay đổi trong
+quá trình làm việc
+của cán bộ, công
+chức, viên chức
+
+À
+TT | _ Nhóm dữ liệu/dữ liệu Vaitrò | Tguốn
+5 , dữ liệu
+
+s |Tên văn bằng/chứng| Dữliệu
+
+chỉ/chứng nhận được cấp tham chiếu
+". Dữ liệu
+
+6 |Ngoại ngữ tham chiếu
+n ' ¬ Dữ liệu
+
+7 | Trình độ ngoại ngữ tham thiền
+Dữ liệu
+
+§ iểm số v:
+THẾ LTD tham chiêu
+
+ |SỐ hiệu văn bằng/chứng| Dữ liệu
+
+chỉ/chứng nhận được cấp tham chiếu
+10 |Ngày, tháng, năm cấp = dn
+Đào tạo ở nước ngoài:
+II | Cơ quan cử đi đn êm
+12_ | Tên cơ quan cử đi nóc ci5
+13 | Số hộ chiếu R.. hiếu
+14 |Kinh phí học tập "xe =1 ˆ Cán bộ, công chức,
+
+viên chức
+Dữliệu | Đảo tạo
+
+15 | Địa chỉ lưu trú tham chiếu
+
+16 Hoạt động khác trong thời| Dữ liệu
+
+gian ở nước ngoài tham chiếu
+17 Ngày, tháng, năm được công|_ Dữ liệu
+nhận tại Việt Nam tham chiêu
+Cơ quan
+ban hành
+quyết ;
+18 Quyết định cử đi đào tạo, bôi| Dữ liệu định cử h. "ác bực
+dưỡng tham chiêu | đi đào .. :
+tao. bồi viên chức
+dưỡng
+
+V.7 | Tiếng Dân tộc
+
+
+18
+
+Trách nhiệm cập
+nhật thông tin, dữ
+
+Nguễn liệu có phát sinh,
+TT | Nhóm dữ liệu/dữ liệu Vai trò Sun | thay đổi trong
+dữ liệu BH N TA
+: quá trình làm việc
+của cán bộ, công
+chức, viên chức
+- : Dữ liệu
+1 | Tên lớp, chương trình học tiềm nh
+xế K ° xấu Dữ liệu
+2_ | Tiêng dân tộc thép chiến
+3 Chỉ biệt tiêng, không được| Dữ liệu
+cập chứng chỉ tham chiêu
+Tên cơ sở đào tạo, bôi| Dữliệu
+4 j8 .Á
+dưỡng tham chiêu Bộ Giá
+Hình thức đào tạo, bôi| Dữ liệu \ kẻ Cán bộ, công chức,
+Bì B x dục và TA :
+dưỡng tham chiêu Đảo taø viên chức
+6 Tên chứng chỉ/chứng nhận| Dữ liệu :
+được cấp tham chiêu
+7 Sô hiệu chứng chỉchứng| Dữ liệu
+nhận được cấp tham chiêu
+n „ Z Ấ Dữ liệu
+§_ |Ngày, tháng, năm cấp tham chiếu
+ọ Chứng chỉ/chứng nhận được|_ Dữ liệu
+cập tham chiêu
+V.8 | Tin học
+ba Dỡ liệu
+1 |Nước đào tạo tham chiếu
+2 |Tên cơ sở đào tạo, bôi| Dữliệu
+dưỡng tham chiêu
+Hình thức đào tạo, bồi Dữ liệu
+3 sã x
+dưỡng tham chiêu
+4 |Loại văn bằng/chứng chỉ báu Hÿt
+tham chiêu
+: Dữliệu | Độ GIÁO | Cán pộ công chức
+5 | Tên văn băng/chứng chỉ MX: dục và FAN? 2. Ï
+tham chiêu R viên chức
+Dữliệu | P392
+Ø - [HhỀmh độ tham chiếu
+Ê VUA... cước. gi& ¿ ý Dữ liệu
+7 | Sô hiệu văn băng/chứng chỉ than dien
+` , x._ 4 Dữ liệu
+S_ |Ngày, tháng, năm cấp tham chiếu
+9 |Văn bằng/chứng chỉ EU LIÊM
+
+tham chiếu
+
+
+19
+
+Trách nhiệm cập
+nhật thông tin, dữ
+
+Ngưễn liệu có phát sinh,
+TT Nhóm dữ liệu/dữ liệu Vai trò LM thay đỗi trong
+: dữ liệu 5G h VÀ
+: quá trình làm việc
+của cán bộ, công
+chức, viên chức
+Đào tạo ở nước ngoài kei Kẻ?
+: ø tham chiêu
+¬ Dữ liệu
+10 | Cơ quan cử đi tham Eliia
+Ä Lan Dữ liệu
+II | Tên cơ quan cử đi #zeachifn
+li .- Dữ liệu
+12 | Sô hộ chiêu tham chiếu
+. l R Dữ liệu
+13 | Kinh phí học tập tham chiền
+. : : Dữ liệu
+14 | Địa chỉ lưu trú tham chiếu
+l5 Hoạt động khác trong thời| Dữ liệu
+gian ở nước ngoài tham chiêu
+16 Ngày, tháng, năm được công | Dữ liệu
+nhận tại Việt Nam tham chiêu
+Cơ quan
+ban hành
+Quyết định cử đi đào tạo, bồi| Dữliệu | 4uYỂt | Cơ quan sử dụng
+17 k :Á định cử | cán bộ, công chức,
+dưỡng tham chiêu tị Ấ TẢ :
+đi đào viên chức
+tạo, bôi
+dưỡng
+V.9 | Bồi dưỡng chuyên môn, nghiệp vụ khác ở trong và ngoài nước
+` : XS Lếc gà Dữ liệu
+1 |Nsày, tháng, năm bắt đầu tham chiếu
+` : ¬.. Dữ liệu
+2 |Ngày, tháng, năm kết thúc Ghayn chiến Ă
+Tên cơ sở đào tạo, bồi Dữliệu | CØ4M4m,
+3 m :£ tổ chức 2. UE ~Ã ớ
+dưỡng tham chiêu đào tao Cán bộ, công chức,
+na ca Àr g~ Dữ liệu c viên chức
+4 | Nước đào tạo, bôi dưỡng sé bôi
+tham chiêu dưỡn
+Hình thức đào tạo, bồi Dữliệu .
+5 š sể
+dưỡng tham chiêu
+6 Tên chương trình, lớp bôi| Dữ liệu
+
+dưỡng tham chiếu
+
+
+20
+
+Trách nhiệm cập
+nhật thông tin, dữ
+liệu có phát sinh,
+
+À
+TT | Nhóm dữliệu/dữliệu Vaitrò | neuê" Í thay đổi trong
+: dữ liệu C275 : VÀ
+: quá trình làm việc
+của cán bộ, công
+chức, viên chức
+7 Loại văn băng/chứng Dữ liệu
+chỉ/chứng nhận được cấp tham chiêu
+8 Tên văn băng/chứng Dữ liệu
+chỉ/chứng nhận được cấp tham chiêu
+Văn bằng, chứng chỉ/chứng| Dữ liệu
+9 ¬ £ :Á
+nhận được cấp tham chiêu
+` Dữ liệu
+10 | Cơ quan cử đi Eroariien
+ä + xi Dữ liệu
+11 | Tên cơ quan cử đi tham chiếu
+XLA 1:Ấ Dữ liệu
+12 | Sô hộ chiêu tham chiếu
+: F x Dữ liệu
+13 |Kinh phí học tập than chiến
+"- , Dữ liệu
+14 | Địa chỉ lưu trú tham chiếu
+l5 Hoạt động khác trong thời. Dữ liệu
+gian ở nước ngoài tham chiêu
+16 Ngày, tháng, năm được công|_ Dữ liệu
+nhận tại Việt Nam tham chiêu
+Cơ quan
+ban hành
+Quyết định cử đi đào tạo,bồi| Dữliệu | quyết | Cơ quan sử dụng
+17 & :Á định cử | cán bộ, công chức,
+dưỡng tham chiêu ¬ SA :
+đi đào viên chức
+tạo, bồi
+dưỡng
+V.10 |Bồi dưỡng kiến thức quản lý nhà nước
+I_ |Ngày, tháng, năm bắt đầu | Dữ liệu chủ
+2_ |Ngày, tháng, năm kết thúc | Dữ liệu chủ
+3 | Tên cơ sở đảo tạo, bồi dưỡng | Dữ liệu chủ
+4__ | Hình thức đào tạo, bồi dưỡng | Dữ liệu chủ _ _.. R
+NT: : ¬ —__ : ộ Cán bộ, công chức,
+9 Tên lớp/chương trình đào tạo | Dữ liệu chủ Nội vụ tiên chúc
+6 Loại văn băng/chứng _ Dữ liêu chủ l
+chỉ/chứng nhận được cấp l
+7 Tên văn bằng/chứng Dữ liệu chủ
+
+chỉ/chứng nhận được cấp
+
+
+21
+
+Trách nhiệm cập
+nhật thông tin, dữ
+
+Nguồn liệu có phát sinh,
+TT Nhóm dữ liệu/dữ liệu Vai trò Í #9 thay đôi trong
+si dữ liệu #3 š VÀ
+: quá trình làm việc
+của cán bộ, công
+chức, viên chức
+8 Sô hiệu văn băng/chứng Dữ liệu chủ
+
+chỉ/chứng nhận được cấp
+
+9 | Ngày, tháng, năm cấp Dữ liệu chủ
+10 Văn bằng/chứng chỉ/chứng Dữ liệu chủ
+nhận được cấp
+Dữ liệu phản ánh thông tin về cơ quan, đơn vị làm việc; vị trí việc làm;
+VI | chức danh, chức vụ; tiền lương cơ bản, các khoản phụ cấp lương; đánh
+giá, xếp loại chất lượng; thi đua, khen thưởng; kỷ luật
+VI.1 | Về cơ quan, đơn vị làm việc; vị trí việc làm; chức danh, chức vụ
+1 | Từ ngày, tháng, năm Dữ liệu chủ Ð
+2_ | Đên ngày, tháng, năm Dữ liệu chủ Nôi vụ
+3__ | Cơ quan, đơn vị công tác Dữ liệu chủ HNNG:
+4 |Mã định danh vị trí việc làm | „„ Dữ liệu
+tham chiêu
+5 |Tên vị trí việc làm __—
+tham chiêu H
+Dữlệu | Ban Tô
+6 |Mã nhóm/loại vị trí việc làm 3 chức
+tham chiêu ' ưng,
+Tên nhóm/loại vị trí việc| Dữliệu :
+7 : v ương
+làm tham chiêu
+Các thông tín mô tả công | nụ liệu
+8 | việc, khung năng lực của vị x %
+hà cuớn tham chiêu Cơ quan sử dụng
+_ aạnh cán bộ, công chức
+9 | Loại quyết định Dữ liệu chủ| .h SP Xà
+10 | Chức vụ Dữ liệu chủ mm
+11 | Quyết định về công tác Dữ liệu chủ 2k:
+2 32LÄ Ấ_ Lất Dữ liệu Cơ quan
+bô JBMLbEồN(Quốy hội tham chiếu | có thẩm
+Ất" An N21 Dữ liệu quyên
++: J NH0 hội khôa tham chiếu | quản lý
+"^^... - Dữ liệu theo quy
+14 | Đại biêu Hội đông nhân dân tham chiếu | định của
+Xi TẢ ấL JIÃ. “Á Dữ liệu pháp luật
+15 | Hội đông nhân dân câp thon chiễn về tổ
+Dữ liê chức
+16 | Hội đồng nhân dân khóa MSE.. | Quốc hội,
+
+tham chiêu tổ cEïc
+
+
+22
+
+Trách nhiệm cập
+nhật thông tin, dữ
+liệu có phát sinh,
+
+À
+TT | Nhóm dữ liệu/dữ liệu Vaitrò | nghö" | thay đổi trong
+* dữ liệu HN _ SA
+k quá trình làm việc
+
+của cán bộ, công
+chức, viên chức
+
+chính
+
+quyền địa
+phương
+
+VỊ.2 | Về tiền lương, phụ cấp
+
+a)_ | Quá trình lương
+
+1 | Loại điều chỉnh lương Dữ liệu chủ
+
+2__ | Từ ngày, tháng, năm Dữ liệu chủ
+
+3 |Đến ngày, tháng, năm Dữ liệu chủ
+
+4_ |Mã ngạch/chức danh Dữ liệu chủ
+
+5__ | Tên ngạch/chức danh Dữ liệu chủ
+
+6__ | Ngày, tháng, năm vào ngạch | Dữ liệu chủ
+
+7 | Bậc lương Dữ liệu chủ
+
+8 _ | Hệ số lương Dữ liệu chủ
+
+9_ |% hưởng Dữ liệu chủ
+
+1o. | kương theo vị trí việc làm | rýy lieu chủ . | Cơ quan sử dụng
+(loại lương) Bộ XƯA, VẢ +
+Mức tiên lương theo vị trí Nội vụ | “#" Độ, SỒG CHHC,
+
+11 sỷ L Dữ liệu chủ l viên chức
+việc làm
+
+12_ |Ngày hưởng bậc lương Dữ liệu chủ
+
+l3 Thời gian xét nâng bậc Dữ liệu chủ
+lương tiếp theo :
+
+14 | Ngày hưởng phụ cập thâm | "lieu chủ
+niên vượt khung
+
+15_ | Phụ cấp chức vụ Dữ liệu chủ
+
+16 |Phụ cấp kiêm nhiệm Dữ liệu chủ
+
+17 | Số quyết định lương Dữ liệu chủ
+
+18 | Quyết định lương Dữ liệu chủ
+
+b)_ | Phụ cấp
+
+1 | Từ ngày, tháng, năm Dữ liệu chủ
+
+2__| Đến ngày, tháng, năm Dữ liệu chủ
+
+3__ | Loại phụ cấp Dữ liệu chủ Bộ Cơ quan sử dụng
+
+4_ | Hình thức hưởng Dữ liệu chủ Nôi vụ cán bộ, công chức,
+
+5_ | Giá trị Dữ liệu chủ "| viên chức
+
+6__ | Số quyết định phụ cấp Dữ liệu chủ
+
+7__| Quyết định phụ cấp Dữ liệu chủ
+
+VI.3 | Về đánh giá, xếp loại chất lượng
+
+
+23
+
+TT
+
+Nhóm dữ liệu/dữ liệu
+
+Vai trò
+
+Nguồn
+dữ liệu
+
+Trách nhiệm cập
+nhật thông tin, dữ
+liệu có phát sinh,
+thay đổi trong
+quá trình làm việc
+của cán bộ, công
+chức, viên chức
+
+Kỳ đánh giá, xếp loại
+
+Dữ liệu chủ
+
+2__ | Năm đánh giá, xếp loại Dữ liệu chủ
+3 n: sả? re: Hệ mecd tại Dữ liệu chủ Cơ quan sử dụng
+(mức xếp loại chất lượng) cán bô. công chức
+4__ | Đơn vị ban hành quyết định | Dữ liệu chủ R (0P. huy,
+TOP R PB e: Bộ viên chức
+Quyết định công nhận kết Nối x“
+5_ |quả đánh giá, xếp loại chất| Dữ liệu chủ lN,
+lượng
+Nhận xét, đánh giá của cơ Cơ quan sử dụng
+6 | quan, đơn vị quản lý và sử | Dữ liệu chủ cán bộ, công chức,
+dụng cán bộ, công chức viên chức
+". DữIHệu | CƠ$ở đỡ Í ca bà công chức,
+7 | Tự kiêm điểm .¿- | liệu Đảng A :
+tham chiêu TY viên chức
+viên
+Nhận xét của chỉ ủy nơi cư|_ Dữliệu | CƠ$ở đữ | Cơ quan sử dụng
+8 , .¿_| liệu Đảng | cán bộ, công chức,
+trú tham chiêu „ KA :
+viên viên chức
+VI.4 | Về thi đua, khen thưởng
+1 |Khối cơ quan khen thưởng | Dữ liệu chủ
+2_ |Loại thi đua, khen thưởng | Dữ liệu chủ
+3__ | Câp thi đua, khen thưởng Dữ liệu chủ
+4_ |Năm thi đua, khen thưởng | Dữ liệu chủ
+5__ | Hình thức khen thưởng Dữ liệu chủ
+6__| Thành tích khen thưởng Dữ liệu chủ
+7 | Danh hiệu thi đua Dữ liệu chủ
+8 _ | Danh hiệu được phong tặng | Dữ liệu chủ :
+si S _. : R Cơ quan sử dụng
+9_ | Năm phong tặng Dữ liệu chủ Bộ TH SÀ :
+Z BỆP ST ¬. : 2U cán bộ, công chức,
+10 | Sô quyết định Dữ liệu chủ | Nội vụ viền chức,
+Ngày, tháng, năm ban hành ¬ §
+11 Tiếng Dữ liệu chủ
+quyết định
+12 Cơ quan ban hành quyết Dữ liệu chủ
+định
+13 Có nâng lương trước thời Dữ liệu chủ
+hạn
+14 Sô tháng nâng lương trước Dữ liệu chủ
+
+thời hạn
+
+
+24
+
+Trách nhiệm cập
+nhật thông tin, dữ
+
+Nguễn liệu có phát sinh,
+TT Nhóm dữ liệu/dữ liệu Vai trò 5 m4 thay đỗi trong
+: dữ liệu Na : SA
+Ì quá trình làm việc
+của cán bộ, công
+: chức, viên chức
+Ls | BE hịnh Khen Dữ liệu chủ
+thưởng/phong tặng
+
+VI.5 | Về kỷ luật
+
+Loại kỷ luật (Đảng/chính
+
+| R Dữ liệu chủ
+quyên)
+2 Cơ quan ra quyết định kỷ Dữ liệu chủ
+luật
+3__ | Hinh thức kỷ luật Dữ liệu chủ
+Ạ Hành vị vi phạm/lý do bị kỷ Dữ liệu chủ
+luật
+s Bị kỷ luật từ ngày, tháng, Dữ liệu chủ
+. H Cơ quan sử dụng
+6. |P! 57 luận điên ngày; tháng, | Dự neuoig | HỆ Í day sônggieo,
+¬ NÊN 1n viên chức
+7 | Sô quyết định kỷ luật Dữ liệu chủ
+8 Ngày, tháng, năm ban hành Dữ liệu chủ
+quyết định
+9_ | Hình thức bị xử lý Dữ liệu chủ
+10 | Cơ quan ban hành quyết định | Dữ liệu chủ
+11 | Quyết định kỷ luật Dữ liệu chủ
+12_| Được sửa kỷ luật Dữ liệu chủ
+13 | Câp ra quyết định sửa kỷ luật | Dữ liệu chủ
+14 | Thời gian sửa kỷ luật Dữ liệu chủ
+VI6 | Tiền án, Tiền sự
+: : ¬... Dữ liệu
+I1 | Ngày, tháng, năm kết án tham chiếu
+& Â.... Sử Âu z Dữ liệu
+2| Sô quyết định kêt án thám chiến
+3| Cơ quan ban hành độ ở Tòaán | Cơ quan sử dụng
+tham chiêu sỷa . SƯ TÊN ,
+Dữ liêu nhân dân | cán bộ, công chức,
+
+4 | Hình thức bị xử lý tối cao viên chức
+
+tham chiếu
+
+Hành vi vi phạm/lý do bị kết|_ Dữ liệu
+án tham chiêu
+
+Dữ liệu
+
+6_ | Đã xóa án tích tham chiếu
+
+
+35
+
+Trách nhiệm cập
+nhật thông tin, dữ
+liệu có phát sinh,
+thay đỗi trong
+quá trình làm việc
+của cán bộ, công
+chức, viên chức
+
+À
+TT | Nhóm dữ liệu/dữ liệu Vaitrò | Nguồn
+` \ dữ liệu
+
+Dữ liệu
+tham chiêu
+Dữ liệu phản ánh thông tin về việc tham gia tổ chức chính trị, tổ chức
+VH Phun An
+chính trị - xã hội
+VIL.I | Tham gia Đảng Cộng sản Việt Nam
+] Là đảng viên Đảng Cộng sản| Dữ liệu
+
+7 | Thời gian xóa án tích
+
+Việt Nam tham chiếu
+2 Sô thẻ đảng viên Đảng Cộng|_ Dữ liệu
+
+sản Việt Nam tham chiêu
+3 Ngày, tháng, năm vào Đảng|_ Dữ liệu
+
+Cộng sản Việt Nam tham chiêu
+
+Ngày, tháng, năm chính Dữ liệu
+4 |thức vào Đảng Cộng sản tham chiếu
+
+Việt Nam
+
+Ngày, tháng, năm kết nạp Dữ liệu
+
+5 |vào Đảng Cộng sản Việt
+
+Nam lần 2 tham chiêu
+
+6 Ngày, tháng, năm ra khỏi| Dữ liệu
+Đảng Cộng sản Việt Nam tham chiêu
+
+7 Chi bộ Đảng đang tham gia| Dữ liệu Ban Tổ
+
+sinh hoạt tham chiếu chức | Cán bộ, công chức,
+8 |Chức vụ Đảng hiện tại Dữ liệu Trung viên chức
+tham chiêu | ương
+
+„ : VÀ ` Dữ liệu
+
+9 | Chức vụ Đảng kiêm nhiệm thưới chiều
+m.. Dữ liệu
+
+10 | Câp ủy hiện tại tham chiếu
+Dữ liệu
+
+II | Câp ủy kiêm nhiệm tham Chiêu
+
+J2 Chức vụ quy hoạch (trong| Dữ liệu
+
+Đảng) tham chiếu
+Ngày, tháng, năm được bâu | Dữ liệu
+13 ñ lá
+chức vụ tham chiêu
+Ngày, tháng, năm được phê| Dữ liệu
+14 Ẵ ⁄,
+chuân chức vụ tham chiêu
+
+f5 Quyết định phê chuẩn chức|_ Dữ liệu
+vụ tham chiêu
+
+
+26
+
+Trách nhiệm cập
+nhật thông tin, dữ
+liệu có phát sinh,
+
+À
+TT | _ Nhóm dữ liệu/dữ liệu Vailul | TRE | my đỗiyawg
+dữ liệu 225 n TẢ
+: quá trình làm việc
+của cán bộ, công
+chức, viên chức
+VII.2 | Tham gia tổ chức chính trị - xã hội
+¡ | Têntổ chức chính trị -xãhội| Dữliệu
+tham gia tham chiêu
+: : : : Dữ liệu
+2 | Ngày, tháng, năm tham gia tham chẩu
+3. | Chức vụ hiện tại " lở :
+am chiếu | Ủy bạn
+4_ | Chức vụ quy hoạch h ¬ nh Trung
+: : = „—} tham chiêu | ượng Mặt | Cán bộ, công chức,
+s Ngày, tháng, năm được bâu| Dữ liệu trận Tổ viễn chức
+
+chức vụ tham chiêu
+
+quốc Việt
+6 Ngày, tháng, năm được phê| Dữ liệu Nam
+
+chuân chức vụ tham chiếu
+F Ngày, tháng, năm thôi tham| Dữ liệu
+
+gia tham chiêu
+§8 Quyết định phê chuẩn chức|_ Dữ liệu
+
+vụ tham chiêu
+
+VIII | Dữ liệu phản ánh thông tin về việc đã từng tham gia lực lượng vũ trang
+
+BỊ HC ỐC 8g `. Ä Dỡ liệu
+I1 | Đã hoặc từng là quân nhân than ciđên Bộ Quốc
+2 Tên cơ quan, đơn vị trước | Dữ liệu phòng
+khi xuât ngũ tham chiêu (lực
+3 |Ngày, tháng, năm nhập ngũ DDỮ,BỀU lượng
+
+tham chiếu | Quân đội
+
+Dữ liệu | nhân dân,
+
+4 |Ng3y, tháng, năm xuất ngũ tham chiếu | Dân quân | Cán bộ, công chức,
+
+Ngày, tháng, năm tái nhập| Dữ liệu tự vệ); viên chức
+5 _ s& ^ CA
+
+ngũ tham chiêu | Bộ Công
+6 Ngày, tháng, năm tái xuât| Dữ liệu an (lực
+
+ngũ tham chiêu | lượng
+
+Dữ liệu Công an
+
+7 | Quân hàm cao nhât tham chiếu nhân
+
+Năm phong (thăng) quân| Dữ liệu dân)
+hàm cao nhât tham chiêu
+
+
+27
+
+Trách nhiệm cập
+nhật thông tin, dữ
+
+Nguồn liệu có phát sinh,
+TT | Nhóm dữ liệu/dữ liệu Vai trò 2m thay đỗi trong
+ÿ dữ liệu nh 3 SẢI
+quá trình làm việc
+của cán bộ, công
+chức, viên chức
+9 | Chức vụ cao nhất sài liệu
+tham chiêu
+Năm được bô nhiệm chức vụ| Dữ liệu
+10 H +£
+cao nhât tham chiêu
+: : Dữ liệu
+II |Thương/bệnh binh theờ chiếu
+: ˆ Dũ liệu
+Lộ: Ji ng ĐmMỡng lội tham chiếu
+TH R Dữ liệu
+13 | Tỷ lệ thương tật ñưàn ghi
+IX | Dữ liệu phản ánh thông tin về kinh tế bản thân
+Bao gồm các thông tin theo
+hướng dân khai thông tin|„...... , Bộ Cán bộ, công chức,
+B c HN IMP ;_ +A + | Dữ liệu chủ - lê 5
+các mẫu lý lịch cán bộ của Nội vụ viên chức
+cơ quan có thẩm quyền.
+X__| Dữ liệu phản ánh thông tin về tình trạng sức khỏe
+Thông tin về tình trạng sức
+khỏe hiện nay theo hướng Bộ Cán bộ, công chức,
+dẫn khai thông tin các mẫu | Dữ liệu chủ ng kết :
+Nội vụ viên chức
+lý lịch cán bộ của cơ quan có
+thẩm quyền.
+XI | Dữ liệu về thành phần hồ sơ khác theo quy định về quản lý hồ sơ cán bộ
+1 | Tên thành phần hồ sơ Dữ liệu chủ Tn Cơ quan sử dụng
+TT: P —T# a^ | cán bộ, công chức,
+Bế, T10 nấm. HỘ đổi tụi nạn ma | c0 viên chức
+
+(bản điện tử) : Nội vụ
+

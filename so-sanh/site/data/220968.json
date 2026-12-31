@@ -1,0 +1,1351 @@
+{
+ "id": "220968",
+ "number": "464/2026/NĐ-CP",
+ "title": "Sửa đổi, bổ sung một số điều của Nghị định số 27/2016/NĐ-CP của Chính phủ quy định một số chế độ, chính sách đối với hạ sĩ quan, binh sĩ phục vụ tại ngũ, xuất ngũ và thân nhân của hạ sĩ quan, binh sĩ tại ngũ",
+ "issued": "2026-12-30",
+ "pdf": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/464_2026_ndcp_30122026-signed.signed.pdf",
+ "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=220968",
+ "sections": [
+  {
+   "heading": "Điều 1. Bổ sung khoản 4 vào sau khoản 3 Điều 5",
+   "target": {
+    "number": "27/2016/NĐ-CP",
+    "title": "Quy định một số chế độ, chính sách đối với hạ sĩ quan, binh sĩ phục vụ tại ngũ, xuất ngũ và thân nhân của hạ sĩ quan, binh sĩ tại ngũ",
+    "pdf": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2016/04/27-nd.signed.pdf",
+    "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=184230"
+   },
+   "articles": [
+    {
+     "num": "3",
+     "heading": "Điều 3. Chế độ nghỉ phép đối với hạ sĩ quan, binh sĩ phục vụ tại ngũ",
+     "status": "sửa",
+     "rows": [
+      {
+       "old": [
+        [
+         "=",
+         "Điều 3. Chế độ nghỉ phép đối với hạ sĩ quan, binh sĩ phục vụ tại ngũ"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "Điều 3. Chế độ nghỉ phép đối với hạ sĩ quan, binh sĩ phục vụ tại ngũ"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "1. Hạ sĩ quan, binh sĩ phục vụ tại ngũ từ tháng thứ mười ba trở đi thì được nghỉ phép hàng năm; thời gian nghỉ là 10 ngày (không kể ngày đi và về) và được thanh toán tiền tàu, xe, tiên phụ cấp "
+        ],
+        [
+         "-",
+         "đi đường"
+        ],
+        [
+         "=",
+         " theo quy định hiện hành."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "1. Hạ sĩ quan, binh sĩ phục vụ tại ngũ từ tháng thứ mười ba trở đi thì được nghỉ phép hàng năm; thời gian nghỉ là 10 ngày (không kể ngày đi và về) và được thanh toán tiền tàu, xe, tiên phụ cấp "
+        ],
+        [
+         "+",
+         "lưu trú"
+        ],
+        [
+         "=",
+         " theo quy định hiện hành."
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "=",
+         "2. Hạ sĩ quan, binh sĩ là học viên các học viện, nhà trường trong, ngoài Quân đội, thời gian học từ một năm trở lên có thời gian nghỉ hè giữa hai năm học thì thời gian nghỉ này được tính là thời gian nghỉ phép và được thanh toán tiền tàu, xe, tiền phụ cấp "
+        ],
+        [
+         "-",
+         "đi đường"
+        ],
+        [
+         "=",
+         " theo quy định hiện hành."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "2. Hạ sĩ quan, binh sĩ là học viên các học viện, nhà trường trong, ngoài Quân đội, thời gian học từ một năm trở lên có thời gian nghỉ hè giữa hai năm học thì thời gian nghỉ này được tính là thời gian nghỉ phép và được thanh toán tiền tàu, xe, tiền phụ cấp "
+        ],
+        [
+         "+",
+         "lưu trú"
+        ],
+        [
+         "=",
+         " theo quy định hiện hành."
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "=",
+         "3. Trường hợp đặc biệt do yêu cầu nhiệm vụ chiến đấu, sẵn sảng chiến đấu hoặc ở những nơi điều kiện đi lại khó khăn không thể giải quyết cho nghỉ phép thì được thanh toán bằng tiền. Mức tiền thanh toán một ngày không nghỉ phép bằng mức tiền ăn cơ bản một ngày của hạ sĩ quan, binh sĩ bộ binh."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "3. Trường hợp đặc biệt do yêu cầu nhiệm vụ chiến đấu, sẵn sảng chiến đấu hoặc ở những nơi điều kiện đi lại khó khăn không thể giải quyết cho nghỉ phép thì được thanh toán bằng tiền. Mức tiền thanh toán một ngày không nghỉ phép bằng mức tiền ăn cơ bản một ngày của hạ sĩ quan, binh sĩ bộ binh."
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "4. Hạ sĩ quan, binh sĩ đã nghỉ phép năm theo chế độ, nếu gia đình gặp thiên tai, hỏa hoạn nặng hoặc bố, mẹ đẻ; bố, mẹ vợ hoặc bố, mẹ chồng; người nuôi dưỡng hợp pháp; vợ hoặc chồng và con đẻ, con nuôi hợp pháp từ trần, mất tích hoặc hạ sĩ quan, binh sĩ lập được thành tích đặc biệt xuất sắc trong thực hiện nhiệm vụ thì được nghỉ phép đặc biệt, thời gian không quá 05 ngày (không kế ngày đi và về) và được thanh toán tiền tàu, xe, tiền phụ cập đi đường theo quy định hiện hành."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "4. Hạ sĩ quan, binh sĩ đã nghỉ phép năm theo chế độ, nếu gia đình gặp thiên tai, hỏa hoạn nặng hoặc bố, mẹ đẻ; bố, mẹ vợ hoặc bố, mẹ chồng; người nuôi dưỡng hợp pháp; vợ hoặc chồng và con đẻ, con nuôi hợp pháp từ trần, mất tích hoặc hạ sĩ quan, binh sĩ lập được thành tích đặc biệt xuất sắc trong thực hiện nhiệm vụ thì được nghỉ phép đặc biệt, thời gian không quá 05 ngày (không kế ngày đi và về) và được thanh toán tiền tàu, xe, tiền phụ cập đi đường theo quy định hiện hành."
+        ]
+       ],
+       "same": true
+      }
+     ]
+    },
+    {
+     "num": "5",
+     "heading": "Điều 5. Một s số [?] chế độ, chính sách khác đối với hạ sĩ quan, bình sĩ phục vụ tại ngũ",
+     "status": "sửa",
+     "rows": [
+      {
+       "old": [
+        [
+         "=",
+         "Điều 5. Một s số [?] chế độ, chính sách khác đối với hạ sĩ quan, bình sĩ phục vụ tại ngũ"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "Điều 5. Một s số [?] chế độ, chính sách khác đối với hạ sĩ quan, bình sĩ phục vụ tại ngũ"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "v21: Được miễn tiền cước khi chuyển tiền, bưu phẩm, bưu kiện; được cấp 94 tem thư/tháng, giá tem thư theo quy định của Bộ "
+        ],
+        [
+         "-",
+         "Thông tin và Truyền thông"
+        ],
+        [
+         "=",
+         " và được cấp cùng kỳ phụ cấp quân hàm hàng tháng."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "v21: Được miễn tiền cước khi chuyển tiền, bưu phẩm, bưu kiện; được cấp 94 tem thư/tháng, giá tem thư theo quy định của Bộ "
+        ],
+        [
+         "+",
+         "Khoa học và Công nghệ"
+        ],
+        [
+         "=",
+         " và được cấp cùng kỳ phụ cấp quân hàm hàng tháng."
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "=",
+         "2. Trước khi nhập ngũ là thành viên hộ nghèo, học sinh, sinh viên nếu vay. tiên từ ngân hàng chính sách xã hội thì được tạm hoãn trả và không tính lãi suất trong thời gian tại ngũ theo quy định hiện hành."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "2. Trước khi nhập ngũ là thành viên hộ nghèo, học sinh, sinh viên nếu vay. tiên từ ngân hàng chính sách xã hội thì được tạm hoãn trả và không tính lãi suất trong thời gian tại ngũ theo quy định hiện hành."
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "3. Hạ sĩ quan, binh sĩ tại ngũ có đủ điều kiện, tiêu chuẩn về phẩm chất chính trị, đạo đức, văn hoá, sức khoẻ, độ tuổi thì được tham gia tuyển sinh theo quy định của Bộ Quốc phòng và được cộng điểm ưu tiên trong tuyển sinh theo quy định hiện hành."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "3. Hạ sĩ quan, binh sĩ tại ngũ có đủ điều kiện, tiêu chuẩn về phẩm chất chính trị, đạo đức, văn hoá, sức khoẻ, độ tuổi thì được tham gia tuyển sinh theo quy định của Bộ Quốc phòng và được cộng điểm ưu tiên trong tuyển sinh theo quy định hiện hành."
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "4. Trường hợp hạ sĩ quan, binh sĩ phục vụ tại ngũ hy sinh, từ trần thì đại diện thân nhân quy định tại khoản 2 Điều 2 Nghị định này nhận trợ cấp một lần\nbằng 24 lần mức lương cơ sở do Chính phủ quy định tại thời điểm hạ sĩ quan, binh sĩ hy sinh, từ trần."
+        ]
+       ],
+       "same": false
+      }
+     ]
+    },
+    {
+     "num": "6",
+     "heading": "Điều 6. Chế độ, chính sách đối với thân nhân hạ sĩ quan, binh sĩ tại ngũ",
+     "status": "sửa",
+     "rows": [
+      {
+       "old": [
+        [
+         "=",
+         "Điều 6. Chế độ, chính sách đối với thân nhân "
+        ],
+        [
+         "-",
+         "bạ"
+        ],
+        [
+         "=",
+         " sĩ quan, binh sĩ tại ngũ"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "Điều 6. Chế độ, chính sách đối với thân nhân "
+        ],
+        [
+         "+",
+         "hạ"
+        ],
+        [
+         "=",
+         " sĩ quan, binh sĩ tại ngũ"
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "=",
+         "1. Thân nhân của hạ sĩ quan, binh sĩ tại ngũ quy định tại Khoản 2 Điều 2 Nghị định này được trợ cấp khó khăn đột xuất trong các trường hợp sau đây:"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "1. Thân nhân của hạ sĩ quan, binh sĩ tại"
+        ],
+        [
+         "+",
+         " ,"
+        ],
+        [
+         "=",
+         " ngũ quy định tại khoản 2 Điều 2 Nghị định này được trợ cấp khó khăn đột xuất trong các trường hợp sau đây:"
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "=",
+         "a) Khi nhà ở của hạ sĩ quan, "
+        ],
+        [
+         "-",
+         "bính"
+        ],
+        [
+         "=",
+         " sĩ tại ngũ gặp tai nạn, "
+        ],
+        [
+         "-",
+         "hoả"
+        ],
+        [
+         "=",
+         " hoạn, thiên tai dẫn đến bị sập"
+        ],
+        [
+         "-",
+         " nhà, trôi nhà, cháy nhà"
+        ],
+        [
+         "=",
+         " hoặc phải "
+        ],
+        [
+         "-",
+         "di đời"
+        ],
+        [
+         "=",
+         " chỗ ở hoặc tài sản bị hư hỏng"
+        ],
+        [
+         "-",
+         ","
+        ],
+        [
+         "=",
+         " thiệt hại nặng về kinh tế thì được trợ cấp mức "
+        ],
+        [
+         "-",
+         "3"
+        ],
+        [
+         "=",
+         ".000.000 đồng/"
+        ],
+        [
+         "-",
+         "suấUlân"
+        ],
+        [
+         "=",
+         ";"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "a) Khi nhà ở của hạ sĩ quan, "
+        ],
+        [
+         "+",
+         "binh"
+        ],
+        [
+         "=",
+         " sĩ tại ngũ gặp tai nạn, "
+        ],
+        [
+         "+",
+         "hỏa"
+        ],
+        [
+         "=",
+         " hoạn, thiên tai dẫn đến bị sập"
+        ],
+        [
+         "+",
+         ", bị trôi, bị cháy"
+        ],
+        [
+         "=",
+         " hoặc phải "
+        ],
+        [
+         "+",
+         "đi dời"
+        ],
+        [
+         "=",
+         " chỗ ở hoặc tài sản bị hư hỏng"
+        ],
+        [
+         "+",
+         " gây"
+        ],
+        [
+         "=",
+         " thiệt hại nặng về kinh tế thì được trợ cấp mức "
+        ],
+        [
+         "+",
+         "10"
+        ],
+        [
+         "=",
+         ".000.000 đồng/"
+        ],
+        [
+         "+",
+         "lần"
+        ],
+        [
+         "=",
+         ";"
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "=",
+         "b) Thân nhân của hạ sĩ quan, binh sĩ tại ngũ ốm đau từ 01 tháng trở lên hoặc điều trị 01 lần tại bệnh viện từ 07 ngày trở lên thì được trợ cấp mức "
+        ],
+        [
+         "-",
+         "500"
+        ],
+        [
+         "=",
+         ".000 đồng/thân nhân/lần;"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "b) Thân nhân của hạ sĩ quan, binh sĩ tại ngũ"
+        ],
+        [
+         "+",
+         " bị"
+        ],
+        [
+         "=",
+         " ốm đau từ 01 tháng trở lên hoặc điều trị 01 lần tại bệnh viện từ 07 ngày trở lên thì được trợ cấp mức "
+        ],
+        [
+         "+",
+         "2.000"
+        ],
+        [
+         "=",
+         ".000 đồng/thân"
+        ],
+        [
+         "+",
+         "."
+        ],
+        [
+         "=",
+         " nhân/lần;"
+        ],
+        [
+         "+",
+         " chế độ trợ cập này được thực hiện không quá 02 lần trong một năm đối với mỗi thân nhân của hạ sĩ quan, binh sĩ tại ngũ;"
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "=",
+         "c)"
+        ],
+        [
+         "-",
+         " Chế độ trợ cấp khó khăn đột xuất quy định tại điểm a Khoản này được thực hiện không quá 02 lần/năm đối với một hạ sĩ quan, binh sĩ; chế độ trợ cấp khó khăn đột xuất quy định tại Điểm b Khoản này được thực hiện không quá 02 lần/năm đối với mỗi"
+        ],
+        [
+         "=",
+         " thân nhân của hạ sĩ quan, "
+        ],
+        [
+         "-",
+         "binh sĩ;:"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "c) Thân nhân của hạ sĩ quan, "
+        ],
+        [
+         "+",
+         "bình sĩ tại ngũ hy sinh, từ trần hoặc được Tòa án tuyên bố mắt tích thì được trợ cấp mức 5.000.000 đồng/người."
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "-",
+         "đ) Thân nhân của hạ sĩ quan, binh sĩ tại ngũ hy sinh, từ trần hoặc mất tích thì được trợ cáp! mức.2.000. 000 đồng/người. \"\n_ `2, Con đẻ, con nuôi hợp pháp của hạ sĩ quan, binh sĩ tại ngũ được miễn, giảm học phí khi học tại cơ sở giáo dục phổ thông công lập, ngoài công lập theo quy định tại Nghị định số 86/2015/NĐ-CP ngày 02 tháng 10.năm 2015 của Chính phủ quy định về ca chế thu, quản lý học phí đối với cơ sở giáo dục thuộc hệ thống giáo dụo quốc đân và chính sách miễn, giâm học phí, hỗ trợ chỉ phí học tập từ năm học 2015- 2016 đến năm học 2020 - 2021."
+        ]
+       ],
+       "new": null,
+       "same": false
+      },
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "2. Gia đình hạ sĩ quan, binh sĩ tại ngũ (nơi hạ sĩ quan, binh sĩ thường xuyên cư trú trước khi nhập ngũ) thuộc một trong các trường hợp dưới đây thì được trợ cấp mức 5.000.000 đồng/năm:"
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "a) Thuộc diện hộ nghèo theo quy định của Chính phủ về chuẩn nghèo đa chiều quốc gia;"
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "b) Thuộc diện hộ cận nghèo theo quy định của Chính phủ về chuẩn nghèo đa chiều quốc gia mà có thân nhân quy định tại khoản 2 Điều 2 Nghị\nđịnh này mắc bệnh hiểm nghèo hoặc bệnh cần chữa trị dài ngày theo quy định của Bộ Y tế."
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "3. Trình tự, trách nhiệm, thời hạn giải quyết trợ cấp quy định tại khoản 1 và khoản 2 Điều này thực hiện như sau:"
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "a) Trường hợp đề nghị giải quyết trợ cấp theo quy định tại điểm b (khi thân nhân điều trị 01 lần tại bệnh viện từ 07 ngày trở lên), điểm c khoản 1 và điểm a khoản 2 Điều này: Thân nhân gửi một trong các loại giấy tờ cho hạ sĩ quan, binh sĩ (bản sao giấy ra viện hoặc giấy xác nhận của cơ sở y tế nơi thân nhân điều trị; bản sao giây báo tử, giấy chứng tử hoặc quyết định của Tòa án tuyên bố mất tích; bản sao giấy tờ chứng nhận hộ nghèo); hạ sĩ quan, binh sĩ nộp bản khai đề nghị giải quyết trợ cấp theo Mẫu số 01 kèm theo một trong các giấy tờ nêu trên cho cơ quan, đơn vị trực tiếp quản lý. Trường hợp cơ quan, đơn vị trực tiếp quản lý hạ sĩ quan, binh sĩ khai thác được các giấy tờ trên Cơ sở dữ liệu quốc gia vê dân cư và cơ sở dữ liệu, hệ thống thông tin có liên quan thì hạ sĩ quan, binh sĩ không phải nộp các giấy tờ nêu trên. Trong thời hạn 02 ngày làm việc kể từ ngày nhận được đề nghị của hạ sĩ quan, binh sĩ, cơ quan, đơn vị trực tiếp quản lý tổng hợp báo cáo theo phân cấp đến cấp trung đoàn hoặc tương đương trở lên để xem xét, giải quyết theo quy định.\nTrường hợp đề nghị giải quyết trợ cấp theo quy định tại điểm a, điểm b khoản 1 (trừ trường hợp thân nhân điều trị 01 lần tại bệnh viện từ 07 ngày trở lên) và điểm b khoản 2 Điều này: Thân nhân của hạ sĩ quan, binh sĩ nộp bản khai đề nghị giải quyết trợ cấp theo Mẫu số 01 cho Ban Chỉ huy quân sự xã, phường, đặc khu (sau đây gọi chung là cấp xã) nơi cư trú bằng hình thức trực tiếp hoặc dịch vụ bưu chính hoặc trên môi trường điện tử. Trong thời hạn 03 ngày làm việc kể từ ngày tiếp nhận bản khai, Ban Chỉ huy quân sự cấp xã có trách nhiệm kiểm tra, phối hợp với các cơ quan chức năng, tông hợp, báo cáo Ủy ban nhân dân cấp xã. Trong thời hạn 02 ngày làm việc kể từ ngày Ban Chỉ huy quân sự cấp xã báo cáo, Ủy ban nhân dân cấp xã có văn bản đề nghị gửi đến cơ quan, đơn vị trực tiếp quản lý hạ sĩ quan, binh sĩ (từ cấp trung đoàn hoặc tương đương trở lên) bằng hình thức trực tiếp hoặc dịch vụ bưu chính hoặc trên\nmôi trường điện tử (trong văn bản đề nghị, Ủy ban nhân dân cấp xã xác nhận - cụ thể nội dung đề nghị hưởng trợ cấp do thân nhân trình bày tại bản khai);"
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "b) Trong thời hạn 03 ngày làm việc kể từ ngày nhận được văn bản để nghị của câp dưới hoặc văn bản đề nghị của Ủy ban nhân dân cấp Xã; cơ quan, đơn vị từ cập trung đoàn hoặc tương đương trở lên có trách nhiệm kiểm tra, nếu đủ điều kiện hưởng trợ cấp theo quy định thì tổng hợp, lập danh sách, trực tiếp chỉ trả hoặc giao cơ quan, đơn vị thuộc quyền chỉ trả trợ cấp cho hạ sĩ quan, binh sĩ hoặc thân nhân hạ sĩ quan, binh sĩ (qua số tài khoản cá nhân) và thanh, quyết toán theo quy định. Trường hợp không đủ điều kiện hưởng trợ\ncấp thì trả lời Ủy ban nhân dân cấp xã nơi đề nghị hoặc đối tượng bằng văn bản và nêu rõ lý do."
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "4. Con đẻ, con nuôi hợp pháp của hạ sĩ quan, binh sĩ tại ngũ khi học tại cơ sở giáo dục phổ thông công lập, ngoài công lập được miễn, giảm học phí theo quy định tại Nghị định sô 238/2025/NĐ-CP ngày 03 tháng 9 năm 2025 của Chính phủ quy định về chính sách học phí, miễn, giảm, hỗ trợ học phí, hỗ trợ chỉ phí học tập và giá dịch vụ trong lĩnh vực giáo dục, đào tạo."
+        ]
+       ],
+       "same": false
+      }
+     ]
+    },
+    {
+     "num": "7",
+     "heading": "Điều 7. Chế độ trợ cấp xuất ngũ một lần, trợ cấp tạo việc làm, cấp tiền tàu xe và phụ cấp lưu trú đối với hạ sĩ quan, binh sĩ xuất ngũ",
+     "status": "sửa",
+     "rows": [
+      {
+       "old": [
+        [
+         "=",
+         "Điều 7. Chế độ "
+        ],
+        [
+         "-",
+         "Hợi"
+        ],
+        [
+         "=",
+         " cấp xuất ngũ một lần, trợ cấp tạo việc làm, cấp tiền tàu xe"
+        ],
+        [
+         "-",
+         ","
+        ],
+        [
+         "=",
+         " phụ cấp "
+        ],
+        [
+         "-",
+         "đi đường"
+        ],
+        [
+         "=",
+         " đối với hạ sĩ quan, binh sĩ xuất ngũ"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "Điều 7. Chế độ "
+        ],
+        [
+         "+",
+         "trợ"
+        ],
+        [
+         "=",
+         " cấp xuất ngũ một lần, trợ cấp tạo việc làm, cấp tiền tàu xe"
+        ],
+        [
+         "+",
+         " và"
+        ],
+        [
+         "=",
+         " phụ cấp "
+        ],
+        [
+         "+",
+         "lưu trú"
+        ],
+        [
+         "=",
+         " đối với hạ sĩ quan, binh sĩ xuất ngũ"
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "=",
+         "1"
+        ],
+        [
+         "-",
+         ","
+        ],
+        [
+         "=",
+         " Ngoài chế độ bảo hiểm xã hội một lần được hưởng theo quy định của pháp luật về bảo hiểm"
+        ],
+        [
+         "-",
+         ":"
+        ],
+        [
+         "=",
+         " xã hội, hạ sĩ quan, binh sĩ khi xuất ngũ được trợ cấp xuất ngũ một lần, cứ mỗi năm phục vụ trong Quân đội được trợ cấp bằng "
+        ],
+        [
+         "-",
+         "02 tháng tiền"
+        ],
+        [
+         "=",
+         " lương cơ sở "
+        ],
+        [
+         "-",
+         "theo"
+        ],
+        [
+         "=",
+         " quy định"
+        ],
+        [
+         "-",
+         " của Chính phủ"
+        ],
+        [
+         "=",
+         " tại thời điểm xuất ngũ.\nTrường hợp có tháng lẻ được tính "
+        ],
+        [
+         "-",
+         "như sau: Dưới"
+        ],
+        [
+         "=",
+         " 01 tháng "
+        ],
+        [
+         "-",
+         "không"
+        ],
+        [
+         "=",
+         " được hưởng trợ cấp "
+        ],
+        [
+         "-",
+         "xuất ngũ; từ đủ 01 tiáng đến đủ 06 tháng được hướng trợ cấp bằng 01 tháng. tiền"
+        ],
+        [
+         "=",
+         " lương cơ sở; từ trên "
+        ],
+        [
+         "-",
+         "06 tháng trở lên đến"
+        ],
+        [
+         "=",
+         " 12 tháng được hưởng trợ "
+        ],
+        [
+         "-",
+         "cập bằng 02 tháng tiền"
+        ],
+        [
+         "=",
+         " lương cơ sở."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "1"
+        ],
+        [
+         "+",
+         "."
+        ],
+        [
+         "=",
+         " Ngoài chế độ bảo hiểm xã hội một lần được hưởng "
+        ],
+        [
+         "+",
+         "hoặc bảo lưu thời gian đóng bảo hiểm xã hội "
+        ],
+        [
+         "=",
+         "theo quy định của pháp luật về bảo hiểm xã hội, hạ sĩ quan, binh sĩ khi xuất ngũ được trợ cấp xuất ngũ một lần, cứ mỗi năm phục vụ trong Quân đội được "
+        ],
+        [
+         "+",
+         "hưởng "
+        ],
+        [
+         "=",
+         "trợ cấp bằng "
+        ],
+        [
+         "+",
+         "03 lần mức"
+        ],
+        [
+         "=",
+         " lương cơ sở "
+        ],
+        [
+         "+",
+         "do Chính phủ"
+        ],
+        [
+         "=",
+         " quy định tại thời điểm xuất ngũ.\nTrường hợp có tháng lẻ "
+        ],
+        [
+         "+",
+         "thì "
+        ],
+        [
+         "=",
+         "được tính "
+        ],
+        [
+         "+",
+         "tròn theo nguyên tắc: Từ"
+        ],
+        [
+         "=",
+         " 01 tháng "
+        ],
+        [
+         "+",
+         "đến đủ 06 tháng tính là 0,5 năm và"
+        ],
+        [
+         "=",
+         " được hưởng trợ cấp "
+        ],
+        [
+         "+",
+         "bằng 1,5 lần mức"
+        ],
+        [
+         "=",
+         " lương cơ sở; từ trên "
+        ],
+        [
+         "+",
+         "0ó tháng đến dưới"
+        ],
+        [
+         "=",
+         " 12 tháng được "
+        ],
+        [
+         "+",
+         "tính tròn là 01 năm và được "
+        ],
+        [
+         "=",
+         "hưởng trợ "
+        ],
+        [
+         "+",
+         "cấp bằng 03 lần mức"
+        ],
+        [
+         "=",
+         " lương cơ sở."
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "=",
+         "2. Hạ sĩ quan, binh sĩ phục vụ tại ngũ thời hạn đủ 30 tháng, khi xuất ngũ được trợ cấp thêm "
+        ],
+        [
+         "-",
+         "02"
+        ],
+        [
+         "=",
+         " tháng phụ cấp quân hàm hiện hưởng; trường hợp"
+        ],
+        [
+         "-",
+         " nêu"
+        ],
+        [
+         "=",
+         " xuất ngũ trước thời hạn 30 tháng thì thời gian phục vụ tại ngũ từ tháng thứ 25 đến "
+        ],
+        [
+         "-",
+         "đưới"
+        ],
+        [
+         "=",
+         " 30 tháng được trợ cấp thêm "
+        ],
+        [
+         "-",
+         "01"
+        ],
+        [
+         "=",
+         " tháng phụ cấp quân hàm hiện hưởng."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "2. Hạ Sĩ quan, binh sĩ phục vụ tại ngũ thời hạn đủ 30 tháng, khi xuất ngũ được trợ cấp thêm "
+        ],
+        [
+         "+",
+         "04"
+        ],
+        [
+         "=",
+         " tháng phụ cấp quân hàm hiện hưởng; trường hợp xuất ngũ trước thời hạn 30 tháng thì thời gian phục vụ tại ngũ từ tháng thứ 25 đến "
+        ],
+        [
+         "+",
+         "dưới"
+        ],
+        [
+         "=",
+         " 30 tháng được trợ cấp thêm "
+        ],
+        [
+         "+",
+         "02"
+        ],
+        [
+         "=",
+         " tháng phụ cấp quân hàm hiện hưởng."
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "=",
+         "3. Hạ sĩ quan, "
+        ],
+        [
+         "-",
+         "bình"
+        ],
+        [
+         "=",
+         " sĩ hoàn thành nghĩa vụ phục vụ tại ngũ theo quy định của Luật Nghĩa vụ quân sự khi xuất ngũ được trợ cấp tạo việc làm bằng "
+        ],
+        [
+         "-",
+         "06 tháng tiên"
+        ],
+        [
+         "=",
+         " lương cơ sở "
+        ],
+        [
+         "-",
+         "theo"
+        ],
+        [
+         "=",
+         " quy định"
+        ],
+        [
+         "-",
+         " của Chính phủ"
+        ],
+        [
+         "=",
+         " tại thời điểm xuất ngũ."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "3. Hạ sĩ quan, "
+        ],
+        [
+         "+",
+         "binh"
+        ],
+        [
+         "=",
+         " sĩ hoàn thành nghĩa vụ phục vụ tại ngũ theo quy định của Luật Nghĩa vụ quân sự khi xuất ngũ được trợ cấp tạo việc làm bằng "
+        ],
+        [
+         "+",
+         "07 lần mức"
+        ],
+        [
+         "=",
+         " lương cơ sở "
+        ],
+        [
+         "+",
+         "do Chính phủ"
+        ],
+        [
+         "=",
+         " quy định tại thời điểm xuất ngũ."
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "=",
+         "4. Hạ sĩ quan, binh sĩ"
+        ],
+        [
+         "-",
+         " khi xuất ngũ"
+        ],
+        [
+         "=",
+         " được đơn vị trực tiếp quản lý tổ chức "
+        ],
+        [
+         "-",
+         "buổi Đặp ) mặt"
+        ],
+        [
+         "=",
+         " chia tay"
+        ],
+        [
+         "-",
+         " trước khi xuất ngũ"
+        ],
+        [
+         "=",
+         ", mức chỉ "
+        ],
+        [
+         "-",
+         "50"
+        ],
+        [
+         "=",
+         ".000 đồng/người"
+        ],
+        [
+         "-",
+         ":"
+        ],
+        [
+         "=",
+         " được đơn vị tiễn và đưa về địa phương nơi cư "
+        ],
+        [
+         "-",
+         "trủ"
+        ],
+        [
+         "=",
+         " theo quy định hoặc "
+        ],
+        [
+         "-",
+         "cập"
+        ],
+        [
+         "=",
+         " tiền tàu, xe (loại "
+        ],
+        [
+         "-",
+         "phố"
+        ],
+        [
+         "=",
+         " thông) và phụ cấp "
+        ],
+        [
+         "-",
+         "đi đường"
+        ],
+        [
+         "=",
+         " từ đơn vị "
+        ],
+        [
+         "-",
+         "về"
+        ],
+        [
+         "=",
+         " nơi cư trú."
+        ],
+        [
+         "-",
+         " ï"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "4."
+        ],
+        [
+         "+",
+         " Trước khi xuất ngũ,"
+        ],
+        [
+         "=",
+         " hạ sĩ quan, binh sĩ được đơn vị trực tiếp quản lý tổ chức "
+        ],
+        [
+         "+",
+         "gặp mặt liên hoan"
+        ],
+        [
+         "=",
+         " chia tay, mức chỉ "
+        ],
+        [
+         "+",
+         "250"
+        ],
+        [
+         "=",
+         ".000 đồng/người"
+        ],
+        [
+         "+",
+         ". Hạ sĩ quan, binh sĩ"
+        ],
+        [
+         "=",
+         " được đơn vị tiễn và đưa về địa phương nơi cư "
+        ],
+        [
+         "+",
+         "trú"
+        ],
+        [
+         "=",
+         " theo quy định hoặc\n"
+        ],
+        [
+         "+",
+         "được cấp"
+        ],
+        [
+         "=",
+         " tiền tàu, xe (loại "
+        ],
+        [
+         "+",
+         "phô"
+        ],
+        [
+         "=",
+         " thông) và phụ cấp "
+        ],
+        [
+         "+",
+         "lưu trú trong thời gian đi"
+        ],
+        [
+         "=",
+         " từ đơn vị "
+        ],
+        [
+         "+",
+         "đến"
+        ],
+        [
+         "=",
+         " nơi cư trú."
+        ]
+       ],
+       "same": false
+      }
+     ]
+    },
+    {
+     "num": "8",
+     "heading": "Điều 8. Chế độ đào tạo, học nghề, giải quyết việc làm khi xuất ngũ",
+     "status": "sửa",
+     "rows": [
+      {
+       "old": [
+        [
+         "=",
+         "Điều 8. Chế độ đào tạo, học nghề, giải quyết việc làm khi xuất ngũ"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "Điều 8. Chế độ đào tạo, học nghề, giải quyết việc làm khi xuất ngũ"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "-",
+         "1. Hạ sĩ quan, binh sĩ trước khi nhập ngũ đang học tập hoặc có giấy gọi vào học tại các trường thuộc cơ sở giáo dục nghề nghiệp, cơ sở giáo dục đại học thì được bảo lưu kết quả, được tiếp nhận vào học tại các trường đó.\n"
+        ],
+        [
+         "=",
+         "Trường hợp hạ sĩ quan, binh sĩ hoàn thành nghĩa vụ phục vụ tại ngũ, khi xuất ngũ "
+        ],
+        [
+         "-",
+         "nêu "
+        ],
+        [
+         "=",
+         "có nhu câu "
+        ],
+        [
+         "-",
+         "đào"
+        ],
+        [
+         "=",
+         " tạo nghề và đủ điều kiện được hỗ trợ đào tạo nghề thì được hỗ trợ đào tạo nghề theo quy định tại Nghị định số"
+        ],
+        [
+         "-",
+         " 61/2015"
+        ],
+        [
+         "=",
+         "/NĐ-CP"
+        ],
+        [
+         "-",
+         ": rigày 09 tháng 7 năm 2015"
+        ],
+        [
+         "=",
+         " của Chính phủ quy định về chính sách hỗ trợ tạo việc làm"
+        ],
+        [
+         "-",
+         " và Quỹ quốc gia về việc làm. '"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "Trường hợp hạ sĩ quan, binh sĩ hoàn thành nghĩa vụ phục vụ tại ngũ, khi xuất ngũ có nhu câu "
+        ],
+        [
+         "+",
+         "đảo"
+        ],
+        [
+         "=",
+         " tạo nghề và đủ điều kiện được hỗ trợ đào tạo nghề thì được hỗ trợ đào tạo nghề theo quy định tại Nghị định số"
+        ],
+        [
+         "+",
+         ", 338/2025"
+        ],
+        [
+         "=",
+         "/NĐ-CP"
+        ],
+        [
+         "+",
+         " ngày 25 tháng 12 năm 2025"
+        ],
+        [
+         "=",
+         " của Chính phủ quy định"
+        ],
+        [
+         "+",
+         " chi tiết một số điều của Luật Việc làm"
+        ],
+        [
+         "=",
+         " về chính sách hỗ trợ tạo việc làm"
+        ],
+        [
+         "+",
+         "."
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "=",
+         "2. Hạ SĨ quan, _ bình sĩ trước khi nhập ngũ đang làm việc tại cơ quan Nhà nước, tổ chức chính trị, tổ chức chính trị - xã hội thì khi xuất ngũ cơ quan, tổ chức đó phải có trách nhiệm tiếp nhận lại, bố trí việc làm và bảo đảm thu nhập không thấp hơn trước khi nhập ngũ; trường hợp cơ quan, tổ chức đó đã giải thể thì cơ quan, tổ chức cấp trên trực tiếp có trách nhiệm bế trí việc làm phù hợp. Trường hợp cơ quan, tổ chức cấp trên trực tiếp đó đã giải thê hoặc không có cơ duản, tổ chức cấp trên trực tiếp thì Sở Laø động - Thương bình và Xã hội có trách nhiệm chủ trì, phối hợp với các cơ quan nhà nước có liên quan cùng cấp để giải quyết việc làm."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "2. Hạ SĨ quan, _ bình sĩ trước khi nhập ngũ đang làm việc tại cơ quan Nhà nước, tổ chức chính trị, tổ chức chính trị - xã hội thì khi xuất ngũ cơ quan, tổ chức đó phải có trách nhiệm tiếp nhận lại, bố trí việc làm và bảo đảm thu nhập không thấp hơn trước khi nhập ngũ; trường hợp cơ quan, tổ chức đó đã giải thể thì cơ quan, tổ chức cấp trên trực tiếp có trách nhiệm bế trí việc làm phù hợp. Trường hợp cơ quan, tổ chức cấp trên trực tiếp đó đã giải thê hoặc không có cơ duản, tổ chức cấp trên trực tiếp thì Sở Laø động - Thương bình và Xã hội có trách nhiệm chủ trì, phối hợp với các cơ quan nhà nước có liên quan cùng cấp để giải quyết việc làm."
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "3. Hạ sĩ quan, binh sĩ trước khi nhập ngũ đang làm việc tại tổ chức kinh tế thì khi xuất ngũ tổ chức đó phải có trách nhiệm tiếp nhận lại, bố trí việc làm và bảo đảm tiền lường, tiền công tương xứng với vị trí việc làm và tiền lương, tiền công trước khi nhập ngũ; trường hợp tổ chức kinh tế đã chấm đứt hoạt động, giải thể hoặc phá sản thì việc giải quyết chế độ, chính sách đối với hạ sĩ quan, bình sĩ xuất ngũ được thực hiện như đối với người lao động của tổ chức kinh tế đó theo quy định của pháp luật về bảo hiểm xã hội hiện hành; cơ quan Bảo hiểm xã hội địa phương nơi tổ chức kinh tế nói trên đóng bảo hiểm xã hội chịu trách nhiệm thanh toán chế độ bảo hiểm xã hội theo quy định hiện hành."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "3. Hạ sĩ quan, binh sĩ trước khi nhập ngũ đang làm việc tại tổ chức kinh tế thì khi xuất ngũ tổ chức đó phải có trách nhiệm tiếp nhận lại, bố trí việc làm và bảo đảm tiền lường, tiền công tương xứng với vị trí việc làm và tiền lương, tiền công trước khi nhập ngũ; trường hợp tổ chức kinh tế đã chấm đứt hoạt động, giải thể hoặc phá sản thì việc giải quyết chế độ, chính sách đối với hạ sĩ quan, bình sĩ xuất ngũ được thực hiện như đối với người lao động của tổ chức kinh tế đó theo quy định của pháp luật về bảo hiểm xã hội hiện hành; cơ quan Bảo hiểm xã hội địa phương nơi tổ chức kinh tế nói trên đóng bảo hiểm xã hội chịu trách nhiệm thanh toán chế độ bảo hiểm xã hội theo quy định hiện hành."
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "4. Hạ sĩ quan, binh sĩ được tiếp nhận vào làm việc tại các cơ quan nhà nước, tổ chức, các cơ sở kinh tế thuộc các thành phần kinh tế được xếp lương theo công việc đảm nhiệm, thời gian phục vụ tại ngũ được tính vào thời gian công tác và được hưởng chế độ, chính sách theo quy định hiện hành đối với cán bộ, công chức, viên chức và người lao động của cơ sở kinh tế đó.\nÌ"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "4. Hạ sĩ quan, binh sĩ được tiếp nhận vào làm việc tại các cơ quan nhà nước, tổ chức, các cơ sở kinh tế thuộc các thành phần kinh tế được xếp lương theo công việc đảm nhiệm, thời gian phục vụ tại ngũ được tính vào thời gian công tác và được hưởng chế độ, chính sách theo quy định hiện hành đối với cán bộ, công chức, viên chức và người lao động của cơ sở kinh tế đó.\nÌ"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "5. Hạ sĩ quan, binh sĩ xuất ngũ theo quy định tại Khoản ÏÌ Điều 43 và Khoản 1 Điều 48 Luật Nghĩa vụ quân sự năm 2015, khi về địa phương được chính quyền các cấp, cơ quan, tổ chức ưu tiên sắp xếp việc làm và cộng điểm trong tuyển sinh, tuyển dụng công chức, viên chức; trong thời gian tập sự được hưởng 100% mức lương và phụ cấp của ngạch tuyển dụng tương ứng\n. với trình độ đào tạo.\nˆ Điều 9. Nguồn kinh phí thực hiện Kinh phí thực hiện chế độ, chính sách quy định tại Nghị định này do\nngân sách nhà nước bảo đảm theo quy định của pháp luật về ngân sách nhà nước."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "5. Hạ sĩ quan, binh sĩ xuất ngũ theo quy định tại Khoản ÏÌ Điều 43 và Khoản 1 Điều 48 Luật Nghĩa vụ quân sự năm 2015, khi về địa phương được chính quyền các cấp, cơ quan, tổ chức ưu tiên sắp xếp việc làm và cộng điểm trong tuyển sinh, tuyển dụng công chức, viên chức; trong thời gian tập sự được hưởng 100% mức lương và phụ cấp của ngạch tuyển dụng tương ứng\n. với trình độ đào tạo.\nˆ Điều 9. Nguồn kinh phí thực hiện Kinh phí thực hiện chế độ, chính sách quy định tại Nghị định này do\nngân sách nhà nước bảo đảm theo quy định của pháp luật về ngân sách nhà nước."
+        ]
+       ],
+       "same": true
+      }
+     ]
+    }
+   ],
+   "instructions": [
+    {
+     "text": "Bổ sung khoản 4 vào sau khoản 3 Điều 5",
+     "result": "ok"
+    },
+    {
+     "text": "Sửa đổi, bổ sung Điều 6",
+     "result": "ok"
+    },
+    {
+     "text": "Sửa đổi, bổ sung Điều 7",
+     "result": "ok"
+    },
+    {
+     "text": "Sửa đổi, bổ sung đoạn thứ hai khoản 1 Điều 8",
+     "result": "ok"
+    },
+    {
+     "text": "Thay thế cụm từ “phụ cấp đi đường” bằng cụm từ “phụ cấp lưu trú” tại khoản 1, khoản 2 và khoản 4 Điều 3.",
+     "result": "không thấy “phụ cấp đi đường” ở Điều 3"
+    },
+    {
+     "text": "Thay thế cụm từ “Bộ Thông tin và Truyền thông” bằng cụm từ “Bộ Khoa học và Công nghệ” tại khoản 1 Điều 5.",
+     "result": "ok"
+    }
+   ]
+  }
+ ]
+}

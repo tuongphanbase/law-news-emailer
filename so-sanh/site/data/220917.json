@@ -1,0 +1,3544 @@
+{
+ "id": "220917",
+ "number": "458/2026/NĐ-CP",
+ "title": "Sửa đổi, bổ sung một số điều của Nghị định số 27/2026/NĐ-CP ngày 19 tháng 01 năm 2026 của Chính phủ quy định về Cơ sở dữ liệu quốc gia về cán bộ, công chức, viên chức",
+ "issued": "2026-12-28",
+ "pdf": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/458_2026_ndcp_28122026-signed.signed.pdf",
+ "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=220917",
+ "sections": [
+  {
+   "heading": "Điều 1. Sửa đổi, bổ sung điểm d khoản 2 Điều 2",
+   "target": {
+    "number": "27/2026/NĐ-CP",
+    "title": "Quy định về Cơ sở dữ liệu quốc gia về cán bộ, công chức, viên chức",
+    "pdf": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/01/27-cp.signed.pdf",
+    "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=216689"
+   },
+   "articles": [
+    {
+     "num": "3",
+     "heading": "Điều 3. Giải thích từ ngữ",
+     "status": "sửa",
+     "rows": [
+      {
+       "old": [
+        [
+         "=",
+         "Điều 3. Giải thích từ ngữ"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "Điều 3. Giải thích từ ngữ"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "-",
+         "Trong Nghị định này, các từ ngữ dưới đây được hiểu như sau:"
+        ]
+       ],
+       "new": null,
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "=",
+         "1. Cơ sở dữ liệu quốc gia về cán bộ, công chức, viên chức là cơ sở dữ liệu dùng chung quốc gia, chứa "
+        ],
+        [
+         "-",
+         "đữ"
+        ],
+        [
+         "=",
+         " liệu phản ánh các thông tin "
+        ],
+        [
+         "-",
+         "chung nhất"
+        ],
+        [
+         "=",
+         " về cán bộ, công chức, viên chức trong công tác quản lý của các cơ quan, tổ chức, đơn vị; được lưu trữ tập trung, chia sẻ, khai thác sử dụng trên phạm vi toàn quốc.\nCơ sở dữ liệu quốc gia về cán bộ, công chức, viên chức "
+        ],
+        [
+         "-",
+         "được kết nối, đồng bộ với các hệ thống, thông tin"
+        ],
+        [
+         "=",
+         " quản lý cán bộ, công chức, viên chức "
+        ],
+        [
+         "-",
+         "để thu\nthập, cập nhật và thống nhất"
+        ],
+        [
+         "=",
+         " dữ liệu"
+        ],
+        [
+         "-",
+         ". |"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "1. Cơ sở dữ liệu quốc gia về cán bộ, công chức, viên chức là cơ sở dữ liệu dùng chung quốc gia, chứa "
+        ],
+        [
+         "+",
+         "dữ"
+        ],
+        [
+         "=",
+         " liệu phản ánh các thông tin "
+        ],
+        [
+         "+",
+         "cơ bản"
+        ],
+        [
+         "=",
+         " về cán bộ, công chức, viên chức trong công tác quản lý của các cơ quan, tổ chức, đơn vị; được lưu trữ tập trung, chia sẻ, khai thác"
+        ],
+        [
+         "+",
+         ","
+        ],
+        [
+         "=",
+         " sử dụng trên phạm vi toàn quốc. Cơ sở dữ liệu\nquốc gia về cán bộ, công chức, viên chức "
+        ],
+        [
+         "+",
+         "có Nền tảng"
+        ],
+        [
+         "=",
+         " quản lý cán bộ, công chức, viên chức "
+        ],
+        [
+         "+",
+         "quốc gia để cung cấp các chức năng, dịch vụ phục vụ quản lý cán bộ,\ncông chức, viên chức và kết nối, chia sẻ thông tin,"
+        ],
+        [
+         "=",
+         " dữ liệu"
+        ],
+        [
+         "+",
+         " với các cơ sở dữ liệu quốc gia, cơ sở dữ liệu, nền tảng sô, hệ thống thông tin có liên quan."
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "=",
+         "2. "
+        ],
+        [
+         "-",
+         "Hệ thống thông tin"
+        ],
+        [
+         "=",
+         " quản lý cán bộ, công chức, viên chức "
+        ],
+        [
+         "-",
+         "là hệ thống thông tin do các cơ quan quản lý cán bộ, công chức, viên chức thiết lập để quản lý, cập nhật, lưu trữ dữ liệu, hồ sơ điện tử và"
+        ],
+        [
+         "=",
+         " thực hiện các "
+        ],
+        [
+         "-",
+         "nghiệp vụ quản lý cán bộ, công chức, viên chức trong phạm vi quản lý trên môi trường điện tử, Dữ liệu trong hệ thống thông tin quản lý cán bộ, công chức, viên chức bao gồm đầy đủ các thành phần dữ liệu cán bộ, công chức, viên chức thuộc"
+        ],
+        [
+         "=",
+         " Cơ sở dữ liệu quốc gia về cán bộ, công chức, viên chức"
+        ],
+        [
+         "-",
+         " và các thành phần khác"
+        ],
+        [
+         "=",
+         " phục vụ "
+        ],
+        [
+         "-",
+         "yêu cầu quản lý riêng"
+        ],
+        [
+         "=",
+         "."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "2. "
+        ],
+        [
+         "+",
+         "Nền tảng"
+        ],
+        [
+         "=",
+         " quản lý cán bộ, công chức, viên chức "
+        ],
+        [
+         "+",
+         "quốc gia là nền tảng số dùng chung quốc gia được xây dựng, vận hành tập trung, bảo đảm"
+        ],
+        [
+         "=",
+         " thực hiện các "
+        ],
+        [
+         "+",
+         "chức năng, dịch vụ của"
+        ],
+        [
+         "=",
+         " Cơ sở dữ liệu quốc gia về cán bộ, công chức, viên chức"
+        ],
+        [
+         "+",
+         ","
+        ],
+        [
+         "=",
+         " phục vụ "
+        ],
+        [
+         "+",
+         "các cơ quan, tổ chức, đơn vị, cán bộ, công chức, viên chức theo thẩm quyền, trách nhiệm được giao"
+        ],
+        [
+         "=",
+         "."
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "=",
+         "3. "
+        ],
+        [
+         "-",
+         "Hồ sơ điện tử của"
+        ],
+        [
+         "=",
+         " cán bộ, công chức, viên chức là "
+        ],
+        [
+         "-",
+         "hồ sơ được tạo lập"
+        ],
+        [
+         "=",
+         ", cập nhật, "
+        ],
+        [
+         "-",
+         "sử dụng, "
+        ],
+        [
+         "=",
+         "lưu trữ "
+        ],
+        [
+         "-",
+         "băng phương thức"
+        ],
+        [
+         "=",
+         " điện tử"
+        ],
+        [
+         "-",
+         ", bao gôm các"
+        ],
+        [
+         "=",
+         " thông tin về\ncán bộ, công chức, viên chức "
+        ],
+        [
+         "-",
+         "trong quá trình làm việc, công tác từ khi được bâu cử hoặc tuyên dụng đên khi thôi việc hoặc nghỉ hưu"
+        ],
+        [
+         "=",
+         "."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "3. "
+        ],
+        [
+         "+",
+         "Hệ thống thông tin quản lý"
+        ],
+        [
+         "=",
+         " cán bộ, công chức, viên chức là "
+        ],
+        [
+         "+",
+         "hệ thống thông tin do các cơ quan quản lý cán bộ, công chức, viên chức thiết lập để quản lý"
+        ],
+        [
+         "=",
+         ", cập nhật, lưu trữ "
+        ],
+        [
+         "+",
+         "dữ liệu, hồ sơ"
+        ],
+        [
+         "=",
+         " điện tử"
+        ],
+        [
+         "+",
+         " và thực hiện các nghiệp vụ quản lý cán bộ, công chức, viên chức trong phạm vi quản lý trên môi trường điện tử. Dữ liệu trong hệ thống"
+        ],
+        [
+         "=",
+         " thông tin"
+        ],
+        [
+         "+",
+         " quản lý cán bộ, công chức, viên chức bao gồm đầy đủ các thành phần dữ liệu cán bộ, công chức, viên chức thuộc Cơ sở dữ liệu quốc gia"
+        ],
+        [
+         "=",
+         " về cán bộ, công chức, viên chức "
+        ],
+        [
+         "+",
+         "và các thành phần khác phục vụ yêu cầu quản lý riêng"
+        ],
+        [
+         "=",
+         "."
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "=",
+         "4. "
+        ],
+        [
+         "-",
+         "Sơ yếu lý lịch"
+        ],
+        [
+         "=",
+         " điện tử của cán bộ, công chức, viên chức là "
+        ],
+        [
+         "-",
+         "sơ yếu lý lịch"
+        ],
+        [
+         "=",
+         " được tạo lập, lưu trữ "
+        ],
+        [
+         "-",
+         "băng"
+        ],
+        [
+         "=",
+         " phương thức điện tử, bao gồm các thông "
+        ],
+        [
+         "-",
+         "tín trong sơ yêu lý lịch theo quy định của pháp luật"
+        ],
+        [
+         "=",
+         "."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "4. "
+        ],
+        [
+         "+",
+         "Hồ sơ"
+        ],
+        [
+         "=",
+         " điện tử của cán bộ, công chức, viên chức là "
+        ],
+        [
+         "+",
+         "hồ sơ"
+        ],
+        [
+         "=",
+         " được tạo lập, "
+        ],
+        [
+         "+",
+         "cập nhật, sử dụng, "
+        ],
+        [
+         "=",
+         "lưu trữ "
+        ],
+        [
+         "+",
+         "bằng"
+        ],
+        [
+         "=",
+         " phương thức điện tử, bao gồm các thông "
+        ],
+        [
+         "+",
+         "tin, dữ liệu về cán bộ, công. chức, viên chức trong quá trình làm việc, công tác từ khi được bầu cử hoặc tuyển dụng đến khi thôi việc hoặc nghỉ hưu"
+        ],
+        [
+         "=",
+         "."
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "=",
+         "5. "
+        ],
+        [
+         "-",
+         "Khai thác dữ liệu là hoạt động truy cập, tra cứu, phân tích, tổng hợp đữ liệu từ Cơ sở dữ liệu quốc gia về"
+        ],
+        [
+         "=",
+         " cán bộ, công chức, viên chức."
+        ],
+        [
+         "-",
+         " Hoạt động khai thác đữ liệu có thê thực hiện trực tiếp hoặc gián tiếp thông qua các hệ thống thông tin khác."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "5. "
+        ],
+        [
+         "+",
+         "Lý lịch điện tủ, lý lịch tóm tắt điện tử, Sơ yếu lý lịch điện tử của cán bộ, công chức, viên chức là lý lịch, lý lịch tóm tắt, sơ yếu lý lịch được tạo lập, lưu trữ bằng phương thức điện tử, bao gôm các thông tin theo quy định của cấp có thẩm quyền về quản lý hồ sơ"
+        ],
+        [
+         "=",
+         " cán bộ, công chức, viên chức."
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "=",
+         "6. "
+        ],
+        [
+         "-",
+         "Sử dụng"
+        ],
+        [
+         "=",
+         " dữ liệu là hoạt động "
+        ],
+        [
+         "-",
+         "vận dụng, áp dụng thông tin,"
+        ],
+        [
+         "=",
+         " dữ liệu"
+        ],
+        [
+         "-",
+         " được khai thác"
+        ],
+        [
+         "=",
+         " từ Cơ sở dữ liệu quốc gia "
+        ],
+        [
+         "-",
+         "về"
+        ],
+        [
+         "=",
+         " cán bộ, công chức, viên chức"
+        ],
+        [
+         "-",
+         " Vào công tác quản lý, lãnh đạo, chỉ đạo, điều hành của cơ quan có thẩm quyền; công tác giải quyết thủ tục hành chính, cung cấp dịch vụ công; công tác quản lý nhà nước về cán bộ, công chức, viên chức và các mục đích hợp pháp khác của tổ chức, cá nhân sử dụng"
+        ],
+        [
+         "=",
+         " dữ liệu."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "6. "
+        ],
+        [
+         "+",
+         "Khai thác"
+        ],
+        [
+         "=",
+         " dữ liệu là hoạt động "
+        ],
+        [
+         "+",
+         "truy cập, tra cứu, phân tích, tổng hợp"
+        ],
+        [
+         "=",
+         " dữ liệu từ Cơ sở dữ liệu quốc gia "
+        ],
+        [
+         "+",
+         "vê"
+        ],
+        [
+         "=",
+         " cán bộ, công chức, viên chức"
+        ],
+        [
+         "+",
+         ". Hoạt động khai thác"
+        ],
+        [
+         "=",
+         " dữ liệu"
+        ],
+        [
+         "+",
+         " có thể thực hiện trực tiếp hoặc gián tiếp thông qua các hệ thống thông tin khác"
+        ],
+        [
+         "=",
+         "."
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "=",
+         "7. "
+        ],
+        [
+         "-",
+         "Đồng bộ"
+        ],
+        [
+         "=",
+         " dữ liệu là "
+        ],
+        [
+         "-",
+         "quá trình bao gồm các "
+        ],
+        [
+         "=",
+         "hoạt động "
+        ],
+        [
+         "-",
+         "kết nối, chia sẻ"
+        ],
+        [
+         "=",
+         " dữ liệu "
+        ],
+        [
+         "-",
+         "giữa"
+        ],
+        [
+         "=",
+         " Cơ sở dữ liệu quốc gia về cán bộ, công chức, viên chức "
+        ],
+        [
+         "-",
+         "với các cơ sở đỡ liệu, hệ thống thông tin liên quan để thu thập, đối chiếu, cập nhật bảo đảm sự chính xác, thống nhất về dữ liệu giữa các cơ sở dữ liệu, hệ thống thông tin.\n: . Chương H - „ “ „ CƠ SỞ DỮ LIỆU QUỐC GIA"
+        ],
+        [
+         "=",
+         " VỀ CÁN "
+        ],
+        [
+         "-",
+         "BỌ"
+        ],
+        [
+         "=",
+         ", CÔNG CHỨC, VIÊN CHỨC"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "7. "
+        ],
+        [
+         "+",
+         "Sử dụng"
+        ],
+        [
+         "=",
+         " dữ liệu là hoạt động "
+        ],
+        [
+         "+",
+         "vận dụng, áp dụng thông tin,"
+        ],
+        [
+         "=",
+         " dữ liệu "
+        ],
+        [
+         "+",
+         "được khai thác từ"
+        ],
+        [
+         "=",
+         " Cơ sở dữ liệu quốc gia về cán bộ, công chức, viên chức "
+        ],
+        [
+         "+",
+         "vào công tác quản lý, lãnh đạo, chỉ đạo, điều hành của cơ quan có thẩm quyền; công tác giải quyết thủ tục hành chính, cung cấp dịch vụ công; công tác quản lý nhà nước"
+        ],
+        [
+         "=",
+         " về cán "
+        ],
+        [
+         "+",
+         "bộ"
+        ],
+        [
+         "=",
+         ", công chức, viên chức"
+        ],
+        [
+         "+",
+         " và các mục đích hợp pháp khác của tổ chức, cá nhân sử dụng dữ liệu."
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "8. Đồng bộ dữ liệu là quá trình bao gồm các hoạt động kết nối, chia sẻ dữ liệu giữa Cơ sở dữ liệu quốc gia về cán bộ, công chức, viên chức với các cơ sở dữ liệu, hệ thống thông tin liên quan để thu thập, đối chiếu, cập nhật bảo đảm sự chính xác, thống nhất về dữ liệu giữa các cơ sở dữ liệu, hệ thống thông tin."
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "9. Tài liệu điện tử là thành phần hồ sơ cán bộ, công chức, viên chức được số hóa từ tài liệu giấy hợp lệ hoặc được tạo lập, xác thực bằng ký số theo quy định."
+        ]
+       ],
+       "same": false
+      }
+     ]
+    },
+    {
+     "num": "5",
+     "heading": "Điều 5. Dữ liệu trong Cơ sở dữ liệu quốc gia về cán bộ, công chức, viên chức",
+     "status": "sửa",
+     "rows": [
+      {
+       "old": [
+        [
+         "=",
+         "Điều 5. Dữ liệu trong Cơ sở dữ liệu quốc gia về "
+        ],
+        [
+         "-",
+         "cần"
+        ],
+        [
+         "=",
+         " bộ, công chức, viên chức"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "Điều 5. Dữ liệu trong Cơ sở dữ liệu quốc gia về "
+        ],
+        [
+         "+",
+         "cán"
+        ],
+        [
+         "=",
+         " bộ, công chức, viên chức"
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "=",
+         "1. Dữ liệu về cán bộ, công chức, viên chức trong Cơ sở dữ liệu quốc gia, bao gồm:"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "1. Dữ liệu về cán bộ, công chức, viên chức trong Cơ sở dữ liệu quốc gia, bao gồm:"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "a) Dữ liệu phản ánh thông tin cơ bản về bản thân, bao gồm các thông tin để xác định danh tính, thành "
+        ],
+        [
+         "-",
+         "phân xuât"
+        ],
+        [
+         "=",
+         " thân, định danh cán bộ, công chức, viên chức;"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "a) Dữ liệu phản ánh thông tin cơ bản về bản thân, bao gồm các thông tin\nđể xác định danh tính, thành "
+        ],
+        [
+         "+",
+         "phần xuất"
+        ],
+        [
+         "=",
+         " thân, định danh cán bộ, công chức, viên chức;"
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "=",
+         "b) Dữ liệu phản ánh thông tin quan hệ gia đình;"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "b) Dữ liệu phản ánh thông tin quan hệ gia đình;"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "c"
+        ],
+        [
+         "-",
+         ") Dữ liệu phản ánh thông tín lịch sử bản thân;\n._ đ"
+        ],
+        [
+         "=",
+         ") Dữ liệu phản ánh thông tin "
+        ],
+        [
+         "-",
+         "về tuyển dụng, bầu cử, bỗ nhiệm, quy hoạch, điêu động, luân chuyên, biệt phái, thôi việc, nghỉ hưu"
+        ],
+        [
+         "=",
+         ";"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "c) Dữ liệu phản ánh thông tin "
+        ],
+        [
+         "+",
+         "lịch sử bản thân"
+        ],
+        [
+         "=",
+         ";"
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "d) Dữ liệu phản ánh thông tin về tuyển dụng, bầu cử, bổ nhiệm, quy hoạch, điều động, luân chuyển, biệt phái, thôi việc, nghỉ hưu;"
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "=",
+         "đ) Dữ liệu phản ánh thông tin về học "
+        ],
+        [
+         "-",
+         "vần"
+        ],
+        [
+         "=",
+         ", trình độ chuyên môn, quá trình\nđào tạo; quá trình "
+        ],
+        [
+         "-",
+         "bỗi"
+        ],
+        [
+         "=",
+         " dưỡng chuyên môn, nghiệp vụ, bao "
+        ],
+        [
+         "-",
+         "gôm"
+        ],
+        [
+         "=",
+         " lý luận chính trị; quốc phòng, an ninh; quản "
+        ],
+        [
+         "-",
+         "ly"
+        ],
+        [
+         "=",
+         " nhà nước, kỹ năng chuyên môn"
+        ],
+        [
+         "-",
+         ";"
+        ],
+        [
+         "=",
+         " nghiệp vụ;"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "đ) Dữ liệu phản ánh thông tin về học "
+        ],
+        [
+         "+",
+         "vấn"
+        ],
+        [
+         "=",
+         ", trình độ chuyên môn, quá trình đào tạo; quá trình "
+        ],
+        [
+         "+",
+         "bồi"
+        ],
+        [
+         "=",
+         " dưỡng chuyên môn, nghiệp vụ, bao "
+        ],
+        [
+         "+",
+         "gồm"
+        ],
+        [
+         "=",
+         " lý luận chính trị;\nquốc phòng, an ninh; quản "
+        ],
+        [
+         "+",
+         "lý"
+        ],
+        [
+         "=",
+         " nhà nước, kỹ năng chuyên môn"
+        ],
+        [
+         "+",
+         ","
+        ],
+        [
+         "=",
+         " nghiệp vụ;"
+        ],
+        [
+         "+",
+         " ngoại ngữ, tin học, tiếng dân tộc;"
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "=",
+         "e) Dữ liệu phản ánh thông tin về cơ quan, đơn vị làm việc; vị trí việc làm;\nchức danh, chức vụ; tiền lương cơ bản, phụ cấp lương; đánh giá, xếp loại chất lượng; thi đua, khen thưởng; kỷ luật;\nø) Dữ liệu phản ánh thông tin về việc tham gia tổ chức chính trị, tổ chức chính trị - xã hội;"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "e) Dữ liệu phản ánh thông tin về cơ quan, đơn vị làm việc; vị trí việc làm; chức danh, chức vụ; tiền lương cơ bản, phụ cấp lương; đánh giá, xếp loại chất lượng; thi đua, khen thưởng; kỷ luật;\nø) Dữ liệu phản ánh thông tin về việc tham gia tổ chức chính trị, tổ chức chính trị - xã hội;"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "h) Dữ liệu phản ánh thông tin về việc đã từng tham gia lực lượng vũ trang; 1) Dữ liệu phản ánh thông tin về "
+        ],
+        [
+         "-",
+         "tài sản, thu nhập"
+        ],
+        [
+         "=",
+         ";"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "h) Dữ liệu phản ánh thông tin về việc đã từng tham gia lực lượng vũ trang; 1) Dữ liệu phản ánh thông tin về "
+        ],
+        [
+         "+",
+         "kinh tế bản thân"
+        ],
+        [
+         "=",
+         ";"
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "=",
+         "k) Dữ liệu phản ánh thông tin về sức khỏe."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "k) Dữ liệu phản ánh thông tin về "
+        ],
+        [
+         "+",
+         "tình trạng "
+        ],
+        [
+         "=",
+         "sức khỏe"
+        ],
+        [
+         "+",
+         " và các thành phần hồ sơ khác theo quy định của cơ quan có thẩm quyền về hồ sơ cán bộ"
+        ],
+        [
+         "=",
+         "."
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "=",
+         "2. Các dữ liệu quy định tại khoản 1 Điều này và dữ liệu chủ, "
+        ],
+        [
+         "-",
+         "đữ"
+        ],
+        [
+         "=",
+         " liệu tham chiếu của Cơ sở dữ liệu quốc gia về cán bộ, công chức, viên chức được quy định cụ thể tại Phụ lục kèm theo Nghị định này."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "2. Các dữ liệu quy định tại khoản 1 Điều này và dữ liệu chủ, "
+        ],
+        [
+         "+",
+         "dữ"
+        ],
+        [
+         "=",
+         " liệu tham chiếu của Cơ sở dữ liệu quốc gia về cán bộ, công chức, viên chức được quy định cụ thể tại Phụ lục kèm theo Nghị định này."
+        ],
+        [
+         "+",
+         " Trong quá trình tổ chức, triển khai thực hiện, cơ quan chủ quản cơ sở dữ liệu quốc gia về cán bộ, công chức, viên chức chủ trì, phối hợp các cơ quan liên quan báo cáo Thủ tướng Chính phủ ban hành quyết định điều chỉnh cho phù hợp với thực tiễn phát triển cơ sở dữ liệu."
+        ]
+       ],
+       "same": false
+      }
+     ]
+    },
+    {
+     "num": "6",
+     "heading": "Điều 6. Nền tảng quản lý cán bộ, công chức, viên chức quốc gia",
+     "status": "sửa",
+     "rows": [
+      {
+       "old": [
+        [
+         "=",
+         "Điều 6. "
+        ],
+        [
+         "-",
+         "Hệ thống thông tin Cơ sở dữ liệu quốc gia về"
+        ],
+        [
+         "=",
+         " cán bộ, công chức, viên chức"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "Điều 6. "
+        ],
+        [
+         "+",
+         "Nền tảng quản lý"
+        ],
+        [
+         "=",
+         " cán bộ, công chức, viên chức"
+        ],
+        [
+         "+",
+         " quốc gia"
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "-",
+         "1. Hệ thống thông tin Cơ sở dữ liệu quốc gia về cán bộ, công chức, viên chức bao gồm các thành phân sau:"
+        ]
+       ],
+       "new": null,
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "-",
+         "a) Công Thông tin về cán bộ, công chức, viên chức thực hiện chức năng cung cấp thông tin về chính sách, pháp luật về cán bộ, công chức, viên chức; hoạt động quản lý, thực hiện chính sách, pháp luật về cán bộ, công chức, viên chức; thông báo tuyển dụng, kết quả tuyển dụng công chức, viên chức của các cơ quan, tổ chức, đơn vị cung cấp thông tin, đữ liệu về cán bộ, công chức, viên chức cho các cơ quan, tổ chức, đơn vị, cá nhân;"
+        ]
+       ],
+       "new": null,
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "-",
+         "b) Các thành phần khác thực hiện chức năng quản lý, lưu trữ đữ liệu, hồ sơ điện tử của cán bộ, công chức, viên chức được thu thập, đồng bộ từ các hệ thống thông tin, cơ sở dữ liệu liên quan; khai thác, phân tích dữ liệu để tổng hợp, thống kê, phân tích cơ cấu, biến động, chất lượng đội ngũ, dự báo nhân lực; điều phối cung cấp, chia sẻ thông tin, dữ liệu; xác thực định danh người dùng;"
+        ]
+       ],
+       "new": null,
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "-",
+         "c) Thành phần kết nối, chia sẻ dữ liệu với các cơ sở dữ liệu, hệ thống thông tin khác."
+        ]
+       ],
+       "new": null,
+       "same": false
+      },
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "lệ Nền tảng quản lý cán bộ, công chức, viên chức quốc gia được thiết lập đề cung cấp các dịch vụ, chức năng như:"
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "a) Cung cấp thông tin về chính sách, pháp luật về cán bộ, công chức, viên chức; hoạt động quản lý, thực hiện chính sách, pháp luật về cán bộ, công chức, viên chức; cung cấp thông tin, dữ liệu về cán bộ, công chức, viên chức cho các cơ quan, tổ chức, đơn vị, cá nhân theo quy định của pháp luật;"
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "b) Quản lý, tạo lập, cập nhật, kiểm tra, đối soát, phê duyệt thông tin, dữ liệu, hồ sơ điện tử trong suốt vòng đời công tác của cán bộ, công chức, viên chức từ khi tiếp nhận, tuyển dụng đến khi thôi việc, nghỉ hưu;"
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "c) Khai thác, phân tích dữ liệu đề tổng hợp, thống kê, phân tích cơ cấu, biến động, chất lượng đội ngũ, dự báo nhân lực; cung cấp thông tin, dữ liệu trong quá trình xử lý, thực hiện các quy trình, nghiệp vụ quản lý cán bộ, công chức, viên chức;"
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "d) Kết nối, điều phối cung cấp, chia sẻ thông tin, dữ liệu giữa Cơ SỞ dữ liệu quốc gia về cán bộ, công chức, viên chức với các cơ sở dữ liệu, nền tảng số, hệ thống thông tin có liên quan theo phương thức kết nối được quy định tại khoản 1 Điều 10, khoản 1 Điều 14 Nghị định này; xác thực định danh người dùng và các dịch vụ, chức năng liên quan khác đáp ứng yêu cầu quản lý cán bộ, công chức, viên chức."
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "=",
+         "2. "
+        ],
+        [
+         "-",
+         "Bộ Nội vụ xây dựng, ban hành Kiến trúc"
+        ],
+        [
+         "=",
+         " Cơ sở dữ liệu quốc gia về cán bộ, công chức, viên chức"
+        ],
+        [
+         "-",
+         ", trong đó bao gồm kiến trúc dữ liệu, kiến trúc hệ thống thông tin cơ sở dữ liệu quốc gia phù hợp với Khung kiến trúc tổng thể quốc gia số, Khung kiến trúc dữ liệu quốc gia"
+        ],
+        [
+         "=",
+         "."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "2. "
+        ],
+        [
+         "+",
+         "Nền tảng quản lý cán bộ, công chức, viên chức quốc gia thực hiện chức năng liên kết"
+        ],
+        [
+         "=",
+         " Cơ sở dữ liệu quốc gia về cán bộ, công chức, viên chức"
+        ],
+        [
+         "+",
+         " với Nền tảng định danh và xác thực điện tử đề tích hợp đăng nhập bằng tài khoản định danh điện tử đối với người dùng"
+        ],
+        [
+         "=",
+         "."
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "3. Việc xây dựng, triển khai Nền tảng quản lý cán bộ, công chức, viên chức quốc gia thực hiện theo quy định về xây dựng, quản lý nền tảng số dùng chung tại Luật Chuyển đỗi số và quy định, hướng dẫn của cơ quan có thẩm quyền."
+        ]
+       ],
+       "same": false
+      }
+     ]
+    },
+    {
+     "num": "8",
+     "heading": "Điều 8. Nguồn dữ liệu thu thập, cập nhật",
+     "status": "sửa",
+     "rows": [
+      {
+       "old": [
+        [
+         "=",
+         "Điều 8. Nguồn dữ liệu thu thập, cập nhật"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "Điều 8. Nguồn dữ liệu thu thập, cập nhật"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "Cơ sở dữ liệu quốc gia về cán bộ, công chức, viên chức được thu thập, cập\nnhật từ các nguồn sau:"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "Cơ sở dữ liệu quốc gia về cán bộ, công chức, viên chức được thu thập, cập\nnhật từ các nguồn sau:"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "1. Thông tin, dữ liệu do cán bộ, công chức, viên chức cung cấp."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "1. Thông tin, dữ liệu do cán bộ, công chức, viên chức cung cấp."
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "2. Thông tin, "
+        ],
+        [
+         "-",
+         "đữ liệu từ hoạt động nghiệp vụ quản lý,"
+        ],
+        [
+         "=",
+         " hoạt động số hóa, chuẩn hóa "
+        ],
+        [
+         "-",
+         "hỗ"
+        ],
+        [
+         "=",
+         " sơ, "
+        ],
+        [
+         "-",
+         "giây"
+        ],
+        [
+         "=",
+         " tờ của các cơ quan, tổ chức, đơn vị."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "2. Thông tin, "
+        ],
+        [
+         "+",
+         "dữ liệu, tài liệu điện tử từ"
+        ],
+        [
+         "=",
+         " hoạt động số hóa, chuẩn hóa "
+        ],
+        [
+         "+",
+         "hồ"
+        ],
+        [
+         "=",
+         " sơ, "
+        ],
+        [
+         "+",
+         "giấy"
+        ],
+        [
+         "=",
+         " tờ của các cơ quan, tổ chức, đơn vị"
+        ],
+        [
+         "+",
+         "; hoạt động quản lý cán bộ, công chức, viên chức trên các hệ thống thông tin, nền tảng sô liên quan"
+        ],
+        [
+         "=",
+         "."
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "=",
+         "3. Dữ liệu trực tiếp từ hoạt động nghiệp vụ quản lý, hồ sơ điện tử cán tộ,\ncông chức, viên chức trên hệ thống thông tin quản lý cán bộ, công chức, viên chức."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "3. Dữ liệu trực tiếp từ hoạt động nghiệp vụ quản lý, hồ sơ điện tử cán tộ,\ncông chức, viên chức trên hệ thống thông tin quản lý cán bộ, công chức, viên chức."
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "4. Dữ liệu được chia sẻ từ các cơ sở dữ liệu, hệ thống thông tin khác chứa đữ liệu về cán bộ, công chức, viên chức."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "4. Dữ liệu được chia sẻ từ các cơ sở dữ liệu, hệ thống thông tin khác chứa đữ liệu về cán bộ, công chức, viên chức."
+        ]
+       ],
+       "same": true
+      }
+     ]
+    },
+    {
+     "num": "16",
+     "heading": "Điều 16. Hồ sơ điện tử",
+     "status": "sửa",
+     "rows": [
+      {
+       "old": [
+        [
+         "=",
+         "Điều 16. Hồ sơ điện tử"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "Điều 16. Hồ sơ điện tử"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "1. Hồ sơ điện tử cán bộ, công chức, viên chức bao gồm:"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "1. Hồ sơ điện tử cán bộ, công chức, viên chức bao gồm:"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "a) Sơ yếu lý lịch điện tử;"
+        ],
+        [
+         "-",
+         " |"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "a)"
+        ],
+        [
+         "+",
+         " Lý lịch điện tử; Lý lịch tóm tắt điện tử;"
+        ],
+        [
+         "=",
+         " Sơ yếu lý lịch điện tử;"
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "=",
+         "b) Các thành phần hồ sơ khác "
+        ],
+        [
+         "-",
+         "được tạo lập từ dữ liệu"
+        ],
+        [
+         "=",
+         " cán bộ, công chức, viên chức"
+        ],
+        [
+         "-",
+         ". ` t Ị"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "b) Các thành phần hồ sơ khác "
+        ],
+        [
+         "+",
+         "theo quy định của cơ quan có thẩm quyền về quản lý hồ sơ"
+        ],
+        [
+         "=",
+         " cán bộ, công chức, viên chức"
+        ],
+        [
+         "+",
+         ";"
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "c) Nguồn dữ liệu để tạo lập các thành phần hồ sơ điện tử quy định tại điểm a, điểm b khoản này từ dữ liệu cán bộ, công chức, viên chức, tài liệu điện tử;"
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "d) Các thành phần hồ sơ điện tử có cấu trúc, bố cục và nội dung thông tin\nthống nhất với thành phần hồ sơ theo quy định của cơ quan có thẩm quyền về quản lý hồ sơ cán bộ."
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "=",
+         "2. Mỗi cán bộ, công chức, viên chức có một "
+        ],
+        [
+         "-",
+         "hô"
+        ],
+        [
+         "=",
+         " sơ điện tử được "
+        ],
+        [
+         "-",
+         "găn"
+        ],
+        [
+         "=",
+         " mã định danh duy "
+        ],
+        [
+         "-",
+         "nhật"
+        ],
+        [
+         "=",
+         " (mã định danh "
+        ],
+        [
+         "-",
+         "hô"
+        ],
+        [
+         "=",
+         " sơ điện tử) "
+        ],
+        [
+         "-",
+         "phục vụ công tác quản lý, tra cứu trên môi trường điện tử. z Lệ z ` Ị"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "2. Mỗi cán bộ, công chức, viên chức có một "
+        ],
+        [
+         "+",
+         "hỗ"
+        ],
+        [
+         "=",
+         " sơ điện tử được "
+        ],
+        [
+         "+",
+         "gắn"
+        ],
+        [
+         "=",
+         " mã định danh duy "
+        ],
+        [
+         "+",
+         "nhất"
+        ],
+        [
+         "=",
+         " (mã định danh "
+        ],
+        [
+         "+",
+         "hồ"
+        ],
+        [
+         "=",
+         " sơ điện tử) "
+        ],
+        [
+         "+",
+         "sử dụng thống nhất trong các cơ quan nhà nước."
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "=",
+         "3."
+        ],
+        [
+         "-",
+         " Thông nhất"
+        ],
+        [
+         "=",
+         " sử dụng "
+        ],
+        [
+         "-",
+         "Sô"
+        ],
+        [
+         "=",
+         " định danh cá nhân làm mã định danh hồ sơ điện tử cán bộ, công chức, viên chức."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "3. Sử dụng "
+        ],
+        [
+         "+",
+         "Số"
+        ],
+        [
+         "=",
+         " định danh cá nhân làm mã định danh hồ sơ điện tử cán bộ, công chức, viên chức."
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "=",
+         "4. Thời hạn lưu trữ hồ sơ điện tử thực hiện theo quy định của pháp luật về văn thư, lưu trữ; pháp luật về cán bộ, công chức, viên chức và pháp luật về dữ liệu, bảo đảm duy trì tính toàn vẹn, tính "
+        ],
+        [
+         "-",
+         "sắn"
+        ],
+        [
+         "=",
+         " sàng và khả năng truy cập của dữ liệu."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "4"
+        ],
+        [
+         "+",
+         ". Hồ sơ điện tử của cán bộ, công chức, viên chức được quản lý, lưu trữ trên Cơ sở dữ liệu quốc gia về cán bộ, công chức, viên chức trong toàn bộ thời gian công tác, bao gồm cả trường hợp đã nghỉ hưu, thôi việc"
+        ],
+        [
+         "=",
+         ". Thời hạn lưu trữ"
+        ],
+        [
+         "+",
+         " thông tin, đữ liệu,"
+        ],
+        [
+         "=",
+         " hồ sơ điện tử thực hiện theo quy định của pháp luật về văn thư, lưu trữ; pháp luật về cán bộ, công chức, viên chức và pháp luật về dữ liệu, bảo đảm duy trì tính toàn vẹn, tính "
+        ],
+        [
+         "+",
+         "sẵn"
+        ],
+        [
+         "=",
+         " sàng và khả năng truy cập của dữ liệu."
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "5. Toàn bộ quá trình tạo lập, cập nhật, truy cập, khai thác, sử dụng hồ sơ điện tử của cán bộ, công chức, viên chức được ghi nhật ký điện tử trên Cơ sở dữ liệu quốc gia về cán bộ, công chức, viên chức để phục vụ quản lý, truy vết khi cần thiết."
+        ]
+       ],
+       "same": false
+      }
+     ]
+    },
+    {
+     "num": "17",
+     "heading": "Điều 17. Lý lịch điện tứ, Lý lịch tóm tắt điện tử, Sơ yếu lý lịch điện tử",
+     "status": "sửa",
+     "rows": [
+      {
+       "old": [
+        [
+         "=",
+         "Điều 17. Sơ yếu lý lịch điện tử"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "Điều 17."
+        ],
+        [
+         "+",
+         " Lý lịch điện tứ, Lý lịch tóm tắt điện tử,"
+        ],
+        [
+         "=",
+         " Sơ yếu lý lịch điện tử"
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "=",
+         "1. Sơ yếu lý lịch điện tử được tạo lập đồng thời với quá trình tạo lập hồ sơ\nđiện tử và gắn với một "
+        ],
+        [
+         "-",
+         "hỗ"
+        ],
+        [
+         "=",
+         " sơ điện tử duy nhất"
+        ],
+        [
+         "-",
+         ". Mã số sơ yếu lý lịch điện tử sử dụng thông nhất với"
+        ],
+        [
+         "=",
+         " mã định danh "
+        ],
+        [
+         "-",
+         "hô"
+        ],
+        [
+         "=",
+         " sơ điện tử."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "1."
+        ],
+        [
+         "+",
+         " Lý lịch điện tử, Lý lịch tóm tắt điện tử,"
+        ],
+        [
+         "=",
+         " Sơ yếu lý lịch điện tử được tạo lập đồng thời với quá trình tạo lập hồ sơ điện tử và gắn với một "
+        ],
+        [
+         "+",
+         "hồ"
+        ],
+        [
+         "=",
+         " sơ điện tử duy nhất"
+        ],
+        [
+         "+",
+         " thông qua"
+        ],
+        [
+         "=",
+         " mã định danh "
+        ],
+        [
+         "+",
+         "hồ"
+        ],
+        [
+         "=",
+         " sơ điện tử."
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "=",
+         "2. "
+        ],
+        [
+         "-",
+         "Cầu"
+        ],
+        [
+         "=",
+         " trúc của Sơ yếu lý lịch điện tử được tạo lập phù hợp "
+        ],
+        [
+         "-",
+         "` "
+        ],
+        [
+         "=",
+         "với quy định của "
+        ],
+        [
+         "-",
+         "pháp luật"
+        ],
+        [
+         "=",
+         " về quản lý hồ sơ cán bộ, công chức, viên chức. Nguồn dữ liệu tạo lập "
+        ],
+        [
+         "-",
+         "Sơ yêu lý lịch điện tử "
+        ],
+        [
+         "=",
+         "từ dữ liệu về cán bộ, công chức, viên chức."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "2. "
+        ],
+        [
+         "+",
+         "Cấu"
+        ],
+        [
+         "=",
+         " trúc của"
+        ],
+        [
+         "+",
+         " Lý lịch điện tử, Lý lịch tóm tắt điện tử,"
+        ],
+        [
+         "=",
+         " Sơ yếu lý lịch điện tử được tạo lập phù hợp với quy định của "
+        ],
+        [
+         "+",
+         "cơ quan có thẩm quyền"
+        ],
+        [
+         "=",
+         " về quản lý hồ sơ cán bộ, công chức, viên chức. Nguồn dữ liệu tạo lập từ dữ liệu về cán bộ, công chức, viên chức."
+        ]
+       ],
+       "same": false
+      }
+     ]
+    },
+    {
+     "num": "18",
+     "heading": "Điều 18. Tạo lập hồ sơ điện tử",
+     "status": "sửa",
+     "rows": [
+      {
+       "old": [
+        [
+         "=",
+         "Điều 18. Tạo lập hồ sơ điện tử"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "Điều 18. Tạo lập hồ sơ điện tử"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "1. Trách nhiệm tạo lập hồ sơ điện tử:\nCơ quan quản lý cán bộ, công chức, viên chức hoặc cơ quan được phân cấp, ủy quyền thực hiện tạo lập hồ sơ điện tử cán bộ, công chức, viên chức.\nViệc tạo lập được thực hiện trên "
+        ],
+        [
+         "-",
+         "hệ thống thông tin quản lý"
+        ],
+        [
+         "=",
+         " cán bộ, công chức, viên chức."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "1. Trách nhiệm tạo lập hồ sơ điện tử:\nCơ quan quản lý cán bộ, công chức, viên chức hoặc cơ quan được phân cấp, ủy quyền thực hiện tạo lập hồ sơ điện tử cán bộ, công chức, viên chức. "
+        ],
+        [
+         "+",
+         "Trường hợp hồ sơ điện tử đã có trên Cơ sở dữ liệu quốc gia về cán bộ, công chức, viên chức, thì phải kế thừa, sử dụng lại, không được tạo lập mới gây trùng lặp. "
+        ],
+        [
+         "=",
+         "Việc tạo lập được thực hiện trên "
+        ],
+        [
+         "+",
+         "Cơ sở dữ liệu quốc gia về"
+        ],
+        [
+         "=",
+         " cán bộ, công chức, viên chức."
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "=",
+         "2. Thời gian tạo lập hồ sơ điện tử:\nTrong thời hạn "
+        ],
+        [
+         "-",
+         "03 ngày"
+        ],
+        [
+         "=",
+         " kể từ ngày công bố hoặc ban hành quyết định bầu cử, phê chuẩn, "
+        ],
+        [
+         "-",
+         "bỗ"
+        ],
+        [
+         "=",
+         " nhiệm, chỉ định, tuyển dụng, cơ quan, tổ chức, cá nhân có thẩm quyền quy định tại khoản 1 Điều này phải hoàn thành tạo lập "
+        ],
+        [
+         "-",
+         "hỗ"
+        ],
+        [
+         "=",
+         " sơ điện tử."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "2. Thời gian tạo lập hồ sơ điện tử:\nTrong thời hạn "
+        ],
+        [
+         "+",
+         "05 ngày làm việc"
+        ],
+        [
+         "=",
+         " kể từ ngày công bố hoặc ban hành quyết định bầu cử, phê chuẩn, "
+        ],
+        [
+         "+",
+         "bổ"
+        ],
+        [
+         "=",
+         " nhiệm, chỉ định, tuyển dụng, cơ quan, tổ chức, cá nhân có thẩm quyền quy định tại khoản 1 Điều này phải hoàn thành tạo lập "
+        ],
+        [
+         "+",
+         "hồ"
+        ],
+        [
+         "=",
+         " sơ điện tử."
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "=",
+         "3. Trường hợp quy trình bổ nhiệm, tiếp nhận, tuyển dụng cán bộ, công chức, viên chức thực hiện "
+        ],
+        [
+         "-",
+         "trên hệ thống thông tin quản lý cán bộ, công chức, viên chức"
+        ],
+        [
+         "=",
+         " thì hồ sơ điện tử của cán bộ, công chức, viên chức được tạo lập đồng thời cùng với việc ban hành quyết định bỗ nhiệm, tiếp nhận, tuyển dụng."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "3. Trường hợp quy trình bổ nhiệm, tiếp nhận, tuyển dụng cán bộ, công chức, viên chức thực hiện "
+        ],
+        [
+         "+",
+         "bằng phương thức điện tử"
+        ],
+        [
+         "=",
+         " thì hồ sơ điện tử của cán bộ, công chức, viên chức được tạo lập đồng thời cùng với việc ban hành quyết định bỗ nhiệm, tiếp nhận, tuyển dụng."
+        ]
+       ],
+       "same": false
+      }
+     ]
+    },
+    {
+     "num": "19",
+     "heading": "Điều 19. Cập nhật hồ sơ điện tứ của cán bộ, công chức, viên chức",
+     "status": "sửa",
+     "rows": [
+      {
+       "old": [
+        [
+         "=",
+         "Điều 19. Cập nhật hồ sơ điện tứ của cán bộ, công chức, viên chức"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "Điều 19. Cập nhật hồ sơ điện tứ của cán bộ, công chức, viên chức"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "1. Kê khai hồ sơ điện tử lần đầu:\nSau khi hồ sơ điện tử được tạo lập, trong thời hạn 03 ngày làm việc cán bộ, công chức, viên chức có trách nhiệm kê khai đầy đủ thông tin, dữ liệu trên hề sơ điện tử và chịu trách nhiệm trước pháp luật về tính trung thực, chính xác đôi với đữ liệu đã kê khai."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "1. Kê khai hồ sơ điện tử lần đầu:\nSau khi hồ sơ điện tử được tạo lập, trong thời hạn 03 ngày làm việc cán bộ, công chức, viên chức có trách nhiệm kê khai đầy đủ thông tin, dữ liệu trên hề sơ điện tử và chịu trách nhiệm trước pháp luật về tính trung thực, chính xác đôi với đữ liệu đã kê khai."
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "2. Cập nhật hồ sơ điện tử trong quá trình làm việc, công tác:"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "2. Cập nhật hồ sơ điện tử trong quá trình làm việc, công tác:"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "a) Cán bộ, công chức, viên chức có trách nhiệm thường xuyên cập nhật các thông tin, đữ liệu của cá nhân khi có phát sinh thay đổi vào hồ sơ điện tử\nvà chịu trách nhiệm trước pháp luật về tính trung thực, chính xác đối với thông tin, dữ liệu đã cập nhật;"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "a) Cán bộ, công chức, viên chức có trách nhiệm thường xuyên cập nhật các thông tin, đữ liệu của cá nhân khi có phát sinh thay đổi vào hồ sơ điện tử\nvà chịu trách nhiệm trước pháp luật về tính trung thực, chính xác đối với thông tin, dữ liệu đã cập nhật;"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "b) Cơ quan sử dụng cán bộ, công chức, viên chức có trách nhiệm "
+        ],
+        [
+         "-",
+         "thường xuyên "
+        ],
+        [
+         "=",
+         "cập nhật các thông tin, "
+        ],
+        [
+         "-",
+         "đữ"
+        ],
+        [
+         "=",
+         " liệu của cán bộ, công chức, viên chức phát\nsinh từ nghiệp vụ quản lý "
+        ],
+        [
+         "-",
+         "cán bộ, công chức, viên chức vào hồ sơ điện tử và đồng bộ vào Cơ sở dữ liệu quốc gia về cán bộ, công chức, viên chức "
+        ],
+        [
+         "=",
+         "trong thời hạn không quá 03 ngày làm việc "
+        ],
+        [
+         "-",
+         "kế"
+        ],
+        [
+         "=",
+         " từ khi có thông tin phát sinh;"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "b) Cơ quan sử dụng cán bộ, công chức, viên chức có trách nhiệm cập nhật các thông tin, "
+        ],
+        [
+         "+",
+         "dữ"
+        ],
+        [
+         "=",
+         " liệu của cán bộ, công chức, viên chức phát sinh từ nghiệp vụ quản lý trong thời hạn không quá 03 ngày làm việc "
+        ],
+        [
+         "+",
+         "kể"
+        ],
+        [
+         "=",
+         " từ khi có thông tin phát sinh;"
+        ],
+        [
+         "+",
+         "\nế) Đối với các dữ liệu liên quan tới cán bộ, công chức, viên chức sinh ra từ quy trình nghiệp vụ xử lý bằng phương thức điện tử, có ký số theo đúng thẩm quyền, đữ liệu được cập nhật, đồng bộ vào hồ sơ điện tử chậm nhất 01 ngày làm việc sau khi quy trình xử lý nghiệp vụ được hoàn thành;"
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "-",
+         "c) Đối với các đữ liệu liên quan tới cán bộ, công chức, viên chức sinh ra từ hệ thống thông tin quản lý cán bộ, công chức, viên chức, dữ liệu phải được hệ thống cập nhật vào hồ sơ điện tử và đồng bộ vào Cơ sở dữ liệu quốc gia về cán bộ, công chức, viên chức chậm nhất 01 ngày sau khi quy trình xử lý nghiệp vụ được hoàn thành;"
+        ]
+       ],
+       "new": null,
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "=",
+         "d) Đối với các dữ liệu liên quan đến cán bộ, công chức, viên chức sinhira do nghiệp vụ quản lý của các cơ quan, tổ chức khác, cơ quan chủ quản Cơ sở dữ liệu quốc gia về cán bộ, công chức, viên chức phối hợp với cơ quan chủ quản cơ sở dữ liệu, hệ thống thông tin chứa các dữ liệu này định kỳ hằng tuần thực hiện đồng bộ dữ liệu để thu thập, đối chiếu, cập nhật vào hồ sơ điện tử của cán bộ, công chức, viên chức. Trường hợp các cơ sở dữ liệu, hệ thống thông tin chưa hình thành hoặc chưa đáp ứng yêu cầu kết nối, cán bộ, công chức, viên chức hoặc cơ quan sử dụng cán bộ, công chức, viên chức thực hiện cập nhật đữ liệu trực tiếp vào hồ sơ điện tử cán bộ, công chức, viên chức;"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "d) Đối với các dữ liệu liên quan đến cán bộ, công chức, viên chức sinhira do nghiệp vụ quản lý của các cơ quan, tổ chức khác, cơ quan chủ quản Cơ sở dữ liệu quốc gia về cán bộ, công chức, viên chức phối hợp với cơ quan chủ quản cơ sở dữ liệu, hệ thống thông tin chứa các dữ liệu này định kỳ hằng tuần thực hiện đồng bộ dữ liệu để thu thập, đối chiếu, cập nhật vào hồ sơ điện tử của cán bộ, công chức, viên chức. Trường hợp các cơ sở dữ liệu, hệ thống thông tin chưa hình thành hoặc chưa đáp ứng yêu cầu kết nối, cán bộ, công chức, viên chức hoặc cơ quan sử dụng cán bộ, công chức, viên chức thực hiện cập nhật đữ liệu trực tiếp vào hồ sơ điện tử cán bộ, công chức, viên chức;"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "đ) Thông tin, dữ liệu do cán bộ, công chức, viên chức, cơ quan sử dựng cán bộ, công chức, viên chức cập nhật theo quy định tại điểm a, điểm b và điểm d Khoản này được quy định tại Phụ lục kèm theo Nghị định này; ị"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "đ) Thông tin, dữ liệu do cán bộ, công chức, viên chức, cơ quan sử dựng cán bộ, công chức, viên chức cập nhật theo quy định tại điểm a, điểm b và điểm d Khoản này được quy định tại Phụ lục kèm theo Nghị định này; ị"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "e) Cán bộ, công chức, viên chức, cơ quan sử dụng cán bộ, công chức, viên chức có trách nhiệm cập nhật đầy đủ, trung thực thông tin, dữ liệu theo quy định tại Điều này và chịu trách nhiệm trước pháp luật về tính trung thực, ; chịnh\nxác đối với dữ liệu đã cập nhật."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "e) Cán bộ, công chức, viên chức, cơ quan sử dụng cán bộ, công chức, viên chức có trách nhiệm cập nhật đầy đủ, trung thực thông tin, dữ liệu theo quy định tại Điều này và chịu trách nhiệm trước pháp luật về tính trung thực, ; chịnh\nxác đối với dữ liệu đã cập nhật."
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "-",
+         "3. Phê duyệt hồ sơ điện tử:"
+        ]
+       ],
+       "new": null,
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "-",
+         "a) Cơ quan quản lý và cơ quan sử dụng cán bộ, công chức, viên chức hoặc cơ quan, đơn vị được phân cấp hoặc ủy quyền có trách nhiệm kiểm tra, xác thực thông tín, đữ liệu do cán bộ, công chức, viên chức cập nhật để bảo đảm tính đầy đủ, hợp lệ, thống nhất của thông tin, dữ liệu và phê duyệt thông qua việc ký số bằng chữ ký số chuyên dùng công vụ trong thời gian không quá 02 ngày làm việc kế từ thời điểm nhận được thông báo cán bộ, công chức, viên chức cập nhật hồ sơ trên hệ thống;"
+        ]
+       ],
+       "new": null,
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "-",
+         "b) Sau khi phê duyệt, thông tin, dữ liệu được cập nhật lên hồ sơ điện tử và đồng bộ vào Cơ sở dữ liệu quốc gia về cán bộ, công chức, viên chức."
+        ]
+       ],
+       "new": null,
+       "same": false
+      },
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "3, Phê duyệt hồ sơ điện tử:"
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "5, Xử lý thông tin, dữ liệu sai lệch"
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "a) Thông tin, dữ liệu của cán bộ, công chức, viên chức khi phát hiện sai lệch phải được cập nhật, chỉnh sửa kịp thời. Trách nhiệm cập nhật, chỉnh sửa thuộc tổ chức, đơn vị có thẩm quyền và cá nhân cán bộ, công chức, viên chức đã tạo lập, cập nhật thông tin, dữ liệu theo quy định tại Nghị định này. Việc cập nhật thông tin, dữ liệu lên hệ thống chỉ được thực hiện sau khi đã kiểm tra và có đủ căn cứ để cập nhật, chỉnh sửa;\n§"
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "b) Đối với thông tin, dữ liệu phát hiện sai lệch khi thực hiện đồng bộ dữ liệu với các cơ sở dữ liệu, hệ thống thông tin chứa dữ liệu chủ để đối soát, thì sử dụng dữ liệu chủ làm nguồn dữ liệu chính thức, hợp lệ. Trường hợp dữ liệu chủ có sai lệch, tổ chức, cá nhân tạo lập dữ liệu đó có trách nhiệm thông báo cho cơ quan chủ quản cơ sở dữ liệu chứa dữ liệu chủ cập nhật theo quy định của pháp luật."
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "a) Cơ quan quản lý cán bộ, công chức, viên chức hoặc cơ quan được phân cấp, ủy quyền quản lý cán bộ, công chức, viên chức có trách nhiệm phê duyệt thông tin, dữ liệu trước khi cập nhật vào Cơ sở dữ liệu quốc gia về cán bộ, công chức, viên chức và chịu trách nhiệm về tính đầy đủ, chính xác của thông tin, dữ liệu đã được phê duyệt.\nTrước khi phê duyệt, phải kiểm tra, xác thực thông tin, dữ liệu do cán bộ, công chức, viên chức kê khai, cập nhật và kiểm tra tài liệu chứng minh kèm theo (nếu có) để bảo đảm thông tin, dữ liệu đầy đủ, hợp lệ, chính xác và thống nhất.\nTrường hợp thông tin, dữ liệu còn thiếu, chưa hợp lệ, có sai lệch hoặc chưa đủ căn cứ xác thực, người thực hiện kiểm tra, xác thực trả lại trên hệ thống cho người kê khai, cập nhật và nêu rõ lý do, nội dung cần sửa đổi, bổ Sung.\nViệc thực hiện kiểm tra, xác thực và phê duyệt phải giao cho các cá nhân khác nhau được giao nhiệm vụ và có thẩm quyền tương ứng trong quản lý hồ sơ cán bộ, công chức, viên chức;"
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "b) Thời hạn kiểm tra, xác thực không quá 02 ngày làm việc kể từ thời điểm nhận được thông báo trên hệ thống về việc cán bộ, công chức, viên chức gửi thông tin, dữ liệu đề nghị phê duyệt. Trường hợp thông tin, dữ liệu được gửi lại sau khi\nsửa đổi, bổ sung, thời hạn kiểm tra, xác thực được tính kể từ thời điểm cơ quan nhận được thông báo trên hệ thống về việc gửi lại.\nThời hạn phê duyệt không quá 01 ngày làm việc kể từ thời điểm người có thẩm quyền phê duyệt nhận được trên hệ thống kết quả kiểm tra, xác thực xác định thông tin, dữ liệu đủ điều kiện phê duyệt. Người có thẩm quyền thực hiện phê duyệt trên hệ thống bằng chữ ký số chuyên dùng công vụ;"
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "c) Sau khi phê duyệt, thông tin, dữ liệu được cập nhật, lưu trữ vào Cơ sở dữ liệu quốc gia về cán bộ, công chức, viên chức và cập nhật lên hồ sơ điện tử của cán bộ, công chức, viên chức."
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "=",
+         "4. Hồ sơ điện tử của cán bộ, công chức, viên chức khi có thay đổi phải được hệ thống ghi nhật ký cập nhật, bao gồm tối thiểu thông tin về tổ chức, cá\nnhân thực hiện cập nhật, thời gian cập nhật và nội dung thay đổi, để phục vụ công tác tra cứu, kiểm tra, giám sát và quản lý hồ sơ điện tử. Đồng thời, phải có hình thức thông báo thuận tiện, kịp thời cho cán bộ, công chức, viên chức về các thay đổi trong hồ sơ điện tử của cán bộ, công chức, viên chức."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "4. Hồ sơ điện tử của cán bộ, công chức, viên chức khi có thay đổi phải được hệ thống ghi nhật ký cập nhật, bao gồm tối thiểu thông tin về tổ chức, cá\nnhân thực hiện cập nhật, thời gian cập nhật và nội dung thay đổi, để phục vụ công tác tra cứu, kiểm tra, giám sát và quản lý hồ sơ điện tử. Đồng thời, phải có hình thức thông báo thuận tiện, kịp thời cho cán bộ, công chức, viên chức về các thay đổi trong hồ sơ điện tử của cán bộ, công chức, viên chức."
+        ]
+       ],
+       "same": true
+      }
+     ]
+    },
+    {
+     "num": "20",
+     "heading": "Điều 20. Sử dụng hồ sơ điện tử của cán bộ, công chức, viên chức",
+     "status": "sửa",
+     "rows": [
+      {
+       "old": [
+        [
+         "=",
+         "Điều 20. Sử dụng hồ sơ điện tử của cán bộ, công chức, viên chức"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "Điều 20. Sử dụng hồ sơ điện tử của cán bộ, công chức, viên chức"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "1. Thành phần hồ sơ điện tử trong Cơ sở dữ liệu quốc gia về cán bộ, công chức, viên chức được sử dụng thay "
+        ],
+        [
+         "-",
+         "thê"
+        ],
+        [
+         "=",
+         " các thành "
+        ],
+        [
+         "-",
+         "phân"
+        ],
+        [
+         "=",
+         " hồ sơ "
+        ],
+        [
+         "-",
+         "giây"
+        ],
+        [
+         "=",
+         " trong công tác quản lý cán bộ, công chức, viên chức theo quy định của pháp luật và "
+        ],
+        [
+         "-",
+         "cấp"
+        ],
+        [
+         "=",
+         " có thẩm quyền."
+        ],
+        [
+         "-",
+         " :"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "1. Thành phần hồ sơ điện tử trong Cơ sở dữ liệu quốc gia về cán bộ, công chức, viên chức được "
+        ],
+        [
+         "+",
+         "ký số hợp lệ, đúng quy định của pháp luật thì có giá trị pháp lý như thành phần hồ sơ giấy và được "
+        ],
+        [
+         "=",
+         "sử dụng thay "
+        ],
+        [
+         "+",
+         "thế"
+        ],
+        [
+         "=",
+         " các thành "
+        ],
+        [
+         "+",
+         "phần"
+        ],
+        [
+         "=",
+         " hồ sơ "
+        ],
+        [
+         "+",
+         "giấy theo lộ trình phù hợp"
+        ],
+        [
+         "=",
+         " trong công tác quản lý cán bộ, công chức, viên chức theo quy định của pháp luật và "
+        ],
+        [
+         "+",
+         "cơ quan"
+        ],
+        [
+         "=",
+         " có thẩm quyền."
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "=",
+         "2. Trường hợp do yêu cầu nghiệp vụ phải sử dụng hồ sơ giấy, cơ quan quản lý hoặc cơ quan, đơn vị sử dụng cán bộ, công chức, viên chức khai thác"
+        ],
+        [
+         "-",
+         " hỗ"
+        ],
+        [
+         "=",
+         " sơ điện tử"
+        ],
+        [
+         "-",
+         " của cán bộ, công chức, viên chức"
+        ],
+        [
+         "=",
+         " trên Cơ sở dữ liệu quốc gia về cán bộ, công chức, viên chức, "
+        ],
+        [
+         "-",
+         "chuyển"
+        ],
+        [
+         "=",
+         " đổi sang bản giấy để sử dụng. Việc "
+        ],
+        [
+         "-",
+         "chuyển"
+        ],
+        [
+         "=",
+         " đổi sang bản giấy từ hồ sơ điện tử thực hiện theo quy định của pháp luật về giao dịch điện tử. Cán bộ, công chức, viên chức không phải chuẩn bị lại các thành phần hồ sơ đã có trong hồ sơ điện tử."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "2. Trường hợp do yêu cầu nghiệp vụ phải sử dụng hồ sơ giấy, cơ quan quản lý hoặc cơ quan, đơn vị sử dụng cán bộ, công chức, viên chức khai thác"
+        ],
+        [
+         "+",
+         ", trích xuất từ hồ"
+        ],
+        [
+         "=",
+         " sơ điện tử trên Cơ sở dữ liệu quốc gia về cán bộ, công chức, viên chức, "
+        ],
+        [
+         "+",
+         "chuyền"
+        ],
+        [
+         "=",
+         " đổi sang bản giấy để sử dụng. Việc "
+        ],
+        [
+         "+",
+         "chuyên"
+        ],
+        [
+         "=",
+         " đổi sang bản giấy từ hồ sơ điện tử thực hiện theo quy định của pháp luật về giao dịch điện tử"
+        ],
+        [
+         "+",
+         ", ghi rõ nguồn thông tin, thời điểm, tổ chức, cá nhân khai thác"
+        ],
+        [
+         "=",
+         ". Cán bộ, công chức, viên chức không phải chuẩn bị lại các thành phần hồ sơ đã có trong hồ sơ điện tử."
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "=",
+         "3. Cơ quan quản lý và sử dụng cán bộ, công chức, viên chức không được yêu cầu cán bộ, công chức, viên chức cung cấp lại thông tin, thành phần hồ sơ đã có trong Cơ sở dữ liệu quốc gia về cán bộ, công chức, viên chức, trừ trường hợp cần thiết nhằm đảm bảo quyền, lợi ích hợp pháp của cá nhân, cơ quan, tổ chức. Trường hợp phát hiện thông tin, dữ liệu có sai lệch, cán bộ, công chức, viên chức, cơ quan quản lý và sử dụng cán bộ, công chức, viên chức có trách nhiệm cập nhật thông tin, dữ liệu thuộc phạm "
+        ],
+        [
+         "-",
+         "vi"
+        ],
+        [
+         "=",
+         " thẩm quyền của mình lên hồ sơ điện tử của cán bộ, công chức, viên chức."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "3. Cơ quan quản lý và sử dụng cán bộ, công chức, viên chức không được yêu cầu cán bộ, công chức, viên chức cung cấp lại thông tin, thành phần hồ sơ đã có trong Cơ sở dữ liệu quốc gia về cán bộ, công chức, viên chức, trừ trường hợp cần thiết nhằm đảm bảo quyền, lợi ích hợp pháp của cá nhân, cơ quan, tổ chức. Trường hợp phát hiện thông tin, dữ liệu có sai lệch, cán bộ, công chức, viên chức, cơ quan quản lý và sử dụng cán bộ, công chức, viên chức có trách nhiệm cập nhật thông tin, dữ liệu thuộc phạm "
+        ],
+        [
+         "+",
+         "vĩ"
+        ],
+        [
+         "=",
+         " thẩm quyền của mình lên hồ sơ điện tử của cán bộ, công chức, viên chức."
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "=",
+         "4. Cơ quan, tổ chức, cá nhân có thẩm quyền chỉ được truy cập, xem hồ sơ điện tử của cán bộ, công chức, viên chức theo quy định của pháp luật khi được người đó đồng ý bằng thông điệp "
+        ],
+        [
+         "-",
+         "điện tử"
+        ],
+        [
+         "=",
+         ". Cán bộ, công chức, viên chức có quyền rút lại ý kiến đã đồng ý"
+        ],
+        [
+         "-",
+         ". Trường hợp phục vụ công tác cán bộ,"
+        ],
+        [
+         "=",
+         " cơ quan"
+        ],
+        [
+         "-",
+         " quản lý hoặc cơ quan sử dụng cán bộ, công"
+        ],
+        [
+         "=",
+         " chức, "
+        ],
+        [
+         "-",
+         "viên chức được phép"
+        ],
+        [
+         "=",
+         " truy cập, xem hồ sơ"
+        ],
+        [
+         "-",
+         " điện tử cán bộ, công chức, viên chức trong phạm vi thẩm quyền và nhiệm vụ được giao và có nghĩa vụ bảo mật thông tin, bảo vệ dữ liệu cá nhân theo quy định của pháp luật"
+        ],
+        [
+         "=",
+         "."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "4."
+        ],
+        [
+         "+",
+         " Trừ trường hợp quy định tại khoản 5 Điều này,"
+        ],
+        [
+         "=",
+         " cơ quan, tổ chức, cá nhân có thẩm quyền chỉ được truy cập, xem hồ sơ điện tử của cán bộ, công chức, viên chức theo quy định của pháp luật khi được người đó đồng ý bằng thông điệp "
+        ],
+        [
+         "+",
+         "dữ liệu trên Cơ sở dữ liệu quốc gia về cán bộ, công chức, viên chức"
+        ],
+        [
+         "=",
+         ". Cán bộ, công chức, viên chức có quyền rút lại ý kiến đã đồng ý"
+        ],
+        [
+         "+",
+         " khi"
+        ],
+        [
+         "=",
+         " cơ quan"
+        ],
+        [
+         "+",
+         ", tổ"
+        ],
+        [
+         "=",
+         " chức, "
+        ],
+        [
+         "+",
+         "cá nhân có thẩm quyền chưa"
+        ],
+        [
+         "=",
+         " truy cập, xem hồ sơ."
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "5. Trường hợp phục vụ công tác cán bộ, hoạt động quản lý nhà nước theo quy định của pháp luật và các hoạt động khác không cần sự đồng ý của chủ thể dữ liệu cá nhân theo quy định của Luật Bảo vệ dữ liệu cá nhân, thì tổ chức, cá nhân có thẩm quyền được phép truy cập, xem hỗ sơ điện tử cán bộ, công chức, viên chức trong phạm vi thẩm quyền, nhiệm vụ được giao, đồng thời có nghĩa vụ\nbảo mật thông tin, bảo vệ dữ liệu cá nhân theo quy định của pháp luật. Việc truy cập, xem hồ sơ điện tử của cán bộ, công chức, viên chức phải được hệ thống ghi nhật ký tối thiểu các thông tin gồm: tổ chức, cá nhân truy cập, thời điểm truy cập, nội dung truy cập, xem thông tin về việc trích xuất (nếu có). Đồng thời phải thiết lập cơ chế giám sát xử lý dữ liệu theo quy định của pháp luật bảo vệ dữ liệu cá nhân."
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "6. Khi cán bộ, công chức, viên chức thay đôi cơ quan, đơn vị công tác, hồ sơ điện tử phải được chuyển giao quyền quản lý đồng bộ với thẩm quyền quản lý hồ sơ giấy của cán bộ, công chức, viên chức và được thực hiện trên Cơ sở dữ liệu quốc gia về cán bộ, công chức, viên chức."
+        ]
+       ],
+       "same": false
+      }
+     ]
+    },
+    {
+     "num": "23",
+     "heading": "Điều 23",
+     "status": "sửa",
+     "rows": [
+      {
+       "old": [
+        [
+         "-",
+         "Điều 23. Bảo đảm kinh phí"
+        ]
+       ],
+       "new": null,
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "=",
+         "Kinh phí cho việc xây dựng, "
+        ],
+        [
+         "-",
+         "lphát"
+        ],
+        [
+         "=",
+         " triển, cập nhật, duy trì, khai thác sử dụng Cơ sở dữ liệu quốc gia về cán bộ, công chức, viên chức được bảo đảm bằng ngân sách nhà nước và "
+        ],
+        [
+         "-",
+         "nguôn"
+        ],
+        [
+         "=",
+         " kinh phí hợp pháp khác theo quy định của pháp luật."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "Kinh phí cho việc xây dựng, "
+        ],
+        [
+         "+",
+         "phát"
+        ],
+        [
+         "=",
+         " triển, cập nhật, duy trì, khai thác"
+        ],
+        [
+         "+",
+         ","
+        ],
+        [
+         "=",
+         " sử dụng Cơ sở dữ liệu quốc gia về cán bộ, công chức, viên chức"
+        ],
+        [
+         "+",
+         ", Nền tảng quản lý cán bộ, công chức, viên chức quốc gia"
+        ],
+        [
+         "=",
+         " được bảo đảm bằng ngân sách nhà nước và "
+        ],
+        [
+         "+",
+         "nguồn"
+        ],
+        [
+         "=",
+         " kinh phí hợp pháp khác theo quy định của pháp luật."
+        ]
+       ],
+       "same": false
+      }
+     ]
+    },
+    {
+     "num": "25",
+     "heading": "Điều 25. Bảo đảm an toàn, bảo mật dữ liệu về cán bộ, công chức, viên chức",
+     "status": "sửa",
+     "rows": [
+      {
+       "old": [
+        [
+         "=",
+         "Điều 25. Bảo đảm an toàn, bảo mật dữ liệu về cán bộ, công chức, viên chức"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "Điều 25. Bảo đảm an toàn, bảo mật dữ liệu về cán bộ, công chức, viên chức"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "1. Thực hiện các giải pháp mã hóa, giải mã dữ liệu theo quy định của pháp luật về bảo vệ bí mật nhà nước và pháp luật về cơ yếu khi lưu trữ, truyền tải đối với thông tin, đữ liệu bí mật nhà nước."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "1. Thực hiện các giải pháp mã hóa, giải mã dữ liệu theo quy định của pháp luật về bảo vệ bí mật nhà nước và pháp luật về cơ yếu khi lưu trữ, truyền tải đối với thông tin, đữ liệu bí mật nhà nước."
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "2. Thực hiện các giải pháp kiểm soát truy cập"
+        ],
+        [
+         "-",
+         ", kiểm định"
+        ],
+        [
+         "=",
+         ", kiểm tra, đánh giá an toàn, bảo mật thông tin, "
+        ],
+        [
+         "-",
+         "đữ"
+        ],
+        [
+         "=",
+         " liệu đối với Cơ sở dữ liệu quốc gia "
+        ],
+        [
+         "-",
+         "và các hệ thống thông tin quản lý"
+        ],
+        [
+         "=",
+         " cán bộ, công chức, viên chức theo quy định của pháp luật về "
+        ],
+        [
+         "-",
+         "an toàn"
+        ],
+        [
+         "=",
+         ", an ninh mạng."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "2. Thực hiện các giải pháp kiểm soát truy cập, kiểm tra, đánh giá an toàn, bảo mật thông tin, "
+        ],
+        [
+         "+",
+         "dữ"
+        ],
+        [
+         "=",
+         " liệu đối với Cơ sở dữ liệu quốc gia "
+        ],
+        [
+         "+",
+         "về"
+        ],
+        [
+         "=",
+         " cán bộ, công chức, viên chức"
+        ],
+        [
+         "+",
+         "; các cơ sở dữ liệu, nền tảng, hệ thống thông tin tham gia kết nối, chia sẻ dữ liệu"
+        ],
+        [
+         "=",
+         " theo quy định của pháp luật về "
+        ],
+        [
+         "+",
+         "dữ liệu"
+        ],
+        [
+         "=",
+         ", an ninh mạng."
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "=",
+         "3. Thực hiện các giải pháp sao lưu, dự phòng dữ liệu định kỳ, giải pháp phục hồi, bảo đảm an toàn, toàn vẹn dữ liệu và bảo đảm duy trì hoạt động liên tục khi xảy ra sự cô mắt an toàn.\n- Chương V TỔ CHỨC THỰC HIỆN"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "3. Thực hiện các giải pháp sao lưu, dự phòng dữ liệu định kỳ, giải pháp phục hồi, bảo đảm an toàn, toàn vẹn dữ liệu và bảo đảm duy trì hoạt động liên tục khi xảy ra sự cô mắt an toàn.\n- Chương V TỔ CHỨC THỰC HIỆN"
+        ]
+       ],
+       "same": true
+      }
+     ]
+    },
+    {
+     "num": "26",
+     "heading": "Điều 26. Trách nhiệm của Bộ Nội vụ",
+     "status": "sửa",
+     "rows": [
+      {
+       "old": [
+        [
+         "=",
+         "Điều 26. Trách nhiệm của Bộ Nội vụ"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "Điều 26. Trách nhiệm của Bộ Nội vụ"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "1. Chủ trì, phối hợp với các cơ quan có liên quan tổ chức triển khai, hướng dẫn, kiểm tra, đôn đốc thực hiện Nghị định này."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "1. Chủ trì, phối hợp với các cơ quan có liên quan tổ chức triển khai, hướng dẫn, kiểm tra, đôn đốc thực hiện Nghị định này."
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "2. Xây dựng, ban hành quy chuẩn kỹ thuật, chuân dữ liệu cán bộ, công chức, viên chức phục vụ kết nối dữ liệu giữa Cơ sở dữ liệu quốc gia về cán bộ, công chức, viên chức với các cơ sở dữ liệu, hệ thống thông tin liên quan khác."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "2. Xây dựng, ban hành quy chuẩn kỹ thuật, chuân dữ liệu cán bộ, công chức, viên chức phục vụ kết nối dữ liệu giữa Cơ sở dữ liệu quốc gia về cán bộ, công chức, viên chức với các cơ sở dữ liệu, hệ thống thông tin liên quan khác."
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "3. Xây dựng, ban hành Quy chế quản lý, khai thác, sử dụng Cơ sở dữ liệu quốc gia về cán bộ, công chức, viên chức."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "3. Xây dựng, ban hành Quy chế quản lý, khai thác, sử dụng Cơ sở dữ liệu quốc gia về cán bộ, công chức, viên chức."
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "4"
+        ],
+        [
+         "-",
+         "."
+        ],
+        [
+         "=",
+         " Chủ trì, phối hợp với các cơ quan liên quan xây dựng và thường xuyên cập nhật, mở rộng, nâng cấp, phát triển Cơ sở dữ liệu quốc gia về cán bộ, công chức, viên chức đáp ứng yêu "
+        ],
+        [
+         "-",
+         "câu"
+        ],
+        [
+         "=",
+         " quản lý cán bộ, công chức, viên chức trên môi trường điện tử và yêu cầu về quản lý, khai thác sử dụng "
+        ],
+        [
+         "-",
+         "đữ"
+        ],
+        [
+         "=",
+         " liệu, hồ sơ điện tử."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "4"
+        ],
+        [
+         "+",
+         ","
+        ],
+        [
+         "=",
+         " Chủ trì, phối hợp với các cơ quan liên quan xây dựng và thường xuyên cập nhật, mở rộng, nâng cấp, phát triển Cơ sở dữ liệu quốc gia về cán bộ, công chức, viên chức"
+        ],
+        [
+         "+",
+         ", Nền tảng quản lý cán bộ, công chức, viên chức quốc gia"
+        ],
+        [
+         "=",
+         " đáp ứng yêu "
+        ],
+        [
+         "+",
+         "cầu dùng chung về"
+        ],
+        [
+         "=",
+         " quản lý cán bộ, công chức, viên chức trên môi trường điện tử và yêu cầu về quản lý, khai thác"
+        ],
+        [
+         "+",
+         ","
+        ],
+        [
+         "=",
+         " sử dụng "
+        ],
+        [
+         "+",
+         "dữ"
+        ],
+        [
+         "=",
+         " liệu, hồ sơ điện tử"
+        ],
+        [
+         "+",
+         "; triển khai các giải pháp bảo đảm an toàn, an ninh trong quá trình vận hành, bảo đảm duy trì hoạt động trong trường hợp xảy ra sự cố mất an toàn"
+        ],
+        [
+         "=",
+         "."
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "=",
+         "5. Chủ trì, phối hợp với các bộ, ngành, cơ quan liên quan tổ chức kết nối Cơ sở dữ liệu quốc gia về cán bộ, công chức, viên chức"
+        ],
+        [
+         "-",
+         " với các cơ sở dữ liệu, hệ thống thông tin"
+        ],
+        [
+         "=",
+         " quản lý cán bộ, công chức, viên chức"
+        ],
+        [
+         "-",
+         ";"
+        ],
+        [
+         "=",
+         " các nền tảng số, hệ thống thông tin liên quan khác "
+        ],
+        [
+         "-",
+         "để"
+        ],
+        [
+         "=",
+         " thu thập, đồng bộ "
+        ],
+        [
+         "-",
+         "đữ"
+        ],
+        [
+         "=",
+         " liệu."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "5. Chủ trì, phối hợp với các bộ, ngành, cơ quan liên quan tổ chức kết nối Cơ sở dữ liệu quốc gia về cán bộ, công chức, viên chức"
+        ],
+        [
+         "+",
+         ", Nền tảng"
+        ],
+        [
+         "=",
+         " quản lý cán bộ, công chức, viên chức"
+        ],
+        [
+         "+",
+         " quốc gia với các cơ sở dữ liệu,"
+        ],
+        [
+         "=",
+         " các nền tảng số, hệ thống thông tin liên quan khác "
+        ],
+        [
+         "+",
+         "đề"
+        ],
+        [
+         "=",
+         " thu thập, đồng bộ "
+        ],
+        [
+         "+",
+         "dữ"
+        ],
+        [
+         "=",
+         " liệu."
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "=",
+         "6. Chủ trì, phối hợp với Bộ Công an thực hiện đồng bộ dữ liệu giữa Cơ sở dữ liệu quốc gia về cán bộ, công chức, viên chức với Cơ sở dữ liệu quốc gia về dân cư để bảo đảm chính xác, thống nhất các thông tin, dữ liệu cơ bản về cán bộ, công chức, viên chức."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "6. Chủ trì, phối hợp với Bộ Công an thực hiện đồng bộ dữ liệu giữa Cơ sở dữ liệu quốc gia về cán bộ, công chức, viên chức với Cơ sở dữ liệu quốc gia về dân cư để bảo đảm chính xác, thống nhất các thông tin, dữ liệu cơ bản về cán bộ, công chức, viên chức."
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "7. Chủ trì, phối hợp với các cơ quan liên quan quản lý, theo dõi, giám sát, đánh giá chất lượng dữ liệu cán bộ, công chức, viên chức của các cơ quan, tổ chức."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "7. Chủ trì, phối hợp với các cơ quan liên quan quản lý, theo dõi, giám sát, đánh giá chất lượng dữ liệu cán bộ, công chức, viên chức của các cơ quan, tổ chức."
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "8. Ứng dụng các nền tảng khoa học, công nghệ hiện đại vào phân tích, xử lý dữ liệu cán bộ, công chức, viên chức; trong các hoạt động liên quan tới công tác quản lý nhà nước về cán bệ, công chức, viên chức phục vụ chuyến đỗi số, nâng cao hiệu quả công tác quản lý."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "8. Ứng dụng các nền tảng khoa học, công nghệ hiện đại vào phân tích, xử lý dữ liệu cán bộ, công chức, viên chức; trong các hoạt động liên quan tới công tác quản lý nhà nước về cán bệ, công chức, viên chức phục vụ chuyến đỗi số, nâng cao hiệu quả công tác quản lý."
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "9. Phối hợp với Bộ Công an; Ban Cơ yếu Chính phủ xây dựng, ban hành và thực hiện Quy chế về bảo đảm an ninh, an toàn và vận hành hạ tâng kỹ thuật phục vụ Cơ sở dữ liệu quốc gia về cán bộ, công chức, viên chức."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "9. Phối hợp với Bộ Công an; Ban Cơ yếu Chính phủ xây dựng, ban hành và thực hiện Quy chế về bảo đảm an ninh, an toàn và vận hành hạ tâng kỹ thuật phục vụ Cơ sở dữ liệu quốc gia về cán bộ, công chức, viên chức."
+        ]
+       ],
+       "same": true
+      }
+     ]
+    },
+    {
+     "num": "30",
+     "heading": "Điều 30. Trách nhiệm của các bộ, eơ quan ngang bộ; Ủy ban nhân dân các tỉnh, thành phố và các cơ quan khác của Nhà nước",
+     "status": "sửa",
+     "rows": [
+      {
+       "old": [
+        [
+         "=",
+         "Điều 30. Trách nhiệm của các bộ, "
+        ],
+        [
+         "-",
+         "cơ"
+        ],
+        [
+         "=",
+         " quan ngang bộ"
+        ],
+        [
+         "-",
+         ","
+        ],
+        [
+         "=",
+         " cơ quan "
+        ],
+        [
+         "-",
+         "thuộc"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "Điều 30. Trách nhiệm của các bộ, "
+        ],
+        [
+         "+",
+         "eơ"
+        ],
+        [
+         "=",
+         " quan ngang bộ"
+        ],
+        [
+         "+",
+         "; Ủy ban nhân dân các tỉnh, thành phố và các"
+        ],
+        [
+         "=",
+         " cơ quan "
+        ],
+        [
+         "+",
+         "khác của Nhà nước"
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "-",
+         "Chính phủ; I Ủy b ban nhân dân các tỉnh, thành phố trực thuộc Trung ương và các cớ: đan khác của Nhà nước\n⁄` ¬\n„Bảo đâm: các “"
+        ],
+        [
+         "=",
+         "điều kiện cần thiết để "
+        ],
+        [
+         "-",
+         "xây dựng, "
+        ],
+        [
+         "=",
+         "duy trì, cập nhật"
+        ],
+        [
+         "-",
+         ", phát triển hệ tống thông tinquản"
+        ],
+        [
+         "=",
+         " lý cán bộ, công chức, viên chức thuộc phạm vi quản "
+        ],
+        [
+         "-",
+         "ý"
+        ],
+        [
+         "=",
+         " phục vụ "
+        ],
+        [
+         "-",
+         "thứ thập, cập nhật, đồng bộ dữ liệu, hồ sơ điện tử cán bộ, công\nchức, biến chức . Vào \""
+        ],
+        [
+         "=",
+         "Cơ sở dữ liệu quốc gia về cán bộ, công chức, viên chức"
+        ],
+        [
+         "-",
+         ".\nXS\nThun”"
+        ]
+       ],
+       "new": [
+        [
+         "+",
+         "1, Bảo đảm các "
+        ],
+        [
+         "=",
+         "điều kiện cần thiết để duy trì, cập nhật"
+        ],
+        [
+         "+",
+         " hệ thống thông tin quản"
+        ],
+        [
+         "=",
+         " lý cán bộ, công chức, viên chức thuộc phạm vi quản "
+        ],
+        [
+         "+",
+         "lý đã được xây dựng để"
+        ],
+        [
+         "=",
+         " phục vụ "
+        ],
+        [
+         "+",
+         "công tác quản lý và yêu cầu theo đặc thù riêng ngoài các chức năng, dịch vụ được phát triển trên "
+        ],
+        [
+         "=",
+         "Cơ sở dữ liệu quốc gia về cán bộ, công chức, viên chức"
+        ],
+        [
+         "+",
+         ", Nền tảng quản lý cán bộ, công chức, viên chức quốc gia. Không mở rộng “phát triển các chức năng, dịch vụ đã được cung cấp trên Cơ sở dữ liệu quốc gia về cán bộ, công chức, viên chức, Nền tảng quản lý cán bộ, công chức, viên chức quốc gia để tránh trùng lặp đầu tư."
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "=",
+         "2. Chỉ đạo, hướng dẫn các cơ quan, tổ chức, đơn vị, cá nhân thuộc phạm\nvi quản lý thường xuyên rà soát, cập nhật, khai thác sử dụng "
+        ],
+        [
+         "-",
+         "dữ liệu đúng"
+        ],
+        [
+         "=",
+         " thẩm quyền; bảo đảm dữ liệu, hồ sơ điện tử của cán bộ, công chức, viên chức được cập nhật kịp thời; "
+        ],
+        [
+         "-",
+         "chịu trách nhiệm"
+        ],
+        [
+         "=",
+         " rà soát, kiểm tra, xác thực dữ liệu trước khi cập nhật"
+        ],
+        [
+         "-",
+         ", đồng bộ lên Cơ sở"
+        ],
+        [
+         "=",
+         " dữ liệu "
+        ],
+        [
+         "-",
+         "quốc gia về cán bộ, công chức, viên chức"
+        ],
+        [
+         "=",
+         "."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "2. Chỉ đạo, hướng dẫn các cơ quan, tổ chức, đơn vị, cá nhân thuộc phạm vi quản lý thường xuyên "
+        ],
+        [
+         "+",
+         "khai thác, sử dụng các dịch vụ, chức năng cung cấp trên Cơ sở dữ liệu quốc gia về cán bộ, công chức, viên chức, Nền tảng quản lý công chức, viên chức quốc gia; "
+        ],
+        [
+         "=",
+         "rà soát, cập nhật, khai thác"
+        ],
+        [
+         "+",
+         ","
+        ],
+        [
+         "=",
+         " sử dụng "
+        ],
+        [
+         "+",
+         "đữ liệu, hồ sơ điện tử của cán bộ, công chức, viên chức đúng phạm vi,"
+        ],
+        [
+         "=",
+         " thẩm quyền"
+        ],
+        [
+         "+",
+         " được cấp"
+        ],
+        [
+         "=",
+         "; bảo đảm dữ liệu, hồ sơ điện tử của cán bộ, công chức, viên chức được cập nhật "
+        ],
+        [
+         "+",
+         "thường xuyên, "
+        ],
+        [
+         "=",
+         "kịp thời; "
+        ],
+        [
+         "+",
+         "thực hiện"
+        ],
+        [
+         "=",
+         " rà soát, kiểm tra, xác thực dữ liệu trước khi "
+        ],
+        [
+         "+",
+         "phê duyệt "
+        ],
+        [
+         "=",
+         "cập nhật dữ liệu "
+        ],
+        [
+         "+",
+         "và chịu trách nhiệm về tính đầy đủ, chính xác các thông tin, dữ liệu"
+        ],
+        [
+         "=",
+         "."
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "-",
+         "3. Phối hợp với Bộ Nội vụ trong thu thập, cập nhật dữ liệu vào Cơ sở dữ liệu quốc gia về cán bộ, công chức, viên chức; kết nối, đồng bộ dữ liệu giữa các cơ sở dữ liệu, hệ thống thông tin thuộc thẩm quyền quản lý chứa đữ liệu liên quan cán bộ, công chức, viên chức đề đối khớp, làm sạch, chia sẻ, cập nhật dữ liệu bảo đảm chính xác, thống nhất; giám sát, đánh giá chất lượng, hiệu quả đồng bộ dữ liệu về cán bộ, công chức, viên chức."
+        ]
+       ],
+       "new": null,
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "-",
+         "4. Thường xuyên khai thác và sử dụng thông tin, đữ liệu cung cấp trên Cơ sở dữ liệu quốc gia về cán bộ, công chức, viên chức trong các hoạt động quản lý, thực hiện chế độ báo cáo, tổng hợp, thống kê, giải quyết thủ tục hành chính và các hoạt động khác liên quan tới cán bộ, công chức, viên chức để nâng cao hiệu quả công tác quản lý, sử dụng đội ngũ cán bộ, công chức, viên chức; công tác tham mưu, hoạch định chính sách, chiến lược bồi dưỡng, đào tạo, phát triển đội ngũ cán bộ, công chức, viên chức.\nChươngVI ĐIỀU KHOẢN THI HÀNH"
+        ]
+       ],
+       "new": null,
+       "same": false
+      }
+     ]
+    }
+   ],
+   "instructions": [
+    {
+     "text": "Sửa đổi, bổ sung điểm d khoản 2 Điều 2",
+     "result": "không đọc được nội dung mới"
+    },
+    {
+     "text": "Sửa đổi, bổ sung Điều 3",
+     "result": "ok"
+    },
+    {
+     "text": "Sửa đổi Điều 5",
+     "result": "ok"
+    },
+    {
+     "text": "Sửa đổi, bổ sung Điều 6",
+     "result": "ok"
+    },
+    {
+     "text": "Sửa đổi, bổ sung khoản 2 Điều 8",
+     "result": "ok"
+    },
+    {
+     "text": "Sửa đổi, bổ sung Điều 16",
+     "result": "ok"
+    },
+    {
+     "text": "Sửa đổi, bổ sung Điều 17",
+     "result": "ok"
+    },
+    {
+     "text": "Sửa đổi, bổ sung Điều 18",
+     "result": "ok"
+    },
+    {
+     "text": "Sửa đổi, bổ sung khoản 1 Điều 19 *1, Kê khai hồ sơ điện tử lần đầu:",
+     "result": "không đọc được nội dung mới"
+    },
+    {
+     "text": "Sửa đổi, bổ sung điểm b và điểm c khoản 2 Điều 19",
+     "result": "ok"
+    },
+    {
+     "text": "Sửa đổi, bổ sung khoản 3 Điều 19",
+     "result": "ok"
+    },
+    {
+     "text": "Bổ sung khoản 5 Điều 19",
+     "result": "ok"
+    },
+    {
+     "text": "Sửa đổi, bổ sung Điều 20",
+     "result": "ok"
+    },
+    {
+     "text": "Sửa đổi, bổ sung Điều 23",
+     "result": "ok"
+    },
+    {
+     "text": "Sửa đổi, bổ sung Điều 24",
+     "result": "không đọc được nội dung mới"
+    },
+    {
+     "text": "Sửa đổi, bổ sung khoản 2 Điều 25",
+     "result": "ok"
+    },
+    {
+     "text": "Sửa đổi, bổ sung khoản 4, khoản 5 Điều 26",
+     "result": "ok"
+    },
+    {
+     "text": "Bổ sung điểm c vào sau điểm b khoản 4 Điều 27",
+     "result": "không đọc được nội dung mới"
+    },
+    {
+     "text": "Sửa đổi tên Điều 30",
+     "result": "ok"
+    },
+    {
+     "text": "Sửa đổi, bổ sung khoản 1 Điều 30",
+     "result": "ok (khoản mới)"
+    },
+    {
+     "text": "Sửa đổi, bổ sung khoản 2 Điều 30",
+     "result": "ok (khoản mới)"
+    }
+   ]
+  }
+ ]
+}

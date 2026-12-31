@@ -1,6 +1,155 @@
 {
- "updated": "2026-12-28",
+ "updated": "2026-12-31",
  "documents": [
+  {
+   "id": "220984",
+   "number": "70/2026/TT-BYT",
+   "title": "Sửa đổi, bổ sung một số điều của Thông tư số 39/2025/TT-BYT ngày 20 tháng 9 năm 2025 của Bộ trưởng Bộ Y tế quy định việc phân cấp thực hiện một số nhiệm vụ và giải quyết một số thủ tục hành chính trong lĩnh vực dược thuộc thẩm quyền của Bộ Y tế",
+   "issued": "2026-12-30",
+   "status": "xong",
+   "error": null,
+   "amends": [],
+   "articles": 0,
+   "applied": 0,
+   "instructions": 0
+  },
+  {
+   "id": "220968",
+   "number": "464/2026/NĐ-CP",
+   "title": "Sửa đổi, bổ sung một số điều của Nghị định số 27/2016/NĐ-CP của Chính phủ quy định một số chế độ, chính sách đối với hạ sĩ quan, binh sĩ phục vụ tại ngũ, xuất ngũ và thân nhân của hạ sĩ quan, binh sĩ tại ngũ",
+   "issued": "2026-12-30",
+   "status": "xong",
+   "error": null,
+   "amends": [
+    "27/2016/NĐ-CP"
+   ],
+   "articles": 5,
+   "applied": 5,
+   "instructions": 6
+  },
+  {
+   "id": "220977",
+   "number": "42/2026/TT-BNV",
+   "title": "Sửa đổi, bổ sung một số điều của Thông tư số 05/2025/TT-BNV ngày 14 tháng 5 năm 2025 của Bộ trưởng Bộ Nội vụ quy định nghiệp vụ lưu trữ tài liệu lưu trữ số và Thông tư số 06/2025/TT-BNV ngày 15 tháng 5 năm 2025 của Bộ trưởng Bộ Nội vụ quy định chi tiết một số điều của Luật Lưu trữ",
+   "issued": "2026-12-30",
+   "status": "xong",
+   "error": null,
+   "amends": [
+    "05/2025/TT-BNV",
+    "06/2025/TT-BNV"
+   ],
+   "articles": 4,
+   "applied": 1,
+   "instructions": 7
+  },
+  {
+   "id": "220939",
+   "number": "461/2026/NĐ-CP",
+   "title": "Sửa đổi, bổ sung một số điều của Nghị định số 87/2009/NĐ-CP ngày 19 tháng 10 năm 2009 của Chính phủ về vận tải đa phương thức (được sửa đổi, bổ sung bởi Nghị định số 144/2018/NĐ-CP ngày 16 tháng 10 năm 2018 của Chính phủ và Nghị định số 14/2026/NĐ-CP ngày 13 tháng 01 năm 2026 của Chính phủ)",
+   "issued": "2026-12-29",
+   "status": "xong",
+   "error": null,
+   "amends": [
+    "87/2009/NĐ-CP"
+   ],
+   "articles": 6,
+   "applied": 0,
+   "instructions": 6
+  },
+  {
+   "id": "220948",
+   "number": "37/2026/TT-BNV",
+   "title": "Sửa đổi, bổ sung một số điều của Thông tư số 10/2020/TT-BLĐTBXH ngày 12 tháng 11 năm 2020 của Bộ trưởng Bộ Lao động - Thương binh và Xã hội quy định chi tiết và hướng dẫn thi hành một số điều của Bộ luật Lao động về nội dung của hợp đồng lao động, Hội đồng thương lượng tập thể và nghề, công việc có ảnh hưởng xấu tới chức năng sinh sản, nuôi con",
+   "issued": "2026-12-29",
+   "status": "xong",
+   "error": null,
+   "amends": [
+    "10/2020/TT-BLĐTBXH"
+   ],
+   "articles": 8,
+   "applied": 0,
+   "instructions": 8
+  },
+  {
+   "id": "220976",
+   "number": "24/2026/TT-BTP",
+   "title": "Hướng dẫn thi hành một số điều của Nghị định số 23/2015/NĐ-CP ngày 16 tháng 02 năm 2015 của Chính phủ về cấp bản sao từ sổ gốc, chứng thực bản sao từ bản chính, chứng thực chữ ký và chứng thực giao dịch được sửa đổi, bổ sung bởi Nghị định số 280/2025/NĐ-CP và Nghị định số 18/2026/NĐ-CP",
+   "issued": "2026-12-29",
+   "status": "xong",
+   "error": null,
+   "amends": [],
+   "articles": 0,
+   "applied": 0,
+   "instructions": 0
+  },
+  {
+   "id": "220990",
+   "number": "121/2026/TT-BGDĐT",
+   "title": "Sửa đổi, bổ sung một số điều của Thông tư số 38/2026/TT-BGDĐT ngày 29 tháng 4 năm 2026 của Bộ trưởng Bộ Giáo dục và Đào tạo ban hành chuẩn cơ sở giáo dục nghề nghiệp",
+   "issued": "2026-12-29",
+   "status": "xong",
+   "error": null,
+   "amends": [
+    "38/2026/TT-BGDĐT"
+   ],
+   "articles": 3,
+   "applied": 3,
+   "instructions": 4
+  },
+  {
+   "id": "221015",
+   "number": "98/2026/TT-BXD",
+   "title": "Bãi bỏ một số văn bản quy phạm pháp luật thuộc thẩm quyền của Bộ trưởng Bộ Xây dựng ban hành, liên tịch ban hành",
+   "issued": "2026-12-28",
+   "status": "xong",
+   "error": null,
+   "amends": [],
+   "articles": 0,
+   "applied": 0,
+   "instructions": 0
+  },
+  {
+   "id": "220921",
+   "number": "67/2026/TT-BYT",
+   "title": "Sửa đổi, bổ sung một số điều của Thông tư số 52/2024/TT-BYT ngày 31 tháng 12 năm 2024 của Bộ trưởng Bộ Y tế ban hành quy chuẩn kỹ thuật quốc gia và quy định kiểm tra, giám sát chất lượng nước sạch sử dụng cho mục đích sinh hoạt",
+   "issued": "2026-12-28",
+   "status": "xong",
+   "error": null,
+   "amends": [
+    "52/2024/TT-BYT"
+   ],
+   "articles": 7,
+   "applied": 0,
+   "instructions": 7
+  },
+  {
+   "id": "220964",
+   "number": "459/2026/NĐ-CP",
+   "title": "Sửa đổi, bổ sung một số điều của Nghị định số 172/2025/NĐ-CP ngày 30 tháng 6 năm 2025 của Chính phủ quy định về xử lý kỷ luật cán bộ, công chức, được sửa đổi, bổ sung bởi Nghị định số 251/2025/NĐ-CP ngày 23 tháng 9 năm 2025 của Chính phủ",
+   "issued": "2026-12-28",
+   "status": "xong",
+   "error": null,
+   "amends": [
+    "172/2025/NĐ-CP"
+   ],
+   "articles": 8,
+   "applied": 12,
+   "instructions": 12
+  },
+  {
+   "id": "220917",
+   "number": "458/2026/NĐ-CP",
+   "title": "Sửa đổi, bổ sung một số điều của Nghị định số 27/2026/NĐ-CP ngày 19 tháng 01 năm 2026 của Chính phủ quy định về Cơ sở dữ liệu quốc gia về cán bộ, công chức, viên chức",
+   "issued": "2026-12-28",
+   "status": "xong",
+   "error": null,
+   "amends": [
+    "27/2026/NĐ-CP"
+   ],
+   "articles": 13,
+   "applied": 17,
+   "instructions": 21
+  },
   {
    "id": "220896",
    "number": "82/2026/TT-BCT",
@@ -28,6 +177,20 @@
    "articles": 13,
    "applied": 20,
    "instructions": 20
+  },
+  {
+   "id": "220949",
+   "number": "63/2026/TT-NHNN",
+   "title": "Sửa đổi, bổ sung một số điều của Thông tư số 01/2015/TT-NHNN quy định hoạt động kinh doanh, cung ứng sản phẩm phái sinh lãi suất của ngân hàng thương mại, chi nhánh ngân hàng nước ngoài và Thông tư số 40/2016/TT-NHNN quy định hoạt động cung ứng sản phẩm phái sinh giá cả hàng hóa của ngân hàng thương mại do thay đổi cơ cấu, tổ chức bộ máy",
+   "issued": "2026-12-25",
+   "status": "xong",
+   "error": null,
+   "amends": [
+    "01/2015/TT-NHNN"
+   ],
+   "articles": 0,
+   "applied": 0,
+   "instructions": 2
   },
   {
    "id": "220879",
@@ -70,6 +233,22 @@
    "articles": 0,
    "applied": 0,
    "instructions": 2
+  },
+  {
+   "id": "220952",
+   "number": "185/2026/TT-BTC",
+   "title": "Sửa đổi, bổ sung Thông tư số 34/2024/TT-BTC ngày 16/5/2024 quy định về thi, cấp, quản lý, thu hồi thẻ thẩm định viên về giá, Thông tư số 39/2024/TT-BTC ngày 16/5/2024 quy định về đào tạo, bồi dưỡng, cập nhật kiến thức và cấp chứng chỉ nghiệp vụ thẩm định giá và Thông tư số 38/2024/TT-BTC ngày 16/5/2024 quy định về đánh giá hoạt động doanh nghiệp thẩm định giá; trích lập dự phòng rủi ro nghề nghiệp, chế độ báo cáo về hoạt động thẩm định giá của doanh nghiệp thẩm định giá và chi phí phục vụ cho việc thẩm định giá của hội đồng thẩm định giá",
+   "issued": "2026-12-24",
+   "status": "xong",
+   "error": null,
+   "amends": [
+    "34/2024/TT-BTC",
+    "39/2024/TT-BTC",
+    "38/2024/TT-BTC"
+   ],
+   "articles": 11,
+   "applied": 11,
+   "instructions": 13
   },
   {
    "id": "220839",
@@ -685,6 +864,18 @@
    "articles": 26,
    "applied": 0,
    "instructions": 26
+  },
+  {
+   "id": "220645",
+   "number": "33/2026/QH16",
+   "title": "Luật sửa đổi, bổ sung một số điều của Luật Thuế thu nhập doanh nghiệp, Luật Thuế sử dụng đất phi nông nghiệp, Luật Thuế thu nhập cá nhân",
+   "issued": "2026-11-20",
+   "status": "xong",
+   "error": null,
+   "amends": [],
+   "articles": 15,
+   "applied": 0,
+   "instructions": 15
   },
   {
    "id": "220301",

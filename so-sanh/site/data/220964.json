@@ -1,0 +1,2292 @@
+{
+ "id": "220964",
+ "number": "459/2026/NĐ-CP",
+ "title": "Sửa đổi, bổ sung một số điều của Nghị định số 172/2025/NĐ-CP ngày 30 tháng 6 năm 2025 của Chính phủ quy định về xử lý kỷ luật cán bộ, công chức, được sửa đổi, bổ sung bởi Nghị định số 251/2025/NĐ-CP ngày 23 tháng 9 năm 2025 của Chính phủ",
+ "issued": "2026-12-28",
+ "pdf": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/459_2026_ndcp_28122026-signed.signed.pdf",
+ "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=220964",
+ "sections": [
+  {
+   "heading": "Điều 2. Sửa đổi, bổ sung Điều 3",
+   "target": {
+    "number": "172/2025/NĐ-CP",
+    "title": "Quy định về xử lý kỷ luật cán bộ, công chức",
+    "pdf": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/7/172nd.signed.pdf",
+    "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=214325"
+   },
+   "articles": [
+    {
+     "num": "3",
+     "heading": "Điều 3. Các trường hợp chưa xem xét, xử lý kỷ luật",
+     "status": "sửa",
+     "rows": [
+      {
+       "old": [
+        [
+         "=",
+         "Điều 3. Các trường hợp chưa xem xét xử lý kỷ luật"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "Điều 3. Các trường hợp chưa xem xét"
+        ],
+        [
+         "+",
+         ","
+        ],
+        [
+         "=",
+         " xử lý kỷ luật"
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "=",
+         "1. Cán bộ, công chức đang trong thời gian điều trị bệnh hiểm nghèo hoặc đang "
+        ],
+        [
+         "-",
+         "mắt"
+        ],
+        [
+         "=",
+         " khả năng nhận thức"
+        ],
+        [
+         "-",
+         "; bị ôm"
+        ],
+        [
+         "=",
+         " nặng đang điều trị nội trú tại bệnh viện có xác nhận của cơ quan y tế có thẩm quyền."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "1. Cán bộ, công chức đang trong thời gian điều trị bệnh hiểm nghèo hoặc đang "
+        ],
+        [
+         "+",
+         "mất"
+        ],
+        [
+         "=",
+         " khả năng nhận thức"
+        ],
+        [
+         "+",
+         " hoặc bị ốm"
+        ],
+        [
+         "=",
+         " nặng đang điều trị nội trú tại bệnh viện"
+        ],
+        [
+         "+",
+         ","
+        ],
+        [
+         "=",
+         " có xác nhận của cơ quan y tế có thẩm quyền"
+        ],
+        [
+         "+",
+         " (bệnh viện đa khoa khu vực và tương đương trở lên), trừ trường hợp sức khỏe ổn định (được ra viện)"
+        ],
+        [
+         "=",
+         "."
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "=",
+         "2. Cán bộ, công chức là nữ giới đang trong thời gian mang thai, nghỉ thai sản, đang nuôi con "
+        ],
+        [
+         "-",
+         "đưới"
+        ],
+        [
+         "=",
+         " 12 tháng tuổi hoặc cán bộ, công chức là nam giới (trong trường hợp vợ chết hoặc vợ không "
+        ],
+        [
+         "-",
+         "thê"
+        ],
+        [
+         "=",
+         " nuôi con vì sự kiện bất khả kháng hoặc trở ngại khách quan theo quy định của Bộ luật Dân sự và pháp luật "
+        ],
+        [
+         "-",
+         "vê"
+        ],
+        [
+         "=",
+         " tình trạng khẩn cấp) đang nuôi con dưới 12 tháng tuổi, trừ trường hợp người có hành vi vi phạm có văn bản đề nghị xem xét xử lý kỹ luật."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "2. Cán bộ, công chức là nữ giới đang trong thời gian mang thai, nghỉ thai sản, đang nuôi con "
+        ],
+        [
+         "+",
+         "dưới"
+        ],
+        [
+         "=",
+         " 12 tháng tuổi hoặc cán bộ, công chức là nam giới (trong trường hợp vợ chết hoặc vợ không "
+        ],
+        [
+         "+",
+         "thể"
+        ],
+        [
+         "=",
+         " nuôi con vì sự kiện bất khả kháng hoặc trở ngại khách quan theo quy định của Bộ luật Dân sự và pháp luật "
+        ],
+        [
+         "+",
+         "về"
+        ],
+        [
+         "=",
+         " tình trạng khẩn cấp) đang nuôi con dưới 12 tháng tuổi, trừ trường hợp người có hành vi vi phạm có văn bản đề nghị xem xét xử lý kỹ luật."
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "=",
+         "3. Cán bộ, công chức đang bị khởi tố, tạm giữ, tạm giam chờ kết luận của cơ quan có thẩm quyền điều tra, truy"
+        ],
+        [
+         "-",
+         "."
+        ],
+        [
+         "=",
+         " tố, xét xử về hành vi vi phạm pháp luật; trừ trường hợp theo quyết định của cấp có thẩm quyền."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "3. Cán bộ, công chức đang bị khởi tố, tạm giữ, tạm giam chờ kết luận của cơ quan có thẩm quyền điều tra, truy tố, xét xử về hành vi vi phạm pháp luật; trừ trường hợp theo quyết định của cấp có thẩm quyền."
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "4. Cán bộ, công chức bị tuyên bố mắt tích nếu phát hiện vi phạm vẫn phải xem xét, kết luận nhưng chưa xử lý kỷ luật, khi phát hiện cán bộ, công chức đó còn sông thì thi hành kỷ luật theo quy định."
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "5. Cán bộ, công chức đang trong thời gian cơ quan có thẩm quyền thẩm tra, xác minh hành vi vi phạm phát sinh trong quá trình thực hiện đề xuất đổi mới, sáng tạo vì lợi ích chung thì chưa xem xét xử lý kỷ luật cho đến khi có kết luận của cơ quan có thẩm quyền.\n: 6. Các trường hợp chưa xem xét xử lý kỷ luật khác theo nghị quyết của Quốc hội hoặc quy định của pháp luật."
+        ]
+       ],
+       "same": false
+      }
+     ]
+    },
+    {
+     "num": "4",
+     "heading": "Điều 4. Các trường hợp loại trừ trách nhiệm kỷ luật, miễn trách nhiệm kỷ luật, giảm nhẹ mức kỷ luật, tăng nặng mức kỷ luật",
+     "status": "sửa",
+     "rows": [
+      {
+       "old": [
+        [
+         "=",
+         "Điều 4. Các trường hợp loại trừ "
+        ],
+        [
+         "-",
+         "kỹ luật; miễn kỹ luật hoặc"
+        ],
+        [
+         "=",
+         " giảm nhẹ, tăng nặng mức kỷ luật"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "Điều 4. Các trường hợp loại trừ "
+        ],
+        [
+         "+",
+         "trách nhiệm kỷ luật, miễn trách nhiệm kỷ luật,"
+        ],
+        [
+         "=",
+         " giảm nhẹ"
+        ],
+        [
+         "+",
+         " mức kỷ luật"
+        ],
+        [
+         "=",
+         ", tăng nặng mức kỷ luật"
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "=",
+         "1. Các trường hợp "
+        ],
+        [
+         "-",
+         "loại trừ kỷ luật được thực hiện theo quy định của Bộ luật Hình sự và các quy định của pháp luật khác có liên quan.\n- 2. Trường hợp vi phạm có một hoặc một số tình tiết sau"
+        ],
+        [
+         "=",
+         " thì được "
+        ],
+        [
+         "-",
+         "miễn kỹ"
+        ],
+        [
+         "=",
+         " luật:"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "1."
+        ],
+        [
+         "+",
+         " Cán bộ, công chức có hành vi vi phạm thuộc một trong"
+        ],
+        [
+         "=",
+         " các trường hợp "
+        ],
+        [
+         "+",
+         "sau đây"
+        ],
+        [
+         "=",
+         " thì được "
+        ],
+        [
+         "+",
+         "loại trừ trách nhiệm kỷ"
+        ],
+        [
+         "=",
+         " luật:"
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "=",
+         "a) Được cơ quan có thẩm quyền xác nhận tình trạng mắt năng lực hành vi dân sự "
+        ],
+        [
+         "-",
+         "khi có"
+        ],
+        [
+         "=",
+         " hành vi vi phạm;"
+        ],
+        [
+         "-",
+         "\n. b) Phải chấp hành quyết định của cấp trên theo quy định tại khoản 5 Điều 7 Luật Cán bộ, công chức năm 2025;"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "a) Được cơ quan có thẩm quyền xác nhận tình trạng mắt năng lực hành vi dân sự "
+        ],
+        [
+         "+",
+         "tại thời điêm thực hiện"
+        ],
+        [
+         "=",
+         " hành vi vi phạm;"
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "b) Được cấp có thẩm quyền xác nhận vi phạm trong tình thế cấp thiết, do sự kiện bất khả kháng hoặc trở ngại khách quan theo quy định của Bộ luật Dân sự và pháp luật về tình trạng khân cập trong thực hiện nhiệm vụ;"
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "=",
+         "c) Được cấp có thẩm quyền "
+        ],
+        [
+         "-",
+         "xác nhận vi phạm trong tình thế cấp thiết, do"
+        ],
+        [
+         "=",
+         " sự kiện bất khả kháng"
+        ],
+        [
+         "-",
+         " hoặc trở ngại khách quan theo quy định của Bộ luật Dân sự và pháp luật về tình trạng khẩn cấp khi thi hành công vụ;"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "c)"
+        ],
+        [
+         "+",
+         " Thực hiện đề xuất về nghiên cứu khoa học, phát triển công nghệ và đổi mới, sáng tạo, chuyển đổi số được cơ quan có thẩm quyền cho phép và thực hiện đúng chủ trương nhưng có rủi ro, thiệt hại xảy ra đã được nhận diện, dự báo và chấp nhận trong giới hạn"
+        ],
+        [
+         "=",
+         " được cấp có thẩm quyền "
+        ],
+        [
+         "+",
+         "phê duyệt hoặc rủi ro, thiệt hại phát sinh do nguyên nhân, trở ngại khách quan,"
+        ],
+        [
+         "=",
+         " sự kiện bất khả kháng"
+        ],
+        [
+         "+",
+         "; có động cơ trong sáng, vì lợi ích chung, không vụ lợi, tham nhũng, tiêu cực; tuân thủ và thực hiện đúng, đầy đủ thẩm quyền, trình tự, thủ tục, nội dung, phạm vi, phương án được cấp có thẩm quyền phê duyệt; thực hiện kịp thời và đầy đủ các biện pháp cần thiết để nhận diện, phòng ngừa, kiểm soát, giảm thiểu và khắc phục rủi ro, thiệt hại;"
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "=",
+         "d) "
+        ],
+        [
+         "-",
+         "Đã thực hiện theo đúng"
+        ],
+        [
+         "=",
+         " quy định "
+        ],
+        [
+         "-",
+         "về thẩm quyền, trình tự, thủ tục, không vụ lợi trong quá trình thực hiện nhiệm vụ nhưng có gây ra thiệt hại vì lý do khách quan;"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "d) "
+        ],
+        [
+         "+",
+         "Các trường hợp được loại trừ trách nhiệm kỷ luật khác theo nghị quyết của Quốc hội hoặc"
+        ],
+        [
+         "=",
+         " quy định "
+        ],
+        [
+         "+",
+         "của pháp luật."
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "-",
+         "đ) Thực hiện đề xuất về đổi mới, sáng tạo được cơ quan có thẩm quyền cho phép và được cấp có thẩm quyền xác định đã thực hiện đúng chủ trương, có động cơ trong sáng, vì lợi ích chung nhưng có thiệt hại xảy ra."
+        ]
+       ],
+       "new": null,
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "-",
+         "e) Có hành vi vi phạm đến mức bị xử lý kỷ luật nhưng đã qua đời."
+        ]
+       ],
+       "new": null,
+       "same": false
+      },
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "2. Cán bộ, công chức có hành vi vi phạm đến mức phải xem xét xử lý kỷ luật nhưng được miễn trách nhiệm kỷ luật trong các trường hợp sau đây:\n... 9) Do chấp hành chủ trương, quyết định, mệnh lệnh sai trái của tổ chức, cập trên hoặc do bị ép buộc nhưng đã chủ động, kịp thời báo cáo bằng văn\nbản với tổ chức, cơ quan có thẩm quyền biết ý kiến, đề xuất của mình trước khi thực hiện;"
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "b) Đã thực hiện đúng quy định về thẩm quyền, trình tự, thủ tục, không vụ lợi trong quá trình thực hiện nhiệm vụ nhưng gây thiệt hại do nguyên nhân khách quan, không thể dự báo, khi đã áp dụng đầy đủ các biện pháp cần thiết;"
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "c) Thực hiện đề xuất về nghiên cứu khoa học, phát triển công nghệ và đổi mới, sáng tạo, chuyển đổi số được cơ quan có thẩm quyền cho phép và thực hiện đúng chủ trương nhưng có rủi ro, thiệt hại xảy ra do sai sót không cố ý, không vụ lợi, có động cơ trong sáng, vì lợi ích chung, không tham những, tiêu\ncực, không có hành vi gian lận. Đã chủ động báo cáo cấp có thẩm quyền, thực hiện đầy đủ các biện pháp phòng ngừa, kiểm soát, giảm thiểu và khắc phục tôi đa hậu quả;"
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "đ) Có hành vi vi phạm đến mức bị xử lý kỷ luật nhưng đã qua đời, trừ trường hợp theo quyết định của cấp có thẩm quyền;"
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "đ) Các trường hợp được miễn trách nhiệm kỷ luật khác theo nghị quyết của Quốc hội hoặc quy định của pháp luật."
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "=",
+         "3. Trường hợp vi phạm có một hoặc một số tình tiết sau thì được giảm nhẹ mức kỷ luật:"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "3. Trường hợp vi phạm có một hoặc một số tình tiết sau thì được giảm nhẹ mức kỷ luật:"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "a) Chủ động báo cáo vi phạm, tự giác nhận trách nhiệm cá nhân về khuyết điểm, vi phạm và tự nhận hình thức "
+        ],
+        [
+         "-",
+         "kỹ"
+        ],
+        [
+         "=",
+         " luật tương xứng với nội dung, tính chất, mức độ vi phạm trước và trong quá trình kiểm tra, giám sát;"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "a) Chủ động"
+        ],
+        [
+         "+",
+         ", kịp thời"
+        ],
+        [
+         "=",
+         " báo cáo vi phạm, tự giác nhận trách nhiệm cá nhân về khuyết điểm, vi phạm và tự nhận hình thức "
+        ],
+        [
+         "+",
+         "kỷ"
+        ],
+        [
+         "=",
+         " luật tương xứng với nội dung, tính chất, mức độ vi phạm trước và trong quá trình kiểm tra, giám sát;"
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "=",
+         "b) Chủ động cung cấp thông tin, hồ sơ, tài liệu, phản ánh đầy đủ, trung thực về những người cùng vi phạm;"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "b) Chủ động cung cấp thông tin, hồ sơ, tài liệu"
+        ],
+        [
+         "+",
+         ", chứng cứ"
+        ],
+        [
+         "=",
+         ", phản ánh đầy đủ, trung thực về những người cùng vi phạm;"
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "=",
+         "c) Chủ động chấm dứt hành vi vi phạm, tích cực tham gia ngăn chặn hành vi vi phạm; tự giác nộp tài sản "
+        ],
+        [
+         "-",
+         "tham nhũng,"
+        ],
+        [
+         "=",
+         " bồi thường thiệt hại, khắc phục hậu quả "
+        ],
+        [
+         "-",
+         "đo mình gây ra."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "c) Chủ động chấm dứt hành vi vi phạm, tích cực tham gia ngăn chặn hành vi vi phạm; tự giác nộp tài sản "
+        ],
+        [
+         "+",
+         "do tham những, lãng phí, tiêu cực;"
+        ],
+        [
+         "=",
+         " bồi thường thiệt hại, khắc phục hậu quả "
+        ],
+        [
+         "+",
+         "do mình đây ra;\n„ đ) Vi phạm khi thực hiện chủ trương đổi mới, sáng tạo được cấp có thẩm quyền cho phép theo quy định, không thuộc trường hợp quy định tại điểm c khoản 1 và điểm c khoản 2 Điều này;"
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "đ) Cán bộ, công chức là thương binh, người có công hoặc con đẻ của liệt sĩ, thương binh, người có công;\n. e) Các trường hợp được giảm nhẹ mức kỷ luật khác theo nghị quyết của Quốc hội hoặc quy định của pháp luật."
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "=",
+         "4. Trường hợp vi phạm có một hoặc một số tình tiết sau thì bị tăng nặng mức kỷ luật:"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "4. Trường hợp vi phạm có một hoặc một số tình tiết sau thì bị tăng nặng mức kỷ luật:"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "a) Đã được cơ quan, tổ chức, đơn vị yêu cầu kiểm điểm nhưng không thực hiện, không sửa chữa khuyết điểm, vi phạm"
+        ],
+        [
+         "-",
+         "."
+        ],
+        [
+         "=",
+         " Không tự giác nhận khuyết điểm, vi phạm, hình thức kỷ luật tương xứng với nội dung, tính chất, mức độ vi phạm; gây thiệt hại "
+        ],
+        [
+         "-",
+         "về vật chất"
+        ],
+        [
+         "=",
+         " phải bồi hoàn nhưng không bồi hoàn, không khắc phục hậu quả hoặc khắc phục không đúng yêu "
+        ],
+        [
+         "-",
+         "câu"
+        ],
+        [
+         "=",
+         " của cơ quan có thẩm quyền, không tự giác nộp lại tiền, tài sản "
+        ],
+        [
+         "-",
+         "đo"
+        ],
+        [
+         "=",
+         " vi phạm mà có;"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "a) Đã được cơ quan, tổ chức, đơn vị yêu cầu kiểm điểm nhưng không thực hiện, không sửa chữa khuyết điểm, vi phạm"
+        ],
+        [
+         "+",
+         ";"
+        ],
+        [
+         "=",
+         " không tự giác nhận khuyết điểm, vi phạm, hình thức kỷ luật tương xứng với nội dung, tính chất, mức độ vi phạm; gây thiệt hại "
+        ],
+        [
+         "+",
+         "vê vật chât"
+        ],
+        [
+         "=",
+         " phải bồi hoàn nhưng không bồi hoàn, không khắc phục hậu quả hoặc khắc phục không đúng yêu "
+        ],
+        [
+         "+",
+         "cầu"
+        ],
+        [
+         "=",
+         " của cơ quan có thẩm quyền, không tự giác nộp lại tiền, tài sản "
+        ],
+        [
+         "+",
+         "do"
+        ],
+        [
+         "=",
+         " vi phạm mà có;"
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "=",
+         "b) "
+        ],
+        [
+         "-",
+         "Đối"
+        ],
+        [
+         "=",
+         " phó, quanh co, cản trở quá trình kiểm tra, giám sát, thanh tra, kiểm toán, "
+        ],
+        [
+         "-",
+         "điều"
+        ],
+        [
+         "=",
+         " tra, truy tố, xét xử, thi hành án. Bao che cho người vi phạm; đe dọa, trù "
+        ],
+        [
+         "-",
+         "đập"
+        ],
+        [
+         "=",
+         ", trả thù người đấu tranh, tố cáo, người làm chứng, người cung cấp tài liệu, chứng cứ vi phạm;"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "b) "
+        ],
+        [
+         "+",
+         "Đôi"
+        ],
+        [
+         "=",
+         " phó, quanh co, cản trở quá trình kiểm tra, giám sát, thanh tra, kiểm toán, "
+        ],
+        [
+         "+",
+         "điêu"
+        ],
+        [
+         "=",
+         " tra, truy tố, xét xử, thi hành án. Bao che cho người vi phạm; đe dọa, trù "
+        ],
+        [
+         "+",
+         "dập"
+        ],
+        [
+         "=",
+         ", trả thù người đấu tranh, tố cáo, người làm chứng, người cung cấp tài liệu, chứng cứ vi phạm;"
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "=",
+         "c) Vi phạm có tổ chức, là người chủ mưu; cung cấp thông tin, báo cáo sai sự thật; ngăn cản người khác cung "
+        ],
+        [
+         "-",
+         "cập"
+        ],
+        [
+         "=",
+         " chứng cứ vi phạm"
+        ],
+        [
+         "-",
+         ";"
+        ],
+        [
+         "=",
+         " che giấu, sửa chữa, tiêu hủy chứng cứ, tạo lập tài liệu, hồ sơ, chứng cứ giả;"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "c) Vi phạm có tổ chức, là người chủ mưu; cung cấp thông tin, báo cáo sai sự thật; ngăn cản người khác cung "
+        ],
+        [
+         "+",
+         "cấp"
+        ],
+        [
+         "=",
+         " chứng cứ vi phạm"
+        ],
+        [
+         "+",
+         ","
+        ],
+        [
+         "=",
+         " che giấu, sửa chữa, tiêu hủy chứng cứ, tạo lập tài liệu, hồ sơ, chứng cứ giả;"
+        ],
+        [
+         "+",
+         " xóa dữ liệu, lợi dụng khoa học, công nghệ, chuyên đổi số để hợp thức hóa, che giấu hồ sơ, tài liệu liên quan đến vi phạm;"
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "=",
+         "d) Lợi dụng chức vụ, quyền hạn, lợi dụng "
+        ],
+        [
+         "-",
+         "tỉnh trạng khân"
+        ],
+        [
+         "=",
+         " cấp, thiên tai, "
+        ],
+        [
+         "-",
+         "hoả"
+        ],
+        [
+         "=",
+         " hoạn, dịch bệnh thực hiện chính sách an sinh xã hội và quốc phòng, an ninh để trục lợi. Ép buộc, vận động, tổ chức, tiếp tay cho người khác cùng vi phạm"
+        ],
+        [
+         "-",
+         "."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "d) Lợi dụng chức vụ, quyền hạn, lợi dụng "
+        ],
+        [
+         "+",
+         "tình trạng khẩn"
+        ],
+        [
+         "=",
+         " cấp, thiên tai, "
+        ],
+        [
+         "+",
+         "hỏa"
+        ],
+        [
+         "=",
+         " hoạn, dịch bệnh"
+        ],
+        [
+         "+",
+         ","
+        ],
+        [
+         "=",
+         " thực hiện chính sách an sinh xã hội và quốc phòng, an ninh"
+        ],
+        [
+         "+",
+         ", lợi dụng cơ chế, chính sách thí điểm, đặc thù, chủ trương khuyến khích và bảo vệ cán bộ năng động, sáng tạo, dám nghĩ, dám làm, dám chịu trách nhiệm vì lợi ích chung"
+        ],
+        [
+         "=",
+         " để trục lợi"
+        ],
+        [
+         "+",
+         " hoặc thực hiện hành vi vi phạm pháp luật"
+        ],
+        [
+         "=",
+         ". Ép buộc, vận động, tổ chức, tiếp tay cho người khác cùng vi phạm"
+        ],
+        [
+         "+",
+         ";"
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "đ) Các Loa hợp tăng nặng mức kỷ luật khác theo quyết định của cấp có thẩm quyền."
+        ]
+       ],
+       "same": false
+      }
+     ]
+    },
+    {
+     "num": "5",
+     "heading": "Điều 5. Thời hiệu, thời hạn xử lý kỷ luật",
+     "status": "sửa",
+     "rows": [
+      {
+       "old": [
+        [
+         "=",
+         "Điều 5. Thời hiệu, thời hạn xử lý kỷ luật"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "Điều 5. Thời hiệu, thời hạn xử lý kỷ luật"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "1. Thời hiệu xử lý kỷ luật "
+        ],
+        [
+         "-",
+         "là thời hạn mà khi hết thời hạn đó thì"
+        ],
+        [
+         "=",
+         " cán bộ, công chức"
+        ],
+        [
+         "-",
+         ", người đã thôi việc, nghỉ hưu có hành vì vi phạm không bị xử lý kỷ luật"
+        ],
+        [
+         "=",
+         ". Thời hiệu xử lý kỷ luật được tính từ thời điểm có hành vi vi phạm cho đến thời điểm cấp có thẩm quyền "
+        ],
+        [
+         "-",
+         "ra thông báo bằng văn bản về việc xem xét xử lý"
+        ],
+        [
+         "=",
+         " kỷ luật. Trường hợp có hành vi vi phạm mới trong thời hạn để tính thời hiệu xử lý kỷ luật theo quy định thì thời hiệu xử lý kỷ luật đối với hành vi vi phạm cũ được tính lại kế từ thời điểm xảy ra hành vi "
+        ],
+        [
+         "-",
+         "vị"
+        ],
+        [
+         "=",
+         " phạm mới."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "1. Thời hiệu xử lý kỷ luật "
+        ],
+        [
+         "+",
+         "thực hiện theo quy định tại khoản 1 Điều 37 Luật"
+        ],
+        [
+         "=",
+         " Cán bộ, công chức"
+        ],
+        [
+         "+",
+         " năm 2025"
+        ],
+        [
+         "=",
+         ". Thời hiệu xử lý kỷ luật được tính từ thời điểm có hành vi vi phạm cho đến thời điểm cấp có thẩm quyền "
+        ],
+        [
+         "+",
+         "kết luận vi phạm đến mức phải thi hành"
+        ],
+        [
+         "=",
+         " kỷ luật. Trường hợp có hành vi vi phạm mới trong thời hạn để tính thời hiệu xử lý kỷ luật theo quy định thì thời hiệu xử lý kỷ luật đối với hành vi vi phạm cũ được tính lại kế từ thời điểm xảy ra hành vi "
+        ],
+        [
+         "+",
+         "vi"
+        ],
+        [
+         "=",
+         " phạm mới."
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "=",
+         "2. Xác định thời điểm có hành vi vi phạm: 8) Đối với hành vi vi phạm xác định được thời điểm chấm dứt thì thời điêm có hành vi vị phạm được tính từ thời điểm châm dứt;"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "2. Xác định thời điểm có hành vi vi phạm: 8) Đối với hành vi vi phạm xác định được thời điểm chấm dứt thì thời điêm có hành vi vị phạm được tính từ thời điểm châm dứt;"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "b) Đối với hành vi vi phạm không xác định được thời điểm chấm dứt thì thời điểm có hành vi vi phạm được tính từ thời điểm có kết luận của cấp có thẩm quyền."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "b) Đối với hành vi vi phạm không xác định được thời điểm chấm dứt thì thời điểm có hành vi vi phạm được tính từ thời điểm có kết luận của cấp có thẩm quyền."
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "3. Trừ trường hợp quy định tại khoản 4 Điều này, thời hiệu xử lý kỷ luật được quy định như sau:"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "3. Trừ trường hợp quy định tại khoản 4 Điều này, thời hiệu xử lý kỷ luật được quy định như sau:"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "a) 05 năm (60 tháng) đối với hành vi vi phạm đến mức phải kỷ luật bằng hình thức khiển trách;"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "a) 05 năm (60 tháng) đối với hành vi vi phạm đến mức phải kỷ luật bằng hình thức khiển trách;"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "b) 10 năm (120 tháng) đối với hành vi vi phạm không thuộc trường hợp quy định tại điểm a khoản này."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "b) 10 năm (120 tháng) đối với hành vi vi phạm không thuộc trường hợp quy định tại điểm a khoản này."
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "4. Các hành vị vị phạm không áp dụng thời hiệu xử lý kỹ luật:"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "4. Các hành vị vị phạm không áp dụng thời hiệu xử lý kỹ luật:"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "a) Cán bộ, công chức là đảng viên có hành vị vị phạm đến mức phải kỷ luật băng hình thức khai trừ;"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "a) Cán bộ, công chức là đảng viên có hành vị vị phạm đến mức phải kỷ luật băng hình thức khai trừ;"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "b) Có hành vi vị phạm quy định về công tác bảo vệ chính trị nội bộ;"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "b) Có hành vi vị phạm quy định về công tác bảo vệ chính trị nội bộ;"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "c) Có hành vi xâm hại đến lợi ích quốc gia, dân tộc trong lĩnh vực quốc phòng, an ninh, đôi ngoại;"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "c) Có hành vi xâm hại đến lợi ích quốc gia, dân tộc trong lĩnh vực quốc phòng, an ninh, đôi ngoại;"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "d) Sử dụng văn bằng, chứng chỉ, giấy chứng nhận, xác nhận giả hoặc không hợp pháp."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "d) Sử dụng văn bằng, chứng chỉ, giấy chứng nhận, xác nhận giả hoặc không hợp pháp."
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "5. Thời hạn xử lý kỷ luật đối với cán bộ, công chức là khoảng thời gian từ khi phát hiện hành vi vi phạm của cán bộ, công chức đến khi có quyết định xử lý kỷ luật của cấp có thẩm quyền.\nThời hạn xử lý kỷ luật không quá 90 ngày; trường hợp vụ việc có tình tiết phức tạp cần có thời gian thanh tra, kiểm tra để xác minh làm rõ thêm thì thời hạn xử lý kỷ luật có thể kéo đài nhưng không quá 150 ngày.\nCấp có thẩm quyền xử lý kỷ luật phải bảo đảm xử lý kỷ luật trong thời hạn theo quy định. Nếu hết thời hạn xử lý kỷ luật mà chưa ban hành quyết định xử lý kỷ luật thì chịu trách nhiệm về việc chậm ban hành theo quy định của Đảng và pháp luật có liên quan và phải ban hành quyết định xử lý kỷ luật nếu hành vi vi phạm còn trong thời hiệu."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "5. Thời hạn xử lý kỷ luật đối với cán bộ, công chức là khoảng thời gian từ khi phát hiện hành vi vi phạm của cán bộ, công chức đến khi có quyết định xử lý kỷ luật của cấp có thẩm quyền.\nThời hạn xử lý kỷ luật không quá 90 ngày; trường hợp vụ việc có tình tiết phức tạp cần có thời gian thanh tra, kiểm tra để xác minh làm rõ thêm thì thời hạn xử lý kỷ luật có thể kéo đài nhưng không quá 150 ngày.\nCấp có thẩm quyền xử lý kỷ luật phải bảo đảm xử lý kỷ luật trong thời hạn theo quy định. Nếu hết thời hạn xử lý kỷ luật mà chưa ban hành quyết định xử lý kỷ luật thì chịu trách nhiệm về việc chậm ban hành theo quy định của Đảng và pháp luật có liên quan và phải ban hành quyết định xử lý kỷ luật nếu hành vi vi phạm còn trong thời hiệu."
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "6. Không tính vào thời hiệu, thời hạn xử lý kỹ luật đối với:"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "6. Không tính vào thời hiệu, thời hạn xử lý kỹ luật đối với:"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "a) Thời gian chưa xem xét xử lý kỷ luật đối với các trường hợp quy định tại Điều 3 Nghị định này;"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "a) Thời gian chưa xem xét xử lý kỷ luật đối với các trường hợp quy định tại Điều 3 Nghị định này;"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "b) Thời gian điều tra, truy tố, xét xử theo thủ tục tố tụng hình sự (nếu có);\n©) Thời gian thực hiện khiếu nại hoặc khởi kiện vụ án hành chính tại Tòa án về quyết định xử lý kỷ luật cho đên khi ra quyệt định xử lý ký luật thay thê.\n- - Chương II CÁC HÀNH VI VI PHẠM VÀ HÌNH THỨC KỶ LUẬT ĐÓI VỚI CÁN BỘ, CÔNG CHỨC"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "b) Thời gian điều tra, truy tố, xét xử theo thủ tục tố tụng hình sự (nếu có);\n©) Thời gian thực hiện khiếu nại hoặc khởi kiện vụ án hành chính tại Tòa án về quyết định xử lý kỷ luật cho đên khi ra quyệt định xử lý ký luật thay thê.\n- - Chương II CÁC HÀNH VI VI PHẠM VÀ HÌNH THỨC KỶ LUẬT ĐÓI VỚI CÁN BỘ, CÔNG CHỨC"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "*d) Thời gian chưa xem xét xử lý kỷ luật theo nghị quyết của Quốc hội hoặc quy định của pháp luật; thời gian cơ quan có thẩm quyền của Đảng xem xét, quyết định không xử lý kỷ luật, loại trừ trách nhiệm kỷ luật, miễn trách nhiệm kỷ luật, giảm nhẹ mức kỷ luật theo quy định của Đảng không tính vào thời hiệu, thời hạn xử lý ký luật."
+        ]
+       ],
+       "same": false
+      }
+     ]
+    },
+    {
+     "num": "8",
+     "heading": "Điều 8. Áp dụng hình thức kỷ luật khiển trách đối với cán bộ, công chức",
+     "status": "sửa",
+     "rows": [
+      {
+       "old": [
+        [
+         "=",
+         "Điều 8. Áp dụng hình thức kỷ luật khiển trách đối với cán bộ, công chức"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "Điều 8. Áp dụng hình thức kỷ luật khiển trách đối với cán bộ, công chức"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "Hình thức kỷ luật khiển trách áp dụng đối với cán bộ, công chức có hành vi vi phạm lần đầu, gây hậu quả ít nghiêm trọng, trừ các hành vi vi phạm quy định tại khoản 3 Điều 9 Nghị định này, thuộc một trong các trường hợp sau đây:"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "Hình thức kỷ luật khiển trách áp dụng đối với cán bộ, công chức có hành vi vi phạm lần đầu, gây hậu quả ít nghiêm trọng, trừ các hành vi vi phạm quy định tại khoản 3 Điều 9 Nghị định này, thuộc một trong các trường hợp sau đây:"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "1. Vi phạm các quy định về nghĩa vụ của cán bộ, công chức; những việc cán bộ, công chức không được làm; vi phạm đạo đức công vụ, văn hóa giao tiếp ở công sở, giao tiếp với Nhân dân; vi phạm nội quy, quy chế của cơ quan, tổ chức, đơn vị."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "1. Vi phạm các quy định về nghĩa vụ của cán bộ, công chức; những việc cán bộ, công chức không được làm; vi phạm đạo đức công vụ, văn hóa giao tiếp ở công sở, giao tiếp với Nhân dân; vi phạm nội quy, quy chế của cơ quan, tổ chức, đơn vị."
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "2. "
+        ],
+        [
+         "-",
+         "Vị"
+        ],
+        [
+         "=",
+         " phạm quy định của pháp luật về"
+        ],
+        [
+         "-",
+         ":"
+        ],
+        [
+         "=",
+         " phòng, chống tội phạm; phòng, "
+        ],
+        [
+         "-",
+         "chông"
+        ],
+        [
+         "=",
+         " tệ nạn xã hội; trật tự, an toàn xã hội; phòng, "
+        ],
+        [
+         "-",
+         "chông"
+        ],
+        [
+         "=",
+         " tham nhũng"
+        ],
+        [
+         "-",
+         ": thực hành tiệt kiệm, chỗng lãng phí"
+        ],
+        [
+         "=",
+         "."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "2. "
+        ],
+        [
+         "+",
+         "Vi"
+        ],
+        [
+         "=",
+         " phạm quy định của pháp luật về phòng, chống tội phạm; phòng, "
+        ],
+        [
+         "+",
+         "chống"
+        ],
+        [
+         "=",
+         " tệ nạn xã hội; trật tự, an toàn xã hội; phòng, "
+        ],
+        [
+         "+",
+         "chống"
+        ],
+        [
+         "=",
+         " tham nhũng"
+        ],
+        [
+         "+",
+         ", tiêu cực; chống chạy chức, chạy quyền"
+        ],
+        [
+         "=",
+         "."
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "=",
+         "3. Vi phạm quy định về: quy chế tập trung dân chủ; tuyên truyền, phát ngôn; bảo vệ chính trị nội bộ."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "3. Vi phạm quy định về: quy chế tập trung dân chủ; tuyên truyền, phát ngôn; bảo vệ chính trị nội bộ."
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "4. Vi phạm quy định của pháp luật về: đầu tư, xây dựng; đất đai, tài nguyên môi trường; tài chính, kê toán, ngân hàng; quản lý, sử dụng tài sản của Nhà nước và của Nhân dân trái quy định."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "4. Vi phạm quy định của pháp luật về: đầu tư, xây dựng; đất đai, tài nguyên môi trường; tài chính, kê toán, ngân hàng; quản lý, sử dụng tài sản của Nhà nước và của Nhân dân trái quy định."
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "5. Vị phạm quy định khác của Đảng và của pháp luật liên quan đến cán bộ, công chức."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "5. Vị phạm quy định khác của Đảng và của pháp luật liên quan đến cán bộ, công chức."
+        ]
+       ],
+       "same": true
+      }
+     ]
+    },
+    {
+     "num": "16",
+     "heading": "Điều 16. Trình tự, thủ tục xử lý kỷ luật đối với công chức",
+     "status": "sửa",
+     "rows": [
+      {
+       "old": [
+        [
+         "=",
+         "Điều 16. Trình tự, thủ tục xử lý kỷ luật đối với công chức"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "Điều 16. Trình tự, thủ tục xử lý kỷ luật đối với công chức"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "1. Xử lý kỷ luật đối với công chức được thực hiện theo các bước sau đây:"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "1. Xử lý kỷ luật đối với công chức được thực hiện theo các bước sau đây:"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "a) Tổ chức họp kiểm điểm;"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "a) Tổ chức họp kiểm điểm;"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "b) Thành lập Hội đồng kỷ luật;"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "b) Thành lập Hội đồng kỷ luật;"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "c) Cấp có thẩm quyền ra quyết định xử lý kỷ luật."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "c) Cấp có thẩm quyền ra quyết định xử lý kỷ luật."
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "2. Không thực hiện quy định tại điểm a khoản 1 Điều này đối với trường hợp:"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "2. Không thực hiện quy định tại điểm a khoản 1 Điều này đối với trường hợp:"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "a) Xử lý kỷ luật theo quy định tại khoản 10 Điều 2 Nghị định này;"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "a) Xử lý kỷ luật theo quy định tại khoản 10 Điều 2 Nghị định này;"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "b) Xử lý kỷ luật theo quyết định của cấp có thẩm quyền quy định tại khoản 3 Điều 3 Nghị định này hoặc đã tổ chức kiểm điểm theo quy định của pháp luật và cá nhân đã nhận trách nhiệm về hành vi vi phạm của mình."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "b) Xử lý kỷ luật theo quyết định của cấp có thẩm quyền quy định tại khoản 3 Điều 3 Nghị định này hoặc đã tổ chức kiểm điểm theo quy định của pháp luật và cá nhân đã nhận trách nhiệm về hành vi vi phạm của mình."
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "3. Không thực hiện quy định tại điểm a và điểm b khoản 1 Điều này đối với trường hợp:"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "3. Không thực hiện quy định tại điểm a và điểm b khoản 1 Điều này đối với trường hợp:"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "a) Đã có kết luận của cơ quan, tổ chức có thẩm quyền về hành vi vi phạm, trong đó có để xuất cụ thê hình thức kỷ luật theo quy định;"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "a) Đã có kết luận của cơ quan, tổ chức có thẩm quyền về hành vi vi phạm, trong đó có để xuất cụ thê hình thức kỷ luật theo quy định;"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "b) Công chức có hành vi vi phạm pháp luật bị Tòa án kết án phạt tù mà không được hưởng án treo hoặc bị Tòa án kết án về hành vị tham nhũng;\n,©) Đã có quyết định xử lý kỷ luật về đảng, trừ trường hợp cấp có thẩm quyền quyết định thành lập Hội đồng kỷ luật theo quy định tại khoản 6 Điều 2 Nghị định này.\n,_ Các trường hợp quy định tại khoản 2 và khoản 3 Điều này được sử dụng kết luận về hành vi vị phạm (nêu có) mà không phải điều tra, xác minh lại."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "b) Công chức có hành vi vi phạm pháp luật bị Tòa án kết án phạt tù mà không được hưởng án treo hoặc bị Tòa án kết án về hành vị tham nhũng;\n,©) Đã có quyết định xử lý kỷ luật về đảng, trừ trường hợp cấp có thẩm quyền quyết định thành lập Hội đồng kỷ luật theo quy định tại khoản 6 Điều 2 Nghị định này.\n,_ Các trường hợp quy định tại khoản 2 và khoản 3 Điều này được sử dụng kết luận về hành vi vị phạm (nêu có) mà không phải điều tra, xác minh lại."
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "c) Đã có quyết định xử lý kỷ luật về đảng."
+        ]
+       ],
+       "same": false
+      }
+     ]
+    },
+    {
+     "num": "17",
+     "heading": "Điều 17. Tổ chức họp kiếm điểm công chức",
+     "status": "sửa",
+     "rows": [
+      {
+       "old": [
+        [
+         "=",
+         "Điều 17. Tổ chức họp kiếm điểm công chức"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "Điều 17. Tổ chức họp kiếm điểm công chức"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "1. Trách nhiệm tổ chức cuộc họp kiểm điểm"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "1. Trách nhiệm tổ chức cuộc họp kiểm điểm"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "a) Trường hợp người bị kiểm điểm là công chức không giữ chức vụ lãnh đạo, quản lý thì người đứng đầu cơ quan, tổ chức, đơn vị sử dụng công chức chủ trì cuộc họp kiểm điểm. Trường hợp người đứng đầu, tất cả cấp phó của người đứng đầu cơ quan, tổ chức, đơn vị sử dụng công chức thuộc một trong các trường hợp quy định tại khoản 11 Điều 2 Nghị định này hoặc trong cùng vụ việc bị xem xét kỷ luật thì lãnh đạo cơ quan cấp trên trực tiếp của cơ quan, tổ chức, đơn vị sử dụng công chức chủ trì cuộc họp;"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "a) Trường hợp người bị kiểm điểm là công chức không giữ chức vụ lãnh đạo, quản lý thì người đứng đầu cơ quan, tổ chức, đơn vị sử dụng công chức chủ trì cuộc họp kiểm điểm. Trường hợp người đứng đầu, tất cả cấp phó của người đứng đầu cơ quan, tổ chức, đơn vị sử dụng công chức thuộc một trong các trường hợp quy định tại khoản 11 Điều 2 Nghị định này hoặc trong cùng vụ việc bị xem xét kỷ luật thì lãnh đạo cơ quan cấp trên trực tiếp của cơ quan, tổ chức, đơn vị sử dụng công chức chủ trì cuộc họp;"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "b) Trường hợp người bị kiểm điểm là người đứng đầu hoặc cấp phó của người đứng đầu thì lãnh đạo cơ quan cấp trên trực tiếp của cơ quan, tổ chức, đơn vị nơi công chức công tác có trách nhiệm tổ chức cuộc họp kiểm điểm và quyết định thành phần dự họp."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "b) Trường hợp người bị kiểm điểm là người đứng đầu hoặc cấp phó của người đứng đầu thì lãnh đạo cơ quan cấp trên trực tiếp của cơ quan, tổ chức, đơn vị nơi công chức công tác có trách nhiệm tổ chức cuộc họp kiểm điểm và quyết định thành phần dự họp."
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "-",
+         "2. Thành phần tham dự cuộc họp kiểm điểm"
+        ]
+       ],
+       "new": null,
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "-",
+         "a) Trường hợp cơ quan, tổ chức, đơn vị nơi công chức công tác là đơn vị cầu thành thì thành phần dự hợp là toàn thể công chức của đơn vị cấu thành; đại diện lãnh đạo, cấp ủy cơ quan tham mưu về công tác tổ chức cán bộ của cơ quan, tổ chức, đơn vị sử dụng công chức;\n.b) Trường hợp cơ quan, tổ chức, đơn vị sử dụng công chức không có đơn vị cầu thành thì thành phần dự họp kiếm điểm là toàn thể công chức của cơ quan, tổ chức, đơn vị sử dụng công chức;"
+        ]
+       ],
+       "new": null,
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "-",
+         "c) Trường hợp người bị kiểm điểm là công chức được cử biệt phái thì ngoài thành phân quy định tại điểm a, điểm b khoản này còn phải có đại diện lãnh đạo của cơ quan cử công chức biệt phái."
+        ]
+       ],
+       "new": null,
+       "same": false
+      },
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "2, Thành phần tham dự cuộc họp kiểm điểm công chức không giữ chức vụ lãnh đạo, quản lý"
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "2a. Thành phần tham dự cuộc họp kiểm điểm công chức là người đứng đầu hoặc cấp phó của người đứng đầu"
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "a) Trường hợp cơ quan, tổ chức, đơn vị nơi công chức công tác là đơn vị cấu thành thì thành phần dự họp gồm đại diện lãnh đạo cơ quan cấp trên trực tiếp; toàn thể công chức của đơn vị cấu thành; đại diện lãnh đạo cơ quan tham mưu về công tác tổ chức, cán bộ của cơ quan cấp trên trực tiếp Và cơ quan, tổ chức, đơn vị sử dụng công chức;"
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "b) Trường hợp cơ quan, tổ chức, đơn vị sử dụng công chức không có đơn vị cấu thành thì thành phần dự họp gồm đại diện lãnh đạo cơ quan cấp trên trực tiếp; toàn thể công chức của cơ quan, tổ chức, đơn vị sử dụng công chức; đại diện lãnh đạo, câp Ủy cơ quan tham mưu về công tác tổ chức, cán bộ của cơ quan cấp trên trực tiếp;"
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "e) Trường hợp người bị kiểm điểm là công chức được cử biệt phái thì ngoài thành phần quy định tại điểm a, điểm b khoản này còn phải có đại diện lãnh đạo của cơ quan cử công chức biệt phái."
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "=",
+         "3. Việc tổ chức cuộc hợp kiểm điểm được tiến hành như sau:\n8) Người chủ trì cuộc họp tuyên bố lý do cuộc họp, thông báo hoặc ủy quyền cho cơ quan tham mưu về công tác tổ chức cán bộ thông báo các nội dung: tóm tất về quá trình công tác; hành vi vị phạm; các hình thức xử lý đã ban hành (nếu có); thời điểm xảy ra hành vi vi phạm, thời điểm phát hiện hành vi vi phạm; các tình tiết tăng nặng, giảm nhẹ của người có hành vi vi phạm; thời hiệu và thời hạn xử lý theo quy định của pháp luật;"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "3. Việc tổ chức cuộc hợp kiểm điểm được tiến hành như sau:\n8) Người chủ trì cuộc họp tuyên bố lý do cuộc họp, thông báo hoặc ủy quyền cho cơ quan tham mưu về công tác tổ chức cán bộ thông báo các nội dung: tóm tất về quá trình công tác; hành vi vị phạm; các hình thức xử lý đã ban hành (nếu có); thời điểm xảy ra hành vi vi phạm, thời điểm phát hiện hành vi vi phạm; các tình tiết tăng nặng, giảm nhẹ của người có hành vi vi phạm; thời hiệu và thời hạn xử lý theo quy định của pháp luật;"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "b) Người có hành vi vi phạm trình bày bản kiểm điểm, trong đó nêu rõ hành vi vi phạm và tự nhận hình thức ký luật.\nTrường hợp người có hành vị vi phạm có mặt tại cuộc họp nhưng không làm bản kiêm điểm hoặc vắng mặt nhưng có giấy đề nghị tổ chức cuộc họp vắng mặt thì cuộc họp kiểm điểm vẫn được tiến hành.\nTrường hợp người có hành vi vi phạm vắng mặt ở cuộc họp theo thông báo triệu tập lần thứ 2 thì cuộc họp kiêm điểm vân được tiên hành."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "b) Người có hành vi vi phạm trình bày bản kiểm điểm, trong đó nêu rõ hành vi vi phạm và tự nhận hình thức ký luật.\nTrường hợp người có hành vị vi phạm có mặt tại cuộc họp nhưng không làm bản kiêm điểm hoặc vắng mặt nhưng có giấy đề nghị tổ chức cuộc họp vắng mặt thì cuộc họp kiểm điểm vẫn được tiến hành.\nTrường hợp người có hành vi vi phạm vắng mặt ở cuộc họp theo thông báo triệu tập lần thứ 2 thì cuộc họp kiêm điểm vân được tiên hành."
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "c) Thành viên tham dự cuộc họp phát biểu, nêu rõ ý kiến về các nội dung quy định tại điểm a khoản này. Tại cuộc họp này không tiên hành biêu quyết, bỏ phiêu;"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "c) Thành viên tham dự cuộc họp phát biểu, nêu rõ ý kiến về các nội dung quy định tại điểm a khoản này. Tại cuộc họp này không tiên hành biêu quyết, bỏ phiêu;"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "d) Người chủ trì cuộc họp kết luận.\nNội dung cuộc họp kiểm điểm phải được lập thành biên bản."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "d) Người chủ trì cuộc họp kết luận.\nNội dung cuộc họp kiểm điểm phải được lập thành biên bản."
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "-",
+         "4. Trong thời hạn 03 ngày làm việc, kể từ ngày kết thúc cuộc họp kiểm điểm, người chủ trì cuộc họp gửi báo cáo và biên bản cuộc họp kiêm điệm đên cấp có thẩm quyền xử lý kỷ luật. Báo cáo phải thể hiện rõ các nội dung sau đây:"
+        ]
+       ],
+       "new": null,
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "-",
+         "a) Hành vị vị phạm, tính chất và hậu quả của hành vi vi phạm;"
+        ]
+       ],
+       "new": null,
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "-",
+         "b) Các tình tiết tăng nặng, giảm nhẹ;\nc©) Trách nhiệm của người có hành vi vị phạm;"
+        ]
+       ],
+       "new": null,
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "-",
+         "đ) Thời hiệu, thời hạn xử lý kỷ luật theo quy định của pháp luật;"
+        ]
+       ],
+       "new": null,
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "-",
+         "đ) Kiến nghị về việc xử lý kỷ luật; hình thức kỷ luật (nếu có) và trình tự thực hiện."
+        ]
+       ],
+       "new": null,
+       "same": false
+      },
+      {
+       "old": null,
+       "new": [
+        [
+         "+",
+         "4, Trong thời hạn 05 ngày làm việc, kể từ ngày kết thúc cuộc họp kiểm điêm, người chủ trì cuộc họp gửi báo cáo và biên bản cuộc họp kiêm điêm đên cấp có thẩm quyền xử lý kỷ luật. Báo cáo phải thê hiện rõ các nội dung sau đây:"
+        ]
+       ],
+       "same": false
+      }
+     ]
+    },
+    {
+     "num": "25",
+     "heading": "Điều 25. Các quy định liên quan sau khi có quyết định kỷ luật đối với cán bộ, công chức",
+     "status": "sửa",
+     "rows": [
+      {
+       "old": [
+        [
+         "=",
+         "Điều 25. Các quy định liên quan sau khi có quyết định kỷ luật đối với cán bộ, công chức"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "Điều 25. Các quy định liên quan sau khi có quyết định kỷ luật đối với cán bộ, công chức"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "1. Công chức bị xử lý kỷ luật buộc thôi việc"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "1. Công chức bị xử lý kỷ luật buộc thôi việc"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "a) Công chức bị xử lý kỷ luật buộc thôi việc thì không được hưởng chế độ thôi việc nhưng được cơ quan bảo hiểm xã hội xác nhận thời gian làm việc đã đóng bảo hiểm xã hội để thực hiện chế độ bảo hiểm xã hội theo quy định của pháp luật;"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "a) Công chức bị xử lý kỷ luật buộc thôi việc thì không được hưởng chế độ thôi việc nhưng được cơ quan bảo hiểm xã hội xác nhận thời gian làm việc đã đóng bảo hiểm xã hội để thực hiện chế độ bảo hiểm xã hội theo quy định của pháp luật;"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "b) Cơ quan có thẩm quyền quản lý công chức lưu giữ hồ sơ công chức bị kỷ luật buộc thôi việc có trách nhiệm cung cấp bản tóm tắt lý lịch và nhận xét (có xác nhận) khi công chức đó yêu câu;"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "b) Cơ quan có thẩm quyền quản lý công chức lưu giữ hồ sơ công chức bị kỷ luật buộc thôi việc có trách nhiệm cung cấp bản tóm tắt lý lịch và nhận xét (có xác nhận) khi công chức đó yêu câu;"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "c) Sau 12 tháng, kể từ ngày quyết định ký luật buộc thôi việc có hiệu lực, công chức bị xử lý ký luật buộc thôi việc được quyền đăng ký dự tuyển vào các Cơ quan, tổ chức, đơn vị của Nhà nước. Trường hợp bị xử lý ký luật buộc thôi việc do tham những, tham ô hoặc vi phạm đạo đức công vụ thì không được đăng ký dự tuyển vào các cơ quan hoặc vị trí công tác có liên quan đến nhiệm vụ, công vụ đã đảm nhiệm."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "c) Sau 12 tháng, kể từ ngày quyết định ký luật buộc thôi việc có hiệu lực, công chức bị xử lý ký luật buộc thôi việc được quyền đăng ký dự tuyển vào các Cơ quan, tổ chức, đơn vị của Nhà nước. Trường hợp bị xử lý ký luật buộc thôi việc do tham những, tham ô hoặc vi phạm đạo đức công vụ thì không được đăng ký dự tuyển vào các cơ quan hoặc vị trí công tác có liên quan đến nhiệm vụ, công vụ đã đảm nhiệm."
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "2"
+        ],
+        [
+         "-",
+         "."
+        ],
+        [
+         "=",
+         " Quyết định xử lý "
+        ],
+        [
+         "-",
+         "kỷ"
+        ],
+        [
+         "=",
+         " luật đối với cán bộ, công chức đã được cơ quan, tổ chức, đơn vị có thẩm quyền hoặc Tòa án kết luận là bị oan, sai thì chậm nhất là 10 ngày làm việc kể từ ngày có văn bản kết luận của cơ quan, tổ chức, đơn vị có thẩm quyền hoặc từ ngày quyết định của Tòa án có hiệu lực, người đứng đầu cơ quan, tổ chức, đơn vị nơi cán bộ, công chức làm việc có trách nhiệm công "
+        ],
+        [
+         "-",
+         "bố"
+        ],
+        [
+         "=",
+         " công khai tại cơ quan, tổ chức, đơn vị nơi cán bộ, công chức đang công tác. "
+        ],
+        [
+         "-",
+         ".\n"
+        ],
+        [
+         "=",
+         "Trường hợp đã ban hành quyết định kỷ luật theo"
+        ],
+        [
+         "-",
+         "."
+        ],
+        [
+         "=",
+         " kết luận của bản án phúc thẩm và không có kết luận của cơ quan có thẩm quyền bị oan, sai nhưng sau đó có thay đổi về hình phạt ở bản án mới theo quy định của pháp luật "
+        ],
+        [
+         "-",
+         "vê"
+        ],
+        [
+         "=",
+         " tố tụng thì việc xử lý quyết định kỷ luật đã ban hành do cấp có thẩm quyền xử lý kỷ luật xem xét, quyết định."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "2"
+        ],
+        [
+         "+",
+         ","
+        ],
+        [
+         "=",
+         " Quyết định xử lý "
+        ],
+        [
+         "+",
+         "ký"
+        ],
+        [
+         "=",
+         " luật đối với cán bộ, công chức đã được cơ quan, tổ chức, đơn vị có thẩm quyền hoặc Tòa án kết luận là bị oan, sai thì chậm nhất là 10 ngày làm việc kể từ ngày có văn bản kết luận của cơ quan, tổ chức, đơn vị có thẩm quyền hoặc từ ngày quyết định của Tòa án có hiệu lực, người đứng đầu cơ quan, tổ chức, đơn vị nơi cán bộ, công chức làm việc có trách nhiệm công "
+        ],
+        [
+         "+",
+         "bồ"
+        ],
+        [
+         "=",
+         " công khai tại cơ quan, tổ chức, đơn vị nơi cán bộ, công chức đang công tác. Trường hợp đã ban hành quyết định kỷ luật theo kết luận của bản án phúc thẩm và không có kết luận của cơ quan có thẩm quyền bị oan, sai nhưng sau đó có thay đổi về hình phạt ở bản án mới theo quy định của pháp luật "
+        ],
+        [
+         "+",
+         "về"
+        ],
+        [
+         "=",
+         " tố tụng thì việc xử lý quyết định kỷ luật đã ban hành do cấp có thẩm quyền xử lý kỷ luật xem xét, quyết định."
+        ],
+        [
+         "+",
+         " Việc xin lỗi và phục hồi quyền lợi đối với cán bộ, công chức bị kỷ luật oan được thực hiện theo quy định của cấp có thẩm quyền."
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "=",
+         "3"
+        ],
+        [
+         "-",
+         "."
+        ],
+        [
+         "=",
+         " Công chức bị xử lý kỷ luật bằng hình thức cách chức, buộc thôi việc, sau đó được cơ quan, tổ chức, đơn vị có thẩm quyền hoặc Tòa án kết luận là oan, sai mà vị trí công tác cũ đã bố trí người khác thay thế thì người đứng đầu cơ quan có thẩm quyền có trách nhiệm "
+        ],
+        [
+         "-",
+         "bồ"
+        ],
+        [
+         "=",
+         " trí vào vị trí công tác, chức vụ lãnh đạo, quản lý phù hợp."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "3"
+        ],
+        [
+         "+",
+         ","
+        ],
+        [
+         "=",
+         " Công chức bị xử lý kỷ luật bằng hình thức cách chức, buộc thôi việc, sau đó được cơ quan, tổ chức, đơn vị có thẩm quyền hoặc Tòa án kết luận là oan, sai mà vị trí công tác cũ đã bố trí người khác thay thế thì người đứng đầu cơ quan có thẩm quyền có trách nhiệm "
+        ],
+        [
+         "+",
+         "bố"
+        ],
+        [
+         "=",
+         " trí vào vị trí công tác, chức vụ lãnh đạo, quản lý phù hợp"
+        ],
+        [
+         "+",
+         ", bảo đảm quyền lợi hợp pháp của công chức"
+        ],
+        [
+         "=",
+         "."
+        ]
+       ],
+       "same": false
+      },
+      {
+       "old": [
+        [
+         "=",
+         "4. Trường hợp cơ quan, tổ chức, đơn vị có thẩm quyền giải quyết khiếu nại, tố cáo kết luận việc xử lý kỷ luật công chức tiến hành không đúng quy định về áp dụng hình thức kỷ luật, trình tự, thủ tục và thẩm quyền xử lý kỷ luật thì cấp có thẩm quyền kỷ luật phải ra quyết định hủy bỏ quyết định xử lý kỷ luật đã ban hành; đông thời, cấp có thẩm quyền xử lý kỷ luật phải tiến hành xem xét xử ly kỷ luật công chức theo đúng quy định tại Nghị định này."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "4. Trường hợp cơ quan, tổ chức, đơn vị có thẩm quyền giải quyết khiếu nại, tố cáo kết luận việc xử lý kỷ luật công chức tiến hành không đúng quy định về áp dụng hình thức kỷ luật, trình tự, thủ tục và thẩm quyền xử lý kỷ luật thì cấp có thẩm quyền kỷ luật phải ra quyết định hủy bỏ quyết định xử lý kỷ luật đã ban hành; đông thời, cấp có thẩm quyền xử lý kỷ luật phải tiến hành xem xét xử ly kỷ luật công chức theo đúng quy định tại Nghị định này."
+        ]
+       ],
+       "same": true
+      }
+     ]
+    },
+    {
+     "num": "28",
+     "heading": "Điều 28. Điều khoản chuyển tiếp và áp dụng pháp luật chuyên ngành",
+     "status": "sửa",
+     "rows": [
+      {
+       "old": [
+        [
+         "=",
+         "Điều 28. Điều khoản chuyển tiếp và áp dụng pháp luật chuyên ngành"
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "Điều 28. Điều khoản chuyển tiếp và áp dụng pháp luật chuyên ngành"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "1. Đối với các hành vi vì phạm được xem xét, xử lý trước ngày Nghị định này có hiệu lực thi hành thì tiếp tục áp dụng quy định của pháp luật tại thời điểm xảy ra hành vi vi phạm để xử lý; đối với các hành vi vi phạm xây ra trước ngày Nghị định này có hiệu lực nhưng việc xem xét, xử lý sau ngày Nghị định này có hiệu lực thì áp dụng quy định của Nghị định này hoặc quy định của pháp luật ở thời điểm xảy ra vi phạm nếu có lợi cho cán bộ, công chức có hành vi vi phạm bị xử lý kỷ luật."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "1. Đối với các hành vi vì phạm được xem xét, xử lý trước ngày Nghị định này có hiệu lực thi hành thì tiếp tục áp dụng quy định của pháp luật tại thời điểm xảy ra hành vi vi phạm để xử lý; đối với các hành vi vi phạm xây ra trước ngày Nghị định này có hiệu lực nhưng việc xem xét, xử lý sau ngày Nghị định này có hiệu lực thì áp dụng quy định của Nghị định này hoặc quy định của pháp luật ở thời điểm xảy ra vi phạm nếu có lợi cho cán bộ, công chức có hành vi vi phạm bị xử lý kỷ luật."
+        ]
+       ],
+       "same": true
+      },
+      {
+       "old": [
+        [
+         "=",
+         "2"
+        ],
+        [
+         "-",
+         "."
+        ],
+        [
+         "=",
+         " Các hành vi vi phạm pháp luật về xử lý vi phạm hành chính, phòng, chống tham "
+        ],
+        [
+         "-",
+         "những"
+        ],
+        [
+         "=",
+         " và hình thức xử lý được áp dụng theo quy định của pháp luật chuyên ngành. Trường hợp pháp luật chuyên ngành chưa quy định "
+        ],
+        [
+         "-",
+         "hoặc quy định khác với Nghị định này về cùng một nội dung "
+        ],
+        [
+         "=",
+         "thì áp dụng theo quy định của Nghị định này."
+        ]
+       ],
+       "new": [
+        [
+         "=",
+         "2"
+        ],
+        [
+         "+",
+         ","
+        ],
+        [
+         "=",
+         " Các hành vi vi phạm pháp luật về xử lý vi phạm hành chính, phòng, chống tham "
+        ],
+        [
+         "+",
+         "nhũng, lãng phí, tiêu cực"
+        ],
+        [
+         "=",
+         " và hình thức xử lý được áp dụng theo quy định của pháp luật chuyên ngành. Trường hợp pháp luật chuyên ngành chưa quy định thì áp dụng theo quy định của Nghị định này."
+        ]
+       ],
+       "same": false
+      }
+     ]
+    }
+   ],
+   "instructions": [
+    {
+     "text": "Sửa đổi, bổ sung Điều 3",
+     "result": "ok"
+    },
+    {
+     "text": "Sửa đổi, bổ sung Điều 4",
+     "result": "ok"
+    },
+    {
+     "text": "Sửa đổi, bổ sung khoản 1 như sau:",
+     "result": "ok"
+    },
+    {
+     "text": "Bổ sung điểm d khoản 6 như sau:",
+     "result": "ok"
+    },
+    {
+     "text": "Sửa đổi, bổ sung khoản 2 Điều 8",
+     "result": "ok"
+    },
+    {
+     "text": "Sửa đổi, bổ sung điểm c khoản 3 Điều 16",
+     "result": "ok (khoản mới)"
+    },
+    {
+     "text": "Sửa đổi tên khoản 2 như sau:",
+     "result": "ok"
+    },
+    {
+     "text": "Bổ sung khoản 2a như sau:",
+     "result": "ok"
+    },
+    {
+     "text": "Sửa đổi đoạn mở đâu khoản 4 như sau:",
+     "result": "ok"
+    },
+    {
+     "text": "Sửa đổi, bổ sung khoản 2 như sau:",
+     "result": "ok"
+    },
+    {
+     "text": "Sửa đổi, bổ sung khoản 3 như sau:",
+     "result": "ok"
+    },
+    {
+     "text": "Sửa đổi, bổ sung khoản 2 Điều 28",
+     "result": "ok"
+    }
+   ]
+  }
+ ]
+}

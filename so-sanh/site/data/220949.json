@@ -1,0 +1,30 @@
+{
+ "id": "220949",
+ "number": "63/2026/TT-NHNN",
+ "title": "Sửa đổi, bổ sung một số điều của Thông tư số 01/2015/TT-NHNN quy định hoạt động kinh doanh, cung ứng sản phẩm phái sinh lãi suất của ngân hàng thương mại, chi nhánh ngân hàng nước ngoài và Thông tư số 40/2016/TT-NHNN quy định hoạt động cung ứng sản phẩm phái sinh giá cả hàng hóa của ngân hàng thương mại do thay đổi cơ cấu, tổ chức bộ máy",
+ "issued": "2026-12-25",
+ "pdf": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/63-nhnn.signed.pdf",
+ "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=220949",
+ "sections": [
+  {
+   "heading": "Điều 1. Sửa đổi, bổ sung một số điều của Thông tư số 01/2015/TT-",
+   "target": {
+    "number": "01/2015/TT-NHNN",
+    "title": "Quy định hoạt động kinh doanh, cung ứng sản phẩm phái sinh lãi suất của ngân hàng thương mại, chi nhánh ngân hàng nước ngoài",
+    "pdf": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2015/01/01-nhnn.signed.pdf",
+    "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=178716"
+   },
+   "articles": [],
+   "instructions": [
+    {
+     "text": "Thay thế cụm từ “Giám đốc Ngân hàng Nhà nước chi nhánh các tỉnh, thành phô trực thuộc Trung ương” băng cụm từ “Giám độc Ngân hàng Nhà nước chi nhánh khu vực” tại Điều 22.",
+     "result": "không thấy “Giám đốc Ngân hàng Nhà nước chi nhánh các tỉnh, thành phô trực thuộc Trung ương” ở Điều 22"
+    },
+    {
+     "text": "Thay thế cụm từ “Giám đốc Ngân hàng Nhà nước chỉ nhánh các tỉnh, thành phố trực thuộc Trung ương” bằng cụm từ “Giám đốc Ngân hàng Nhà nước chi nhánh khu vực” tại Điều 19.",
+     "result": "không thấy “Giám đốc Ngân hàng Nhà nước chỉ nhánh các tỉnh, thành phố trực thuộc Trung ương” ở Điều 19"
+    }
+   ]
+  }
+ ]
+}
